@@ -15,7 +15,7 @@ const HINTS = {
 const DEFAULT_SPEED = { wiggle: 3, smooth: 0.7 };
 
 const state = {
-  card: null, rects: null, detected: true, mode: 'wiggle', swap: false,
+  card: null, rects: null, detected: true, mode: 'wiggle', swap: false, mirror: false,
   speed: { ...DEFAULT_SPEED }, w: 0, h: 0, near: 0, far: 0, look: 0, target: 0, dirty: false,
 };
 
@@ -152,33 +152,49 @@ function grayOf(source, sx, sy, sw, sh, w) {
   return Stereo.toGray(ctx.getImageData(0, 0, c.width, c.height).data, c.width, c.height);
 }
 
-function process() {
-  const { card } = state;
-  let { left: a, right: b } = state.rects;
-  if (state.swap) [a, b] = [b, a];
+function cut(rect) {
+  const c = makeCanvas(rect.w, rect.h), ctx = c.getContext('2d');
+  if (state.mirror) ctx.setTransform(-1, 0, 0, 1, c.width, 0);
+  ctx.drawImage(state.card, rect.x, rect.y, rect.w, rect.h, 0, 0, c.width, c.height);
+  return c;
+}
 
-  const matchWidth = Math.min(800, Math.round(a.w));
-  const m = Stereo.align(grayOf(card, a.x, a.y, a.w, a.h, matchWidth), grayOf(card, b.x, b.y, b.w, b.h, matchWidth));
+function process() {
+  // Mirroring also exchanges the eyes, which keeps the depth.
+  let a = cut(state.rects.left), b = cut(state.rects.right);
+  if (state.swap !== state.mirror) [a, b] = [b, a];
+  const w = a.width, h = a.height;
+
+  const matchWidth = Math.min(800, w);
+  const m = Stereo.align(grayOf(a, 0, 0, w, h, matchWidth), grayOf(b, 0, 0, w, h, matchWidth));
+
+  if (state.checkOrder) {
+    state.checkOrder = false;
+    if (m.reversed) {
+      state.swap = true;
+      return process();
+    }
+  }
 
   // Area visible in both photos, in left photo pixels.
-  const tx = m.tx * a.w, ty = m.ty * a.w, k = 1 + m.scale, q = m.angle, det = k * k + q * q;
+  const tx = m.tx * w, ty = m.ty * w, k = 1 + m.scale, q = m.angle, det = k * k + q * q;
   const back = (x, y) => [(k * (x - tx) + q * (y - ty)) / det, (k * (y - ty) - q * (x - tx)) / det];
-  const [tl, tr, bl, br] = [back(0, 0), back(a.w, 0), back(0, a.h), back(a.w, a.h)];
-  const x0 = Math.max(0, tl[0], bl[0]), x1 = Math.min(a.w, tr[0], br[0]);
-  const y0 = Math.max(0, tl[1], tr[1]), y1 = Math.min(a.h, bl[1], br[1]);
+  const [tl, tr, bl, br] = [back(0, 0), back(w, 0), back(0, h), back(w, h)];
+  const x0 = Math.max(0, tl[0], bl[0]), x1 = Math.min(w, tr[0], br[0]);
+  const y0 = Math.max(0, tl[1], tr[1]), y1 = Math.min(h, bl[1], br[1]);
 
   const limit = Math.min(2048, gl.getParameter(gl.MAX_TEXTURE_SIZE));
   const s = Math.min(1, limit / Math.max(x1 - x0, y1 - y0));
   const L = makeCanvas((x1 - x0) * s, (y1 - y0) * s), R = makeCanvas(L.width, L.height);
   const lc = L.getContext('2d'), rc = R.getContext('2d');
   lc.setTransform(s, 0, 0, s, -x0 * s, -y0 * s);
-  lc.drawImage(card, a.x, a.y, a.w, a.h, 0, 0, a.w, a.h);
+  lc.drawImage(a, 0, 0);
   const [ox, oy] = back(0, 0);
   rc.setTransform(s * k / det, -s * q / det, s * q / det, s * k / det, (ox - x0) * s, (oy - y0) * s);
-  rc.drawImage(card, b.x, b.y, b.w, b.h, 0, 0, b.w, b.h);
+  rc.drawImage(b, 0, 0);
 
   // Fractions of the photo width become fractions of the common area.
-  const near = m.near * a.w / (x1 - x0), far = m.far * a.w / (x1 - x0);
+  const near = m.near * w / (x1 - x0), far = m.far * w / (x1 - x0);
   let dw = Math.min(800, L.width);
   const volume = dw * dw * L.height / L.width * dw * (near - far);
   if (volume > 2e7) dw = Math.round(dw * Math.cbrt(2e7 / volume));
@@ -199,6 +215,8 @@ async function refresh() {
   hint('Aligning the photos and computing depth...');
   await nextPaint();
   process();
+  $('swap').setAttribute('aria-pressed', state.swap);
+  $('mirror').setAttribute('aria-pressed', state.mirror);
   setMode(state.mode === 'crop' ? 'wiggle' : state.mode);
   if (!state.matches) hint('Could not align the photos. Use Crop to place the frames.');
 }
@@ -213,8 +231,7 @@ async function load(source) {
     const w = Math.min(700, card.width), up = card.width / w;
     const found = Stereo.findPhotos(grayOf(card, 0, 0, card.width, card.height, w));
     for (const r of [found.left, found.right]) for (const key in r) r[key] *= up;
-    Object.assign(state, { card, rects: found, swap: false, mode: 'wiggle' });
-    $('swap').setAttribute('aria-pressed', false);
+    Object.assign(state, { card, rects: found, swap: false, mirror: found.plate, checkOrder: true, mode: 'wiggle' });
   } catch (error) {
     hint('This file could not be read as an image.');
     return;
@@ -341,9 +358,12 @@ $('modes').addEventListener('click', async e => {
 $('speed').addEventListener('input', e => { state.speed[state.mode] = +e.target.value; });
 $('focus').addEventListener('input', () => { state.dirty = true; });
 $('size').addEventListener('input', layout);
-$('swap').addEventListener('click', e => {
+$('swap').addEventListener('click', () => {
   state.swap = !state.swap;
-  e.target.setAttribute('aria-pressed', state.swap);
+  refresh();
+});
+$('mirror').addEventListener('click', () => {
+  state.mirror = !state.mirror;
   refresh();
 });
 $('full').addEventListener('click', () => {

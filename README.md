@@ -1,6 +1,6 @@
 # Retroviewer
 
-View scanned stereo cards in 3D in a web browser. Retroviewer finds the two photos on the card, aligns them and computes a depth map. Scans stay on your device.
+View scanned stereo cards and glass plates in 3D in a web browser. Retroviewer finds the two photos, aligns them and computes a depth map. Scans stay on your device.
 
 ## Synopsis
 
@@ -47,7 +47,8 @@ Set the port or color strength with `make serve PORT=9000` or `make color SATURA
 - Depth: the strength of the effect in Smooth and Tilt
 - Size: the width of the pair in Parallel and Cross-eyed
 - Crop: place the frames by hand
-- Swap eyes: for cards with the photos in reverse order
+- Swap eyes: exchange the photos. Reversed pairs, common on glass plates, are swapped automatically
+- Mirror: flip the picture, keeping the depth. Glass plates are mirrored automatically
 - Save PNG, Save GIF: export the current view
 
 ## Coloring a card

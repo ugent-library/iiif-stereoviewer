@@ -70,22 +70,75 @@
     return { x: x0 + a, y: y0 + c, w: b - a + 1, h: d - c + 1 };
   }
 
-  // Returns {left, right, detected}: equally sized rectangles in pixels of `gray`.
+  // On a card the mount continues above and below the photos.
+  function isMounted(gray) {
+    const { data, w, h } = gray;
+    const share = (from, to) => {
+      const band = [];
+      for (let y = Math.round(h * from); y < h * to; y++) {
+        for (let x = Math.round(w * 0.1); x < w * 0.9; x++) band.push(data[y * w + x]);
+      }
+      const tone = median(band);
+      return { tone, even: band.filter(v => Math.abs(v - tone) < 20).length / band.length };
+    };
+    const above = share(0.08, 0.12), below = share(0.88, 0.92);
+    return above.even > 0.9 && below.even > 0.9 && Math.abs(above.tone - below.tone) < 30;
+  }
+
+  // Glass plates: an even strip separates two photos that run up to the edge of the plate.
+  function splitAtStrip(gray) {
+    const { data, w, h } = gray;
+    const top = Math.round(h * 0.08), bottom = Math.round(h * 0.92);
+    // Tone of the strip per row, as old plates are often unevenly fogged.
+    const tone = new Float32Array(h);
+    for (let y = top; y < bottom; y++) tone[y] = median(data.subarray(y * w + Math.round(w * 0.48), y * w + Math.round(w * 0.52)));
+    const stripWithin = tolerance => {
+      const even = x => {
+        let n = 0;
+        for (let y = top; y < bottom; y++) if (Math.abs(data[y * w + x] - tone[y]) < tolerance) n++;
+        return n / (bottom - top) > 0.8;
+      };
+      let a = w >> 1, b = a;
+      while (a > 1 && (even(a - 1) || even(a - 2))) a--;
+      while (b < w - 2 && (even(b + 1) || even(b + 2))) b++;
+      const size = (b - a) / w;
+      return size > 0.07 && size < 0.3 && Math.abs(a + b - w) < w * 0.1 ? [a, b] : null;
+    };
+    // The tightest tolerance wins, as dark subjects may touch a dark strip.
+    const strip = stripWithin(5) || stripWithin(8) || stripWithin(12) || stripWithin(18);
+    if (!strip) return null;
+    const [a, b] = strip;
+
+    const inset = w * 0.012, edge = h * 0.035;
+    const pw = Math.min(a, w - b) - 2 * inset;
+    return [a - inset - pw, b + inset].map(x => ({ x, y: edge, w: pw, h: h - 2 * edge }));
+  }
+
+  // Returns {left, right, detected, plate}: equally sized rectangles in pixels of `gray`.
+  // plate tells that this is a glass plate, where the photos fill the full height.
   function findPhotos(gray) {
+    const found = locate(gray);
+    return { ...found, plate: found.left.h > gray.h * 0.8 && !isMounted(gray) && !!splitAtStrip(gray) };
+  }
+
+  function locate(gray) {
     const { data, w, h } = gray;
     const hist = new Float32Array(32);
     for (const v of data) hist[Math.min(31, v >> 3)]++;
     const tones = Array.from(hist.keys()).sort((a, b) => hist[b] - hist[a]).slice(0, 6);
 
+    const mounted = isMounted(gray);
     let best = null, bestScore = 0, single = null;
     for (const bin of tones) {
-      for (const tolerance of [18, 30, 45]) {
+      for (const tolerance of [10, 18, 30, 45]) {
         const boxes = regions(gray, bin * 8 + 4, tolerance);
         for (const a of boxes) {
           const aspect = a.w / a.h, area = a.w * a.h / (w * h);
           if (aspect > 1.5 && aspect < 2.6 && area > 0.3 && (!single || a.w * a.h < single.w * single.h)) single = a;
           for (const b of boxes) {
             if (b.x < a.x + a.w * 0.9) continue;
+            // Without a mount, smaller pairs are details inside the photos.
+            if (!mounted && (Math.min(a.w, b.w) < w * 0.2 || Math.min(a.h, b.h) < h * 0.5)) continue;
             const sameW = Math.min(a.w, b.w) / Math.max(a.w, b.w);
             const sameH = Math.min(a.h, b.h) / Math.max(a.h, b.h);
             const level = 1 - Math.abs(a.y - b.y) / Math.max(a.h, b.h);
@@ -95,6 +148,11 @@
           }
         }
       }
+    }
+
+    if (!best && !mounted) {
+      const plate = splitAtStrip(gray);
+      if (plate) return { left: plate[0], right: plate[1], detected: true };
     }
 
     let detected = true;
@@ -202,9 +260,10 @@
   //   xr = x + tx + scale*x - angle*y,  yr = y + ty + angle*x + scale*y
   // Only vertical offsets drive angle and scale; horizontal ones carry the depth.
   // near and far are the disparity limits left after the transform.
+  // reversed tells that the photos seem to be in the wrong order.
   // All lengths are in units of the image width.
   function align(L, R) {
-    const none = { tx: 0, ty: 0, angle: 0, scale: 0, near: 0.02, far: -0.02, matches: 0 };
+    const none = { tx: 0, ty: 0, angle: 0, scale: 0, reversed: false, near: 0.02, far: -0.02, matches: 0 };
     const factor = Math.max(1, L.w / 200);
     const Ls = shrink(L, factor), Rs = shrink(R, factor);
     const r = 7, fine = 10;
@@ -244,9 +303,17 @@
     const [ty, angle, scale] = plane;
     const shifts = inliers.map(p => p.dx - scale * p.x + angle * p.y);
     const tx = median(shifts);
+    // Correlation between depth and height in the photo: the ground at the bottom is normally nearest.
+    const mean = values => values.reduce((t, v) => t + v, 0) / values.length;
+    const middle = mean(inliers.map(p => p.y)), shift = mean(shifts);
+    let cov = 0, vy = 0, vs = 0;
+    inliers.forEach((p, i) => { const u = p.y - middle, v = shift - shifts[i]; cov += u * v; vy += u * u; vs += v * v; });
+    const trend = vy && vs ? cov / Math.sqrt(vy * vs) : 0;
+    // In the usual order the scene sits further left in the right photo.
+    const reversed = Math.abs(tx) > 0.03 ? tx > 0 : trend < -0.5;
     const pad = 3 / L.w;
     return {
-      tx, ty, angle, scale,
+      tx, ty, angle, scale, reversed,
       near: tx - percentile(shifts, 0.02) + pad,
       far: tx - percentile(shifts, 0.98) - pad,
       matches: inliers.length,
