@@ -5138,6 +5138,20 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Street performers in a ring of spectators, probably acrobats or conjurers. A bare-chested man holds a small white object to his mouth, a child with bare chest stands at the right. In front a man squats with a sheet of paper in his hands, beside a pan, a bundle of cloth and a long pole. White houses on the hill behind."
+      ]
+     }
+    }
    ]
   },
   {
@@ -5659,6 +5673,128 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two men at work at small stands with wooden spoons, in front of a closed gate in a brick wall. A girl and a second person walk past at the left. Shop signs hang on the wall, the upper parts are cut off."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291389940009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291389940009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Narrow sign at the left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "寶慶銀樓",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Baoqing silver shop",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291389940009161/manifest?iiifVersion=3#xywh=pct:16.28,22.09,1.69,17.17"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291389940009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Wide sign beside it"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…康參號",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…kang ginseng shop",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291389940009161/manifest?iiifVersion=3#xywh=pct:18.65,22.09,1.76,15.8"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291389940009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign beside the ginseng shop"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…和老藥局",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…he old pharmacy",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291389940009161/manifest?iiifVersion=3#xywh=pct:20.28,22.09,1.15,10.44"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291389940009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign at the right (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…樓",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "End of a shop name, \"house\"",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291389940009161/manifest?iiifVersion=3#xywh=pct:36.94,22.09,4.13,7.01"
+      }
+     ]
     }
    ]
   },
@@ -11761,6 +11897,128 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Stall of a fortune teller under an awning. He sits writing at the table, a customer with a cap stands in front of it. The banner carries his name and what he offers. Large characters are painted on the wall at the right."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292730220009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292730220009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Banner, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "西陵 黃鶴鳴",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Huang Heming of Xiling, the name of the fortune teller",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292730220009161/manifest?iiifVersion=3#xywh=pct:15.32,40.72,14,12.19"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292730220009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Banner, left column"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "三元合婚選擇吉期",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Couples matched by the three cycles, lucky days chosen",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292730220009161/manifest?iiifVersion=3#xywh=pct:14.13,35.49,1.19,18.81"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292730220009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Banner, right column (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…五星",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Probably \"the five planets\", used for telling fortunes",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292730220009161/manifest?iiifVersion=3#xywh=pct:29.83,38.63,0.75,16.72"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292730220009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster at the top left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "PIN…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Start of a word in Latin letters",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292730220009161/manifest?iiifVersion=3#xywh=pct:10.2,23.65,1.71,1.88"
+      }
+     ]
+    }
    ]
   },
   {
@@ -11905,6 +12163,153 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Narrow, busy shopping street with wooden houses. The signs at the left belong to paper shops. A child carries a baby in front."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Long sign at the left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "江洪茂紅綠紙張書扎發客",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Jiang Hongmao, red and green paper and letter paper, wholesale",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/manifest?iiifVersion=3#xywh=pct:8.69,33.44,2.19,28.83"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Second long sign"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "江洪茂紅綠紙張書扎發客",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "The same text",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/manifest?iiifVersion=3#xywh=pct:15.33,37.31,1.48,22.25"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Square sign"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "江洪茂 紅綠紙張 賬簿京摺 發客",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Jiang Hongmao, red and green paper, account books and folded booklets, wholesale",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/manifest?iiifVersion=3#xywh=pct:18.54,30.59,2.56,12.01"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Narrow sign behind it"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "李洪發自造棉料油紙發客",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Li Hongfa, oiled paper of cotton fiber, made here, wholesale",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/manifest?iiifVersion=3#xywh=pct:20.33,42.73,0.81,17.16"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Small sign with large characters"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "李洪發 油紙",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Li Hongfa, oiled paper",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/manifest?iiifVersion=3#xywh=pct:21.68,42.94,1.62,7.12"
+      }
+     ]
     }
    ]
   },

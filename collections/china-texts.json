@@ -18,6 +18,58 @@
    }
   ]
  },
+ "BIB.FOT.006178": {
+  "description": "Street performers in a ring of spectators, probably acrobats or conjurers. A bare-chested man holds a small white object to his mouth, a child with bare chest stands at the right. In front a man squats with a sheet of paper in his hands, beside a pan, a bundle of cloth and a long pole. White houses on the hill behind."
+ },
+ "BIB.FOT.006196": {
+  "description": "Two men at work at small stands with wooden spoons, in front of a closed gate in a brick wall. A girl and a second person walk past at the left. Shop signs hang on the wall, the upper parts are cut off.",
+  "texts": [
+   {
+    "place": "Narrow sign at the left",
+    "text": "寶慶銀樓",
+    "meaning": "Baoqing silver shop",
+    "region": [
+     16.28,
+     22.09,
+     1.69,
+     17.17
+    ]
+   },
+   {
+    "place": "Wide sign beside it",
+    "text": "…康參號",
+    "meaning": "…kang ginseng shop",
+    "region": [
+     18.65,
+     22.09,
+     1.76,
+     15.8
+    ]
+   },
+   {
+    "place": "Sign beside the ginseng shop",
+    "text": "…和老藥局",
+    "meaning": "…he old pharmacy",
+    "region": [
+     20.28,
+     22.09,
+     1.15,
+     10.44
+    ]
+   },
+   {
+    "place": "Sign at the right (uncertain)",
+    "text": "…樓",
+    "meaning": "End of a shop name, \"house\"",
+    "region": [
+     36.94,
+     22.09,
+     4.13,
+     7.01
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006208": {
   "description": "Paved shopping street, very probably in Hankou. A man with a stick holds out a bowl. Behind him are passers-by, a rickshaw and shops under a long balcony.",
   "texts": [
@@ -79,6 +131,115 @@
      33.66,
      0.82,
      8.03
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006350": {
+  "description": "Stall of a fortune teller under an awning. He sits writing at the table, a customer with a cap stands in front of it. The banner carries his name and what he offers. Large characters are painted on the wall at the right.",
+  "texts": [
+   {
+    "place": "Banner, right to left",
+    "text": "西陵 黃鶴鳴",
+    "meaning": "Huang Heming of Xiling, the name of the fortune teller",
+    "region": [
+     15.32,
+     40.72,
+     14.0,
+     12.19
+    ]
+   },
+   {
+    "place": "Banner, left column",
+    "text": "三元合婚選擇吉期",
+    "meaning": "Couples matched by the three cycles, lucky days chosen",
+    "region": [
+     14.13,
+     35.49,
+     1.19,
+     18.81
+    ]
+   },
+   {
+    "place": "Banner, right column (uncertain)",
+    "text": "…五星",
+    "meaning": "Probably \"the five planets\", used for telling fortunes",
+    "region": [
+     29.83,
+     38.63,
+     0.75,
+     16.72
+    ]
+   },
+   {
+    "place": "Poster at the top left",
+    "text": "PIN…",
+    "meaning": "Start of a word in Latin letters",
+    "region": [
+     10.2,
+     23.65,
+     1.71,
+     1.88
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006355": {
+  "description": "Narrow, busy shopping street with wooden houses. The signs at the left belong to paper shops. A child carries a baby in front.",
+  "texts": [
+   {
+    "place": "Long sign at the left",
+    "text": "江洪茂紅綠紙張書扎發客",
+    "meaning": "Jiang Hongmao, red and green paper and letter paper, wholesale",
+    "region": [
+     8.69,
+     33.44,
+     2.19,
+     28.83
+    ]
+   },
+   {
+    "place": "Second long sign",
+    "text": "江洪茂紅綠紙張書扎發客",
+    "meaning": "The same text",
+    "region": [
+     15.33,
+     37.31,
+     1.48,
+     22.25
+    ]
+   },
+   {
+    "place": "Square sign",
+    "text": "江洪茂 紅綠紙張 賬簿京摺 發客",
+    "meaning": "Jiang Hongmao, red and green paper, account books and folded booklets, wholesale",
+    "region": [
+     18.54,
+     30.59,
+     2.56,
+     12.01
+    ]
+   },
+   {
+    "place": "Narrow sign behind it",
+    "text": "李洪發自造棉料油紙發客",
+    "meaning": "Li Hongfa, oiled paper of cotton fiber, made here, wholesale",
+    "region": [
+     20.33,
+     42.73,
+     0.81,
+     17.16
+    ]
+   },
+   {
+    "place": "Small sign with large characters",
+    "text": "李洪發 油紙",
+    "meaning": "Li Hongfa, oiled paper",
+    "region": [
+     21.68,
+     42.94,
+     1.62,
+     7.12
     ]
    }
   ]
