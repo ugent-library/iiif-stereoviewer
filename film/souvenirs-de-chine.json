@@ -1,0 +1,82 @@
+{
+  "collection": "collections/china.json",
+  "title": ["Souvenirs", "de Chine"],
+  "subtitle": ["Stereo photographs by", "Adolphe and Philippe Spruyt, 1898-1908"],
+  "pair": "Two photographs, taken side by side",
+  "note": "Colors computed, not a historical record",
+  "closing": {
+    "seconds": 11.5,
+    "title": "752 stereo photographs",
+    "subtitle": "ugent-library.github.io/iiif-stereoviewer"
+  },
+  "music": {
+    "start": 29.42,
+    "gain": -6.3,
+    "credit": ["Music: Imperial China Cinematic (excerpt) by Shane Ivers - https://www.silvermansound.com", "License: CC BY 4.0"]
+  },
+  "places": {
+    "hankou": [114.283, 30.566],
+    "hanyang": [114.28, 30.55],
+    "lijiazhai": [114.0939, 31.8975],
+    "gongyi": [112.92, 34.66],
+    "longmen": [112.4697, 34.5556]
+  },
+  "scenes": [
+    {
+      "image": "BIB.GLAS.010721", "seconds": 8, "place": "hankou",
+      "title": "Dragon King Temple landing", "subtitle": "Hankou, very probably",
+      "from": [0.52, 0.47, 1.04], "to": [0.55, 0.45, 1.12], "pivot": [0.45, 0.45], "push": 0.035
+    },
+    {
+      "image": "BIB.FOT.006065", "seconds": 7.5, "place": "hankou",
+      "title": "Guild hall of the Shanxi and Shaanxi merchants", "subtitle": "Hankou, no longer standing",
+      "from": [0.49, 0.56, 1.06], "to": [0.48, 0.48, 1.1], "pivot": [0.45, 0.5], "push": 0.08
+    },
+    {
+      "image": "BIB.GLAS.010830", "seconds": 7.5, "place": "hanyang",
+      "title": "Qingchuan pavilion", "subtitle": "Hanyang, on the Yangtze",
+      "from": [0.5, 0.46, 1.06], "to": [0.51, 0.38, 1.1], "pivot": [0.5, 0.45], "push": 0.08
+    },
+    {
+      "image": "BIB.GLAS.010680", "seconds": 8.667, "place": "lijiazhai", "map": true,
+      "title": "Lijiazhai station", "subtitle": "On the railway from Beijing to Hankou",
+      "from": [0.58, 0.58, 1.2], "to": [0.6, 0.56, 1.3], "pivot": [0.66, 0.55], "push": 0.08
+    },
+    {
+      "image": "BIB.FOT.006267", "seconds": 8.667, "place": "gongyi", "map": true,
+      "title": "Road to the tomb of a Song emperor", "subtitle": "Gongyi, Henan",
+      "from": [0.49, 0.54, 1.06], "to": [0.47, 0.55, 1.13], "pivot": [0.5, 0.55], "push": 0.09
+    },
+    {
+      "image": "BIB.GLAS.010931", "seconds": 7.5, "place": "longmen",
+      "title": "Guardians of the Longmen Grottoes", "subtitle": "Near Luoyang",
+      "from": [0.49, 0.5, 1.08], "to": [0.49, 0.4, 1.1], "pivot": [0.5, 0.45], "push": 0.08
+    },
+    {
+      "image": "BIB.GLAS.010858", "seconds": 8.667, "place": "hankou", "map": true,
+      "title": "Temple of the Eastern Peak", "subtitle": "Wuhan",
+      "from": [0.5, 0.5, 1.06], "to": [0.51, 0.42, 1.1], "pivot": [0.5, 0.45], "push": 0.09
+    },
+    {
+      "image": "BIB.GLAS.010824", "seconds": 3.667,
+      "from": [0.45, 0.6, 1.1], "to": [0.46, 0.6, 1.13], "pivot": [0.5, 0.5], "push": 0.05
+    },
+    {
+      "image": "BIB.GLAS.010843", "seconds": 3.667,
+      "from": [0.56, 0.55, 1.1], "to": [0.55, 0.55, 1.13], "pivot": [0.5, 0.5], "push": 0.05
+    },
+    {
+      "image": "BIB.GLAS.010735", "seconds": 3.667,
+      "from": [0.52, 0.48, 1.1], "to": [0.53, 0.48, 1.13], "pivot": [0.5, 0.5], "push": 0.05
+    },
+    {
+      "image": "BIB.GLAS.010709", "seconds": 3.667,
+      "from": [0.5, 0.46, 1.12], "to": [0.5, 0.45, 1.15], "pivot": [0.5, 0.5], "push": 0.05
+    },
+    {
+      "image": "BIB.GLAS.010770", "seconds": 7.5, "place": "hankou",
+      "title": "Philippe Spruyt, left", "subtitle": "On an outing near Hankou",
+      "from": [0.47, 0.61, 1.1], "to": [0.46, 0.6, 1.17], "pivot": [0.42, 0.6], "push": 0.06
+    }
+  ]
+}
