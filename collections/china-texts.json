@@ -108,6 +108,22 @@
    }
   ]
  },
+ "BIB.FOT.006215": {
+  "description": "A child in a padded jacket searches the hair of someone who bends over, probably for lice. Another person sleeps on the stones at the right. Behind them are a hut of mats and the house of a trading firm.",
+  "texts": [
+   {
+    "place": "House in the back, right to left",
+    "text": "大石洋行",
+    "meaning": "Dashi trading firm. 洋行 is a foreign trading firm, the name can also be read as the Japanese name Oishi",
+    "region": [
+     34.7,
+     42.8,
+     2.85,
+     1.7
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006241": {
   "description": "Man seated among wooden spoons, poles and a chest with a rolled quilt, probably a traveling trader or craftsman. Notices cover the wall behind him. One is dated autumn 1907, so the photograph was taken then or later. The same photograph as BIB.GLAS.010935.",
   "texts": [
@@ -402,6 +418,25 @@
    }
   ]
  },
+ "BIB.GLAS.010629": {
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. Officials and jailers stand among the dead. At the left and the right are ovens with a monster's face, jailers tend the fires. On top of the right oven a naked figure clings to a hot pillar. From the same series as BIB.GLAS.010628."
+ },
+ "BIB.GLAS.010630": {
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the left is a cart with a post. In the middle a dead person lies on a bench between two jailers. In front stand figures in long robes. At the right people sit in a pool with a railing around it, probably the pool of blood. From the same series as BIB.GLAS.010628.",
+  "texts": [
+   {
+    "place": "Sign on the pool (uncertain)",
+    "text": "…池",
+    "meaning": "Pool. The other part is hidden, probably 血池, pool of blood",
+    "region": [
+     67.46,
+     70.0,
+     0.76,
+     1.75
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010631": {
   "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. A judge sits at the top, jailers with animal or demon faces punish the dead. At the right is a walled town with a figure in the gate and three on top. Slips hang from some of the dead, the writing on them is too small to read. Someone with a hat stands at the left. From the same series as BIB.GLAS.010628.",
   "texts": [
@@ -414,6 +449,44 @@
      60.39,
      2.59,
      3.36
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010632": {
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the left is a brick terrace with stairs, from which the dead look back at their home for the last time. At the right the dead lie among sharp rocks and a dog or another animal waits in front. From the same series as BIB.GLAS.010628.",
+  "texts": [
+   {
+    "place": "Sign on the terrace, right to left",
+    "text": "望鄉臺",
+    "meaning": "Terrace for looking at the home village",
+    "region": [
+     92.33,
+     67.07,
+     1.76,
+     2.79
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010633": {
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. The dead are punished: one lies on a brick oven, one hangs upside down from a post, others lie on the ground or on a rock at the right. The sign on the oven is not sharp enough to read. From the same series as BIB.GLAS.010628."
+ },
+ "BIB.GLAS.010634": {
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. The dead are punished: at the left one lies on a bench, in the middle two lie on a board. At the right are a jailer with the head of an ox and a cage. Paper slips hang from some of the figures, they are not readable. From the same series as BIB.GLAS.010628."
+ },
+ "BIB.GLAS.010635": {
+  "description": "Carved and painted figures of the Chinese underworld on a table in front of a wall. At the left a dead person is pushed head first into a tub, helped by jailers with animal faces. At the right another hangs from the beam of a balance. The figure with the tall hat and the umbrella is probably one of the messengers who fetch the dead. Similar to the figures of BIB.GLAS.010628.",
+  "texts": [
+   {
+    "place": "Slip on the balance, top line, right to left (uncertain)",
+    "text": "天秤臺",
+    "meaning": "Terrace of the balance. The two columns below are not certain",
+    "region": [
+     66.61,
+     33.86,
+     0.86,
+     6.47
     ]
    }
   ]
