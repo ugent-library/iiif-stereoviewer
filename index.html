@@ -37,7 +37,10 @@
     #items { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
   }
   #stage { position: relative; flex: 1; min-height: 45vh; display: flex; align-items: center; justify-content: center;
-           padding: 12px; overflow: hidden; background: var(--bg); }
+           --top: 12px; padding: var(--top) 12px 12px; overflow: hidden; background: var(--bg); }
+  #stage.topped { --top: 68px; }
+  #stage:fullscreen.topped { --top: 88px; }
+  #tools { position: absolute; top: 12px; right: 12px; z-index: 1; display: flex; gap: 8px; }
   #busy { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
           background: rgb(27 23 20 / .72); }
   #busy p { margin: 0; padding: 6px 14px; border-radius: 8px; background: var(--panel); }
@@ -50,16 +53,15 @@
   @media (prefers-reduced-motion: reduce) { #progress.waiting { animation-duration: 4s; } }
   #stage .logo { display: none; position: absolute; top: 12px; left: 12px; }
   #stage:fullscreen .logo { display: block; }
-  #caption { display: none; position: absolute; right: 12px; top: 12px; margin: 0; padding: 6px 12px; border-radius: 8px;
-             max-width: calc(100% - 160px); background: rgb(27 23 20 / .8); color: var(--accent); font-size: .875rem; }
+  #caption { display: none; position: absolute; right: 12px; bottom: 12px; margin: 0; padding: 6px 12px; border-radius: 8px;
+             max-width: calc(50% - 24px); background: rgb(27 23 20 / .8); color: var(--accent); font-size: .875rem; }
   #name { display: none; position: absolute; left: 12px; bottom: 12px; margin: 0; padding: 6px 12px; border-radius: 8px;
           max-width: calc(100% - 24px); background: rgb(27 23 20 / .8); font-size: .875rem; overflow-wrap: anywhere; }
   #stage:fullscreen #caption, #stage:fullscreen #name { display: block; }
-  #read, #texts { display: none; position: absolute; right: 12px; }
-  #read { top: 56px; }
+  #read { display: none; }
   #stage:fullscreen #read { display: inline-flex; }
+  #texts { display: none; position: absolute; right: 12px; top: 68px; bottom: 12px; width: min(340px, 40%); padding: 0 16px 12px; overflow-y: auto; border-radius: 8px; background: var(--panel); }
   #stage:fullscreen.reading #texts { display: block; }
-  #texts { top: 112px; bottom: 12px; width: min(340px, 40%); padding: 0 16px 12px; overflow-y: auto; border-radius: 8px; background: var(--panel); }
   .texts p { margin: 12px 0 0; overflow-wrap: anywhere; }
   .texts button { display: block; width: 100%; min-height: 0; margin: 4px 0 0; padding: 8px 12px; text-align: left; overflow-wrap: anywhere;
                   background: none; color: inherit; border: 1px solid transparent; }
@@ -88,19 +90,20 @@
   .turn { display: none; position: absolute; top: 50%; transform: translateY(-50%); width: 56px; height: 88px; padding: 0 0 6px;
           justify-content: center; font-size: 2.5rem; opacity: .6; }
   #stage.turns .turn { display: inline-flex; }
-  #stage.turns { padding: 12px 80px; }
+  #stage.turns { padding: var(--top) 80px 12px; }
   .turn:hover, .turn:focus-visible { opacity: 1; }
   .turn:disabled { opacity: .15; cursor: default; }
   #prev { left: 12px; }
   #next { right: 12px; }
   @media (orientation: landscape) {
     #stage:fullscreen.reading { padding-right: calc(min(340px, 40%) + 92px); }
+    #stage:fullscreen.reading #caption { right: calc(min(340px, 40%) + 24px); max-width: 30%; }
     #stage:fullscreen.reading #next { right: calc(min(340px, 40%) + 24px); }
   }
   @media (orientation: portrait) {
-    #read { top: 76px; }
+    #caption { top: 88px; bottom: auto; max-width: calc(100% - 24px); }
     #texts { top: auto; left: 12px; width: auto; bottom: 76px; height: 42%; }
-    #stage.turns { padding: 12px 12px 76px; min-height: min(70vh, calc(100vw + 64px)); }
+    #stage.turns { padding: var(--top) 12px 76px; min-height: min(70vh, calc(100vw + 120px)); }
     #name { left: 50%; bottom: 22px; transform: translateX(-50%); max-width: calc(100% - 184px); text-align: center; }
     #stage:fullscreen.reading { padding: 128px 12px calc(42vh + 88px); }
     .turn { top: auto; bottom: 10px; transform: none; width: 72px; height: 56px; }
@@ -173,7 +176,11 @@
   <a class="logo" href="https://lib.ugent.be"><img src="logo.svg" width="99" height="55" alt="Ghent University Library"></a>
   <p id="caption" hidden>Guessed colors, not a historical record</p>
   <p id="name" hidden></p>
-  <button id="read" aria-pressed="false" aria-controls="texts" hidden>Text</button>
+  <div id="tools" hidden>
+    <button id="color" aria-pressed="false" hidden>Color</button>
+    <button id="read" aria-pressed="false" aria-controls="texts" hidden>Text</button>
+    <button id="full">Full screen</button>
+  </div>
   <aside id="texts" aria-label="Text in the image" hidden></aside>
   <aside id="map" class="place" aria-label="Place" hidden></aside>
   <div class="mark" hidden></div>
@@ -204,11 +211,9 @@
       <label class="slider" data-for="parallel cross">Size <input id="size" type="range" min="160" max="1600" step="10" value="440"></label>
     </div>
     <div class="row">
-      <button id="color" aria-pressed="false" hidden>Color</button>
       <button id="where" aria-pressed="true" hidden>Map</button>
       <button id="swap" aria-pressed="false">Swap eyes</button>
       <button id="mirror" aria-pressed="false">Mirror</button>
-      <button id="full">Full screen</button>
       <button id="png">Save PNG</button>
       <button id="gif">Save GIF</button>
       <button id="open">Open other</button>

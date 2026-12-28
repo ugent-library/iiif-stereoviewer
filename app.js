@@ -368,7 +368,7 @@ async function load(source, info = null, ticket = ++latest) {
   $('start').hidden = true;
   updateTurns();
   showSource(info);
-  $('controls').hidden = false;
+  $('controls').hidden = $('tools').hidden = false;
   await refresh();
 }
 
@@ -737,11 +737,26 @@ function setMode(mode) {
   layout();
 }
 
+// Space for a picture of this ratio. The buttons stand beside it if they fit, else above it.
+function findRoom(ratio, limit) {
+  const box = $('stage'), pad = getComputedStyle(box), side = name => parseFloat(pad[`padding${name}`]);
+  const measure = () => ({
+    maxW: box.clientWidth - side('Left') - side('Right'),
+    maxH: Math.max(200, box.clientHeight - side('Top') - side('Bottom')),
+  });
+  box.classList.remove('topped');
+  const { maxW, maxH } = measure(), free = (maxW - Math.min(maxW, limit, maxH * ratio)) / 2;
+  const logo = document.fullscreenElement === box ? box.querySelector('.logo').offsetWidth : 0;
+  const fits = side('Right') + free >= $('tools').offsetWidth + 24 && (!logo || side('Left') + free >= logo + 24);
+  box.classList.toggle('topped', !fits);
+  return fits ? { maxW, maxH } : measure();
+}
+
 function layout() {
   const box = $('stage');
-  const pad = getComputedStyle(box), sum = (...sides) => sides.reduce((t, side) => t + parseFloat(pad[`padding${side}`]), 0);
-  const maxW = box.clientWidth - sum('Left', 'Right'), maxH = Math.max(200, box.clientHeight - sum('Top', 'Bottom'));
+  if (!state.card) return;
   if (state.mode === 'crop') {
+    const { maxW, maxH } = findRoom(state.card.width / state.card.height, Infinity);
     placeMap(0, 0);
     const s = Math.min(maxW / state.card.width, maxH / state.card.height);
     cardCanvas.width = state.card.width * s;
@@ -750,10 +765,9 @@ function layout() {
   }
   if (!state.w) return;
   const pair = isPair(state.mode), wide = wantsMap() && !document.fullscreenElement && box.clientWidth >= WIDE;
-  const room = wide ? Math.min(maxW, box.clientWidth - 2 * MAP_SPACE) : maxW;
   const w = pair ? state.w * 2 / 0.98 : state.w;
-  let shown = Math.min(room, maxH * w / state.h);
-  if (pair) shown = Math.min(shown, +$('size').value);
+  const limit = Math.min(pair ? +$('size').value : Infinity, wide ? box.clientWidth - 2 * MAP_SPACE : Infinity);
+  const { maxW, maxH } = findRoom(w / state.h, limit), shown = Math.min(maxW, limit, maxH * w / state.h);
   view.style.width = shown + 'px';
   view.style.height = shown * state.h / w + 'px';
   placeMap(shown, shown * state.h / w);
@@ -867,8 +881,14 @@ $('mirror').addEventListener('click', () => {
 });
 $('full').addEventListener('click', () => {
   if (document.fullscreenElement) document.exitFullscreen();
-  else if ($('stage').requestFullscreen) $('stage').requestFullscreen();
-  else hint('This browser has no full screen mode for pages.');
+  else $('stage').requestFullscreen();
+});
+$('full').hidden = !document.fullscreenEnabled;
+document.addEventListener('fullscreenchange', () => {
+  const full = !!document.fullscreenElement;
+  $('full').textContent = full ? 'Exit' : 'Full screen';
+  $('full').setAttribute('aria-label', full ? 'Exit full screen' : 'Full screen');
+  layout();
 });
 
 function save(blob, name) {
