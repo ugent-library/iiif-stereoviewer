@@ -1,42 +1,88 @@
 {
+ "BIB.GLAS.010648": {
+  "description": "Gate of a temple or monastery.",
+  "texts": [
+   {
+    "place": "Stone above the gate",
+    "text": "名尊震旦",
+    "meaning": "A name honored throughout China",
+    "region": [
+     79.79,
+     38.24,
+     4.93,
+     5.72
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010649": {
-  "description": "Entrance of a temple, very probably a temple of the Eastern Peak (Dongyue miao).",
+  "description": "Entrance of the temple of the Eastern Peak (Dongyue), the same as on BIB.GLAS.010858.",
   "texts": [
    {
     "place": "Board, left",
     "text": "功高無量",
     "meaning": "Merit high beyond measure",
-    "region": [31.13, 5.11, 8.5, 14.55]
+    "region": [
+     31.13,
+     5.11,
+     8.5,
+     14.55
+    ]
    },
    {
     "place": "Board, middle (faint)",
     "text": "東嶽天齊行宮",
     "meaning": "Temporary palace of the Eastern Peak, Equal to Heaven",
-    "region": [24.38, 14.55, 5.98, 9.04]
+    "region": [
+     24.38,
+     14.55,
+     5.98,
+     9.04
+    ]
    },
    {
     "place": "Board, right",
     "text": "福與天齊",
     "meaning": "Blessings equal to Heaven",
-    "region": [20.18, 21.39, 4.6, 9.91]
+    "region": [
+     20.18,
+     21.39,
+     4.6,
+     9.91
+    ]
    },
    {
     "place": "Couplet, right",
     "text": "到這裏即是陰陽…",
     "meaning": "Once you arrive here, it is yin and yang... (end hidden)",
-    "region": [24.72, 26.34, 0.92, 16.12]
+    "region": [
+     24.72,
+     26.34,
+     0.92,
+     16.12
+    ]
    },
    {
     "place": "Couplet, left",
     "text": "向那個逃脫善惡機關",
     "meaning": "To whom could you turn to escape the workings of good and evil?",
-    "region": [31.59, 19.19, 0.92, 25.79]
+    "region": [
+     31.59,
+     19.19,
+     0.92,
+     25.79
+    ]
    },
    {
     "place": "Narrow strip, right door (uncertain)",
     "text": "這條路誰人不走",
     "meaning": "This road, who does not walk it?",
-    "region": [20.95, 33.6, 0.9, 10.5]
+    "region": [
+     20.95,
+     33.6,
+     0.9,
+     10.5
+    ]
    }
   ]
  },
@@ -47,49 +93,1488 @@
     "place": "Large board, top left",
     "text": "…蟒袍圍屏 …旗傘俱全 局",
     "meaning": "...dragon robes, screens, ...banners and parasols, all in stock. Workshop",
-    "region": [87.45, 2.72, 5.33, 26.77]
+    "region": [
+     87.45,
+     2.72,
+     5.33,
+     26.77
+    ]
    },
    {
     "place": "Next to it",
     "text": "彩絡 發客",
     "meaning": "Colored silk cords and trimmings, for sale",
-    "region": [82.29, 2.54, 4.29, 18.31]
+    "region": [
+     82.29,
+     2.54,
+     4.29,
+     18.31
+    ]
    },
    {
     "place": "White pillar, left",
     "text": "杭線琢帶",
     "meaning": "Hangzhou thread and ribbons (partly uncertain)",
-    "region": [85.79, 19.34, 2.42, 34.44]
+    "region": [
+     85.79,
+     19.34,
+     2.42,
+     34.44
+    ]
    },
    {
     "place": "Behind the pillar",
     "text": "王… 燈鬚 發客",
     "meaning": "Wang...: lantern fringes, for sale",
-    "region": [81.25, 14.5, 2.77, 16.8]
+    "region": [
+     81.25,
+     14.5,
+     2.77,
+     16.8
+    ]
    },
    {
     "place": "Hanging in the middle",
     "text": "乾泰元繡局",
     "meaning": "Qiantaiyuan embroidery workshop",
-    "region": [74.14, 15.83, 1.82, 17.52]
+    "region": [
+     74.14,
+     15.83,
+     1.82,
+     17.52
+    ]
    },
    {
     "place": "Dark board",
     "text": "椅靠枕頂裙子發客",
     "meaning": "Chair backs, pillow ends and skirts, for sale",
-    "region": [72.25, 21.88, 1.59, 16.56]
+    "region": [
+     72.25,
+     21.88,
+     1.59,
+     16.56
+    ]
    },
    {
     "place": "White sign, right",
     "text": "胡元豐 彩絡 發客",
     "meaning": "Hu Yuanfeng: colored silk cords and trimmings, for sale",
-    "region": [70.21, 19.46, 2.56, 14.99]
+    "region": [
+     70.21,
+     19.46,
+     2.56,
+     14.99
+    ]
    },
    {
     "place": "Tall board, right",
     "text": "鄧椿華 定做三星…人物一應俱全",
     "meaning": "Deng Chunhua. Made to order: the Three Stars... figures, everything available",
-    "region": [68.22, 18.01, 1.85, 35.41]
+    "region": [
+     68.22,
+     18.01,
+     1.85,
+     35.41
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010654": {
+  "description": "Shopping street with signs for medicine, hardware and southern groceries. The glass was scanned from the other side: press Mirror to read it.",
+  "texts": [
+   {
+    "place": "Banner across the street",
+    "text": "開泰藥局",
+    "meaning": "Kaitai pharmacy",
+    "region": [
+     73.53,
+     34.72,
+     11.22,
+     7.7
+    ]
+   },
+   {
+    "place": "Tall board, foreground",
+    "text": "自運廣洋銅鐵螺絲鎖鉸…",
+    "meaning": "Own import from Guangdong and overseas: copper and iron screws, locks, hinges...",
+    "region": [
+     33.9,
+     3.6,
+     5.7,
+     57.0
+    ]
+   },
+   {
+    "place": "Tall dark board",
+    "text": "浙甯 大昌號廣福雜貨發…",
+    "meaning": "Zhejiang and Ningbo. Dachang: groceries from Guangdong and Fujian, for sale",
+    "region": [
+     68.04,
+     23.87,
+     1.78,
+     36.31
+    ]
+   },
+   {
+    "place": "Small board behind the banner",
+    "text": "蒙自貢桂",
+    "meaning": "Fine cinnamon from Mengzi (partly uncertain)",
+    "region": [
+     72.16,
+     32.97,
+     1.44,
+     14.18
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010655": {
+  "description": "Street of paper sellers.",
+  "texts": [
+   {
+    "place": "White board, far left",
+    "text": "江洪茂紅綠紙張書扎發客",
+    "meaning": "Jiang Hongmao: red and green paper and stationery, for sale",
+    "region": [
+     96.18,
+     19.5,
+     2.3,
+     42.44
+    ]
+   },
+   {
+    "place": "White board, second",
+    "text": "江洪茂紅綠紙張書扎發客",
+    "meaning": "Jiang Hongmao: red and green paper and stationery, for sale",
+    "region": [
+     89.2,
+     25.19,
+     1.58,
+     31.76
+    ]
+   },
+   {
+    "place": "Hanging sign",
+    "text": "江洪茂 紅綠紙張 賬簿京摺 發客",
+    "meaning": "Jiang Hongmao: red and green paper, account books and folded notebooks, for sale",
+    "region": [
+     84.36,
+     15.56,
+     2.82,
+     17.06
+    ]
+   },
+   {
+    "place": "Hanging sign, right of it",
+    "text": "李洪發 油紙",
+    "meaning": "Li Hongfa: oiled paper",
+    "region": [
+     81.67,
+     32.8,
+     1.93,
+     10.5
+    ]
+   },
+   {
+    "place": "Narrow board",
+    "text": "李洪發自造棉料油紙發客",
+    "meaning": "Li Hongfa: oiled paper of cotton fiber, own make, for sale",
+    "region": [
+     84.15,
+     32.62,
+     0.96,
+     24.76
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010656": {
+  "description": "Shopping street with signs for seafood, preserved eggs, pipes and opium.",
+  "texts": [
+   {
+    "place": "White sign, top left",
+    "text": "…陽 巷…",
+    "meaning": "(Lao San)yang, in the alley. The whole sign can be read on BIB.GLAS.010871",
+    "region": [
+     94.24,
+     2.79,
+     4.76,
+     9.64
+    ]
+   },
+   {
+    "place": "Banner across the street",
+    "text": "同福昌海味號",
+    "meaning": "Tongfuchang, dried seafood",
+    "region": [
+     72.7,
+     35.23,
+     10.09,
+     6.74
+    ]
+   },
+   {
+    "place": "Hanging board",
+    "text": "松花彩蛋",
+    "meaning": "Preserved eggs with pine flower pattern",
+    "region": [
+     82.9,
+     18.65,
+     1.55,
+     15.72
+    ]
+   },
+   {
+    "place": "White sign with a shadow",
+    "text": "…腿",
+    "meaning": "...ham",
+    "region": [
+     88.23,
+     2.92,
+     2.69,
+     19.95
+    ]
+   },
+   {
+    "place": "Dark board, left",
+    "text": "同福昌魚…",
+    "meaning": "Tongfuchang, fish...",
+    "region": [
+     93.82,
+     23.8,
+     2.59,
+     24.11
+    ]
+   },
+   {
+    "place": "Dark board, right",
+    "text": "福昌生土號",
+    "meaning": "Fuchang, raw opium",
+    "region": [
+     70.22,
+     27.89,
+     1.97,
+     25.63
+    ]
+   },
+   {
+    "place": "Small sign in the distance",
+    "text": "煙袋",
+    "meaning": "Tobacco pipes",
+    "region": [
+     76.74,
+     42.56,
+     1.14,
+     4.89
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010657": {
+  "description": "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel.",
+  "texts": [
+   {
+    "place": "Dark board, left",
+    "text": "慎餘 制錢",
+    "meaning": "Shenyu: copper cash (money changer)",
+    "region": [
+     87.67,
+     12.04,
+     3.85,
+     20.21
+    ]
+   },
+   {
+    "place": "Hanging board",
+    "text": "裕泰糟坊",
+    "meaning": "Yutai distillery",
+    "region": [
+     82.44,
+     2.0,
+     2.82,
+     29.2
+    ]
+   },
+   {
+    "place": "Hanging board, middle",
+    "text": "裕泰齋",
+    "meaning": "Yutaizhai (name of a shop)",
+    "region": [
+     76.59,
+     2.0,
+     3.9,
+     29.46
+    ]
+   },
+   {
+    "place": "Dark cloth, right",
+    "text": "金腿南貨",
+    "meaning": "Ham and southern delicacies",
+    "region": [
+     68.89,
+     2.0,
+     4.82,
+     40.16
+    ]
+   },
+   {
+    "place": "White sign",
+    "text": "八音",
+    "meaning": "Eight sounds (music, perhaps music boxes)",
+    "region": [
+     73.61,
+     22.01,
+     3.23,
+     7.2
+    ]
+   },
+   {
+    "place": "Sign with a clock face",
+    "text": "修理鐘表 巷內",
+    "meaning": "Clocks and watches repaired, in the alley",
+    "region": [
+     73.97,
+     28.95,
+     2.98,
+     5.42
+    ]
+   },
+   {
+    "place": "Dark sign",
+    "text": "兌換赤金",
+    "meaning": "Pure gold exchanged",
+    "region": [
+     80.13,
+     29.61,
+     1.39,
+     12.15
+    ]
+   },
+   {
+    "place": "White sign",
+    "text": "…春銀樓",
+    "meaning": "...chun, silversmith",
+    "region": [
+     81.98,
+     31.06,
+     1.59,
+     8.92
+    ]
+   },
+   {
+    "place": "Narrow sign, right",
+    "text": "祥記白煤銀炭巴…",
+    "meaning": "Xiangji: anthracite, charcoal...",
+    "region": [
+     71.97,
+     41.9,
+     0.97,
+     14.8
+    ]
+   },
+   {
+    "place": "Narrow board, middle",
+    "text": "…菜蔴油號",
+    "meaning": "...rapeseed and sesame oil",
+    "region": [
+     81.1,
+     39.39,
+     0.92,
+     12.81
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010678": {
+  "description": "City gate, very probably the east gate of Wuchang.",
+  "texts": [
+   {
+    "place": "Stone above the gate",
+    "text": "賓陽門",
+    "meaning": "Binyang gate",
+    "region": [
+     80.19,
+     33.04,
+     1.63,
+     3.71
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010680": {
+  "description": "Railway station of Lijiazhai, on the line from Beijing to Hankou.",
+  "texts": [
+   {
+    "place": "Station sign",
+    "text": "LI KIA TSAI 李家寨",
+    "meaning": "Lijiazhai",
+    "region": [
+     65.47,
+     37.3,
+     5.9,
+     5.04
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010692": {
+  "description": "Railway carriage.",
+  "texts": [
+   {
+    "place": "Sign on the carriage",
+    "text": "叁等客座 TROISIEME CLASSE",
+    "meaning": "Third class",
+    "region": [
+     80.65,
+     28.09,
+     4.81,
+     5.94
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010694": {
+  "description": "Railway carriages.",
+  "texts": [
+   {
+    "place": "Sign, left",
+    "text": "頭等客座 PREMIERE CLASSE",
+    "meaning": "First class",
+    "region": [
+     87.51,
+     27.12,
+     3.83,
+     6.15
+    ]
+   },
+   {
+    "place": "Sign, right",
+    "text": "叁等客座 TROISIEME CLASSE",
+    "meaning": "Third class",
+    "region": [
+     66.45,
+     22.57,
+     5.5,
+     7.42
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010695": {
+  "description": "Railway station of Huayuan, on the line from Beijing to Hankou.",
+  "texts": [
+   {
+    "place": "Station sign",
+    "text": "HOA-YEN 花園",
+    "meaning": "Huayuan",
+    "region": [
+     77.4,
+     41.78,
+     5.61,
+     4.21
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010700": {
+  "description": "Stone pillar and incense burner in front of a Buddhist temple.",
+  "texts": [
+   {
+    "place": "Pillar, right",
+    "text": "南無寶勝如來",
+    "meaning": "Homage to the Buddha Ratnaketu (Jewel Victory)",
+    "region": [
+     75.48,
+     58.71,
+     0.92,
+     19.27
+    ]
+   },
+   {
+    "place": "Pillar, middle",
+    "text": "南無多寶如來",
+    "meaning": "Homage to the Buddha Prabhutaratna (Many Treasures)",
+    "region": [
+     76.41,
+     58.71,
+     1.0,
+     19.27
+    ]
+   },
+   {
+    "place": "Pillar, left",
+    "text": "南無阿彌陀如來",
+    "meaning": "Homage to the Buddha Amitabha",
+    "region": [
+     77.33,
+     58.71,
+     0.77,
+     19.27
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010713": {
+  "description": "Shop with a row of lanterns and a butcher in front.",
+  "texts": [
+   {
+    "place": "Dark board",
+    "text": "…福雜貨…",
+    "meaning": "Groceries from (Guangdong and) Fujian",
+    "region": [
+     68.53,
+     16.58,
+     1.96,
+     19.92
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010721": {
+  "description": "Wooden gate at a landing on the river.",
+  "texts": [
+   {
+    "place": "Board on the gate",
+    "text": "龍王廟碼頭",
+    "meaning": "Landing of the Dragon King Temple",
+    "region": [
+     77.51,
+     23.16,
+     7.16,
+     7.59
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010724": {
+  "description": "Gate of a temple or monastery. The glass was scanned from the other side: press Mirror to read it.",
+  "texts": [
+   {
+    "place": "Stone above the gate",
+    "text": "名尊震旦",
+    "meaning": "A name honored throughout China",
+    "region": [
+     72.18,
+     29.77,
+     4.79,
+     5.49
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010736": {
+  "description": "Stone gate at a landing on the river. The glass was scanned from the other side: press Mirror to read it.",
+  "texts": [
+   {
+    "place": "Stone above the gate",
+    "text": "湘鄉碼頭",
+    "meaning": "Landing of Xiangxiang (a place in Hunan)",
+    "region": [
+     73.85,
+     53.82,
+     7.72,
+     8.33
+    ]
+   },
+   {
+    "place": "Couplet, right",
+    "text": "湘水流長萬頃波濤齊滙漢",
+    "meaning": "The river Xiang flows far, its endless waves all join the Han",
+    "region": [
+     81.96,
+     49.76,
+     1.02,
+     29.04
+    ]
+   },
+   {
+    "place": "Couplet, left",
+    "text": "鄉關話舊一帆風雨且停橈",
+    "meaning": "Speaking of home and old times: after wind and rain, rest your oars a while",
+    "region": [
+     72.59,
+     46.92,
+     1.26,
+     31.88
+    ]
+   },
+   {
+    "place": "Side stones",
+    "text": "枕江 襟漢",
+    "meaning": "Resting on the Yangtze, bordered by the Han",
+    "region": [
+     82.99,
+     68.44,
+     2.92,
+     4.26
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010746": {
+  "description": "Boards with thanks to the gods, above the entrance of a temple.",
+  "texts": [
+   {
+    "place": "Largest board",
+    "text": "有求必應",
+    "meaning": "Every prayer is answered",
+    "region": [
+     68.94,
+     23.63,
+     5.32,
+     6.14
+    ]
+   },
+   {
+    "place": "Middle board",
+    "text": "齋堂",
+    "meaning": "Hall for vegetarian meals",
+    "region": [
+     74.91,
+     26.25,
+     4.74,
+     4.15
+    ]
+   },
+   {
+    "place": "Left",
+    "text": "保佑命之",
+    "meaning": "Protected and guided by Heaven",
+    "region": [
+     82.8,
+     26.92,
+     3.78,
+     3.49
+    ]
+   },
+   {
+    "place": "Right",
+    "text": "有靈有感",
+    "meaning": "The gods are present and respond",
+    "region": [
+     64.12,
+     25.79,
+     3.78,
+     3.49
+    ]
+   },
+   {
+    "place": "Far right",
+    "text": "酬謝神恩",
+    "meaning": "In thanks for the favor of the gods",
+    "region": [
+     61.16,
+     27.65,
+     3.07,
+     3.32
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010750": {
+  "description": "Painted wall of a temple.",
+  "texts": [
+   {
+    "place": "Large characters",
+    "text": "彌陀佛",
+    "meaning": "Amitabha Buddha (probably the end of a longer text)",
+    "region": [
+     59.5,
+     14.09,
+     11.81,
+     19.11
+    ]
+   },
+   {
+    "place": "Small characters, left",
+    "text": "曹生謙敬題",
+    "meaning": "Respectfully written by Cao Shengqian",
+    "region": [
+     72.25,
+     24.02,
+     0.85,
+     12.74
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010753": {
+  "description": "Shop with a row of lanterns and a butcher in front.",
+  "texts": [
+   {
+    "place": "Dark board",
+    "text": "…福雜貨…",
+    "meaning": "Groceries from (Guangdong and) Fujian",
+    "region": [
+     68.63,
+     19.81,
+     1.96,
+     19.92
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010756": {
+  "description": "Row of shops along the city wall.",
+  "texts": [
+   {
+    "place": "White board, middle",
+    "text": "一言堂 曹萬興 貨真價實 不悞主顧 包管回換",
+    "meaning": "Cao Wanxing. Fixed prices, genuine goods, customers are not disappointed, exchange guaranteed",
+    "region": [
+     62.65,
+     32.16,
+     2.16,
+     37.67
+    ]
+   },
+   {
+    "place": "White board, left",
+    "text": "一言堂 曹萬興 貨真價實 不悞主顧",
+    "meaning": "Cao Wanxing. Fixed prices, genuine goods, customers are not disappointed",
+    "region": [
+     69.8,
+     36.6,
+     1.77,
+     15.91
+    ]
+   },
+   {
+    "place": "White board, right",
+    "text": "永盛隆",
+    "meaning": "Yongshenglong (name of a shop)",
+    "region": [
+     60.88,
+     27.25,
+     1.77,
+     20.32
+    ]
+   },
+   {
+    "place": "Small sign behind the rickshaw",
+    "text": "…竹簾老店",
+    "meaning": "...bamboo blinds, old established shop",
+    "region": [
+     78.1,
+     43.93,
+     1.11,
+     7.45
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010757": {
+  "description": "Busy street with a sedan chair.",
+  "texts": [
+   {
+    "place": "Dark sign, right",
+    "text": "九如齋",
+    "meaning": "Jiuruzhai (name of a shop)",
+    "region": [
+     63.39,
+     24.4,
+     1.72,
+     16.53
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010769": {
+  "description": "Gate of a government office.",
+  "texts": [
+   {
+    "place": "Papers above the door",
+    "text": "…陽府",
+    "meaning": "Prefecture of ...yang, perhaps Hanyang",
+    "region": [
+     78.05,
+     10.95,
+     2.63,
+     10.31
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010785": {
+  "description": "Fruit seller at a brick building.",
+  "texts": [
+   {
+    "place": "White board on the wall",
+    "text": "禁止喧嘩",
+    "meaning": "No noise",
+    "region": [
+     78.85,
+     13.76,
+     4.09,
+     15.71
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010786": {
+  "description": "Shop front.",
+  "texts": [
+   {
+    "place": "Large board",
+    "text": "李永興",
+    "meaning": "Li Yongxing (name of the shop, tops of the characters cut off)",
+    "region": [
+     73.41,
+     5.62,
+     14.44,
+     12.66
+    ]
+   },
+   {
+    "place": "White cloth",
+    "text": "…正興 天津… 人工自造",
+    "meaning": "...zhengxing, Tianjin..., made by hand (partly uncertain)",
+    "region": [
+     63.87,
+     23.51,
+     2.31,
+     26.21
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010789": {
+  "description": "Butcher in front of a grocery shop.",
+  "texts": [
+   {
+    "place": "Dark board",
+    "text": "…福雜貨…",
+    "meaning": "Groceries from (Guangdong and) Fujian",
+    "region": [
+     79.12,
+     16.05,
+     2.65,
+     21.92
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010797": {
+  "description": "Busy steps at the river, with shop signs on the wall.",
+  "texts": [
+   {
+    "place": "White sign, left",
+    "text": "天寶銀樓",
+    "meaning": "Tianbao, silversmith",
+    "region": [
+     84.36,
+     36.09,
+     0.52,
+     5.47
+    ]
+   },
+   {
+    "place": "White sign, middle",
+    "text": "寶慶銀樓",
+    "meaning": "Baoqing, silversmith (partly uncertain)",
+    "region": [
+     78.17,
+     32.76,
+     0.52,
+     5.47
+    ]
+   },
+   {
+    "place": "White sign, right",
+    "text": "泰記洋行",
+    "meaning": "Taiji, foreign goods",
+    "region": [
+     67.74,
+     33.74,
+     0.43,
+     6.8
+    ]
+   },
+   {
+    "place": "Building, right",
+    "text": "裕商",
+    "meaning": "Prosperous trade (name on the building)",
+    "region": [
+     65.76,
+     30.66,
+     1.19,
+     1.86
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010814": {
+  "description": "Entrance of a private road.",
+  "texts": [
+   {
+    "place": "Board",
+    "text": "PRIVATE ROAD FOR MEMBERS ONLY 閒人免進",
+    "meaning": "No entry for outsiders",
+    "region": [
+     62.31,
+     32.39,
+     7.07,
+     17.11
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010822": {
+  "description": "Prisoner in a standing cage, with an official notice.",
+  "texts": [
+   {
+    "place": "Notice, heading",
+    "text": "夏口撫民府示",
+    "meaning": "Notice of the prefect of Xiakou, the district of Hankou (partly uncertain)",
+    "region": [
+     80.0,
+     33.92,
+     3.74,
+     16.14
+    ]
+   },
+   {
+    "place": "Paper strip on the cage",
+    "text": "…十二月…日封",
+    "meaning": "Sealed on the ... day of the twelfth month (partly uncertain)",
+    "region": [
+     78.81,
+     30.84,
+     0.81,
+     12.77
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010828": {
+  "description": "Busy street with a sedan chair.",
+  "texts": [
+   {
+    "place": "Dark sign, right",
+    "text": "九如齋",
+    "meaning": "Jiuruzhai (name of a shop)",
+    "region": [
+     63.79,
+     26.34,
+     1.72,
+     16.53
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010831": {
+  "description": "Gate of a government office.",
+  "texts": [
+   {
+    "place": "Papers above the door",
+    "text": "…陽府",
+    "meaning": "Prefecture of ...yang, perhaps Hanyang",
+    "region": [
+     78.05,
+     9.53,
+     2.63,
+     10.31
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010835": {
+  "description": "Painted wall of a temple.",
+  "texts": [
+   {
+    "place": "Large characters",
+    "text": "彌陀佛",
+    "meaning": "Amitabha Buddha (probably the end of a longer text)",
+    "region": [
+     56.8,
+     14.09,
+     14.51,
+     19.11
+    ]
+   },
+   {
+    "place": "Small characters, left",
+    "text": "曹生謙敬題",
+    "meaning": "Respectfully written by Cao Shengqian",
+    "region": [
+     72.25,
+     23.89,
+     0.85,
+     12.74
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010836": {
+  "description": "Boards with thanks to the gods, above the entrance of a temple.",
+  "texts": [
+   {
+    "place": "Largest board",
+    "text": "有求必應",
+    "meaning": "Every prayer is answered",
+    "region": [
+     69.49,
+     22.6,
+     5.32,
+     6.14
+    ]
+   },
+   {
+    "place": "Middle board",
+    "text": "齋堂",
+    "meaning": "Hall for vegetarian meals",
+    "region": [
+     75.51,
+     25.09,
+     4.74,
+     4.15
+    ]
+   },
+   {
+    "place": "Left",
+    "text": "保佑命之",
+    "meaning": "Protected and guided by Heaven",
+    "region": [
+     83.45,
+     25.76,
+     3.78,
+     3.49
+    ]
+   },
+   {
+    "place": "Right",
+    "text": "有靈有感",
+    "meaning": "The gods are present and respond",
+    "region": [
+     64.62,
+     24.76,
+     3.78,
+     3.49
+    ]
+   },
+   {
+    "place": "Far right",
+    "text": "酬謝神恩",
+    "meaning": "In thanks for the favor of the gods",
+    "region": [
+     61.61,
+     26.75,
+     3.07,
+     3.32
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010842": {
+  "description": "Row of shops along the city wall.",
+  "texts": [
+   {
+    "place": "White board, middle",
+    "text": "一言堂 曹萬興 貨真價實 不悞主顧 包管回換",
+    "meaning": "Cao Wanxing. Fixed prices, genuine goods, customers are not disappointed, exchange guaranteed",
+    "region": [
+     63.4,
+     33.45,
+     2.16,
+     37.67
+    ]
+   },
+   {
+    "place": "White board, left",
+    "text": "一言堂 曹萬興 貨真價實 不悞主顧",
+    "meaning": "Cao Wanxing. Fixed prices, genuine goods, customers are not disappointed",
+    "region": [
+     70.4,
+     38.02,
+     1.77,
+     15.91
+    ]
+   },
+   {
+    "place": "White board, right",
+    "text": "永盛隆",
+    "meaning": "Yongshenglong (name of a shop)",
+    "region": [
+     61.63,
+     28.54,
+     1.77,
+     20.32
+    ]
+   },
+   {
+    "place": "Small sign behind the rickshaw",
+    "text": "…竹簾老店",
+    "meaning": "...bamboo blinds, old established shop",
+    "region": [
+     78.65,
+     44.96,
+     1.11,
+     7.45
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010851": {
+  "description": "Street stall against a wooden wall.",
+  "texts": [
+   {
+    "place": "White board",
+    "text": "…天和老… 今遷移華景… 漢昌里上首…",
+    "meaning": "...tianhe, old... Now moved to Huajing (street), next to Hanchang lane",
+    "region": [
+     64.74,
+     2.0,
+     2.9,
+     13.93
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010858": {
+  "description": "Entrance of the temple of the Eastern Peak (Dongyue), the same as on BIB.GLAS.010649.",
+  "texts": [
+   {
+    "place": "Board, left",
+    "text": "功高無量",
+    "meaning": "Merit high beyond measure",
+    "region": [
+     83.92,
+     19.47,
+     7.06,
+     8.66
+    ]
+   },
+   {
+    "place": "Board, middle",
+    "text": "東嶽天齊行宮",
+    "meaning": "Temporary palace of the Eastern Peak, Equal to Heaven",
+    "region": [
+     76.55,
+     21.72,
+     6.56,
+     7.08
+    ]
+   },
+   {
+    "place": "Board, right",
+    "text": "福與天齊",
+    "meaning": "Blessings equal to Heaven",
+    "region": [
+     71.73,
+     25.09,
+     4.99,
+     6.63
+    ]
+   },
+   {
+    "place": "Couplet, right",
+    "text": "到這裏即是陰陽界",
+    "meaning": "Once you arrive here, it is the border of yin and yang (last character partly hidden)",
+    "region": [
+     76.73,
+     29.59,
+     0.78,
+     14.51
+    ]
+   },
+   {
+    "place": "Couplet, left",
+    "text": "向那個逃脫善惡…",
+    "meaning": "To whom could you turn to escape good and evil... (end hidden, see BIB.GLAS.010649)",
+    "region": [
+     83.94,
+     27.68,
+     0.69,
+     15.74
+    ]
+   },
+   {
+    "place": "Narrow strip, right door",
+    "text": "這條路誰人不走",
+    "meaning": "This road, who does not walk it?",
+    "region": [
+     72.43,
+     34.09,
+     0.39,
+     8.43
+    ]
+   },
+   {
+    "place": "Narrow strip, left door",
+    "text": "那件事…",
+    "meaning": "That matter... (rest uncertain)",
+    "region": [
+     90.54,
+     30.04,
+     0.43,
+     10.79
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010860": {
+  "description": "Interior of a temple, very probably the temple on BIB.GLAS.010858.",
+  "texts": [
+   {
+    "place": "White board, left",
+    "text": "這裏…",
+    "meaning": "Here... (rest hidden)",
+    "region": [
+     92.21,
+     15.17,
+     6.13,
+     10.99
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010871": {
+  "description": "Shopping street with signs for silk, seafood, pipes and opium. The same street as BIB.GLAS.010656.",
+  "texts": [
+   {
+    "place": "White sign",
+    "text": "浙寧 老三陽 巷內",
+    "meaning": "Zhejiang and Ningbo. Lao Sanyang, in the alley",
+    "region": [
+     82.35,
+     19.84,
+     2.04,
+     15.72
+    ]
+   },
+   {
+    "place": "Tall board",
+    "text": "泰生祥號",
+    "meaning": "Taishengxiang (name of a shop)",
+    "region": [
+     73.08,
+     6.38,
+     2.74,
+     30.84
+    ]
+   },
+   {
+    "place": "Tall board, right",
+    "text": "紗羅綢緞",
+    "meaning": "Gauze, silk and satin",
+    "region": [
+     69.52,
+     6.54,
+     2.8,
+     30.69
+    ]
+   },
+   {
+    "place": "Banner across the street",
+    "text": "同福昌海味號",
+    "meaning": "Tongfuchang, dried seafood",
+    "region": [
+     75.0,
+     37.83,
+     6.48,
+     4.54
+    ]
+   },
+   {
+    "place": "Dark sign, right",
+    "text": "福昌生土號",
+    "meaning": "Fuchang, raw opium",
+    "region": [
+     73.78,
+     37.23,
+     1.17,
+     13.0
+    ]
+   },
+   {
+    "place": "Small sign in the distance",
+    "text": "煙袋",
+    "meaning": "Tobacco pipes",
+    "region": [
+     78.03,
+     42.06,
+     0.87,
+     3.48
+    ]
+   },
+   {
+    "place": "Board, left",
+    "text": "…源流",
+    "meaning": "...source and stream (end of a text)",
+    "region": [
+     89.35,
+     40.93,
+     1.75,
+     10.96
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010872": {
+  "description": "Shopping street with several opium shops and a pipe seller.",
+  "texts": [
+   {
+    "place": "Dark board, top",
+    "text": "福康老土莊 本店只此一家 並無分鋪在外",
+    "meaning": "Fukang, matured opium. This is our only shop, there are no branches",
+    "region": [
+     78.55,
+     2.0,
+     3.33,
+     22.83
+    ]
+   },
+   {
+    "place": "Dark board, middle",
+    "text": "瑞成雲號 煙袋抄莊",
+    "meaning": "Ruichengyun, tobacco pipes",
+    "region": [
+     81.82,
+     15.61,
+     2.63,
+     15.72
+    ]
+   },
+   {
+    "place": "Dark board, right",
+    "text": "清水公膏",
+    "meaning": "Opium paste prepared with pure water",
+    "region": [
+     70.19,
+     4.42,
+     2.34,
+     23.89
+    ]
+   },
+   {
+    "place": "Narrow board",
+    "text": "福康莊自辦川土",
+    "meaning": "Fukang: opium from Sichuan, own purchase",
+    "region": [
+     72.53,
+     15.91,
+     1.64,
+     23.89
+    ]
+   },
+   {
+    "place": "Tall board, right",
+    "text": "紫綺堂蘇貨…",
+    "meaning": "Ziqitang: goods from Suzhou...",
+    "region": [
+     67.8,
+     17.72,
+     1.93,
+     27.36
+    ]
+   },
+   {
+    "place": "Small white sign",
+    "text": "裕昌祥…",
+    "meaning": "Yuchangxiang...",
+    "region": [
+     78.96,
+     32.54,
+     1.29,
+     7.71
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010873": {
+  "description": "Narrow street with signs for oil and other shops.",
+  "texts": [
+   {
+    "place": "White board, left",
+    "text": "大盛水油老行",
+    "meaning": "Dasheng, old established oil dealer",
+    "region": [
+     93.85,
+     2.0,
+     4.16,
+     53.72
+    ]
+   },
+   {
+    "place": "Small white sign",
+    "text": "羅天儀",
+    "meaning": "Luo Tianyi (name)",
+    "region": [
+     75.36,
+     33.25,
+     0.85,
+     7.13
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010910": {
+  "description": "Brick gate with shop signs.",
+  "texts": [
+   {
+    "place": "White sign, left",
+    "text": "寶慶銀樓",
+    "meaning": "Baoqing, silversmith",
+    "region": [
+     88.41,
+     2.0,
+     1.72,
+     24.0
+    ]
+   },
+   {
+    "place": "White sign, middle",
+    "text": "…康參號",
+    "meaning": "...kang, ginseng",
+    "region": [
+     85.65,
+     2.0,
+     1.9,
+     22.13
+    ]
+   },
+   {
+    "place": "White sign, right",
+    "text": "…和老藥局",
+    "meaning": "...he, old pharmacy",
+    "region": [
+     84.43,
+     2.0,
+     1.31,
+     14.17
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010923": {
+  "description": "Crowd in front of a public building.",
+  "texts": [
+   {
+    "place": "Board above the entrance",
+    "text": "軫念民瘼",
+    "meaning": "Deep concern for the hardship of the people (tops of the characters hidden)",
+    "region": [
+     74.98,
+     23.49,
+     7.45,
+     5.43
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010934": {
+  "description": "Richly carved temple hall with statues of guards.",
+  "texts": [
+   {
+    "place": "Board above the round door",
+    "text": "普慶安瀾",
+    "meaning": "All rejoice in calm waters (last character partly hidden)",
+    "region": [
+     69.11,
+     2.07,
+     6.23,
+     12.1
+    ]
    }
   ]
  }
