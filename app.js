@@ -372,8 +372,8 @@ async function load(source, info = null, ticket = ++latest) {
   await refresh();
 }
 
-async function get(url) {
-  const response = await fetch(url);
+async function get(url, options) {
+  const response = await fetch(url, options);
   if (!response.ok) throw new Error(`the server answered ${response.status}`);
   return response;
 }
@@ -401,11 +401,11 @@ async function findItem(url) {
   return collection && collection.items.find(i => i.id === url);
 }
 
-// The color layer of a manifest, if the collection has one.
+// The color layer of a manifest, if the collection has one. Always the current one, not an old copy.
 async function fetchLayer(url) {
   const item = await findItem(url);
   if (!item || !item.color) return null;
-  try { return await (await get(item.color)).blob(); } catch (error) { return null; }
+  try { return await (await get(item.color, { cache: 'no-cache' })).blob(); } catch (error) { return null; }
 }
 
 // Anaglyphs are always made from the gray image.
@@ -632,7 +632,7 @@ function filterItems() {
 }
 
 async function loadCollection(url) {
-  const response = await get(url);
+  const response = await get(url, { cache: 'no-cache' });
   collection = Iiif.parseCollection(await response.json(), response.url);
   $('collection').textContent = document.title = collection.title || 'Collection';
   $('collection').title = collection.summary;
