@@ -78,7 +78,7 @@ The search also covers numbers, texts and places. They come from three files nex
 
 ## Colors
 
-Images with a color layer have a Color button. The colors are guesses by the [DDColor](https://github.com/piddnad/DDColor) model, not a historical record. A layer is a small image that the browser adds to the scan.
+Images with a color layer have a Color button. The colors are guesses by the [DDColor](https://github.com/piddnad/DDColor) model, not a historical record. A layer is a small image that the browser adds to the scan. Parts of an image can get a chosen color in `collections/china-tints.json`.
 
 ```
 bin/make-colors.js images/china collections/china.json
@@ -94,6 +94,7 @@ bin/colorize.js images/card.jpg
 This writes `images/card-color.jpg`, which opens in the viewer like any other card. Both photos get matching colors. The colors are guesses by the [DDColor](https://github.com/piddnad/DDColor) model, not a historical record.
 
 - `-s, --saturation <number>`: color strength, default 1
+- `--detail`: also look at enlarged parts of the photos, slower
 
 The first run downloads the model (470 MB) to `~/.cache/iiif-stereoviewer`. After that it works offline.
 

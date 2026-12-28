@@ -9,6 +9,7 @@ const { Readable } = require('stream');
 const { pipeline } = require('stream/promises');
 const { parseArgs } = require('util');
 const Stereo = require('../stereo.js');
+const { applyTints } = require('./tint.js');
 
 // DDColor (Kang et al., ICCV 2023), Apache-2.0
 const MODEL = {
@@ -20,6 +21,8 @@ const CACHE = path.join(process.env.XDG_CACHE_HOME || path.join(os.homedir(), '.
 const SIZE = 512;
 const WEAK = 6; // mean chroma below which a photo counts as nearly gray
 const BLUR = 1.6;
+const TRIM = 0.025, PART = 0.6; // border left out and size of the enlarged parts, for --detail
+const STRONG = 28; // chroma that detailed colors do not pass
 
 const USAGE = `Usage: colorize [options] <card> [output]
 
@@ -28,6 +31,7 @@ The default output is <card>-color.jpg.
 
 Options:
   -s, --saturation <number> color strength (default: 1)
+  --detail                  look at enlarged parts as well, slower
   -h, --help                show this help
 `;
 
@@ -112,6 +116,50 @@ async function predict(ort, session, image) {
   return [ab.slice(0, n), ab.slice(n, 2 * n)];
 }
 
+const ramp = (from, to, v) => {
+  const t = Math.max(0, Math.min(1, (v - from) / (to - from)));
+  return t * t * (3 - 2 * t);
+};
+
+// Calm colors from the photo without its dark border. Dark things, mostly clothes,
+// take theirs from enlarged parts, where the model sees more detail.
+async function predictDetail(sharp, ort, session, card, rect) {
+  const part = (x, y, size) => ({
+    x: Math.round(rect.x + x * rect.w), y: Math.round(rect.y + y * rect.h), w: Math.round(size * rect.w), h: Math.round(size * rect.h),
+  });
+  const look = async (box, blur) => {
+    const image = await gray(sharp, card, box, SIZE, SIZE, blur);
+    return { box, image, ab: await predict(ort, session, image) };
+  };
+  const near = 1 - TRIM - PART, whole = await look(part(TRIM, TRIM, 1 - 2 * TRIM)), parts = [];
+  for (const [x, y] of [[TRIM, TRIM], [near, TRIM], [TRIM, near], [near, near]]) parts.push(await look(part(x, y, PART)));
+  const tones = await gray(sharp, card, rect, SIZE, SIZE, BLUR);
+  const place = (box, px, py) => [(px - box.x) / box.w, (py - box.y) / box.h];
+  const at = (channel, [u, v]) => sample(channel, SIZE, SIZE, u * SIZE - 0.5, v * SIZE - 0.5);
+  const out = [new Float32Array(SIZE * SIZE), new Float32Array(SIZE * SIZE)];
+  for (let y = 0, i = 0; y < SIZE; y++) {
+    for (let x = 0; x < SIZE; x++, i++) {
+      const px = rect.x + (x + 0.5) * rect.w / SIZE, py = rect.y + (y + 0.5) * rect.h / SIZE;
+      const p = place(whole.box, px, py), sum = [0, 0];
+      let total = 0;
+      for (const { box, ab } of parts) {
+        const [u, v] = place(box, px, py);
+        const weight = ramp(0, 0.3, Math.min(u, 1 - u, v, 1 - v));
+        if (!weight) continue;
+        total += weight;
+        for (let c = 0; c < 2; c++) sum[c] += weight * at(ab[c], [u, v]);
+      }
+      const dark = 1 - ramp(36, 56, lightness(...tones.rgb.subarray(3 * i, 3 * i + 3)));
+      const share = 0.9 * dark * Math.min(1, total);
+      const [a, b] = sum.map((s, c) => (1 - share) * at(whole.ab[c], p) + (total ? share * s / total : 0));
+      const k = Math.cbrt(1 + (Math.hypot(a, b) / STRONG) ** 3);
+      out[0][i] = a / k;
+      out[1][i] = b / k;
+    }
+  }
+  return out;
+}
+
 function chroma(colors) {
   let sum = 0;
   for (const [a, b] of colors) for (let i = 0; i < a.length; i++) sum += Math.hypot(a[i], b[i]) / a.length;
@@ -180,7 +228,7 @@ async function openModel(ort) {
 }
 
 // Returns the frames of the two photos and their predicted colors.
-async function colorize(sharp, ort, session, card) {
+async function colorize(sharp, ort, session, card, { detail = false, tints = [] } = {}) {
   const { width, height } = card.info;
   const w = Math.min(700, width);
   const whole = await gray(sharp, card, { x: 0, y: 0, w: width, h: height }, w, Math.round(w * height / width));
@@ -197,11 +245,21 @@ async function colorize(sharp, ort, session, card) {
     for (const rect of rects) colors.push(await predict(ort, session, await gray(sharp, card, rect, SIZE, SIZE, blur)));
     return colors;
   };
-  let colors = await guess();
+  let colors = [];
+  if (detail) for (const rect of rects) colors.push(await predictDetail(sharp, ort, session, card, rect));
+  else colors = await guess();
   // Sharp grain can make the model leave a photo gray. A slight blur often helps.
-  if (chroma(colors) < WEAK) {
+  if (!detail && chroma(colors) < WEAK) {
     const retry = await guess(BLUR);
     if (chroma(retry) > chroma(colors)) colors = retry;
+  }
+
+  if (tints.length) for (const [i, rect] of rects.entries()) {
+    const { rgb } = await gray(sharp, card, rect, SIZE, SIZE);
+    const L = Float32Array.from({ length: SIZE * SIZE }, (_, k) => lightness(rgb[3 * k], rgb[3 * k + 1], rgb[3 * k + 2]));
+    const low = Stereo.percentile(L, 0.005), high = Math.max(low + 1, Stereo.percentile(L, 0.995));
+    const tones = L.map(v => Math.max(0, Math.min(100, 100 * (v - low) / (high - low))));
+    await applyTints(sharp, colors[i], SIZE, tones, rect, card.info, tints);
   }
 
   const gw = Math.min(600, rects[0].w), gh = Math.round(gw * rects[0].h / rects[0].w);
@@ -215,6 +273,7 @@ async function main() {
     allowPositionals: true,
     options: {
       saturation: { type: 'string', short: 's', default: '1' },
+      detail: { type: 'boolean' },
       help: { type: 'boolean', short: 'h' },
     },
   });
@@ -235,7 +294,7 @@ async function main() {
 
   const card = await readCard(sharp, input);
   const session = await openModel(ort);
-  const { rects, colors } = await colorize(sharp, ort, session, card);
+  const { rects, colors } = await colorize(sharp, ort, session, card, { detail: values.detail });
 
   rects.forEach((rect, i) => paint(card, rect, colors[i], saturation));
   await sharp(card.data, { raw: card.info }).jpeg({ quality: 93, chromaSubsampling: '4:4:4' }).toFile(output);
