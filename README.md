@@ -13,7 +13,7 @@ python3 -m http.server 8000
 ```
 
 ```
-http://localhost:8000/?src=images/china1.jpg
+http://localhost:8000/?src=images/card.jpg
 ```
 
 To use a phone on the same network, replace `localhost` with the address of your computer.
@@ -54,10 +54,10 @@ Set the port or color strength with `make serve PORT=9000` or `make color SATURA
 ## Coloring a card
 
 ```
-bin/colorize.js images/china1.jpg
+bin/colorize.js images/card.jpg
 ```
 
-This writes `images/china1-color.jpg`, which opens in the viewer like any other card. Both photos get matching colors. The colors are guesses by the [DDColor](https://github.com/piddnad/DDColor) model, not a historical record.
+This writes `images/card-color.jpg`, which opens in the viewer like any other card. Both photos get matching colors. The colors are guesses by the [DDColor](https://github.com/piddnad/DDColor) model, not a historical record.
 
 - `-s, --saturation <number>`: color strength, default 1
 
