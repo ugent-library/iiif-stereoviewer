@@ -1,4 +1,23 @@
 {
+ "BIB.FOT.006168": {
+  "description": "Crowd around a wooden cage, very probably a standing cage (zhanlong), an instrument of punishment. The prisoner stood on bricks with the neck held at the top. The notice beside it and the paper strip on the post are not readable at this resolution."
+ },
+ "BIB.FOT.006172": {
+  "description": "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. His braid is wound around his head. Shop signs hang at the left, most of them not readable at this resolution.",
+  "texts": [
+   {
+    "place": "Hanging sign at the left (uncertain)",
+    "text": "…春…",
+    "meaning": "Only the character for \"spring\" can be made out, probably part of a shop name",
+    "region": [
+     7.8,
+     30.6,
+     1.5,
+     6.7
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006208": {
   "description": "Paved shopping street, very probably in Hankou. A man with a stick holds out a bowl. Behind him are passers-by, a rickshaw and shops under a long balcony.",
   "texts": [
