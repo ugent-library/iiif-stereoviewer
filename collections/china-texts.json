@@ -37,6 +37,33 @@
    }
   ]
  },
+ "BIB.FOT.006241": {
+  "description": "Man seated among wooden spoons, poles and a chest with a rolled quilt, probably a traveling trader or craftsman. Notices cover the wall behind him. One is dated autumn 1907, so the photograph was taken then or later. The same photograph as BIB.GLAS.010935.",
+  "texts": [
+   {
+    "place": "Banner on the wall, right to left",
+    "text": "河南…部院示",
+    "meaning": "Notice of the governor of Henan (middle hidden behind the man)",
+    "region": [
+     80.36,
+     24.58,
+     9.62,
+     6.23
+    ]
+   },
+   {
+    "place": "Date on the notice below",
+    "text": "光緒三十三年八月…日",
+    "meaning": "Guangxu year 33, 8th month: September 8 to October 6, 1907 (day not readable)",
+    "region": [
+     80.91,
+     33.66,
+     0.82,
+     8.03
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010648": {
   "description": "Gate of a temple or monastery.",
   "texts": [
@@ -1612,6 +1639,33 @@
      2.07,
      6.23,
      12.1
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010935": {
+  "description": "Man seated among wooden spoons, poles and a chest with a rolled quilt, probably a traveling trader or craftsman. Notices cover the wall behind him. One is dated autumn 1907, so the photograph was taken then or later. The same photograph as BIB.FOT.006241.",
+  "texts": [
+   {
+    "place": "Banner on the wall, right to left",
+    "text": "河南…部院示",
+    "meaning": "Notice of the governor of Henan (middle hidden behind the man)",
+    "region": [
+     60.4,
+     10.29,
+     10.44,
+     7.72
+    ]
+   },
+   {
+    "place": "Date on the notice below",
+    "text": "光緒三十三年八月…日",
+    "meaning": "Guangxu year 33, 8th month: September 8 to October 6, 1907 (day not readable)",
+    "region": [
+     69.6,
+     22.13,
+     0.82,
+     11.4
     ]
    }
   ]
