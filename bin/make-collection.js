@@ -102,7 +102,7 @@ async function main() {
     else missing++;
     const color = `${name}-color/${label}.jpg`;
     if (fs.existsSync(path.join(path.dirname(output), color))) {
-      item.seeAlso = [{ id: color, type: 'Image', format: 'image/jpeg', profile: 'https://codeberg.org/phochste/iiif-stereoviewer#color-layer' }];
+      item.seeAlso = [{ id: color, type: 'Image', format: 'image/jpeg', profile: 'https://github.com/ugent-library/iiif-stereoviewer#color-layer' }];
     }
     const metadata = makeMetadata(numbers.get(label), texts[label]);
     if (metadata.length) item.metadata = metadata;
@@ -115,7 +115,7 @@ async function main() {
     '@context': places.size
       ? ['http://iiif.io/api/extension/navplace/context.json', 'http://iiif.io/api/presentation/3/context.json']
       : 'http://iiif.io/api/presentation/3/context.json',
-    id: `https://codeberg.org/phochste/iiif-stereoviewer/raw/branch/main/collections/${path.basename(output)}`,
+    id: `https://raw.githubusercontent.com/ugent-library/iiif-stereoviewer/main/collections/${path.basename(output)}`,
     type: 'Collection',
     label: { fr: ['Souvenirs de Chine'] },
     summary: { en: ['Stereo photographs by Adolphe and Philippe Spruyt, early 20th century. Ghent University Library, "Onverwerkt materiaal China".'] },

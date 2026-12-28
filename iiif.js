@@ -3,7 +3,7 @@
   'use strict';
 
   const UGENT = id => `https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/${id}/manifest?iiifVersion=3`;
-  const COLOR_LAYER = 'https://codeberg.org/phochste/iiif-stereoviewer#color-layer';
+  const COLOR_LAYER = 'https://github.com/ugent-library/iiif-stereoviewer#color-layer';
   const list = v => v === undefined || v === null ? [] : Array.isArray(v) ? v : [v];
   const idOf = v => typeof v === 'string' ? v : v && (v.id || v['@id']);
 

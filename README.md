@@ -100,7 +100,7 @@ The first run downloads the model (470 MB) to `~/.cache/iiif-stereoviewer`. Afte
 ## Installation
 
 ```
-git clone https://codeberg.org/phochste/iiif-stereoviewer.git
+git clone https://github.com/ugent-library/iiif-stereoviewer.git
 ```
 
 The viewer has no dependencies. `bin/colorize.js` needs Node.js 20.9 or newer and:
