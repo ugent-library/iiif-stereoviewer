@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>Retroviewer</title>
+<title>Souvenirs de Chine</title>
 <style>
   :root { color-scheme: dark; --bg: #1b1714; --panel: #2a241f; --ink: #efe4d2; --dim: #b3a38d; --accent: #d9a45b; }
   * { box-sizing: border-box; }
@@ -69,6 +69,20 @@
           box-shadow: 0 0 0 2px rgb(0 0 0 / .7), inset 0 0 0 1px rgb(0 0 0 / .7); }
   .texts small { display: block; color: var(--dim); }
   .texts [lang^=zh] { display: block; font-size: 1.25rem; }
+  #map { position: absolute; left: 76px; bottom: 12px; width: 196px; max-height: calc(100% - 24px); overflow-y: auto; padding: 8px 12px 12px; border-radius: 8px;
+         background: rgb(27 23 20 / .8); font-size: .8125rem; line-height: 1.35; }
+  #stage:fullscreen #map { bottom: 60px; max-height: calc(100% - 144px); }
+  #stage:fullscreen #map.under { left: 12px; right: 12px; bottom: 76px; width: auto; min-height: 140px; max-height: 150px; padding-left: 168px; }
+  #map.under svg { position: absolute; left: 12px; top: 8px; width: 144px; }
+  .place svg { display: block; width: 100%; max-width: 212px; margin: 0 auto 4px; fill: none; stroke: var(--accent); stroke-width: 1.2; stroke-linejoin: round; }
+  .place .river { stroke-width: .7; opacity: .55; }
+  .place circle { fill: var(--accent); stroke: none; }
+  .place .halo { opacity: .3; }
+  .place strong { display: block; }
+  .place p { margin: 2px 0 0; color: var(--dim); }
+  .place a { display: block; padding: 4px 0; color: var(--accent); overflow-wrap: anywhere; }
+  #place { max-width: 30rem; margin: 0 auto 10px; font-size: .875rem; }
+  #place summary { text-align: center; cursor: pointer; }
   #about { max-width: 44rem; margin: 0 auto 10px; font-size: .875rem; }
   #about summary { text-align: center; cursor: pointer; }
   .turn { display: none; position: absolute; top: 50%; transform: translateY(-50%); width: 56px; height: 88px; padding: 0 0 6px;
@@ -161,6 +175,7 @@
   <p id="name" hidden></p>
   <button id="read" aria-pressed="false" aria-controls="texts" hidden>Text</button>
   <aside id="texts" aria-label="Text in the image" hidden></aside>
+  <aside id="map" class="place" aria-label="Place" hidden></aside>
   <div class="mark" hidden></div>
   <div class="mark" hidden></div>
   <button id="prev" class="turn" aria-label="Previous image" disabled>&#8249;</button>
@@ -168,6 +183,7 @@
 </main>
 <section id="panel">
   <div id="source" hidden></div>
+  <details id="place" open hidden><summary>Place</summary><div class="place"></div></details>
   <details id="about" hidden><summary>Text in the image</summary><div></div></details>
   <p id="note" hidden>The colors are computed guesses, not a historical record.</p>
   <p id="hint" role="status"></p>
@@ -189,6 +205,7 @@
     </div>
     <div class="row">
       <button id="color" aria-pressed="false" hidden>Color</button>
+      <button id="where" aria-pressed="true" hidden>Map</button>
       <button id="swap" aria-pressed="false">Swap eyes</button>
       <button id="mirror" aria-pressed="false">Mirror</button>
       <button id="full">Full screen</button>
@@ -202,6 +219,7 @@
 <script src="stereo.js"></script>
 <script src="gif.js"></script>
 <script src="iiif.js"></script>
+<script src="map.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

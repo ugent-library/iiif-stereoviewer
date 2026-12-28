@@ -12,10 +12,12 @@ made from the images in <directory> and stored in a directory next to the
 collection. Color layers written by make-colors are linked as well. The collection
 links to the manifests for the images themselves.
 
-Two optional files next to the collection add to the images:
+Three optional files next to the collection add to the images:
   <collection>-numbers.tsv   image, number written on the plate, remark
   <collection>-texts.json    descriptions and texts that can be read in the image,
                              region is [left, top, width, height] in percent of the scan
+  <collection>-places.json   places with their images and reference links,
+                             point is [longitude, latitude]
 `;
 
 const KINDS = { GLAS: 'Glass plate', FOT: 'Photo on card' };
@@ -62,6 +64,18 @@ function makeAnnotations(id, texts) {
   }];
 }
 
+// Place with its references, as in the navPlace extension of IIIF.
+function makePlace(id, { name, note, point, links }) {
+  const properties = { label: { en: [name] } };
+  if (note) properties.summary = { en: [note] };
+  if (links && links.length) properties.homepage = links.map(({ label, url }) => ({ id: url, type: 'Text', label: { en: [label] }, format: 'text/html' }));
+  return {
+    id: `${id}#places`,
+    type: 'FeatureCollection',
+    features: [{ id: `${id}#place`, type: 'Feature', properties, geometry: { type: 'Point', coordinates: point } }],
+  };
+}
+
 async function main() {
   const [directory, output] = process.argv.slice(2);
   if (!output) throw new Error(`wrong arguments\n\n${USAGE}`);
@@ -72,6 +86,8 @@ async function main() {
   const beside = suffix => path.join(path.dirname(output), name + suffix);
   const numbers = readOptional(beside('-numbers.tsv'), s => new Map(s.split('\n').map(line => line.split('\t'))), new Map());
   const texts = readOptional(beside('-texts.json'), JSON.parse, {});
+
+  const places = new Map(readOptional(beside('-places.json'), JSON.parse, []).flatMap(p => p.images.map(image => [image, p])));
 
   const items = [];
   let missing = 0;
@@ -86,20 +102,23 @@ async function main() {
     else missing++;
     const color = `${name}-color/${label}.jpg`;
     if (fs.existsSync(path.join(path.dirname(output), color))) {
-      item.seeAlso = [{ id: color, type: 'Image', format: 'image/jpeg', profile: 'https://codeberg.org/phochste/retroviewer#color-layer' }];
+      item.seeAlso = [{ id: color, type: 'Image', format: 'image/jpeg', profile: 'https://codeberg.org/phochste/iiif-stereoviewer#color-layer' }];
     }
     const metadata = makeMetadata(numbers.get(label), texts[label]);
     if (metadata.length) item.metadata = metadata;
     if (texts[label] && texts[label].texts) item.annotations = makeAnnotations(id, texts[label].texts);
+    if (places.has(label)) item.navPlace = makePlace(id, places.get(label));
     items.push(item);
   }
 
   fs.writeFileSync(output, JSON.stringify({
-    '@context': 'http://iiif.io/api/presentation/3/context.json',
-    id: `https://codeberg.org/phochste/retroviewer/raw/branch/main/collections/${path.basename(output)}`,
+    '@context': places.size
+      ? ['http://iiif.io/api/extension/navplace/context.json', 'http://iiif.io/api/presentation/3/context.json']
+      : 'http://iiif.io/api/presentation/3/context.json',
+    id: `https://codeberg.org/phochste/iiif-stereoviewer/raw/branch/main/collections/${path.basename(output)}`,
     type: 'Collection',
-    label: { nl: ['Onverwerkt materiaal China'] },
-    summary: { en: ['Stereo photographs by Adolphe and Philippe Spruyt, early 20th century. Ghent University Library.'] },
+    label: { fr: ['Souvenirs de Chine'] },
+    summary: { en: ['Stereo photographs by Adolphe and Philippe Spruyt, early 20th century. Ghent University Library, "Onverwerkt materiaal China".'] },
     items,
   }, null, 1) + '\n');
   console.log(`${items.length} images, ${missing} without a thumbnail`);

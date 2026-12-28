@@ -3,7 +3,7 @@
   'use strict';
 
   const UGENT = id => `https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/${id}/manifest?iiifVersion=3`;
-  const COLOR_LAYER = 'https://codeberg.org/phochste/retroviewer#color-layer';
+  const COLOR_LAYER = 'https://codeberg.org/phochste/iiif-stereoviewer#color-layer';
   const list = v => v === undefined || v === null ? [] : Array.isArray(v) ? v : [v];
   const idOf = v => typeof v === 'string' ? v : v && (v.id || v['@id']);
 
@@ -36,6 +36,20 @@
         region: region && region.slice(1).map(Number),
       };
     });
+  }
+
+  // The first point of a navPlace, with its name, note and links.
+  function parsePlace(collection) {
+    const feature = list(collection && collection.features).find(f => f.geometry && f.geometry.type === 'Point');
+    if (!feature) return null;
+    const point = list(feature.geometry.coordinates).slice(0, 2).map(Number), about = feature.properties || {};
+    if (point.length < 2 || !point.every(Number.isFinite)) return null;
+    return {
+      point,
+      name: text(about.label).trim(),
+      note: text(about.summary).trim(),
+      links: list(about.homepage).map(h => ({ url: webLink(h), label: text(h.label).trim() || idOf(h) })).filter(l => l.url),
+    };
   }
 
   function webLink(...candidates) {
@@ -88,6 +102,7 @@
         label: text(i.label).trim(),
         kind: text(i.summary || i.description).trim(),
         metadata: [...parseMetadata(i.metadata), ...parseAnnotations(i.annotations)],
+        place: parsePlace(i.navPlace),
         color: list(i.seeAlso).filter(s => s.profile === COLOR_LAYER).map(s => webLink(new URL(idOf(s), url).href))[0] || null,
         thumbnail: i.thumbnail ? webLink(new URL(idOf(list(i.thumbnail)[0]), url).href) : null,
       })),

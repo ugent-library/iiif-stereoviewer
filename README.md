@@ -1,6 +1,6 @@
-# Retroviewer
+# iiif-stereoviewer
 
-View scanned stereo cards and glass plates in 3D in a web browser. Retroviewer finds the two photos, aligns them and computes a depth map. Scans stay on your device.
+View scanned stereo cards and glass plates in 3D in a web browser. It finds the two photos, aligns them and computes a depth map. Scans stay on your device.
 
 ## Synopsis
 
@@ -33,7 +33,7 @@ The title, rights statement and a link to the source are shown below the image.
 
 ## Collection
 
-The panel on the left shows the images of a IIIF Collection. The default is `collections/china.json`, stereo photographs of China from Ghent University Library. The buttons beside the picture and the arrow keys move through the images that match the search. To show another one:
+The panel on the left shows the images of a IIIF Collection. The default is `collections/china.json`, Souvenirs de Chine: stereo photographs of China by Adolphe and Philippe Spruyt, from Ghent University Library. The label of the collection is the title of the page. The buttons beside the picture and the arrow keys move through the images that match the search. To show another one:
 
 ```
 http://localhost:8000/?collection=https://example.org/iiif/collection.json
@@ -71,9 +71,10 @@ Set the port or color strength with `make serve PORT=9000` or `make color SATURA
 - Swap eyes: exchange the photos. Reversed pairs, common on glass plates, are swapped automatically
 - Mirror: flip the picture, keeping the depth. Glass plates are mirrored automatically
 - Color: show computed colors, if the image has them
+- Map: show where the picture was taken, with links to sources, if the place is known
 - Save PNG, Save GIF: export the current view
 
-The search also covers numbers and texts in the images. They come from two files next to the collection, `china-numbers.tsv` and `china-texts.json`. Run `bin/make-collection.js` after a change. In full screen, the Text button shows the texts of an image. Click on a text to see where it is.
+The search also covers numbers, texts and places. They come from three files next to the collection: `china-numbers.tsv`, `china-texts.json` and `china-places.json`. Run `bin/make-collection.js` after a change. In full screen, the Text button shows the texts of an image. Click on a text to see where it is. Choose "With text" or "On the map" in the panel to list only the images that have texts or a place.
 
 ## Colors
 
@@ -94,12 +95,12 @@ This writes `images/card-color.jpg`, which opens in the viewer like any other ca
 
 - `-s, --saturation <number>`: color strength, default 1
 
-The first run downloads the model (470 MB) to `~/.cache/retroviewer`. After that it works offline.
+The first run downloads the model (470 MB) to `~/.cache/iiif-stereoviewer`. After that it works offline.
 
 ## Installation
 
 ```
-git clone https://codeberg.org/phochste/retroviewer.git
+git clone https://codeberg.org/phochste/iiif-stereoviewer.git
 ```
 
 The viewer has no dependencies. `bin/colorize.js` needs Node.js 20.9 or newer and:
@@ -107,3 +108,11 @@ The viewer has no dependencies. `bin/colorize.js` needs Node.js 20.9 or newer an
 ```
 npm install
 ```
+
+## Sources
+
+The places on the map come with their own links, kept in `collections/china-places.json`. General sources on the China collection:
+
+- Philippe Spruyt, *Wuhan wanqing yingxiang* (Images of Late Qing Wuhan), Wuhan Publishing House, 2023, ISBN 9787558258282: [book page](https://book.douban.com/subject/36672900/), [article](http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html) (Chinese)
+- [Souvenirs de Chine](https://www.ugent.be/vandenhove/en/programme/exhibition-archive/souvenirs-de-chine-the-story-of-a-belgian-engineer-and-doctors-in-china-1898-1908), exhibition on the Spruyt doctors, Ghent University
+- [Natural Earth](https://www.naturalearthdata.com/), outline and rivers of the map (public domain)

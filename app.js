@@ -15,18 +15,18 @@ const HINTS = {
 const DEFAULT_SPEED = { wiggle: 3, smooth: 0.7 };
 
 const state = {
-  card: null, rects: null, detected: true, mode: 'smooth', view: 'smooth', color: false, layer: null, reading: false, region: null, spot: null, swap: false, mirror: false,
+  card: null, rects: null, detected: true, mode: 'smooth', view: 'smooth', color: false, layer: null, reading: false, mapped: true, place: null, region: null, spot: null, swap: false, mirror: false,
   speed: { ...DEFAULT_SPEED }, w: 0, h: 0, near: 0, far: 0, look: 0, target: 0, dirty: false,
 };
 
 // --- Settings ---
 
-const STORE = 'retroviewer';
+const STORE = 'iiif-stereoviewer';
 const SLIDERS = ['depth', 'focus', 'size'];
 
 // Storage may be blocked, the settings then last as long as the page.
 function saveSettings() {
-  const settings = { view: state.view, color: state.color, reading: state.reading, speed: state.speed };
+  const settings = { view: state.view, color: state.color, reading: state.reading, mapped: state.mapped, speed: state.speed };
   for (const id of SLIDERS) settings[id] = $(id).value;
   try { localStorage.setItem(STORE, JSON.stringify(settings)); } catch (error) { /* not remembered */ }
 }
@@ -38,6 +38,7 @@ function restoreSettings() {
   if (HINTS[settings.view] && settings.view !== 'crop') state.view = settings.view;
   state.color = settings.color === true;
   state.reading = settings.reading === true;
+  state.mapped = settings.mapped !== false;
   for (const mode in DEFAULT_SPEED) {
     const speed = settings.speed && Number(settings.speed[mode]);
     if (speed > 0) state.speed[mode] = speed;
@@ -448,6 +449,59 @@ function showTexts(info) {
   showReading();
 }
 
+const SVG = 'http://www.w3.org/2000/svg';
+
+function drawMap(point) {
+  const add = (parent, tag, attributes) => {
+    const e = parent.appendChild(document.createElementNS(SVG, tag));
+    for (const name in attributes) e.setAttribute(name, attributes[name]);
+    return e;
+  };
+  const svg = document.createElementNS(SVG, 'svg'), [cx, cy] = ChinaMap.project(point);
+  svg.setAttribute('viewBox', `0 0 ${ChinaMap.width} ${ChinaMap.height}`);
+  svg.setAttribute('aria-hidden', 'true');
+  add(svg, 'path', { d: ChinaMap.rivers, class: 'river' });
+  add(svg, 'path', { d: ChinaMap.land });
+  add(svg, 'circle', { cx, cy, r: 9, class: 'halo' });
+  add(svg, 'circle', { cx, cy, r: 4 });
+  return svg;
+}
+
+// The map appears beside the picture if there is room, else below it.
+function showPlace(place) {
+  state.place = place || null;
+  const inTexts = Object.assign(document.createElement('div'), { className: 'place' });
+  $('texts').prepend(inTexts);
+  for (const box of [$('map'), $('place').lastElementChild, inTexts]) {
+    box.replaceChildren();
+    if (!place) continue;
+    const add = (tag, text) => box.appendChild(Object.assign(document.createElement(tag), { textContent: text }));
+    box.append(drawMap(place.point));
+    add('strong', place.name);
+    if (place.note) add('p', place.note);
+    for (const { label, url } of place.links) Object.assign(add('a', label), { href: url, target: '_blank', rel: 'noopener' });
+  }
+  $('where').hidden = !place;
+  $('where').setAttribute('aria-pressed', state.mapped);
+  layout();
+}
+
+const MAP_SPACE = 280, WIDE = 1000;
+const wantsMap = () => !!state.place && state.mapped && state.mode !== 'crop';
+
+// Beside the picture on wide screens, under it on an upright full screen, else in a panel.
+function placeMap(width, height) {
+  const stage = $('stage'), full = document.fullscreenElement === stage, wanted = wantsMap();
+  const pad = getComputedStyle(stage), [left, right, top, bottom] = ['Left', 'Right', 'Top', 'Bottom'].map(side => parseFloat(pad[`padding${side}`]));
+  const beside = stage.clientWidth >= WIDE && left + (stage.clientWidth - left - right - width) / 2 >= MAP_SPACE;
+  const under = full && !state.reading && stage.clientHeight > stage.clientWidth
+    && bottom + (stage.clientHeight - top - bottom - height) / 2 >= 230;
+  $('map').hidden = !wanted || !(beside || under);
+  $('map').classList.toggle('under', !beside);
+  $('place').hidden = !wanted || beside;
+  $('texts').firstElementChild.hidden = !wanted || beside;
+}
+
 function showReading() {
   $('read').setAttribute('aria-pressed', state.reading);
   $('stage').classList.toggle('reading', state.reading && !$('texts').hidden);
@@ -460,6 +514,7 @@ function showSource(info) {
   const number = info && (info.metadata || []).find(m => m.label === PLATE_NUMBER);
   $('name').textContent = info ? (info.name || plain(info.title)) + (number ? ` (no.\u00a0${number.values[0].text})` : '') : '';
   showTexts(info);
+  showPlace(info && info.place);
   $('name').hidden = !$('name').textContent;
   if (!info) return;
   const add = (parent, tag, content) => {
@@ -492,7 +547,7 @@ async function loadManifest(ref, page = 1) {
     const image = await download(info.image, ticket);
     info.color = await color;
     const item = await findItem(response.url);
-    if (item) Object.assign(info, { name: item.label, metadata: item.metadata });
+    if (item) Object.assign(info, { name: item.label, metadata: item.metadata, place: item.place });
     if (image && ticket === latest) await load(image, info, ticket);
   } catch (error) {
     if (ticket !== latest) return;
@@ -544,12 +599,16 @@ function manifestLink(ref) {
   return `?${query}`;
 }
 
+const WITH_TEXT = '#text';
+const hasText = item => item.metadata.some(m => m.region);
+const ON_MAP = '#map';
+
 function filterItems() {
   const words = $('search').value.toLowerCase().split(/\s+/).filter(Boolean), kind = $('kind').value;
   let shown = 0;
   collection.items.forEach((item, i) => {
-    const text = [item.label, item.kind, ...item.metadata.flatMap(m => m.values.map(v => v.text))].join(' ').toLowerCase();
-    const match = (!kind || item.kind === kind) && words.every(w => text.includes(w));
+    const text = [item.label, item.kind, ...item.metadata.flatMap(m => m.values.map(v => v.text)), item.place ? item.place.name : ''].join(' ').toLowerCase();
+    const match = (!kind || (kind === WITH_TEXT ? hasText(item) : kind === ON_MAP ? !!item.place : item.kind === kind)) && words.every(w => text.includes(w));
     $('items').children[i].hidden = !match;
     if (match) shown++;
   });
@@ -560,12 +619,15 @@ function filterItems() {
 async function loadCollection(url) {
   const response = await get(url);
   collection = Iiif.parseCollection(await response.json(), response.url);
-  $('collection').textContent = collection.title || 'Collection';
+  $('collection').textContent = document.title = collection.title || 'Collection';
   $('collection').title = collection.summary;
   $('items').replaceChildren(...collection.items.map(showItem));
   const kinds = [...new Set(collection.items.map(i => i.kind).filter(Boolean))];
-  $('kind').replaceChildren(new Option('All', ''), ...kinds.map(k => new Option(k, k)));
-  $('kind').hidden = kinds.length < 2 || kinds.length > 12;
+  const options = kinds.length > 1 && kinds.length <= 12 ? kinds.map(k => new Option(k, k)) : [];
+  if (collection.items.some(hasText)) options.push(new Option('With text', WITH_TEXT));
+  if (collection.items.some(i => i.place)) options.push(new Option('On the map', ON_MAP));
+  $('kind').replaceChildren(new Option('All', ''), ...options);
+  $('kind').hidden = !options.length;
   filterItems();
   const current = new URLSearchParams(location.search).get('manifest');
   openBrowser(!isNarrow() || !location.search);
@@ -665,18 +727,21 @@ function layout() {
   const pad = getComputedStyle(box), sum = (...sides) => sides.reduce((t, side) => t + parseFloat(pad[`padding${side}`]), 0);
   const maxW = box.clientWidth - sum('Left', 'Right'), maxH = Math.max(200, box.clientHeight - sum('Top', 'Bottom'));
   if (state.mode === 'crop') {
+    placeMap(0, 0);
     const s = Math.min(maxW / state.card.width, maxH / state.card.height);
     cardCanvas.width = state.card.width * s;
     cardCanvas.height = state.card.height * s;
     return drawCrop();
   }
   if (!state.w) return;
-  const pair = isPair(state.mode);
+  const pair = isPair(state.mode), wide = wantsMap() && !document.fullscreenElement && box.clientWidth >= WIDE;
+  const room = wide ? Math.min(maxW, box.clientWidth - 2 * MAP_SPACE) : maxW;
   const w = pair ? state.w * 2 / 0.98 : state.w;
-  let shown = Math.min(maxW, maxH * w / state.h);
+  let shown = Math.min(room, maxH * w / state.h);
   if (pair) shown = Math.min(shown, +$('size').value);
   view.style.width = shown + 'px';
   view.style.height = shown * state.h / w + 'px';
+  placeMap(shown, shown * state.h / w);
   const s = Math.min(1, 2048 / w);
   view.width = Math.round(w * s);
   view.height = Math.round(state.h * s);
@@ -775,6 +840,12 @@ $('read').addEventListener('click', () => {
   layout();
   saveSettings();
 });
+$('where').addEventListener('click', () => {
+  state.mapped = !state.mapped;
+  $('where').setAttribute('aria-pressed', state.mapped);
+  layout();
+  saveSettings();
+});
 $('mirror').addEventListener('click', () => {
   state.mirror = !state.mirror;
   refresh();
@@ -793,24 +864,10 @@ function save(blob, name) {
   setTimeout(() => URL.revokeObjectURL(a.href), 10000);
 }
 
-// Saved pictures lose the note on the page, so colored ones carry it themselves.
-function drawNote(ctx) {
-  if (!isColored()) return;
-  const { width, height } = ctx.canvas, size = Math.max(11, Math.round(width / 48));
-  ctx.font = `${size}px system-ui, sans-serif`;
-  ctx.fillStyle = 'rgb(0 0 0 / .6)';
-  ctx.fillRect(0, height - 2 * size, width, 2 * size);
-  ctx.fillStyle = '#fff';
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  ctx.fillText($('caption').textContent, width / 2, height - size, width * 0.96);
-}
-
 $('png').addEventListener('click', () => {
   const c = makeCanvas(view.width, view.height), ctx = c.getContext('2d');
   ctx.drawImage(view, 0, 0);
-  drawNote(ctx);
-  c.toBlob(blob => save(blob, `retroviewer-${state.mode}.png`));
+  c.toBlob(blob => save(blob, `iiif-stereoviewer-${state.mode}.png`));
 });
 
 $('gif').addEventListener('click', async () => {
@@ -825,10 +882,9 @@ $('gif').addEventListener('click', async () => {
   for (let i = 0; i < count; i++) {
     draw(wiggle ? i : viewpoint(Math.sin(2 * Math.PI * i / count)));
     ctx.drawImage(view, 0, 0, c.width, c.height);
-    drawNote(ctx);
     frames.push(ctx.getImageData(0, 0, c.width, c.height).data);
   }
-  save(new Blob([encodeGif(frames, c.width, c.height, delay)], { type: 'image/gif' }), 'retroviewer.gif');
+  save(new Blob([encodeGif(frames, c.width, c.height, delay, isColored())], { type: 'image/gif' }), 'iiif-stereoviewer.gif');
   hint(HINTS[state.mode]);
 });
 

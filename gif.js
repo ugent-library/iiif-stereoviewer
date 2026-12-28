@@ -2,8 +2,9 @@
 (function (root) {
   'use strict';
 
-  // Monochrome prints get a 256 step tone ramp in their own tint, others an adaptive palette.
-  function palette(rgba) {
+  // Monochrome prints get a 256 step tone ramp in their own tint, colored ones an adaptive palette.
+  function palette(rgba, colored) {
+    if (colored) return medianCut(rgba);
     const sum = new Float64Array(256 * 3), count = new Float64Array(256);
     const luma = (d, i) => (d[i] * 77 + d[i + 1] * 150 + d[i + 2] * 29) >> 8;
     for (let i = 0; i < rgba.length; i += 4) {
@@ -116,9 +117,9 @@
     out.push(0);
   }
 
-  // frames: array of RGBA pixel arrays; delay in ms. Returns a Uint8Array.
-  function encodeGif(frames, w, h, delay) {
-    const { table, index } = palette(frames[0]);
+  // frames: array of RGBA pixel arrays; delay in ms; colored: keep faint colors. Returns a Uint8Array.
+  function encodeGif(frames, w, h, delay, colored) {
+    const { table, index } = palette(frames[0], colored);
     const parts = [];
     const word = v => [v & 255, v >> 8 & 255];
     parts.push([71, 73, 70, 56, 57, 97, ...word(w), ...word(h), 0xf7, 0, 0], table);

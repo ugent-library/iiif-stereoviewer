@@ -16,8 +16,10 @@ const MODEL = {
   url: 'https://huggingface.co/irhamtri/ddcolor-onnx/resolve/69aab83e33f971e8683940681d307b9c71078911/ddcolor-artistic-512-mixed.onnx',
   sha256: '57976ad3000f7028a63b0cdef433a369e8dadbaee93af48db510923e1d83c808',
 };
-const CACHE = path.join(process.env.XDG_CACHE_HOME || path.join(os.homedir(), '.cache'), 'retroviewer');
+const CACHE = path.join(process.env.XDG_CACHE_HOME || path.join(os.homedir(), '.cache'), 'iiif-stereoviewer');
 const SIZE = 512;
+const WEAK = 6; // mean chroma below which a photo counts as nearly gray
+const BLUR = 1.6;
 
 const USAGE = `Usage: colorize [options] <card> [output]
 
@@ -84,10 +86,11 @@ function sample(data, w, h, x, y) {
        + (data[y1 * w + x0] * (1 - fx) + data[y1 * w + x1] * fx) * fy;
 }
 
-async function gray(sharp, card, rect, w, h) {
-  const { data } = await sharp(card.data, { raw: card.info })
+async function gray(sharp, card, rect, w, h, blur) {
+  const image = sharp(card.data, { raw: card.info })
     .extract({ left: rect.x, top: rect.y, width: rect.w, height: rect.h })
-    .resize(w, h, { fit: 'fill' }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+    .resize(w, h, { fit: 'fill' });
+  const { data } = await (blur ? image.blur(blur) : image).removeAlpha().raw().toBuffer({ resolveWithObject: true });
   const rgba = new Uint8Array(w * h * 4);
   for (let i = 0; i < w * h; i++) rgba.set(data.subarray(i * 3, i * 3 + 3), i * 4);
   return { ...Stereo.toGray(rgba, w, h), rgb: data };
@@ -107,6 +110,12 @@ async function predict(ort, session, image) {
   const result = await session.run({ [session.inputNames[0]]: new ort.Tensor('float32', input, [1, 3, SIZE, SIZE]) });
   const ab = result[session.outputNames[0]].data;
   return [ab.slice(0, n), ab.slice(n, 2 * n)];
+}
+
+function chroma(colors) {
+  let sum = 0;
+  for (const [a, b] of colors) for (let i = 0; i < a.length; i++) sum += Math.hypot(a[i], b[i]) / a.length;
+  return sum / colors.length;
 }
 
 // Gives matching points the same color, so both eyes agree. Where the left photo
@@ -183,8 +192,17 @@ async function colorize(sharp, ort, session, card) {
     return { x, y, w: Math.min(width - x, Math.round(r.w * up)), h: Math.min(height - y, Math.round(r.h * up)) };
   });
 
-  const colors = [];
-  for (const rect of rects) colors.push(await predict(ort, session, await gray(sharp, card, rect, SIZE, SIZE)));
+  const guess = async blur => {
+    const colors = [];
+    for (const rect of rects) colors.push(await predict(ort, session, await gray(sharp, card, rect, SIZE, SIZE, blur)));
+    return colors;
+  };
+  let colors = await guess();
+  // Sharp grain can make the model leave a photo gray. A slight blur often helps.
+  if (chroma(colors) < WEAK) {
+    const retry = await guess(BLUR);
+    if (chroma(retry) > chroma(colors)) colors = retry;
+  }
 
   const gw = Math.min(600, rects[0].w), gh = Math.round(gw * rects[0].h / rects[0].w);
   const [lg, rg] = await Promise.all(rects.map(r => gray(sharp, card, r, gw, gh)));

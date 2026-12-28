@@ -1,0 +1,375 @@
+[
+ {
+  "name": "Tianyige tower, Hankou (Wuhan)",
+  "note": "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909.",
+  "point": [
+   114.287,
+   30.579
+  ],
+  "images": [
+   "BIB.GLAS.010895",
+   "BIB.GLAS.010825",
+   "BIB.GLAS.010758",
+   "BIB.FOT.006212",
+   "BIB.FOT.006216"
+  ],
+  "links": [
+   {
+    "label": "Article on the tower with old photos (Chinese)",
+    "url": "https://www.sohu.com/a/803063769_120183881"
+   },
+   {
+    "label": "Postcard dated May 6, 1907",
+    "url": "https://q6.itc.cn/images01/20240823/3ae96eaffefa4f189f74ed39bfa29d56.jpeg"
+   },
+   {
+    "label": "The Hankou water tower of 1909 (Chinese)",
+    "url": "https://www.chinanews.com.cn/cul/2013/05-31/4877769.shtml"
+   }
+  ]
+ },
+ {
+  "name": "Longmen Grottoes, near Luoyang",
+  "note": "Buddhist caves and statues cut into the rock.",
+  "point": [
+   112.4697,
+   34.5556
+  ],
+  "images": [
+   "BIB.GLAS.010929",
+   "BIB.GLAS.010930",
+   "BIB.GLAS.010931",
+   "BIB.FOT.006231",
+   "BIB.FOT.006232",
+   "BIB.FOT.006256"
+  ],
+  "links": [
+   {
+    "label": "Longmen Grottoes on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Longmen_Grottoes"
+   }
+  ]
+ },
+ {
+  "name": "Stupa at the Yellow Crane Tower, Wuchang (Wuhan)",
+  "note": "White stupa on the bank of the Yangtze.",
+  "point": [
+   114.2969,
+   30.5469
+  ],
+  "images": [
+   "BIB.GLAS.010889",
+   "BIB.FOT.006308"
+  ],
+  "links": [
+   {
+    "label": "The same stupa in Historical Photographs of China",
+    "url": "https://hpcbristol.net/visual/Wr-s030"
+   },
+   {
+    "label": "Yellow Crane Tower on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower"
+   }
+  ]
+ },
+ {
+  "name": "Lijiazhai station, Henan",
+  "note": "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI.",
+  "point": [
+   114.0939,
+   31.8975
+  ],
+  "images": [
+   "BIB.GLAS.010680"
+  ],
+  "links": [
+   {
+    "label": "Lijiazhai station on Wikipedia (Chinese)",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E5%AF%A8%E7%AB%99"
+   }
+  ]
+ },
+ {
+  "name": "Huayuan station, Hubei",
+  "note": "Station on the line from Beijing to Hankou. The sign reads HOA-YEN.",
+  "point": [
+   113.977,
+   31.2427
+  ],
+  "images": [
+   "BIB.GLAS.010695"
+  ],
+  "links": [
+   {
+    "label": "Huayuan station on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Huayuan_railway_station"
+   }
+  ]
+ },
+ {
+  "name": "Dragon King Temple landing, Hankou (Wuhan)",
+  "note": "Where the river Han meets the Yangtze. The name is on the gate. Very probably Hankou.",
+  "point": [
+   114.283,
+   30.566
+  ],
+  "images": [
+   "BIB.GLAS.010721",
+   "BIB.FOT.006141"
+  ],
+  "links": [
+   {
+    "label": "Article on this part of the river bank today (Chinese)",
+    "url": "https://i.ifeng.com/c/8wprCj8RO8n"
+   }
+  ]
+ },
+ {
+  "name": "Binyang gate, Wuchang (Wuhan)",
+  "note": "Very probably the east gate of Wuchang. The name is above the gate.",
+  "point": [
+   114.315,
+   30.54
+  ],
+  "images": [
+   "BIB.GLAS.010678",
+   "BIB.FOT.006323"
+  ],
+  "links": []
+ },
+ {
+  "name": "Shanxi-Shaanxi guild hall, Hankou (Wuhan)",
+  "note": "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing.",
+  "point": [
+   114.275,
+   30.573
+  ],
+  "images": [
+   "BIB.FOT.006061",
+   "BIB.FOT.006062",
+   "BIB.FOT.006063",
+   "BIB.FOT.006064",
+   "BIB.FOT.006065",
+   "BIB.FOT.006066",
+   "BIB.FOT.006068",
+   "BIB.FOT.006069",
+   "BIB.FOT.006070"
+  ],
+  "links": [
+   {
+    "label": "Article with BIB.FOT.006061 (Chinese)",
+    "url": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html"
+   },
+   {
+    "label": "Article on the book of these photographs (Chinese)",
+    "url": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html"
+   },
+   {
+    "label": "History of the hall (Chinese)",
+    "url": "https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html"
+   }
+  ]
+ },
+ {
+  "name": "Qingchuan pavilion, Hanyang (Wuhan)",
+  "note": "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s.",
+  "point": [
+   114.2798,
+   30.5587
+  ],
+  "images": [
+   "BIB.GLAS.010830",
+   "BIB.FOT.006365"
+  ],
+  "links": [
+   {
+    "label": "Article on the book of these photographs (Chinese)",
+    "url": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html"
+   },
+   {
+    "label": "Qingchuan pavilion on Wikipedia (Chinese)",
+    "url": "https://zh.wikipedia.org/wiki/%E6%99%B4%E5%B7%9D%E9%96%A3"
+   }
+  ]
+ },
+ {
+  "name": "Wuying pagoda, Wuchang (Wuhan)",
+  "note": "Stone pagoda of 1270, on its first site at the foot of Hongshan hill. Moved in 1963.",
+  "point": [
+   114.34,
+   30.535
+  ],
+  "images": [
+   "BIB.GLAS.010886",
+   "BIB.FOT.006312"
+  ],
+  "links": [
+   {
+    "label": "Wuying pagoda on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wuying_Pagoda"
+   },
+   {
+    "label": "Article on the book of these photographs (Chinese)",
+    "url": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html"
+   }
+  ]
+ },
+ {
+  "name": "Hongshan pagoda, Wuchang (Wuhan)",
+  "note": "Very probably the pagoda of the Baotong temple, built from 1280 to 1291.",
+  "point": [
+   114.3363,
+   30.536
+  ],
+  "images": [
+   "BIB.GLAS.010780",
+   "BIB.FOT.006314",
+   "BIB.FOT.006324",
+   "BIB.FOT.006334",
+   "BIB.FOT.006336"
+  ],
+  "links": [
+   {
+    "label": "Hongshan pagoda on Wikipedia (Chinese)",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%B1%B1%E5%AE%9D%E5%A1%94"
+   },
+   {
+    "label": "Baotong temple on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Baotong_Temple"
+   }
+  ]
+ },
+ {
+  "name": "Temple of the Eastern Peak, Wuhan",
+  "note": "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here.",
+  "point": [
+   114.31,
+   30.55
+  ],
+  "images": [
+   "BIB.GLAS.010649",
+   "BIB.GLAS.010858",
+   "BIB.GLAS.010859",
+   "BIB.GLAS.010860",
+   "BIB.FOT.006318",
+   "BIB.FOT.006328",
+   "BIB.FOT.006332"
+  ],
+  "links": [
+   {
+    "label": "Article on the book of these photographs (Chinese)",
+    "url": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html"
+   }
+  ]
+ },
+ {
+  "name": "German consulate, Hankou (Wuhan)",
+  "note": "Built from 1904 to 1905, so photographed later. The building still stands.",
+  "point": [
+   114.304,
+   30.604
+  ],
+  "images": [
+   "BIB.GLAS.010637",
+   "BIB.FOT.006161"
+  ],
+  "links": [
+   {
+    "label": "The consulate today, on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/German_concession_in_Hankou"
+   }
+  ]
+ },
+ {
+  "name": "Army camp near Jiang'an station, Hankou (Wuhan)",
+  "note": "Training camp of the New Army. The place on the map is approximate.",
+  "point": [
+   114.325,
+   30.635
+  ],
+  "images": [
+   "BIB.GLAS.010764",
+   "BIB.FOT.006085"
+  ],
+  "links": [
+   {
+    "label": "Article on the book of these photographs (Chinese)",
+    "url": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html"
+   }
+  ]
+ },
+ {
+  "name": "Houhu lakes, Hankou (Wuhan)",
+  "note": "Philippe Spruyt, left, on an outing with a friend. The place on the map is approximate.",
+  "point": [
+   114.28,
+   30.61
+  ],
+  "images": [
+   "BIB.GLAS.010770"
+  ],
+  "links": [
+   {
+    "label": "Article on the book of these photographs (Chinese)",
+    "url": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html"
+   }
+  ]
+ },
+ {
+  "name": "Tombs of the Northern Song emperors, Gongyi",
+  "note": "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known.",
+  "point": [
+   112.92,
+   34.66
+  ],
+  "images": [
+   "BIB.FOT.006260",
+   "BIB.FOT.006261",
+   "BIB.FOT.006262",
+   "BIB.FOT.006263",
+   "BIB.FOT.006264",
+   "BIB.FOT.006265",
+   "BIB.FOT.006266",
+   "BIB.FOT.006267",
+   "BIB.FOT.006268",
+   "BIB.FOT.006269",
+   "BIB.FOT.006270"
+  ],
+  "links": [
+   {
+    "label": "Statues at one of the tombs today (Chinese)",
+    "url": "https://www.sohu.com/a/130863194_609752"
+   },
+   {
+    "label": "Song tombs on Wikipedia (Chinese)",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+   },
+   {
+    "label": "Rediscovering Henan's forgotten imperial tombs",
+    "url": "https://www.theworldofchinese.com/2021/09/rediscovering-henans-forgotten-imperial-tombs"
+   }
+  ]
+ },
+ {
+  "name": "Qiyun pagoda, White Horse Temple, near Luoyang",
+  "note": "Pagoda of thirteen storeys beside the oldest Buddhist temple of China.",
+  "point": [
+   112.6025,
+   34.7225
+  ],
+  "images": [
+   "BIB.GLAS.010918",
+   "BIB.FOT.006275"
+  ],
+  "links": [
+   {
+    "label": "Qiyun pagoda on Wikipedia (Chinese)",
+    "url": "https://zh.wikipedia.org/wiki/%E9%BD%90%E4%BA%91%E5%A1%94"
+   },
+   {
+    "label": "White Horse Temple on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/White_Horse_Temple"
+   }
+  ]
+ }
+]
