@@ -116,3 +116,7 @@ The places on the map come with their own links, kept in `collections/china-plac
 - Philippe Spruyt, *Wuhan wanqing yingxiang* (Images of Late Qing Wuhan), Wuhan Publishing House, 2023, ISBN 9787558258282: [book page](https://book.douban.com/subject/36672900/), [article](http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html) (Chinese)
 - [Souvenirs de Chine](https://www.ugent.be/vandenhove/en/programme/exhibition-archive/souvenirs-de-chine-the-story-of-a-belgian-engineer-and-doctors-in-china-1898-1908), exhibition on the Spruyt doctors, Ghent University
 - [Natural Earth](https://www.naturalearthdata.com/), outline and rivers of the map (public domain)
+
+## License
+
+[MIT](LICENSE). The photographs keep the rights stated in their IIIF manifests.

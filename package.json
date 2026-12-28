@@ -2,6 +2,7 @@
   "name": "iiif-stereoviewer",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "View stereo cards and glass plates from IIIF collections in 3D",
   "bin": { "colorize": "bin/colorize.js" },
   "engines": { "node": ">=20.9" },
