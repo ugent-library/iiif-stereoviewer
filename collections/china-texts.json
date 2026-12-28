@@ -108,6 +108,55 @@
    }
   ]
  },
+ "BIB.FOT.006210": {
+  "description": "A smiling street seller, probably of medicine, behind a table with bottles, jars, roots and a small figure on a block. Above the table hang an umbrella and a cloth with printed letters, probably from an old sack. The poster behind the cloth names a street in Hankou. The printed sheet on the wall is too small to read.",
+  "texts": [
+   {
+    "place": "Poster, large characters",
+    "text": "天和老…",
+    "meaning": "Tianhe Lao..., name of a shop. The rest is hidden behind the cloth",
+    "region": [
+     35.7,
+     18.09,
+     2.62,
+     9.25
+    ]
+   },
+   {
+    "place": "Poster, right column",
+    "text": "今遷移華景…",
+    "meaning": "Now moved to Huajing, probably Huajing Street (華景街) in Hankou, today a part of Zhongshan Avenue",
+    "region": [
+     37.57,
+     18.23,
+     0.76,
+     8.98
+    ]
+   },
+   {
+    "place": "Poster, left column",
+    "text": "漢昌里上首…",
+    "meaning": "At the upper end of Hanchang Lane",
+    "region": [
+     35.74,
+     18.23,
+     0.76,
+     8.98
+    ]
+   },
+   {
+    "place": "Paper behind the seller (uncertain)",
+    "text": "祖…",
+    "meaning": "Perhaps the start of 祖傳, handed down from the ancestors, common on signs for medicine",
+    "region": [
+     27.62,
+     39.64,
+     1.24,
+     5.39
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006215": {
   "description": "A child in a padded jacket searches the hair of someone who bends over, probably for lice. Another person sleeps on the stones at the right. Behind them are a hut of mats and the house of a trading firm.",
   "texts": [
