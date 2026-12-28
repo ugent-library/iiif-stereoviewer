@@ -5906,7 +5906,145 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Paved shopping street, very probably in Hankou. A man with a stick holds out a bowl. Behind him are passers-by, a rickshaw and shops under a long balcony."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign on the balcony"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "CHING-CHANG IRON AND STEEL WORKS ENGINE REPAIR HANKOW",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Advertisement of a machine works in Hankou. The small Chinese characters around it are not readable.",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/manifest?iiifVersion=3#xywh=pct:21.13,20.39,3.23,7"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Plate on the rickshaw"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "479",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Number of the rickshaw",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/manifest?iiifVersion=3#xywh=pct:89.24,42.23,1.46,2.7"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging sign (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "定造朝靴",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Court boots made to order",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/manifest?iiifVersion=3#xywh=pct:80.19,35.58,0.94,6.38"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Shopping street, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Very probably Hankou, which is named on a sign on the balcony. The street is not known, the place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Hankou",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Hankou on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.29,
+        30.58
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293010990009161/manifest?iiifVersion=3",

@@ -371,5 +371,22 @@
     "url": "https://en.wikipedia.org/wiki/White_Horse_Temple"
    }
   ]
+ },
+ {
+  "name": "Shopping street, Hankou (Wuhan)",
+  "note": "Very probably Hankou, which is named on a sign on the balcony. The street is not known, the place on the map is approximate.",
+  "point": [
+   114.29,
+   30.58
+  ],
+  "images": [
+   "BIB.FOT.006208"
+  ],
+  "links": [
+   {
+    "label": "Hankou on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hankou"
+   }
+  ]
  }
 ]
