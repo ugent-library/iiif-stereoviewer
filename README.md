@@ -98,6 +98,21 @@ This writes `images/card-color.jpg`, which opens in the viewer like any other ca
 
 The first run downloads the model (470 MB) to `~/.cache/iiif-stereoviewer`. After that it works offline.
 
+## Film
+
+```
+bin/make-film.js film/souvenirs-de-chine.json movies/souvenirs-de-chine.mp4
+```
+
+This makes a video in which the camera moves slowly through the depth of the images. The JSON file lists the images with their titles, places, seconds and camera positions. `from` and `to` hold the center of the view (0 to 1) and the zoom.
+
+- `-m, --music <file>`: add a recording. The film file holds its start, volume and credit
+- `-f, --frames <list>`: only write these frames as JPEG, for a quick look, like `300,1200`
+- `-i, --images <dir>`: directory with scans, default `images/china`. Missing scans come from the library
+- `-j, --jobs <number>`: number of browsers that work together, default 4
+
+It takes about half an hour. The music in the film file is [Imperial China Cinematic](https://www.silvermansound.com/free-music/imperial-china-cinematic) by Shane Ivers, CC BY 4.0. Download it yourself and keep the credit.
+
 ## Installation
 
 ```
@@ -109,6 +124,8 @@ The viewer has no dependencies. `bin/colorize.js` needs Node.js 20.9 or newer an
 ```
 npm install
 ```
+
+`bin/make-film.js` needs Node.js 22 or newer, Chrome, ffmpeg and preferably the EB Garamond font.
 
 ## Sources
 
