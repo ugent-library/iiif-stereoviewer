@@ -71,10 +71,25 @@ vec3 leftAt(vec2 p) { return colored(texture2D(left, p).rgb, texture2D(leftTint,
 vec3 rightAt(vec2 p) { return colored(texture2D(right, p).rgb, texture2D(rightTint, p).rgb); }
 vec3 eye(vec2 p, float which) { return which < .5 ? leftAt(p) : rightAt(vec2(p.x - focus, p.y)); }
 vec3 between(vec2 p) {
-  float d = focus;
-  for (int i = 0; i < 8; i++) d = mix(d, disparity(vec2(p.x + t * (d - focus), p.y)), .7);
-  float u = p.x + t * (d - focus);
-  return mix(leftAt(vec2(u, p.y)), rightAt(vec2(u - d, p.y)), clamp(t, 0., 1.));
+  // Search from near to far, so thin things in front are not lost.
+  float hi = range.y, lo = range.x;
+  for (int i = 1; i <= 32; i++) {
+    float e = mix(range.y, range.x, float(i) / 32.);
+    if (disparity(vec2(p.x + t * (e - focus), p.y)) >= e) { lo = e; break; }
+    hi = e;
+  }
+  for (int i = 0; i < 5; i++) {
+    float e = (hi + lo) * .5;
+    if (disparity(vec2(p.x + t * (e - focus), p.y)) >= e) lo = e; else hi = e;
+  }
+  float d = lo, u = p.x + t * (d - focus), other = clamp(t, 0., 1.);
+  // Skip the right photo where something nearer hides this point.
+  float limit = d + (range.y - range.x) * .08;
+  for (int i = 0; i < 16; i++) {
+    float e = mix(range.y, limit, float(i) / 16.);
+    if (e > limit && disparity(vec2(u + e - d, p.y)) >= e) { other = 0.; break; }
+  }
+  return mix(leftAt(vec2(u, p.y)), rightAt(vec2(u - d, p.y)), other);
 }
 void main() {
   vec2 p = uv;

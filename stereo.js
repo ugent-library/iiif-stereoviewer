@@ -441,7 +441,7 @@
       }
       fillRow(out, y * w, w);
     }
-    return smooth(medianFilter(out, w, h), w, h);
+    return smooth(widen(guidedMedian(out, L.data, w, h), w, h), w, h);
   }
 
   // Hidden areas belong to the background, so take the farther neighbour.
@@ -458,24 +458,49 @@
     }
   }
 
-  function medianFilter(a, w, h) {
-    const out = new Float32Array(a.length), win = new Float32Array(25);
+  // Median of the surroundings where similar tones count most, so depth follows the outlines.
+  function guidedMedian(a, guide, w, h) {
+    const r = 3, n = (2 * r + 1) ** 2, out = new Float32Array(a.length);
+    const similar = Float32Array.from({ length: 256 }, (_, i) => Math.exp(-i / 12) + 1e-3);
+    const values = new Float32Array(n), weights = new Float32Array(n);
     for (let y = 0; y < h; y++) {
       for (let x = 0; x < w; x++) {
-        let k = 0;
-        for (let v = -2; v <= 2; v++) {
+        const tone = guide[y * w + x];
+        let k = 0, sum = 0;
+        for (let v = -r; v <= r; v++) {
           const yy = Math.min(h - 1, Math.max(0, y + v)) * w;
-          for (let u = -2; u <= 2; u++) win[k++] = a[yy + Math.min(w - 1, Math.max(0, x + u))];
+          for (let u = -r; u <= r; u++) {
+            const p = yy + Math.min(w - 1, Math.max(0, x + u)), value = a[p];
+            const weight = similar[Math.abs(guide[p] - tone) | 0];
+            let j = k++;
+            for (; j > 0 && values[j - 1] > value; j--) {
+              values[j] = values[j - 1];
+              weights[j] = weights[j - 1];
+            }
+            values[j] = value;
+            weights[j] = weight;
+            sum += weight;
+          }
         }
-        win.sort();
-        out[y * w + x] = win[12];
+        let j = 0;
+        for (let left = sum / 2 - weights[0]; left > 0 && j < n - 1; left -= weights[j]) j++;
+        out[y * w + x] = values[j];
       }
     }
     return out;
   }
 
+  // Widens near things by a pixel, so their outline moves along with them.
+  function widen(a, w, h) {
+    const out = a.slice();
+    for (let y = 0; y < h; y++) {
+      for (let x = 1, i = y * w + 1; x < w - 1; x++, i++) out[i] = Math.max(a[i - 1], a[i], a[i + 1]);
+    }
+    return out;
+  }
+
   function smooth(a, w, h) {
-    const r = 2;
+    const r = 1;
     for (const [n, m, step, line] of [[h, w, 1, w], [w, h, w, 1]]) {
       const tmp = new Float32Array(m);
       for (let i = 0; i < n; i++) {
