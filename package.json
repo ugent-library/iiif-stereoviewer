@@ -1,0 +1,12 @@
+{
+  "name": "retroviewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "View scanned stereo cards in 3D",
+  "bin": { "colorize": "bin/colorize.js" },
+  "engines": { "node": ">=20.9" },
+  "dependencies": {
+    "onnxruntime-node": "^1.31.1",
+    "sharp": "^0.35.6"
+  }
+}
