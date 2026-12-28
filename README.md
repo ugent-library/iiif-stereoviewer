@@ -18,6 +18,19 @@ http://localhost:8000/?src=images/card.jpg
 
 To use a phone on the same network, replace `localhost` with the address of your computer.
 
+## IIIF
+
+The viewer opens images from any library that offers IIIF manifests and allows other sites to read them:
+
+```
+http://localhost:8000/?manifest=https://example.org/iiif/manifest.json
+```
+
+- `manifest`: address of a manifest (version 2 or 3), or the number of a Ghent University Library image such as `12291449080009161`
+- `page`: which image of the manifest to show, default 1
+
+The title, rights statement and a link to the source are shown below the image.
+
 ## Make
 
 ```

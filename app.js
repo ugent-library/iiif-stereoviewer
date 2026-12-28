@@ -221,7 +221,7 @@ async function refresh() {
   if (!state.matches) hint('Could not align the photos. Use Crop to place the frames.');
 }
 
-async function load(source) {
+async function load(source, info = null) {
   hint('Reading the scan...');
   try {
     const image = await createImageBitmap(source);
@@ -236,9 +236,56 @@ async function load(source) {
     hint('This file could not be read as an image.');
     return;
   }
-  $('drop').hidden = true;
+  $('start').hidden = true;
+  showSource(info);
   $('controls').hidden = false;
   await refresh();
+}
+
+// Manifests may contain markup, only the text is used.
+const plain = html => new DOMParser().parseFromString(html.replace(/<br\s*\/?>/gi, '\n'), 'text/html').body.textContent.trim();
+
+function showSource(info) {
+  const box = $('source');
+  box.replaceChildren();
+  box.hidden = !info;
+  if (!info) return;
+  const add = (parent, tag, content) => {
+    const e = document.createElement(tag);
+    e.textContent = content;
+    return parent.appendChild(e);
+  };
+  const link = (parent, content, href) => Object.assign(add(parent, 'a', content), { href, target: '_blank', rel: 'noopener' });
+  link(box, plain(info.title) || 'Source', info.link);
+  const [first, ...rest] = plain(info.rights).split(/\r?\n/);
+  if (!first && !info.license) return;
+  const details = add(box, 'details', '');
+  add(details, 'summary', first && first.length < 80 ? first : 'Rights');
+  const body = (first.length < 80 ? rest : [first, ...rest]).join('\n').trim();
+  if (body) add(details, 'p', body);
+  if (info.license) link(details, info.license, info.license);
+}
+
+async function loadManifest(ref, page = 1) {
+  hint('Reading the manifest...');
+  try {
+    const url = Iiif.manifestUrl(ref.trim());
+    const get = async address => {
+      const response = await fetch(address);
+      if (!response.ok) throw new Error(`the server answered ${response.status}`);
+      return response;
+    };
+    const response = await get(url);
+    // Each photo is shown at 2048 pixels at most, phones need less.
+    const info = Iiif.parse(await response.json(), response.url, page, Math.min(screen.width, screen.height) < 600 ? 3000 : 5000);
+    hint('Fetching the image...');
+    await load(await (await get(info.image)).blob(), info);
+  } catch (error) {
+    const reason = error instanceof SyntaxError ? 'this is not a manifest'
+      : error instanceof TypeError ? 'it was not found, or the library does not allow other sites to read it'
+      : error.message;
+    hint(`Could not open the manifest: ${reason}.`);
+  }
 }
 
 // --- Interface ---
@@ -400,6 +447,12 @@ $('gif').addEventListener('click', async () => {
   hint(HINTS[state.mode]);
 });
 
+$('iiif').addEventListener('submit', e => {
+  e.preventDefault();
+  const ref = $('ref').value.trim();
+  history.replaceState(null, '', `?manifest=${encodeURIComponent(ref)}`);
+  loadManifest(ref);
+});
 $('open').addEventListener('click', () => $('file').click());
 $('file').addEventListener('change', e => {
   if (e.target.files[0]) load(e.target.files[0]);
@@ -417,8 +470,9 @@ new ResizeObserver(layout).observe($('stage'));
 if (gl) {
   setupGl();
   requestAnimationFrame(frame);
-  const src = new URLSearchParams(location.search).get('src');
-  if (src) fetch(src).then(r => r.ok ? r.blob() : Promise.reject()).then(load).catch(() => hint(`Could not load ${src}.`));
+  const query = new URLSearchParams(location.search), src = query.get('src');
+  if (query.get('manifest')) loadManifest(query.get('manifest'), Number(query.get('page')) || 1);
+  else if (src) fetch(src).then(r => r.ok ? r.blob() : Promise.reject()).then(load).catch(() => hint(`Could not load ${src}.`));
 } else {
   hint('This browser does not support WebGL.');
 }
