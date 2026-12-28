@@ -244,6 +244,180 @@
    }
   ]
  },
+ "BIB.FOT.006419": {
+  "description": "An adult and three small children in the doorway of a wooden house, one child with a bowl. Laundry hangs on the wall, two large tubs stand in front and a dog or cat sleeps at the left. Strips of paper with verses are pasted beside the door and the windows. The shadow at the bottom may be the photographer.",
+  "texts": [
+   {
+    "place": "Strip at the right of the door",
+    "text": "…下皆春…",
+    "meaning": "\"… under [heaven] all is spring …\", first half of a couplet, partly behind the laundry",
+    "region": [
+     31.12,
+     19.06,
+     2.64,
+     16.01
+    ]
+   },
+   {
+    "place": "Strip at the left of the door",
+    "text": "…門獨素風",
+    "meaning": "\"… house alone keeps to plain ways\", second half. White strips like these may mean that the family was in mourning (uncertain)",
+    "region": [
+     16.95,
+     22.12,
+     1.93,
+     21.99
+    ]
+   },
+   {
+    "place": "Slip at the far right",
+    "text": "春遊芳草",
+    "meaning": "In spring, walk through the fragrant grass",
+    "region": [
+     40.11,
+     20.38,
+     1.36,
+     8.66
+    ]
+   },
+   {
+    "place": "Slip beside it",
+    "text": "夏賞綠荷",
+    "meaning": "In summer, enjoy the green lotus",
+    "region": [
+     37.61,
+     21.32,
+     1.39,
+     8.57
+    ]
+   },
+   {
+    "place": "Slip at the left window",
+    "text": "…飲黃花",
+    "meaning": "[In autumn] drink chrysanthemum [wine]",
+    "region": [
+     13.94,
+     28.76,
+     0.94,
+     6.78
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010596": {
+  "description": "Brick building of the Chinese railway company, probably a station, with arcades, a slate roof and round windows. Food stalls stand under awnings at both sides of the square. Someone with a cloth over the head walks towards the camera.",
+  "texts": [
+   {
+    "place": "Sign on the roof, French",
+    "text": "Cie Ile des CHins de FER CHINOIS",
+    "meaning": "Compagnie Imperiale des Chemins de Fer Chinois, Imperial Chinese Railway Company",
+    "region": [
+     74.68,
+     23.49,
+     5.59,
+     2.66
+    ]
+   },
+   {
+    "place": "Sign on the roof, Chinese, right to left",
+    "text": "中國鐵路總公司",
+    "meaning": "General company of the Chinese railways",
+    "region": [
+     74.68,
+     24.99,
+     5.59,
+     2.89
+    ]
+   },
+   {
+    "place": "Small board at the left corner, right to left (uncertain)",
+    "text": "大清郵政…局",
+    "meaning": "Probably the post office of the Qing empire, with a line in Latin letters below",
+    "region": [
+     96.55,
+     36.91,
+     1.23,
+     2.2
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010628": {
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the top sits a figure with a crown, probably the bodhisattva Dizang, with an old man and a monk with a staff beside him. Below are a judge at a table, officials, jailers and the dead. At the right is the mirror that shows the deeds of the dead.",
+  "texts": [
+   {
+    "place": "Sign on the brick gate, right to left",
+    "text": "孽鏡臺",
+    "meaning": "Terrace of the mirror of sins, where the dead see their own deeds",
+    "region": [
+     64.0,
+     54.25,
+     2.27,
+     3.01
+    ]
+   },
+   {
+    "place": "Sign on the mirror",
+    "text": "…鏡臺",
+    "meaning": "The same name, the first character is hidden behind an arm",
+    "region": [
+     64.45,
+     35.12,
+     1.55,
+     2.09
+    ]
+   },
+   {
+    "place": "Sign at the left, right to left (uncertain)",
+    "text": "陰陽界",
+    "meaning": "Border between the living and the dead",
+    "region": [
+     89.36,
+     44.98,
+     1.73,
+     2.32
+    ]
+   },
+   {
+    "place": "Gate, middle sign, right to left",
+    "text": "節孝",
+    "meaning": "Chastity and filial piety",
+    "region": [
+     85.09,
+     51.58,
+     1.41,
+     2.55
+    ]
+   },
+   {
+    "place": "Framed text",
+    "text": "大清光緒…年… 甲子 乙丑 丙寅…",
+    "meaning": "Dated in the reign of Guangxu of the Qing (1875 to 1908), year not certain. The columns start with the names of the sixty-year cycle",
+    "region": [
+     78.0,
+     49.15,
+     4.45,
+     12.52
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010631": {
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. A judge sits at the top, jailers with animal or demon faces punish the dead. At the right is a walled town with a figure in the gate and three on top. Slips hang from some of the dead, the writing on them is too small to read. Someone with a hat stands at the left. From the same series as BIB.GLAS.010628.",
+  "texts": [
+   {
+    "place": "Sign on the town gate, right to left",
+    "text": "枉死城",
+    "meaning": "Town of those who died unjustly or before their time",
+    "region": [
+     63.09,
+     60.39,
+     2.59,
+     3.36
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010648": {
   "description": "Gate of a temple or monastery.",
   "texts": [
