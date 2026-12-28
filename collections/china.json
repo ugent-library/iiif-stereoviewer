@@ -4415,7 +4415,48 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292896970009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292896970009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Russian municipal council and police, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Built in 1902 on the corner of today's Shengli Street and Lihuangpi Road. Very probably this building: the clock tower, the lookout tower with the flag and the arcades match its description. No longer standing."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1091/category_id/417107.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Wuhan local history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2935,
+        30.5905
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3",
