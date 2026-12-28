@@ -161,6 +161,37 @@ function paint(card, rect, [a, b], saturation) {
   }
 }
 
+function readCard(sharp, input, width) {
+  return sharp(input).rotate().resize(width, null, { withoutEnlargement: true }).toColourspace('srgb').removeAlpha().raw()
+    .toBuffer({ resolveWithObject: true });
+}
+
+async function openModel(ort) {
+  return ort.InferenceSession.create(await fetchModel(), { logSeverityLevel: 3 });
+}
+
+// Returns the frames of the two photos and their predicted colors.
+async function colorize(sharp, ort, session, card) {
+  const { width, height } = card.info;
+  const w = Math.min(700, width);
+  const whole = await gray(sharp, card, { x: 0, y: 0, w: width, h: height }, w, Math.round(w * height / width));
+  const found = Stereo.findPhotos(whole);
+  if (!found.detected) console.error('No separate photos found, using the left and right half.');
+  const up = width / w;
+  const rects = [found.left, found.right].map(r => {
+    const x = Math.floor(r.x * up), y = Math.floor(r.y * up);
+    return { x, y, w: Math.min(width - x, Math.round(r.w * up)), h: Math.min(height - y, Math.round(r.h * up)) };
+  });
+
+  const colors = [];
+  for (const rect of rects) colors.push(await predict(ort, session, await gray(sharp, card, rect, SIZE, SIZE)));
+
+  const gw = Math.min(600, rects[0].w), gh = Math.round(gw * rects[0].h / rects[0].w);
+  const [lg, rg] = await Promise.all(rects.map(r => gray(sharp, card, r, gw, gh)));
+  if (!matchColors(lg, rg, ...colors)) console.error('Could not align the photos, their colors may differ.');
+  return { rects, colors };
+}
+
 async function main() {
   const { values, positionals } = parseArgs({
     allowPositionals: true,
@@ -184,32 +215,18 @@ async function main() {
     throw new Error(`run "npm install" first (${error.message.split('\n')[0]})`);
   }
 
-  const card = await sharp(input).rotate().toColourspace('srgb').removeAlpha().raw().toBuffer({ resolveWithObject: true });
-  const { width, height } = card.info;
-  const w = Math.min(700, width);
-  const whole = await gray(sharp, card, { x: 0, y: 0, w: width, h: height }, w, Math.round(w * height / width));
-  const found = Stereo.findPhotos(whole);
-  if (!found.detected) console.error('No separate photos found, using the left and right half.');
-  const up = width / w;
-  const rects = [found.left, found.right].map(r => {
-    const x = Math.floor(r.x * up), y = Math.floor(r.y * up);
-    return { x, y, w: Math.min(width - x, Math.round(r.w * up)), h: Math.min(height - y, Math.round(r.h * up)) };
-  });
-
-  const session = await ort.InferenceSession.create(await fetchModel(), { logSeverityLevel: 3 });
-  const colors = [];
-  for (const rect of rects) colors.push(await predict(ort, session, await gray(sharp, card, rect, SIZE, SIZE)));
-
-  const gw = Math.min(600, rects[0].w), gh = Math.round(gw * rects[0].h / rects[0].w);
-  const [lg, rg] = await Promise.all(rects.map(r => gray(sharp, card, r, gw, gh)));
-  if (!matchColors(lg, rg, ...colors)) console.error('Could not align the photos, their colors may differ.');
+  const card = await readCard(sharp, input);
+  const session = await openModel(ort);
+  const { rects, colors } = await colorize(sharp, ort, session, card);
 
   rects.forEach((rect, i) => paint(card, rect, colors[i], saturation));
   await sharp(card.data, { raw: card.info }).jpeg({ quality: 93, chromaSubsampling: '4:4:4' }).toFile(output);
   console.log(output);
 }
 
-main().catch(error => {
+module.exports = { readCard, openModel, colorize, paint };
+
+if (require.main === module) main().catch(error => {
   console.error(`colorize: ${error.message}`);
   process.exitCode = 1;
 });

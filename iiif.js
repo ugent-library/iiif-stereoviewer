@@ -3,6 +3,7 @@
   'use strict';
 
   const UGENT = id => `https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/${id}/manifest?iiifVersion=3`;
+  const COLOR_LAYER = 'https://codeberg.org/phochste/retroviewer#color-layer';
   const list = v => v === undefined || v === null ? [] : Array.isArray(v) ? v : [v];
   const idOf = v => typeof v === 'string' ? v : v && (v.id || v['@id']);
 
@@ -13,6 +14,28 @@
     if (typeof v !== 'object') return String(v);
     if (v['@value'] !== undefined) return String(v['@value']);
     return list(Object.values(v)[0]).join('\n');
+  }
+
+  // Labels with their values per language: [{ label, values: [{ lang, text }] }].
+  function parseMetadata(metadata) {
+    return list(metadata).map(({ label, value }) => ({
+      label: text(label).trim(),
+      values: value && typeof value === 'object' && !Array.isArray(value) && value['@value'] === undefined
+        ? Object.entries(value).map(([lang, v]) => ({ lang: lang === 'none' ? '' : lang, text: list(v).join('\n') }))
+        : [{ lang: '', text: text(value) }],
+    }));
+  }
+
+  // Texts in the image, in the same form, with their region in percent of the image.
+  function parseAnnotations(pages) {
+    return list(pages).flatMap(page => list(page.items)).map(a => {
+      const region = String(idOf(a.target) || '').match(/#xywh=pct:([\d.]+),([\d.]+),([\d.]+),([\d.]+)$/);
+      return {
+        label: text(a.label).trim(),
+        values: list(a.body).map(b => ({ lang: b.language || '', text: String(b.value || '') })),
+        region: region && region.slice(1).map(Number),
+      };
+    });
   }
 
   function webLink(...candidates) {
@@ -52,7 +75,32 @@
     };
   }
 
-  const api = { manifestUrl, parse };
+  // The images of a collection, version 2 or 3. Nested collections are left out.
+  // Relative thumbnail addresses are resolved against the address of the collection.
+  function parseCollection(collection, url) {
+    const items = collection.items || collection.manifests || collection.members;
+    if (!Array.isArray(items)) throw new Error('this is not a IIIF collection');
+    return {
+      title: text(collection.label).trim(),
+      summary: text(collection.summary || collection.description).trim(),
+      items: items.filter(i => /Manifest$/.test(i.type || i['@type'])).map(i => ({
+        id: idOf(i),
+        label: text(i.label).trim(),
+        kind: text(i.summary || i.description).trim(),
+        metadata: [...parseMetadata(i.metadata), ...parseAnnotations(i.annotations)],
+        color: list(i.seeAlso).filter(s => s.profile === COLOR_LAYER).map(s => webLink(new URL(idOf(s), url).href))[0] || null,
+        thumbnail: i.thumbnail ? webLink(new URL(idOf(list(i.thumbnail)[0]), url).href) : null,
+      })),
+    };
+  }
+
+  // Short form of a manifest address, the reverse of manifestUrl.
+  function shortRef(url) {
+    const id = (url.match(/\/32RUG_INST\/(\d+)\/manifest/) || [])[1];
+    return id && manifestUrl(id) === url ? id : url;
+  }
+
+  const api = { manifestUrl, shortRef, parse, parseCollection };
   if (typeof module !== 'undefined') module.exports = api;
   else root.Iiif = api;
 })(this);

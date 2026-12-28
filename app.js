@@ -15,9 +15,35 @@ const HINTS = {
 const DEFAULT_SPEED = { wiggle: 3, smooth: 0.7 };
 
 const state = {
-  card: null, rects: null, detected: true, mode: 'wiggle', swap: false, mirror: false,
+  card: null, rects: null, detected: true, mode: 'smooth', view: 'smooth', color: false, layer: null, reading: false, region: null, spot: null, swap: false, mirror: false,
   speed: { ...DEFAULT_SPEED }, w: 0, h: 0, near: 0, far: 0, look: 0, target: 0, dirty: false,
 };
+
+// --- Settings ---
+
+const STORE = 'retroviewer';
+const SLIDERS = ['depth', 'focus', 'size'];
+
+// Storage may be blocked, the settings then last as long as the page.
+function saveSettings() {
+  const settings = { view: state.view, color: state.color, reading: state.reading, speed: state.speed };
+  for (const id of SLIDERS) settings[id] = $(id).value;
+  try { localStorage.setItem(STORE, JSON.stringify(settings)); } catch (error) { /* not remembered */ }
+}
+
+function restoreSettings() {
+  let settings = null;
+  try { settings = JSON.parse(localStorage.getItem(STORE)); } catch (error) { /* use the defaults */ }
+  if (!settings) return;
+  if (HINTS[settings.view] && settings.view !== 'crop') state.view = settings.view;
+  state.color = settings.color === true;
+  state.reading = settings.reading === true;
+  for (const mode in DEFAULT_SPEED) {
+    const speed = settings.speed && Number(settings.speed[mode]);
+    if (speed > 0) state.speed[mode] = speed;
+  }
+  for (const id of SLIDERS) if (settings[id] !== undefined) $(id).value = settings[id];
+}
 
 // --- Rendering ---
 
@@ -32,21 +58,23 @@ void main() { uv = vec2(p.x * .5 + .5, .5 - p.y * .5); gl_Position = vec4(p, 0.,
 const FRAGMENT = `
 precision highp float;
 varying vec2 uv;
-uniform sampler2D left, right, depth;
+uniform sampler2D left, right, depth, leftTint, rightTint;
 uniform vec2 range;
-uniform float focus, t, zoom, gap;
+uniform float focus, t, zoom, gap, tint;
 uniform int kind;
 float disparity(vec2 p) { return mix(range.x, range.y, texture2D(depth, p).r); }
-vec3 eye(vec2 p, float which) {
-  return which < .5 ? texture2D(left, p).rgb : texture2D(right, vec2(p.x - focus, p.y)).rgb;
-}
+float luma(vec3 c) { return dot(c, vec3(.299, .587, .114)); }
+// The color layer holds color minus gray, with 128 for no difference.
+vec3 colored(vec3 c, vec3 layer) { return tint > .5 ? clamp(luma(c) + layer - 128. / 255., 0., 1.) : c; }
+vec3 leftAt(vec2 p) { return colored(texture2D(left, p).rgb, texture2D(leftTint, p).rgb); }
+vec3 rightAt(vec2 p) { return colored(texture2D(right, p).rgb, texture2D(rightTint, p).rgb); }
+vec3 eye(vec2 p, float which) { return which < .5 ? leftAt(p) : rightAt(vec2(p.x - focus, p.y)); }
 vec3 between(vec2 p) {
   float d = focus;
   for (int i = 0; i < 8; i++) d = mix(d, disparity(vec2(p.x + t * (d - focus), p.y)), .7);
   float u = p.x + t * (d - focus);
-  return mix(texture2D(left, vec2(u, p.y)).rgb, texture2D(right, vec2(u - d, p.y)).rgb, clamp(t, 0., 1.));
+  return mix(leftAt(vec2(u, p.y)), rightAt(vec2(u - d, p.y)), clamp(t, 0., 1.));
 }
-float luma(vec3 c) { return dot(c, vec3(.299, .587, .114)); }
 void main() {
   vec2 p = uv;
   vec3 c;
@@ -67,6 +95,7 @@ void main() {
 
 const uniforms = {};
 const textures = {};
+const TEXTURES = ['left', 'right', 'depth', 'leftTint', 'rightTint'];
 
 function setupGl() {
   const program = gl.createProgram();
@@ -84,10 +113,10 @@ function setupGl() {
   const p = gl.getAttribLocation(program, 'p');
   gl.enableVertexAttribArray(p);
   gl.vertexAttribPointer(p, 2, gl.FLOAT, false, 0, 0);
-  for (const name of ['left', 'right', 'depth', 'range', 'focus', 't', 'zoom', 'gap', 'kind']) {
+  for (const name of [...TEXTURES, 'range', 'focus', 't', 'zoom', 'gap', 'tint', 'kind']) {
     uniforms[name] = gl.getUniformLocation(program, name);
   }
-  ['left', 'right', 'depth'].forEach((name, unit) => {
+  TEXTURES.forEach((name, unit) => {
     textures[name] = gl.createTexture();
     gl.activeTexture(gl.TEXTURE0 + unit);
     gl.bindTexture(gl.TEXTURE_2D, textures[name]);
@@ -98,7 +127,7 @@ function setupGl() {
 }
 
 function upload(name, source, w, h) {
-  gl.activeTexture(gl.TEXTURE0 + ['left', 'right', 'depth'].indexOf(name));
+  gl.activeTexture(gl.TEXTURE0 + TEXTURES.indexOf(name));
   gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
   if (w) gl.texImage2D(gl.TEXTURE_2D, 0, gl.LUMINANCE, w, h, 0, gl.LUMINANCE, gl.UNSIGNED_BYTE, source);
   else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, source);
@@ -115,10 +144,67 @@ function draw(t) {
   gl.uniform2f(uniforms.range, far, near);
   gl.uniform1f(uniforms.focus, focus);
   gl.uniform1f(uniforms.t, mode === 'cross' ? 1 : t);
-  gl.uniform1f(uniforms.zoom, 1 - 2 * Math.min(0.1, reach * (0.5 + depth / 2)));
+  const zoom = 1 - 2 * Math.min(0.1, reach * (0.5 + depth / 2));
+  gl.uniform1f(uniforms.zoom, zoom);
   gl.uniform1f(uniforms.gap, 0.02);
+  gl.uniform1f(uniforms.tint, isColored() ? 1 : 0);
   gl.uniform1i(uniforms.kind, { wiggle: 0, smooth: 1, tilt: 1, parallel: 2, cross: 2, anaglyph: 3 }[mode]);
   gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  drawMarks(t, focus, zoom);
+}
+
+// Frames the selected text. The frame moves along with the depth of the text.
+function drawMarks(t, focus, zoom) {
+  const marks = document.querySelectorAll('.mark'), { spot, mode } = state;
+  const pair = isPair(mode), views = !spot ? [] : pair ? (mode === 'cross' ? [1, 0] : [0, 1]) : [mode === 'anaglyph' ? 0.5 : t];
+  const fit = v => Math.max(0, Math.min(1, (v - 0.5) / zoom + 0.5));
+  marks.forEach((mark, side) => {
+    mark.hidden = side >= views.length;
+    if (mark.hidden) return;
+    const shift = views[side] * (spot.disparity - focus), half = pair ? 0.49 : 1, start = pair ? side * 0.51 : 0;
+    const [x0, x1] = [spot.x0, spot.x1].map(x => (start + fit(x - shift) * half) * view.clientWidth);
+    const [y0, y1] = [spot.y0, spot.y1].map(y => fit(y) * view.clientHeight);
+    const margin = 5;
+    mark.style.transform = `translate(${view.offsetLeft + x0 - margin}px, ${view.offsetTop + y0 - margin}px)`;
+    mark.style.width = `${x1 - x0 + 2 * margin}px`;
+    mark.style.height = `${y1 - y0 + 2 * margin}px`;
+  });
+}
+
+// Place of a region of the scan, given in percent, in the left photo as shown.
+function locate(region) {
+  const { card, mirror, area, map } = state;
+  const [x, y, w, h] = region.map((v, i) => v / 100 * (i % 2 ? card.height : card.width));
+  const middle = x + w / 2;
+  const second = area.order.findIndex(r => middle >= r.x && middle <= r.x + r.w);
+  if (second < 0) return null;
+  const rect = area.order[second];
+  const points = [[x, y], [x + w, y + h]].map(([px, py]) => {
+    const p = [mirror ? rect.x + rect.w - px : px - rect.x, py - rect.y];
+    const [u, v] = second ? area.back(...p) : p;
+    return [(u - area.x0) / (area.x1 - area.x0), (v - area.y0) / (area.y1 - area.y0)];
+  });
+  const xs = points.map(p => p[0]).sort((a, b) => a - b), ys = points.map(p => p[1]).sort((a, b) => a - b);
+  const clamp = (v, max) => Math.max(0, Math.min(max, Math.round(v)));
+  const measure = move => {
+    const values = [];
+    for (let j = clamp(ys[0] * map.h, map.h - 1); j <= clamp(ys[1] * map.h, map.h - 1); j++) {
+      for (let i = clamp((xs[0] + move) * map.w, map.w - 1); i <= clamp((xs[1] + move) * map.w, map.w - 1); i++) values.push(map.data[j * map.w + i]);
+    }
+    return state.far + (state.near - state.far) * Stereo.median(values) / 255;
+  };
+  let disparity = measure(0);
+  if (second) for (let i = 0; i < 4; i++) disparity = measure(disparity);
+  const move = second ? disparity : 0;
+  return { x0: xs[0] + move, x1: xs[1] + move, y0: ys[0], y1: ys[1], disparity };
+}
+
+function select(region) {
+  state.region = region;
+  state.spot = region && state.w ? locate(region) : null;
+  for (const button of document.querySelectorAll('.texts button')) button.setAttribute('aria-pressed', button.dataset.region === String(region));
+  if (!state.spot) for (const mark of document.querySelectorAll('.mark')) mark.hidden = true;
+  state.dirty = true;
 }
 
 const viewpoint = s => 0.5 + 0.5 * s * +$('depth').value;
@@ -152,17 +238,19 @@ function grayOf(source, sx, sy, sw, sh, w) {
   return Stereo.toGray(ctx.getImageData(0, 0, c.width, c.height).data, c.width, c.height);
 }
 
-function cut(rect) {
-  const c = makeCanvas(rect.w, rect.h), ctx = c.getContext('2d');
+function cut(rect, source = state.card) {
+  const k = source.width / state.card.width;
+  const c = makeCanvas(rect.w * k, rect.h * k), ctx = c.getContext('2d');
   if (state.mirror) ctx.setTransform(-1, 0, 0, 1, c.width, 0);
-  ctx.drawImage(state.card, rect.x, rect.y, rect.w, rect.h, 0, 0, c.width, c.height);
+  ctx.drawImage(source, rect.x * k, rect.y * k, rect.w * k, rect.h * k, 0, 0, c.width, c.height);
   return c;
 }
 
 function process() {
   // Mirroring also exchanges the eyes, which keeps the depth.
-  let a = cut(state.rects.left), b = cut(state.rects.right);
-  if (state.swap !== state.mirror) [a, b] = [b, a];
+  const order = [state.rects.left, state.rects.right];
+  if (state.swap !== state.mirror) order.reverse();
+  const [a, b] = order.map(rect => cut(rect));
   const w = a.width, h = a.height;
 
   const matchWidth = Math.min(800, w);
@@ -205,50 +293,174 @@ function process() {
 
   upload('left', L);
   upload('right', R);
+  if (state.layer) {
+    const [la, lb] = order.map(rect => cut(rect, state.layer));
+    const z = la.width / w, LT = makeCanvas((x1 - x0) * z, (y1 - y0) * z), RT = makeCanvas(LT.width, LT.height);
+    const lt = LT.getContext('2d'), rt = RT.getContext('2d');
+    lt.setTransform(z, 0, 0, z, -x0 * z, -y0 * z);
+    lt.drawImage(la, 0, 0, w, h);
+    rt.setTransform(z * k / det, -z * q / det, z * q / det, z * k / det, (ox - x0) * z, (oy - y0) * z);
+    rt.drawImage(lb, 0, 0, w, h);
+    upload('leftTint', LT);
+    upload('rightTint', RT);
+  }
   upload('depth', bytes, gl_.w, gl_.h);
-  Object.assign(state, { w: L.width, h: L.height, near, far, matches: m.matches });
+  Object.assign(state, {
+    w: L.width, h: L.height, near, far, matches: m.matches,
+    area: { order, back, x0, x1, y0, y1 }, map: { data: bytes, w: gl_.w, h: gl_.h },
+  });
+  select(state.region);
 }
 
 const nextPaint = () => new Promise(done => requestAnimationFrame(() => setTimeout(done)));
 
 async function refresh() {
-  hint('Aligning the photos and computing depth...');
+  busy('Computing depth');
   await nextPaint();
-  process();
+  try { process(); } finally { busy(null); }
   $('swap').setAttribute('aria-pressed', state.swap);
   $('mirror').setAttribute('aria-pressed', state.mirror);
-  setMode(state.mode === 'crop' ? 'wiggle' : state.mode);
+  showColor();
+  setMode(state.view);
   if (!state.matches) hint('Could not align the photos. Use Crop to place the frames.');
 }
 
-async function load(source, info = null) {
-  hint('Reading the scan...');
+// Only the last image asked for is shown.
+let latest = 0;
+
+async function load(source, info = null, ticket = ++latest) {
+  busy('Reading the image');
+  await nextPaint();
   try {
     const image = await createImageBitmap(source);
+    const layer = info && info.color ? await createImageBitmap(info.color) : null;
+    if (ticket !== latest) return;
     const s = Math.min(1, 5000 / Math.max(image.width, image.height));
     const card = makeCanvas(image.width * s, image.height * s);
     card.getContext('2d').drawImage(image, 0, 0, card.width, card.height);
     const w = Math.min(700, card.width), up = card.width / w;
     const found = Stereo.findPhotos(grayOf(card, 0, 0, card.width, card.height, w));
     for (const r of [found.left, found.right]) for (const key in r) r[key] *= up;
-    Object.assign(state, { card, rects: found, swap: false, mirror: found.plate, checkOrder: true, mode: 'wiggle' });
+    Object.assign(state, { card, layer, rects: found, swap: false, mirror: found.plate, checkOrder: true });
   } catch (error) {
-    hint('This file could not be read as an image.');
+    if (ticket === latest) {
+      busy(null);
+      hint('This file could not be read as an image.');
+    }
     return;
   }
   $('start').hidden = true;
+  updateTurns();
   showSource(info);
   $('controls').hidden = false;
   await refresh();
 }
 
+async function get(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`the server answered ${response.status}`);
+  return response;
+}
+
+async function download(url, ticket) {
+  busy('Loading the image');
+  const response = await get(url), total = Number(response.headers.get('content-length'));
+  const reader = response.body.getReader(), chunks = [];
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (ticket !== latest) {
+      reader.cancel();
+      return null;
+    }
+    if (done) return new Blob(chunks);
+    chunks.push(value);
+    size += value.length;
+    if (total) busy('Loading the image', Math.min(1, size / total));
+  }
+}
+
+async function findItem(url) {
+  await collectionReady;
+  return collection && collection.items.find(i => i.id === url);
+}
+
+// The color layer of a manifest, if the collection has one.
+async function fetchLayer(url) {
+  const item = await findItem(url);
+  if (!item || !item.color) return null;
+  try { return await (await get(item.color)).blob(); } catch (error) { return null; }
+}
+
+// Anaglyphs are always made from the gray image.
+const isColored = () => !!state.layer && state.color && state.mode !== 'anaglyph';
+
+function showColor() {
+  $('color').hidden = !state.layer;
+  $('color').setAttribute('aria-pressed', state.color);
+  $('note').hidden = $('caption').hidden = !isColored();
+  state.dirty = true;
+}
+
+async function loadUrl(url) {
+  const ticket = ++latest;
+  try {
+    const image = await download(url, ticket);
+    if (image) await load(image, null, ticket);
+  } catch (error) {
+    if (ticket !== latest) return;
+    busy(null);
+    hint(`Could not load ${url}.`);
+  }
+}
+
 // Manifests may contain markup, only the text is used.
 const plain = html => new DOMParser().parseFromString(html.replace(/<br\s*\/?>/gi, '\n'), 'text/html').body.textContent.trim();
+
+const PLATE_NUMBER = 'Number on the plate';
+
+// The texts appear below the picture, and beside it in full screen.
+function showTexts(info) {
+  const texts = (info && info.metadata || []).filter(m => m.label !== PLATE_NUMBER);
+  state.region = state.spot = null;
+  for (const box of [$('texts'), $('about').lastElementChild]) {
+    box.className = 'texts';
+    box.scrollTop = 0;
+    box.replaceChildren(...texts.map(({ label, values, region }) => {
+      const p = document.createElement(region ? 'button' : 'p'), small = document.createElement('small');
+      small.textContent = label;
+      p.append(small, ...values.map(({ lang, text }) => Object.assign(document.createElement('span'), { lang, textContent: text })));
+      if (region) {
+        p.dataset.region = region;
+        p.setAttribute('aria-pressed', false);
+        p.addEventListener('click', () => {
+          select(state.region === region ? null : region);
+          $('stage').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        });
+      }
+      return p;
+    }));
+    const warning = document.createElement('p');
+    warning.append(Object.assign(document.createElement('small'), { textContent: 'Read and translated by a computer, not checked by an expert.' }));
+    box.append(warning);
+  }
+  $('read').hidden = $('texts').hidden = $('about').hidden = !texts.length;
+  showReading();
+}
+
+function showReading() {
+  $('read').setAttribute('aria-pressed', state.reading);
+  $('stage').classList.toggle('reading', state.reading && !$('texts').hidden);
+}
 
 function showSource(info) {
   const box = $('source');
   box.replaceChildren();
   box.hidden = !info;
+  const number = info && (info.metadata || []).find(m => m.label === PLATE_NUMBER);
+  $('name').textContent = info ? (info.name || plain(info.title)) + (number ? ` (no.\u00a0${number.values[0].text})` : '') : '';
+  showTexts(info);
+  $('name').hidden = !$('name').textContent;
   if (!info) return;
   const add = (parent, tag, content) => {
     const e = document.createElement(tag);
@@ -267,20 +479,24 @@ function showSource(info) {
 }
 
 async function loadManifest(ref, page = 1) {
-  hint('Reading the manifest...');
+  const ticket = ++latest;
+  markCurrent(ref);
+  busy('Asking the library');
   try {
     const url = Iiif.manifestUrl(ref.trim());
-    const get = async address => {
-      const response = await fetch(address);
-      if (!response.ok) throw new Error(`the server answered ${response.status}`);
-      return response;
-    };
     const response = await get(url);
     // Each photo is shown at 2048 pixels at most, phones need less.
     const info = Iiif.parse(await response.json(), response.url, page, Math.min(screen.width, screen.height) < 600 ? 3000 : 5000);
-    hint('Fetching the image...');
-    await load(await (await get(info.image)).blob(), info);
+    if (ticket !== latest) return;
+    const color = fetchLayer(response.url);
+    const image = await download(info.image, ticket);
+    info.color = await color;
+    const item = await findItem(response.url);
+    if (item) Object.assign(info, { name: item.label, metadata: item.metadata });
+    if (image && ticket === latest) await load(image, info, ticket);
   } catch (error) {
+    if (ticket !== latest) return;
+    busy(null);
     const reason = error instanceof SyntaxError ? 'this is not a manifest'
       : error instanceof TypeError ? 'it was not found, or the library does not allow other sites to read it'
       : error.message;
@@ -288,28 +504,166 @@ async function loadManifest(ref, page = 1) {
   }
 }
 
+// --- Collection ---
+
+const isNarrow = () => matchMedia('(max-width: 760px)').matches;
+let collection = null, collectionReady = null;
+
+function openBrowser(open) {
+  $('browser').hidden = !open;
+  $('bar').hidden = open;
+  $('browse').hidden = !collection;
+}
+
+function markCurrent(ref) {
+  const url = Iiif.manifestUrl(ref.trim());
+  for (const a of $('items').querySelectorAll('a')) {
+    if (a.dataset.id === url) a.setAttribute('aria-current', 'true');
+    else a.removeAttribute('aria-current');
+  }
+  updateTurns();
+}
+
+function showItem(item) {
+  const li = document.createElement('li'), a = document.createElement('a');
+  const thumb = document.createElement(item.thumbnail ? 'img' : 'span');
+  thumb.className = 'thumb';
+  if (item.thumbnail) Object.assign(thumb, { loading: 'lazy', alt: '', src: item.thumbnail });
+  a.href = manifestLink(item.id);
+  a.dataset.id = item.id;
+  a.title = item.kind;
+  a.append(thumb, item.label);
+  li.append(a);
+  return li;
+}
+
+function manifestLink(ref) {
+  const query = new URLSearchParams(location.search);
+  for (const key of ['src', 'page']) query.delete(key);
+  query.set('manifest', Iiif.shortRef(ref));
+  return `?${query}`;
+}
+
+function filterItems() {
+  const words = $('search').value.toLowerCase().split(/\s+/).filter(Boolean), kind = $('kind').value;
+  let shown = 0;
+  collection.items.forEach((item, i) => {
+    const text = [item.label, item.kind, ...item.metadata.flatMap(m => m.values.map(v => v.text))].join(' ').toLowerCase();
+    const match = (!kind || item.kind === kind) && words.every(w => text.includes(w));
+    $('items').children[i].hidden = !match;
+    if (match) shown++;
+  });
+  $('count').textContent = shown === collection.items.length ? `${shown} images` : `${shown} of ${collection.items.length} images`;
+  updateTurns();
+}
+
+async function loadCollection(url) {
+  const response = await get(url);
+  collection = Iiif.parseCollection(await response.json(), response.url);
+  $('collection').textContent = collection.title || 'Collection';
+  $('collection').title = collection.summary;
+  $('items').replaceChildren(...collection.items.map(showItem));
+  const kinds = [...new Set(collection.items.map(i => i.kind).filter(Boolean))];
+  $('kind').replaceChildren(new Option('All', ''), ...kinds.map(k => new Option(k, k)));
+  $('kind').hidden = kinds.length < 2 || kinds.length > 12;
+  filterItems();
+  const current = new URLSearchParams(location.search).get('manifest');
+  openBrowser(!isNarrow() || !location.search);
+  if (current) {
+    markCurrent(current);
+    const a = $('items').querySelector('[aria-current]');
+    if (a) a.scrollIntoView({ block: 'center' });
+  }
+}
+
+$('items').addEventListener('click', e => {
+  const a = e.target.closest('a');
+  if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  if (isNarrow()) openBrowser(false);
+  openItem(a);
+});
+
+function openItem(a) {
+  history.pushState(null, '', manifestLink(a.dataset.id));
+  loadManifest(a.dataset.id);
+}
+
+// The nearest image before (-1) or after (1) the current one that matches the filters.
+function neighbour(direction) {
+  const all = [...$('items').children];
+  let i = all.findIndex(li => li.firstChild.hasAttribute('aria-current'));
+  if (i < 0 && direction < 0) return null;
+  do i += direction; while (all[i] && all[i].hidden);
+  return all[i] ? all[i].firstChild : null;
+}
+
+function updateTurns() {
+  $('stage').classList.toggle('turns', !!collection && !!state.card);
+  $('prev').disabled = !neighbour(-1);
+  $('next').disabled = !neighbour(1);
+}
+
+function turn(direction) {
+  const a = neighbour(direction);
+  if (!a) return;
+  openItem(a);
+  a.scrollIntoView({ block: 'nearest' });
+}
+
+$('prev').addEventListener('click', () => turn(-1));
+$('next').addEventListener('click', () => turn(1));
+addEventListener('keydown', e => {
+  if (!$('stage').classList.contains('turns') || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, select')) return;
+  if (e.key === 'ArrowLeft') turn(-1);
+  else if (e.key === 'ArrowRight') turn(1);
+});
+$('search').addEventListener('input', filterItems);
+$('kind').addEventListener('change', filterItems);
+$('browse').addEventListener('click', () => openBrowser(true));
+$('close').addEventListener('click', () => openBrowser(false));
+addEventListener('popstate', () => {
+  const query = new URLSearchParams(location.search);
+  if (query.get('manifest')) loadManifest(query.get('manifest'), Number(query.get('page')) || 1);
+});
+
 // --- Interface ---
 
 function hint(text) { $('hint').textContent = text; }
 
+// Shows what the page is waiting for, null when it is done.
+function busy(step, fraction = null) {
+  $('busy').hidden = step === null;
+  if (step === null) return;
+  if ($('step').textContent !== step) $('step').textContent = step;
+  $('percent').textContent = fraction === null ? '' : `${Math.round(fraction * 100)}%`;
+  $('progress').classList.toggle('waiting', fraction === null);
+  $('progress').style.transform = fraction === null ? '' : `scaleX(${fraction})`;
+}
+
 function setMode(mode) {
   state.mode = mode;
   state.dirty = true;
+  if (mode !== 'crop') state.view = mode;
   for (const b of $('modes').children) b.setAttribute('aria-pressed', b.dataset.mode === mode);
   for (const l of document.querySelectorAll('[data-for]')) l.hidden = !l.dataset.for.split(' ').includes(mode);
   if (state.speed[mode]) $('speed').value = state.speed[mode];
   $('png').hidden = mode === 'crop';
   $('gif').hidden = mode !== 'wiggle' && mode !== 'smooth' && mode !== 'tilt';
   view.hidden = mode === 'crop';
+  if (mode === 'crop') for (const mark of document.querySelectorAll('.mark')) mark.hidden = true;
   cardCanvas.hidden = mode !== 'crop';
   view.classList.toggle('drag', mode === 'tilt');
+  if (mode === 'tilt') startTilt();
   hint(HINTS[mode]);
+  showColor();
   layout();
 }
 
 function layout() {
   const box = $('stage');
-  const maxW = box.clientWidth - 24, maxH = Math.max(200, box.clientHeight - 24);
+  const pad = getComputedStyle(box), sum = (...sides) => sides.reduce((t, side) => t + parseFloat(pad[`padding${side}`]), 0);
+  const maxW = box.clientWidth - sum('Left', 'Right'), maxH = Math.max(200, box.clientHeight - sum('Top', 'Bottom'));
   if (state.mode === 'crop') {
     const s = Math.min(maxW / state.card.width, maxH / state.card.height);
     cardCanvas.width = state.card.width * s;
@@ -395,19 +749,31 @@ async function startTilt() {
 $('modes').addEventListener('click', async e => {
   const mode = e.target.dataset.mode;
   if (!mode) return;
-  if (mode === 'tilt') startTilt();
   if (state.cropped && mode !== 'crop') {
     state.cropped = false;
-    state.mode = mode;
+    state.view = mode;
     await refresh();
   } else setMode(mode);
+  saveSettings();
 });
 $('speed').addEventListener('input', e => { state.speed[state.mode] = +e.target.value; });
 $('focus').addEventListener('input', () => { state.dirty = true; });
 $('size').addEventListener('input', layout);
+for (const id of ['speed', ...SLIDERS]) $(id).addEventListener('change', saveSettings);
 $('swap').addEventListener('click', () => {
   state.swap = !state.swap;
   refresh();
+});
+$('color').addEventListener('click', () => {
+  state.color = !state.color;
+  showColor();
+  saveSettings();
+});
+$('read').addEventListener('click', () => {
+  state.reading = !state.reading;
+  showReading();
+  layout();
+  saveSettings();
 });
 $('mirror').addEventListener('click', () => {
   state.mirror = !state.mirror;
@@ -427,7 +793,25 @@ function save(blob, name) {
   setTimeout(() => URL.revokeObjectURL(a.href), 10000);
 }
 
-$('png').addEventListener('click', () => view.toBlob(blob => save(blob, `retroviewer-${state.mode}.png`)));
+// Saved pictures lose the note on the page, so colored ones carry it themselves.
+function drawNote(ctx) {
+  if (!isColored()) return;
+  const { width, height } = ctx.canvas, size = Math.max(11, Math.round(width / 48));
+  ctx.font = `${size}px system-ui, sans-serif`;
+  ctx.fillStyle = 'rgb(0 0 0 / .6)';
+  ctx.fillRect(0, height - 2 * size, width, 2 * size);
+  ctx.fillStyle = '#fff';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText($('caption').textContent, width / 2, height - size, width * 0.96);
+}
+
+$('png').addEventListener('click', () => {
+  const c = makeCanvas(view.width, view.height), ctx = c.getContext('2d');
+  ctx.drawImage(view, 0, 0);
+  drawNote(ctx);
+  c.toBlob(blob => save(blob, `retroviewer-${state.mode}.png`));
+});
 
 $('gif').addEventListener('click', async () => {
   hint('Writing the GIF...');
@@ -441,6 +825,7 @@ $('gif').addEventListener('click', async () => {
   for (let i = 0; i < count; i++) {
     draw(wiggle ? i : viewpoint(Math.sin(2 * Math.PI * i / count)));
     ctx.drawImage(view, 0, 0, c.width, c.height);
+    drawNote(ctx);
     frames.push(ctx.getImageData(0, 0, c.width, c.height).data);
   }
   save(new Blob([encodeGif(frames, c.width, c.height, delay)], { type: 'image/gif' }), 'retroviewer.gif');
@@ -450,7 +835,7 @@ $('gif').addEventListener('click', async () => {
 $('iiif').addEventListener('submit', e => {
   e.preventDefault();
   const ref = $('ref').value.trim();
-  history.replaceState(null, '', `?manifest=${encodeURIComponent(ref)}`);
+  history.pushState(null, '', manifestLink(ref));
   loadManifest(ref);
 });
 $('open').addEventListener('click', () => $('file').click());
@@ -467,12 +852,16 @@ addEventListener('drop', e => {
 });
 new ResizeObserver(layout).observe($('stage'));
 
+restoreSettings();
 if (gl) {
   setupGl();
   requestAnimationFrame(frame);
   const query = new URLSearchParams(location.search), src = query.get('src');
+  // The default collection is optional: pages opened as a file cannot read it.
+  const shelf = query.get('collection');
+  collectionReady = loadCollection(shelf || 'collections/china.json').catch(() => { if (shelf) hint('Could not open the collection.'); });
   if (query.get('manifest')) loadManifest(query.get('manifest'), Number(query.get('page')) || 1);
-  else if (src) fetch(src).then(r => r.ok ? r.blob() : Promise.reject()).then(load).catch(() => hint(`Could not load ${src}.`));
+  else if (src) loadUrl(src);
 } else {
   hint('This browser does not support WebGL.');
 }

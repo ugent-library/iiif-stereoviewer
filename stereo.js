@@ -81,8 +81,10 @@
       const tone = median(band);
       return { tone, even: band.filter(v => Math.abs(v - tone) < 20).length / band.length };
     };
-    const above = share(0.08, 0.12), below = share(0.88, 0.92);
-    return above.even > 0.9 && below.even > 0.9 && Math.abs(above.tone - below.tone) < 30;
+    const above = share(0.08, 0.12);
+    // Some photos sit low on the card.
+    return above.even > 0.9 && [share(0.88, 0.92), share(0.935, 0.965)]
+      .some(below => below.even > 0.9 && Math.abs(above.tone - below.tone) < 30);
   }
 
   // Glass plates: an even strip separates two photos that run up to the edge of the plate.
@@ -105,13 +107,34 @@
       return size > 0.07 && size < 0.3 && Math.abs(a + b - w) < w * 0.1 ? [a, b] : null;
     };
     // The tightest tolerance wins, as dark subjects may touch a dark strip.
-    const strip = stripWithin(5) || stripWithin(8) || stripWithin(12) || stripWithin(18);
+    const strip = stripWithin(5) || stripWithin(8) || stripWithin(12) || stripWithin(18) || stripWithin(26);
     if (!strip) return null;
     const [a, b] = strip;
 
     const inset = w * 0.012, edge = h * 0.035;
     const pw = Math.min(a, w - b) - 2 * inset;
     return [a - inset - pw, b + inset].map(x => ({ x, y: edge, w: pw, h: h - 2 * edge }));
+  }
+
+  // A pale sky may have the tone of the mount, which leaves the photo without its top.
+  // Compares the part above the photos with the mount between them.
+  function addSky(gray, pair) {
+    const { data, w } = gray;
+    const [a, b] = pair, lack = Math.round(a.w * 0.9 - a.h), top = Math.round(Math.min(a.y, b.y) - lack);
+    if (a.h > a.w * 0.83 || top < gray.h * 0.05) return pair;
+    const tone = (x0, x1) => {
+      const values = [];
+      for (let y = Math.round(top + lack * 0.2); y < top + lack * 0.9; y++) {
+        for (let x = Math.round(x0); x < x1; x++) values.push(data[y * w + x]);
+      }
+      return values.reduce((sum, v) => sum + v, 0) / values.length;
+    };
+    const gap = b.x - a.x - a.w, mount = tone(a.x + a.w + gap * 0.3, b.x - gap * 0.3);
+    const isSky = r => Math.abs(tone(r.x + r.w * 0.1, r.x + r.w * 0.9) - mount) > 3;
+    if (!isSky(a) || !isSky(b)) return pair;
+    // When only one photo lost its top, the frames start at different heights but the photos end together.
+    const uneven = Math.abs(a.y - b.y) > a.h * 0.05, bottom = Math.max(a.y, b.y) + a.h;
+    return pair.map(r => ({ ...r, y: (uneven ? bottom : r.y + r.h) - r.h - lack, h: r.h + lack }));
   }
 
   // Returns {left, right, detected, plate}: equally sized rectangles in pixels of `gray`.
@@ -164,8 +187,9 @@
     const inset = Math.max(1, best[0].w * 0.006);
     const pw = Math.min(best[0].w, best[1].w) - 2 * inset;
     const ph = Math.min(best[0].h, best[1].h) - 2 * inset;
-    const [left, right] = best.map(r => ({ x: r.x + inset, y: r.y + inset, w: pw, h: ph }));
-    return { left, right, detected };
+    let photos = best.map(r => ({ x: r.x + inset, y: r.y + inset, w: pw, h: ph }));
+    if (mounted && detected) photos = addSky(gray, photos);
+    return { left: photos[0], right: photos[1], detected };
   }
 
   // --- Alignment ---

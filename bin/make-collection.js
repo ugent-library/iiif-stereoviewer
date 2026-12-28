@@ -1,0 +1,111 @@
+#!/usr/bin/env node
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const Stereo = require('../stereo.js');
+
+const USAGE = `Usage: make-collection <directory> <collection.json>
+
+Write a IIIF Collection of the images fetched with fetch-iiif. Thumbnails are
+made from the images in <directory> and stored in a directory next to the
+collection. Color layers written by make-colors are linked as well. The collection
+links to the manifests for the images themselves.
+
+Two optional files next to the collection add to the images:
+  <collection>-numbers.tsv   image, number written on the plate, remark
+  <collection>-texts.json    descriptions and texts that can be read in the image,
+                             region is [left, top, width, height] in percent of the scan
+`;
+
+const KINDS = { GLAS: 'Glass plate', FOT: 'Photo on card' };
+
+// One photo of the pair. Glass plates are mirrored, as in the viewer.
+async function makeThumbnail(sharp, input, output) {
+  const { width, height } = await sharp(input).metadata();
+  const { data, info } = await sharp(input).resize(700).toColourspace('srgb').ensureAlpha().raw()
+    .toBuffer({ resolveWithObject: true });
+  const { left, plate } = Stereo.findPhotos(Stereo.toGray(data, info.width, info.height));
+  const sx = width / info.width, sy = height / info.height;
+  await sharp(input)
+    .extract({ left: Math.round(left.x * sx), top: Math.round(left.y * sy), width: Math.floor(left.w * sx), height: Math.floor(left.h * sy) })
+    .resize(240, 206).flop(plate).toColourspace('srgb').jpeg({ quality: 75, mozjpeg: true }).toFile(output);
+}
+
+function readOptional(file, parse, fallback) {
+  return fs.existsSync(file) ? parse(fs.readFileSync(file, 'utf8')) : fallback;
+}
+
+// Number and description as IIIF metadata.
+function makeMetadata(number, about) {
+  const entry = (label, value) => ({ label: { en: [label] }, value });
+  const metadata = [];
+  if (number) metadata.push(entry('Number on the plate', { none: [number] }));
+  if (about && about.description) metadata.push(entry('Description', { en: [about.description] }));
+  return metadata;
+}
+
+// Texts as IIIF annotations.
+function makeAnnotations(id, texts) {
+  const body = (value, language) => ({ type: 'TextualBody', format: 'text/plain', value, language });
+  return [{
+    id: `${id}#texts`,
+    type: 'AnnotationPage',
+    items: texts.map(({ place, text, meaning, region }, i) => ({
+      id: `${id}#text-${i + 1}`,
+      type: 'Annotation',
+      motivation: 'supplementing',
+      label: { en: [place] },
+      body: [body(text, 'zh-Hant'), body(meaning, 'en')],
+      target: region ? `${id}#xywh=pct:${region.join(',')}` : id,
+    })),
+  }];
+}
+
+async function main() {
+  const [directory, output] = process.argv.slice(2);
+  if (!output) throw new Error(`wrong arguments\n\n${USAGE}`);
+  const sharp = require('sharp');
+  const name = path.parse(output).name, thumbnails = path.join(path.dirname(output), name);
+  fs.mkdirSync(thumbnails, { recursive: true });
+
+  const beside = suffix => path.join(path.dirname(output), name + suffix);
+  const numbers = readOptional(beside('-numbers.tsv'), s => new Map(s.split('\n').map(line => line.split('\t'))), new Map());
+  const texts = readOptional(beside('-texts.json'), JSON.parse, {});
+
+  const items = [];
+  let missing = 0;
+  for (const line of fs.readFileSync(path.join(directory, 'list.tsv'), 'utf8').split('\n').filter(Boolean)) {
+    const [file, id] = line.split('\t');
+    const label = path.parse(file).name, kind = KINDS[label.split('.')[1]];
+    const input = path.join(directory, file), thumbnail = path.join(thumbnails, `${label}.jpg`);
+    if (!fs.existsSync(thumbnail) && fs.existsSync(input)) await makeThumbnail(sharp, input, thumbnail);
+    const item = { id, type: 'Manifest', label: { none: [label] } };
+    if (kind) item.summary = { en: [kind] };
+    if (fs.existsSync(thumbnail)) item.thumbnail = [{ id: `${name}/${label}.jpg`, type: 'Image', format: 'image/jpeg' }];
+    else missing++;
+    const color = `${name}-color/${label}.jpg`;
+    if (fs.existsSync(path.join(path.dirname(output), color))) {
+      item.seeAlso = [{ id: color, type: 'Image', format: 'image/jpeg', profile: 'https://codeberg.org/phochste/retroviewer#color-layer' }];
+    }
+    const metadata = makeMetadata(numbers.get(label), texts[label]);
+    if (metadata.length) item.metadata = metadata;
+    if (texts[label] && texts[label].texts) item.annotations = makeAnnotations(id, texts[label].texts);
+    items.push(item);
+  }
+
+  fs.writeFileSync(output, JSON.stringify({
+    '@context': 'http://iiif.io/api/presentation/3/context.json',
+    id: `https://codeberg.org/phochste/retroviewer/raw/branch/main/collections/${path.basename(output)}`,
+    type: 'Collection',
+    label: { nl: ['Onverwerkt materiaal China'] },
+    summary: { en: ['Stereo photographs by Adolphe and Philippe Spruyt, early 20th century. Ghent University Library.'] },
+    items,
+  }, null, 1) + '\n');
+  console.log(`${items.length} images, ${missing} without a thumbnail`);
+}
+
+main().catch(error => {
+  console.error(`make-collection: ${error.message}`);
+  process.exitCode = 1;
+});

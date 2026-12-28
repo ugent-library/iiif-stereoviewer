@@ -31,6 +31,14 @@ http://localhost:8000/?manifest=https://example.org/iiif/manifest.json
 
 The title, rights statement and a link to the source are shown below the image.
 
+## Collection
+
+The panel on the left shows the images of a IIIF Collection. The default is `collections/china.json`, stereo photographs of China from Ghent University Library. The buttons beside the picture and the arrow keys move through the images that match the search. To show another one:
+
+```
+http://localhost:8000/?collection=https://example.org/iiif/collection.json
+```
+
 ## Make
 
 ```
@@ -62,7 +70,19 @@ Set the port or color strength with `make serve PORT=9000` or `make color SATURA
 - Crop: place the frames by hand
 - Swap eyes: exchange the photos. Reversed pairs, common on glass plates, are swapped automatically
 - Mirror: flip the picture, keeping the depth. Glass plates are mirrored automatically
+- Color: show computed colors, if the image has them
 - Save PNG, Save GIF: export the current view
+
+The search also covers numbers and texts in the images. They come from two files next to the collection, `china-numbers.tsv` and `china-texts.json`. Run `bin/make-collection.js` after a change. In full screen, the Text button shows the texts of an image. Click on a text to see where it is.
+
+## Colors
+
+Images with a color layer have a Color button. The colors are guesses by the [DDColor](https://github.com/piddnad/DDColor) model, not a historical record. A layer is a small image that the browser adds to the scan.
+
+```
+bin/make-colors.js images/china collections/china.json
+bin/make-collection.js images/china collections/china.json
+```
 
 ## Coloring a card
 

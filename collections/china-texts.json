@@ -1,0 +1,96 @@
+{
+ "BIB.GLAS.010649": {
+  "description": "Entrance of a temple, very probably a temple of the Eastern Peak (Dongyue miao).",
+  "texts": [
+   {
+    "place": "Board, left",
+    "text": "功高無量",
+    "meaning": "Merit high beyond measure",
+    "region": [31.13, 5.11, 8.5, 14.55]
+   },
+   {
+    "place": "Board, middle (faint)",
+    "text": "東嶽天齊行宮",
+    "meaning": "Temporary palace of the Eastern Peak, Equal to Heaven",
+    "region": [24.38, 14.55, 5.98, 9.04]
+   },
+   {
+    "place": "Board, right",
+    "text": "福與天齊",
+    "meaning": "Blessings equal to Heaven",
+    "region": [20.18, 21.39, 4.6, 9.91]
+   },
+   {
+    "place": "Couplet, right",
+    "text": "到這裏即是陰陽…",
+    "meaning": "Once you arrive here, it is yin and yang... (end hidden)",
+    "region": [24.72, 26.34, 0.92, 16.12]
+   },
+   {
+    "place": "Couplet, left",
+    "text": "向那個逃脫善惡機關",
+    "meaning": "To whom could you turn to escape the workings of good and evil?",
+    "region": [31.59, 19.19, 0.92, 25.79]
+   },
+   {
+    "place": "Narrow strip, right door (uncertain)",
+    "text": "這條路誰人不走",
+    "meaning": "This road, who does not walk it?",
+    "region": [20.95, 33.6, 0.9, 10.5]
+   }
+  ]
+ },
+ "BIB.GLAS.010653": {
+  "description": "Shopping street with signs for embroidery, silk trimmings and ceremonial goods.",
+  "texts": [
+   {
+    "place": "Large board, top left",
+    "text": "…蟒袍圍屏 …旗傘俱全 局",
+    "meaning": "...dragon robes, screens, ...banners and parasols, all in stock. Workshop",
+    "region": [87.45, 2.72, 5.33, 26.77]
+   },
+   {
+    "place": "Next to it",
+    "text": "彩絡 發客",
+    "meaning": "Colored silk cords and trimmings, for sale",
+    "region": [82.29, 2.54, 4.29, 18.31]
+   },
+   {
+    "place": "White pillar, left",
+    "text": "杭線琢帶",
+    "meaning": "Hangzhou thread and ribbons (partly uncertain)",
+    "region": [85.79, 19.34, 2.42, 34.44]
+   },
+   {
+    "place": "Behind the pillar",
+    "text": "王… 燈鬚 發客",
+    "meaning": "Wang...: lantern fringes, for sale",
+    "region": [81.25, 14.5, 2.77, 16.8]
+   },
+   {
+    "place": "Hanging in the middle",
+    "text": "乾泰元繡局",
+    "meaning": "Qiantaiyuan embroidery workshop",
+    "region": [74.14, 15.83, 1.82, 17.52]
+   },
+   {
+    "place": "Dark board",
+    "text": "椅靠枕頂裙子發客",
+    "meaning": "Chair backs, pillow ends and skirts, for sale",
+    "region": [72.25, 21.88, 1.59, 16.56]
+   },
+   {
+    "place": "White sign, right",
+    "text": "胡元豐 彩絡 發客",
+    "meaning": "Hu Yuanfeng: colored silk cords and trimmings, for sale",
+    "region": [70.21, 19.46, 2.56, 14.99]
+   },
+   {
+    "place": "Tall board, right",
+    "text": "鄧椿華 定做三星…人物一應俱全",
+    "meaning": "Deng Chunhua. Made to order: the Three Stars... figures, everything available",
+    "region": [68.22, 18.01, 1.85, 35.41]
+   }
+  ]
+ }
+}
