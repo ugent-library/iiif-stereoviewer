@@ -22086,7 +22086,72 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "People lean on the stone railing around the pond of the Guiyuan temple in Hanyang. The gable and the small shrine at the left are also on BIB.GLAS.010834."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290898710009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290898710009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guiyuan temple, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate and the pond are still there."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Guiyuan_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guiyuan Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple_Wuhan3.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The tower and the round gate today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2547,
+        30.5481
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292783060009161/manifest?iiifVersion=3",
@@ -22916,7 +22981,105 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Pond of the Guiyuan temple in Hanyang, with a two-storey tower and a round gate behind a stone railing. A bamboo raft floats on the water. The same photograph as BIB.GLAS.010834."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292195030009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292195030009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the round gate, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "欽賜龍藏",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Dragon Canon, granted by the emperor: the imperial edition of the Buddhist scriptures",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292195030009161/manifest?iiifVersion=3#xywh=pct:25.1,47.6,3.5,3.2"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292195030009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292195030009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guiyuan temple, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate and the pond are still there."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Guiyuan_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guiyuan Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple_Wuhan3.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The tower and the round gate today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2547,
+        30.5481
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290860210009161/manifest?iiifVersion=3",
@@ -40737,7 +40900,105 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Pond of the Guiyuan temple in Hanyang, with a two-storey tower and a round gate behind a stone railing. A bamboo raft floats on the water. The same photograph as BIB.GLAS.010834."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the round gate, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "欽賜龍藏",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Dragon Canon, granted by the emperor: the imperial edition of the Buddhist scriptures",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/manifest?iiifVersion=3#xywh=pct:75.9,38.6,3.7,3.7"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guiyuan temple, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate and the pond are still there."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Guiyuan_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guiyuan Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple_Wuhan3.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The tower and the round gate today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2547,
+        30.5481
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291978390009161/manifest?iiifVersion=3",
@@ -47879,8 +48140,104 @@
        "351"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Pond of the Guiyuan temple in Hanyang, with a two-storey tower and a round gate behind a stone railing. A bamboo raft floats on the water. A second board hangs above the door of the tower, too dark to read."
+      ]
+     }
     }
-   ]
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291330870009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291330870009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the round gate, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "欽賜龍藏",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Dragon Canon, granted by the emperor: the imperial edition of the Buddhist scriptures",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291330870009161/manifest?iiifVersion=3#xywh=pct:76,39,3.6,3.6"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291330870009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291330870009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guiyuan temple, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate and the pond are still there."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Guiyuan_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guiyuan Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple_Wuhan3.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The tower and the round gate today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2547,
+        30.5481
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292374110009161/manifest?iiifVersion=3",

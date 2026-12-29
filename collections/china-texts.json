@@ -341,6 +341,25 @@
    }
   ]
  },
+ "BIB.FOT.006360": {
+  "description": "People lean on the stone railing around the pond of the Guiyuan temple in Hanyang. The gable and the small shrine at the left are also on BIB.GLAS.010834."
+ },
+ "BIB.FOT.006371": {
+  "description": "Pond of the Guiyuan temple in Hanyang, with a two-storey tower and a round gate behind a stone railing. A bamboo raft floats on the water. The same photograph as BIB.GLAS.010834.",
+  "texts": [
+   {
+    "place": "Board above the round gate, right to left",
+    "text": "欽賜龍藏",
+    "meaning": "Dragon Canon, granted by the emperor: the imperial edition of the Buddhist scriptures",
+    "region": [
+     25.1,
+     47.6,
+     3.5,
+     3.2
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006419": {
   "description": "An adult and three small children in the doorway of a wooden house, one child with a bowl. Laundry hangs on the wall, two large tubs stand in front and a dog or cat sleeps at the left. Strips of paper with verses are pasted beside the door and the windows. The shadow at the bottom may be the photographer.",
   "texts": [
@@ -1344,6 +1363,22 @@
    }
   ]
  },
+ "BIB.GLAS.010747": {
+  "description": "Pond of the Guiyuan temple in Hanyang, with a two-storey tower and a round gate behind a stone railing. A bamboo raft floats on the water. The same photograph as BIB.GLAS.010834.",
+  "texts": [
+   {
+    "place": "Board above the round gate, right to left",
+    "text": "欽賜龍藏",
+    "meaning": "Dragon Canon, granted by the emperor: the imperial edition of the Buddhist scriptures",
+    "region": [
+     75.9,
+     38.6,
+     3.7,
+     3.7
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010750": {
   "description": "Painted wall of a temple.",
   "texts": [
@@ -1647,6 +1682,22 @@
      9.53,
      2.63,
      10.31
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010834": {
+  "description": "Pond of the Guiyuan temple in Hanyang, with a two-storey tower and a round gate behind a stone railing. A bamboo raft floats on the water. A second board hangs above the door of the tower, too dark to read.",
+  "texts": [
+   {
+    "place": "Board above the round gate, right to left",
+    "text": "欽賜龍藏",
+    "meaning": "Dragon Canon, granted by the emperor: the imperial edition of the Buddhist scriptures",
+    "region": [
+     76,
+     39,
+     3.6,
+     3.6
     ]
    }
   ]
