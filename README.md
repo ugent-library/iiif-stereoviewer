@@ -88,7 +88,7 @@ Set the port or color strength with `make serve PORT=9000` or `make color SATURA
 - Map: show where the picture was taken, with links to sources, if the place is known
 - Save PNG, Save GIF: export the current view
 
-The search also covers numbers, texts and places. They come from three files next to the collection: `china-numbers.tsv`, `china-texts.json` and `china-places.json`. Run `bin/make-collection.js` after a change. In full screen, the Text button shows the texts of an image. Click on a text to see where it is. Choose "With text" or "On the map" in the panel to list only the images that have texts or a place.
+The search also covers numbers, texts and places. They come from three files next to the collection: `china-numbers.tsv`, `china-texts.json` and `china-places.json`. Run `bin/make-collection.js` after a change. In full screen, the Text button shows the texts of an image. Click on a text to see where it is. Choose "With text" or "On the map" in the panel to list only the images that have texts or a place. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
 
 ## Similar scenes
 

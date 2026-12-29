@@ -20,9 +20,11 @@
   #browser header { display: flex; align-items: center; justify-content: space-between; padding: 12px; }
   #browser h1 { margin: 0 16px 8px; font-size: 1.05rem; line-height: 1.25; text-wrap: balance; }
   #close { min-width: 44px; justify-content: center; font-size: 1.25rem; }
-  #filters { display: flex; gap: 8px; padding: 0 12px; }
+  #filters { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 12px; }
   #filters > * { min-width: 0; flex: 1; min-height: 44px; padding: 8px; border: 1px solid #54483d; border-radius: 8px;
              background: var(--bg); color: var(--ink); font: inherit; }
+  #filters #order { flex-basis: 100%; }
+  #items .heading { grid-column: 1 / -1; margin: 12px 4px 0; padding-top: 12px; border-top: 1px solid #54483d; font-size: .875rem; }
   #count { margin: 8px 16px; color: var(--dim); font-size: .875rem; }
   #items { flex: 1; overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 4px 12px 16px; list-style: none;
            display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-content: start; }
@@ -156,6 +158,10 @@
   <div id="filters">
     <input id="search" type="search" placeholder="Search" aria-label="Search the collection">
     <select id="kind" aria-label="Kind"></select>
+    <select id="order" aria-label="Order" hidden>
+      <option value="name">By catalogue name</option>
+      <option value="number">By plate number</option>
+    </select>
   </div>
   <p id="count" role="status"></p>
   <ul id="items" class="cards"></ul>

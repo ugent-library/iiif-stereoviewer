@@ -27,7 +27,7 @@ const SLIDERS = ['depth', 'focus', 'size'];
 
 // Storage may be blocked, the settings then last as long as the page.
 function saveSettings() {
-  const settings = { view: state.view, color: state.color, panel: state.panel, mapped: state.mapped, speed: state.speed };
+  const settings = { order: $('order').value, view: state.view, color: state.color, panel: state.panel, mapped: state.mapped, speed: state.speed };
   for (const id of SLIDERS) settings[id] = $(id).value;
   try { localStorage.setItem(STORE, JSON.stringify(settings)); } catch (error) { /* not remembered */ }
 }
@@ -37,6 +37,7 @@ function restoreSettings() {
   try { settings = JSON.parse(localStorage.getItem(STORE)); } catch (error) { /* use the defaults */ }
   if (!settings) return;
   if (HINTS[settings.view] && settings.view !== 'crop') state.view = settings.view;
+  if (settings.order === 'number') $('order').value = settings.order;
   state.color = settings.color === true;
   if (PANELS[settings.panel]) state.panel = settings.panel;
   state.mapped = settings.mapped !== false;
@@ -630,12 +631,17 @@ function showItem(item) {
   return li;
 }
 
-function showTwin(item) {
-  const li = showItem(item), number = item.metadata.find(m => m.label === PLATE_NUMBER);
-  const small = document.createElement('small');
-  small.textContent = 'Same photograph' + (number ? `, no.\u00a0${number.values[0].text}` : '');
-  li.firstChild.append(small);
+const plateNumber = item => (item.metadata.find(m => m.label === PLATE_NUMBER) || { values: [{}] }).values[0].text;
+
+function showNoted(item, note) {
+  const li = showItem(item);
+  li.firstChild.append(Object.assign(document.createElement('small'), { textContent: note }));
   return li;
+}
+
+function showTwin(item) {
+  const number = plateNumber(item);
+  return showNoted(item, 'Same photograph' + (number ? `, no.\u00a0${number}` : ''));
 }
 
 function showSimilar(info) {
@@ -658,15 +664,48 @@ const WITH_TEXT = '#text';
 const hasText = item => item.metadata.some(m => m.region);
 const ON_MAP = '#map';
 
+// Prints of a photograph share the number of the plate, and stay together: first the plate with the number.
+function numberItems() {
+  const places = new Map(collection.items.map((item, i) => [item.id, i]));
+  collection.items.forEach((item, i) => {
+    const prints = [i, ...item.twins.map(id => places.get(id)).filter(p => p !== undefined)];
+    item.number = prints.map(p => plateNumber(collection.items[p])).find(Boolean) || '';
+    item.rank = [item.number ? Number(item.number) : Infinity, Math.min(...prints), plateNumber(item) ? 0 : 1, i];
+  });
+}
+
+function compareRanks({ rank: a }, { rank: b }) {
+  const i = a.findIndex((v, k) => v !== b[k]);
+  return i < 0 ? 0 : a[i] < b[i] ? -1 : 1;
+}
+
+// The list holds the items, and in the order of the plates a heading above those without a number.
+let listed = [];
+
+function listItems() {
+  const current = $('items').querySelector('[aria-current]'), byNumber = !$('order').hidden && $('order').value === 'number';
+  const items = byNumber ? [...collection.items].sort(compareRanks) : collection.items;
+  listed = items.map(item => ({ item, li: byNumber && item.number ? showNoted(item, `no.\u00a0${item.number}`) : showItem(item) }));
+  $('items').replaceChildren(...listed.map(l => l.li));
+  const rest = byNumber && listed.find(l => !l.item.number);
+  if (rest) rest.li.before(Object.assign(document.createElement('li'), { className: 'heading', textContent: 'Without a number' }));
+  if (current) markCurrent(current.dataset.id);
+  filterItems();
+}
+
 function filterItems() {
   const words = $('search').value.toLowerCase().split(/\s+/).filter(Boolean), kind = $('kind').value;
   let shown = 0;
-  collection.items.forEach((item, i) => {
-    const text = [item.label, item.kind, ...item.metadata.flatMap(m => m.values.map(v => v.text)), item.place ? item.place.name : ''].join(' ').toLowerCase();
+  let unnumbered = 0;
+  listed.forEach(({ item, li }) => {
+    const text = [item.label, item.kind, item.number, ...item.metadata.flatMap(m => m.values.map(v => v.text)), item.place ? item.place.name : ''].join(' ').toLowerCase();
     const match = (!kind || (kind === WITH_TEXT ? hasText(item) : kind === ON_MAP ? !!item.place : item.kind === kind)) && words.every(w => text.includes(w));
-    $('items').children[i].hidden = !match;
+    li.hidden = !match;
     if (match) shown++;
+    if (match && !item.number) unnumbered++;
   });
+  const heading = $('items').querySelector('.heading');
+  if (heading) heading.hidden = !unnumbered;
   $('count').textContent = shown === collection.items.length ? `${shown} images` : `${shown} of ${collection.items.length} images`;
   updateTurns();
 }
@@ -676,14 +715,15 @@ async function loadCollection(url) {
   collection = Iiif.parseCollection(await response.json(), response.url);
   $('collection').textContent = document.title = collection.title || 'Collection';
   $('collection').title = collection.summary;
-  $('items').replaceChildren(...collection.items.map(showItem));
+  numberItems();
+  $('order').hidden = !collection.items.some(i => i.number);
   const kinds = [...new Set(collection.items.map(i => i.kind).filter(Boolean))];
   const options = kinds.length > 1 && kinds.length <= 12 ? kinds.map(k => new Option(k, k)) : [];
   if (collection.items.some(hasText)) options.push(new Option('With text', WITH_TEXT));
   if (collection.items.some(i => i.place)) options.push(new Option('On the map', ON_MAP));
   $('kind').replaceChildren(new Option('All', ''), ...options);
   $('kind').hidden = !options.length;
-  filterItems();
+  listItems();
   const current = new URLSearchParams(location.search).get('manifest');
   openBrowser(!isNarrow() || !location.search);
   if (current) {
@@ -710,7 +750,7 @@ function openItem(a) {
 
 // The nearest image before (-1) or after (1) the current one that matches the filters.
 function neighbour(direction) {
-  const all = [...$('items').children];
+  const all = [...$('items').querySelectorAll('li:not(.heading)')];
   let i = all.findIndex(li => li.firstChild.hasAttribute('aria-current'));
   if (i < 0 && direction < 0) return null;
   do i += direction; while (all[i] && all[i].hidden);
@@ -739,6 +779,13 @@ addEventListener('keydown', e => {
 });
 $('search').addEventListener('input', filterItems);
 $('kind').addEventListener('change', filterItems);
+$('order').addEventListener('change', () => {
+  saveSettings();
+  listItems();
+  const current = $('items').querySelector('[aria-current]');
+  if (current) current.scrollIntoView({ block: 'center' });
+  else $('items').scrollTop = 0;
+});
 $('browse').addEventListener('click', () => openBrowser(true));
 $('close').addEventListener('click', () => openBrowser(false));
 addEventListener('popstate', () => {
