@@ -83,7 +83,7 @@ Set the port or color strength with `make serve PORT=9000` or `make color SATURA
 - Size: the width of the pair in Parallel and Cross-eyed
 - Crop: place the frames by hand
 - Swap eyes: exchange the photos. Reversed pairs, common on glass plates, are swapped automatically
-- Mirror: flip the picture, keeping the depth. Glass plates are mirrored automatically
+- Mirror: flip the picture, keeping the depth. Glass plates are mirrored automatically. Exceptions are listed in `collections/china-reversed.txt`
 - Color: show computed colors, if the image has them
 - Map: show where the picture was taken, with links to sources, if the place is known
 - Save PNG, Save GIF: export the current view

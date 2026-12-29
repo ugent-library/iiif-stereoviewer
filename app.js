@@ -358,7 +358,7 @@ async function load(source, info = null, ticket = ++latest) {
     const w = Math.min(700, card.width), up = card.width / w;
     const found = Stereo.findPhotos(grayOf(card, 0, 0, card.width, card.height, w));
     for (const r of [found.left, found.right]) for (const key in r) r[key] *= up;
-    Object.assign(state, { card, layer, rects: found, swap: false, mirror: found.plate, checkOrder: true });
+    Object.assign(state, { card, layer, rects: found, swap: false, mirror: found.plate !== !!(info && info.reversed), checkOrder: true });
   } catch (error) {
     if (ticket === latest) {
       busy(null);
@@ -584,7 +584,7 @@ async function loadManifest(ref, page = 1) {
     const image = await download(info.image, ticket);
     info.color = await color;
     const item = await findItem(response.url);
-    if (item) Object.assign(info, { name: item.label, metadata: item.metadata, place: item.place, twins: item.twins, similar: item.similar });
+    if (item) Object.assign(info, { name: item.label, metadata: item.metadata, place: item.place, reversed: item.reversed, twins: item.twins, similar: item.similar });
     if (image && ticket === latest) await load(image, info, ticket);
   } catch (error) {
     if (ticket !== latest) return;

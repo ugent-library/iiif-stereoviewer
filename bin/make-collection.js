@@ -12,7 +12,7 @@ made from the images in <directory> and stored in a directory next to the
 collection. Color layers written by make-colors are linked as well. The collection
 links to the manifests for the images themselves.
 
-Five optional files next to the collection add to the images:
+Six optional files next to the collection add to the images:
   <collection>-numbers.tsv   image, number written on the plate, remark
   <collection>-texts.json    descriptions and texts that can be read in the image,
                              region is [left, top, width, height] in percent of the scan
@@ -20,12 +20,15 @@ Five optional files next to the collection add to the images:
                              point is [longitude, latitude]
   <collection>-similar.json  similar scenes per image, written by make-similar
   <collection>-twins.json    lists of images that are prints of the same photograph
+  <collection>-reversed.txt  images to show the other way round: plates that must not be
+                             mirrored, and cards that must. Remove their thumbnails
+                             after a change
 `;
 
 const KINDS = { GLAS: 'Glass plate', FOT: 'Photo on card' };
 
 // One photo of the pair. Glass plates are mirrored, as in the viewer.
-async function makeThumbnail(sharp, input, output) {
+async function makeThumbnail(sharp, input, output, reversed) {
   const { width, height } = await sharp(input).metadata();
   const { data, info } = await sharp(input).resize(700).toColourspace('srgb').ensureAlpha().raw()
     .toBuffer({ resolveWithObject: true });
@@ -33,7 +36,7 @@ async function makeThumbnail(sharp, input, output) {
   const sx = width / info.width, sy = height / info.height;
   await sharp(input)
     .extract({ left: Math.round(left.x * sx), top: Math.round(left.y * sy), width: Math.floor(left.w * sx), height: Math.floor(left.h * sy) })
-    .resize(240, 206).flop(plate).toColourspace('srgb').jpeg({ quality: 75, mozjpeg: true }).toFile(output);
+    .resize(240, 206).flop(plate !== reversed).toColourspace('srgb').jpeg({ quality: 75, mozjpeg: true }).toFile(output);
 }
 
 function readOptional(file, parse, fallback) {
@@ -91,6 +94,7 @@ async function main() {
 
   const places = new Map(readOptional(beside('-places.json'), JSON.parse, []).flatMap(p => p.images.map(image => [image, p])));
 
+  const reversed = new Set(readOptional(beside('-reversed.txt'), s => s.split('\n').filter(Boolean), []));
   const similar = readOptional(beside('-similar.json'), JSON.parse, {});
   const twins = new Map(readOptional(beside('-twins.json'), JSON.parse, []).flatMap(group => group.map(name => [name, group.filter(n => n !== name)])));
 
@@ -101,7 +105,7 @@ async function main() {
   for (const [file, id] of lines) {
     const label = path.parse(file).name, kind = KINDS[label.split('.')[1]];
     const input = path.join(directory, file), thumbnail = path.join(thumbnails, `${label}.jpg`);
-    if (!fs.existsSync(thumbnail) && fs.existsSync(input)) await makeThumbnail(sharp, input, thumbnail);
+    if (!fs.existsSync(thumbnail) && fs.existsSync(input)) await makeThumbnail(sharp, input, thumbnail, reversed.has(label));
     const item = { id, type: 'Manifest', label: { none: [label] } };
     if (kind) item.summary = { en: [kind] };
     if (fs.existsSync(thumbnail)) item.thumbnail = [{ id: `${name}/${label}.jpg`, type: 'Image', format: 'image/jpeg' }];
@@ -117,6 +121,7 @@ async function main() {
         id: ids.get(name), type: 'Manifest', label: { none: [name] }, profile: `https://github.com/ugent-library/iiif-stereoviewer#${profile}`,
       }))];
     }
+    if (reversed.has(label)) item.service = [{ id: 'https://github.com/ugent-library/iiif-stereoviewer', type: 'Service', profile: 'https://github.com/ugent-library/iiif-stereoviewer#reversed' }];
     const metadata = makeMetadata(numbers.get(label), texts[label]);
     if (metadata.length) item.metadata = metadata;
     if (texts[label] && texts[label].texts) item.annotations = makeAnnotations(id, texts[label].texts);
