@@ -14669,7 +14669,7 @@
      },
      "value": {
       "en": [
-       "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left."
+       "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.FOT.006273."
       ]
      }
     }
@@ -15239,6 +15239,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Person with a short beard and a small child on a terrace, behind a wooden fence. Probably the same person, in the same clothes, stands in the middle of the crowd in BIB.FOT.006273."
+      ]
+     }
     }
    ]
   },
@@ -17044,7 +17058,7 @@
      },
      "value": {
       "en": [
-       "Crowd in front of a public building, with a white horse. The columns also carry texts, too small to read here. The same photograph as BIB.GLAS.010923."
+       "Crowd in front of a public building, probably the office of a magistrate. In the middle stands a person with a short beard, in a dark jacket and a light robe, probably the same as in BIB.FOT.006255. At the right a young girl in European clothes, with a large hat, sits on a white horse."
       ]
      }
     }
@@ -17078,6 +17092,56 @@
         }
        ],
        "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/manifest?iiifVersion=3#xywh=pct:21.6,33.9,6.8,4.3"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Pillar, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…儀型於有位無…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "… a model for those in office, no … The first character is unclear, the lower part is worn away",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/manifest?iiifVersion=3#xywh=pct:34.5,28.6,1.5,15.6"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Pillar, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…師表於羣僚…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "… an example for all the officials … The first character is unclear, the lower part is worn away",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/manifest?iiifVersion=3#xywh=pct:12.8,28.7,1.5,11.9"
       }
      ]
     }
@@ -59312,7 +59376,7 @@
      },
      "value": {
       "en": [
-       "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left."
+       "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.GLAS.010923."
       ]
      }
     }
@@ -59515,6 +59579,18 @@
        "442"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Person with a short beard and a small child on a terrace, behind a wooden fence. Probably the same person, in the same clothes, stands in the middle of the crowd in BIB.GLAS.010923."
+      ]
+     }
     }
    ]
   },
@@ -59577,7 +59653,7 @@
      },
      "value": {
       "en": [
-       "Crowd in front of a public building."
+       "Crowd in front of a public building, probably the office of a magistrate. In the middle stands a person with a short beard, in a dark jacket and a light robe, probably the same as in BIB.GLAS.010922. At the right a young girl in European clothes, with a large hat, sits on a white horse."
       ]
      }
     }
@@ -59611,6 +59687,56 @@
         }
        ],
        "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/manifest?iiifVersion=3#xywh=pct:74.98,23.49,7.45,5.43"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Pillar, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…儀型於有位無…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "… a model for those in office, no … The first character is unclear, the lower part is worn away",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/manifest?iiifVersion=3#xywh=pct:66.47,15.76,1.56,21.75"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Pillar, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…師表於羣僚…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "… an example for all the officials … The first character is unclear, the lower part is worn away",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/manifest?iiifVersion=3#xywh=pct:91.02,15.96,1.56,16.41"
       }
      ]
     }

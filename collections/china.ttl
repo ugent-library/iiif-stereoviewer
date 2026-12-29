@@ -5234,7 +5234,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292962260009161/canvas/13292962200009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006246-description-body-1.
 :BIB.FOT.006246-description-body-1 a oa:TextualBody;
-    rdf:value "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left."@en;
+    rdf:value "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.FOT.006273."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006246-text-1 a oa:Annotation;
@@ -5478,6 +5478,15 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006255-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292271720009161/canvas/13292260790009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006255-description-body-1.
+:BIB.FOT.006255-description-body-1 a oa:TextualBody;
+    rdf:value "Person with a short beard and a small child on a terrace, behind a wooden fence. Probably the same person, in the same clothes, stands in the middle of the crowd in BIB.FOT.006273."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006256 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -5872,7 +5881,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/canvas/13291093870009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006273-description-body-1.
 :BIB.FOT.006273-description-body-1 a oa:TextualBody;
-    rdf:value "Crowd in front of a public building, with a white horse. The columns also carry texts, too small to read here. The same photograph as BIB.GLAS.010923."@en;
+    rdf:value "Crowd in front of a public building, probably the office of a magistrate. In the middle stands a person with a short beard, in a dark jacket and a light robe, probably the same as in BIB.FOT.006255. At the right a young girl in European clothes, with a large hat, sits on a white horse."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006273-text-1 a oa:Annotation;
@@ -5890,6 +5899,36 @@
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/canvas/13291093870009161?iiifVersion=3#xywh=625,494,197,63> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/canvas/13291093870009161?iiifVersion=3>.
+:BIB.FOT.006273-text-2 a oa:Annotation;
+    rdfs:label "Pillar, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/canvas/13291093870009161?iiifVersion=3#xywh=998,417,43,227>;
+    oa:hasBody :BIB.FOT.006273-text-2-body-1, :BIB.FOT.006273-text-2-body-2.
+:BIB.FOT.006273-text-2-body-1 a oa:TextualBody;
+    rdf:value "…儀型於有位無…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006273-text-2-body-2 a oa:TextualBody;
+    rdf:value "… a model for those in office, no … The first character is unclear, the lower part is worn away"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/canvas/13291093870009161?iiifVersion=3#xywh=998,417,43,227> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/canvas/13291093870009161?iiifVersion=3>.
+:BIB.FOT.006273-text-3 a oa:Annotation;
+    rdfs:label "Pillar, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/canvas/13291093870009161?iiifVersion=3#xywh=370,418,43,174>;
+    oa:hasBody :BIB.FOT.006273-text-3-body-1, :BIB.FOT.006273-text-3-body-2.
+:BIB.FOT.006273-text-3-body-1 a oa:TextualBody;
+    rdf:value "…師表於羣僚…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006273-text-3-body-2 a oa:TextualBody;
+    rdf:value "… an example for all the officials … The first character is unclear, the lower part is worn away"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/canvas/13291093870009161?iiifVersion=3#xywh=370,418,43,174> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/canvas/13291093870009161?iiifVersion=3>.
 :photograph-BIB.FOT.006274 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -19568,7 +19607,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291679930009161/canvas/13291691880009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010920-description-body-1.
 :BIB.GLAS.010920-description-body-1 a oa:TextualBody;
-    rdf:value "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left."@en;
+    rdf:value "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.GLAS.010923."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010920-text-1 a oa:Annotation;
@@ -19623,6 +19662,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010922-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292189510009161/canvas/13292189400009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010922-description-body-1.
+:BIB.GLAS.010922-description-body-1 a oa:TextualBody;
+    rdf:value "Person with a short beard and a small child on a terrace, behind a wooden fence. Probably the same person, in the same clothes, stands in the middle of the crowd in BIB.GLAS.010923."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010923 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010923";
     schema:identifier "BIB.GLAS.010923", "archive.ugent.be:8D7809A6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794912", :BIB.GLAS.010923-number;
@@ -19647,7 +19695,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/canvas/13290954010009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010923-description-body-1.
 :BIB.GLAS.010923-description-body-1 a oa:TextualBody;
-    rdf:value "Crowd in front of a public building."@en;
+    rdf:value "Crowd in front of a public building, probably the office of a magistrate. In the middle stands a person with a short beard, in a dark jacket and a light robe, probably the same as in BIB.GLAS.010922. At the right a young girl in European clothes, with a large hat, sits on a white horse."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010923-text-1 a oa:Annotation;
@@ -19665,6 +19713,36 @@
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/canvas/13290954010009161?iiifVersion=3#xywh=5228,639,519,148> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/canvas/13290954010009161?iiifVersion=3>.
+:BIB.GLAS.010923-text-2 a oa:Annotation;
+    rdfs:label "Pillar, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/canvas/13290954010009161?iiifVersion=3#xywh=4635,429,109,592>;
+    oa:hasBody :BIB.GLAS.010923-text-2-body-1, :BIB.GLAS.010923-text-2-body-2.
+:BIB.GLAS.010923-text-2-body-1 a oa:TextualBody;
+    rdf:value "…儀型於有位無…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010923-text-2-body-2 a oa:TextualBody;
+    rdf:value "… a model for those in office, no … The first character is unclear, the lower part is worn away"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/canvas/13290954010009161?iiifVersion=3#xywh=4635,429,109,592> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/canvas/13290954010009161?iiifVersion=3>.
+:BIB.GLAS.010923-text-3 a oa:Annotation;
+    rdfs:label "Pillar, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/canvas/13290954010009161?iiifVersion=3#xywh=6347,434,109,446>;
+    oa:hasBody :BIB.GLAS.010923-text-3-body-1, :BIB.GLAS.010923-text-3-body-2.
+:BIB.GLAS.010923-text-3-body-1 a oa:TextualBody;
+    rdf:value "…師表於羣僚…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010923-text-3-body-2 a oa:TextualBody;
+    rdf:value "… an example for all the officials … The first character is unclear, the lower part is worn away"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/canvas/13290954010009161?iiifVersion=3#xywh=6347,434,109,446> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/canvas/13290954010009161?iiifVersion=3>.
 :BIB.GLAS.010924 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010924";
     schema:identifier "BIB.GLAS.010924", "archive.ugent.be:8DA7AF12-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794913", :BIB.GLAS.010924-number;
