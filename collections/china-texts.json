@@ -387,6 +387,66 @@
    }
   ]
  },
+ "BIB.FOT.006373": {
+  "description": "Dining hall of a Buddhist temple, with boards of thanks above the entrance. The long wooden fish at the left is struck to call the monks to meals. The board at the far left is not readable. The same photograph as BIB.GLAS.010836.",
+  "texts": [
+   {
+    "place": "Largest board",
+    "text": "有求必應",
+    "meaning": "Every prayer is answered",
+    "region": [
+     29.1,
+     36.6,
+     4.8,
+     4.6
+    ]
+   },
+   {
+    "place": "Middle board",
+    "text": "齋堂",
+    "meaning": "Hall for vegetarian meals",
+    "region": [
+     24.4,
+     38.1,
+     4.2,
+     3.5
+    ]
+   },
+   {
+    "place": "Left",
+    "text": "保佑命之",
+    "meaning": "Protected and guided by Heaven",
+    "region": [
+     18.2,
+     38.9,
+     3.5,
+     2.8
+    ]
+   },
+   {
+    "place": "Right",
+    "text": "有靈有感",
+    "meaning": "The gods are present and respond",
+    "region": [
+     34.7,
+     37.8,
+     3.5,
+     3
+    ]
+   },
+   {
+    "place": "Far right",
+    "text": "酬謝神恩",
+    "meaning": "In thanks for the favor of the gods",
+    "region": [
+     38,
+     39.3,
+     2.8,
+     2.5
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006419": {
   "description": "An adult and three small children in the doorway of a wooden house, one child with a bowl. Laundry hangs on the wall, two large tubs stand in front and a dog or cat sleeps at the left. Strips of paper with verses are pasted beside the door and the windows. The shadow at the bottom may be the photographer.",
   "texts": [
@@ -1331,7 +1391,7 @@
   ]
  },
  "BIB.GLAS.010746": {
-  "description": "Boards with thanks to the gods, above the entrance of a temple.",
+  "description": "Dining hall of a Buddhist temple, with boards of thanks above the entrance. The long wooden fish at the left is struck to call the monks to meals. The board at the far left is not readable. The same photograph as BIB.GLAS.010836.",
   "texts": [
    {
     "place": "Largest board",
@@ -1386,6 +1446,28 @@
      27.65,
      3.07,
      3.32
+    ]
+   },
+   {
+    "place": "Small characters at the right of the largest board",
+    "text": "…年…月穀旦",
+    "meaning": "Date of the board: \"... year, ... month, on a lucky day\" (the year is too faint to read)",
+    "region": [
+     69.1,
+     23.8,
+     0.8,
+     5.8
+    ]
+   },
+   {
+    "place": "Small characters at the left of the largest board",
+    "text": "信士弟子沐浴敬立",
+    "meaning": "Respectfully set up by a believing disciple, after ritual washing (a set formula, no name given)",
+    "region": [
+     73.5,
+     25,
+     0.8,
+     4.8
     ]
    }
   ]
@@ -1823,7 +1905,7 @@
   ]
  },
  "BIB.GLAS.010836": {
-  "description": "Boards with thanks to the gods, above the entrance of a temple.",
+  "description": "Dining hall of a Buddhist temple, with boards of thanks above the entrance. The long wooden fish at the left is struck to call the monks to meals. The board at the far left is not readable.",
   "texts": [
    {
     "place": "Largest board",
@@ -1878,6 +1960,28 @@
      26.75,
      3.07,
      3.32
+    ]
+   },
+   {
+    "place": "Small characters at the right of the largest board",
+    "text": "…年…月穀旦",
+    "meaning": "Date of the board: \"... year, ... month, on a lucky day\" (the year is too faint to read)",
+    "region": [
+     69.5,
+     22.7,
+     0.8,
+     5.8
+    ]
+   },
+   {
+    "place": "Small characters at the left of the largest board",
+    "text": "信士弟子沐浴敬立",
+    "meaning": "Respectfully set up by a believing disciple, after ritual washing (a set formula, no name given)",
+    "region": [
+     74.15,
+     23.8,
+     0.8,
+     4.8
     ]
    }
   ]
