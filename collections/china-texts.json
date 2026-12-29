@@ -110,6 +110,33 @@
    }
   ]
  },
+ "BIB.FOT.006064": {
+  "description": "Tower of Kuixing, the god of examinations, in the Shanxi-Shaanxi guild hall in Hankou, seen from a courtyard with potted plants. Two people in European clothes and hats stand among the plants. Small inscriptions at the sides of the boards and the board above the door are not readable.",
+  "texts": [
+   {
+    "place": "Upper board, right to left",
+    "text": "魁星樓",
+    "meaning": "Kuixing tower",
+    "region": [
+     70.74,
+     35.88,
+     4.12,
+     3.52
+    ]
+   },
+   {
+    "place": "Lower board, right to left",
+    "text": "青雲直上",
+    "meaning": "Straight up to the blue clouds: a wish for a rapid career, by success in the examinations",
+    "region": [
+     70.5,
+     51.82,
+     4.41,
+     3.05
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006107": {
   "description": "Two bearers carry a closed sedan chair along a wide road with a white fence. A person in a long dark robe walks beside it, a rickshaw follows. Behind them stands a warning sign in two languages.",
   "texts": [

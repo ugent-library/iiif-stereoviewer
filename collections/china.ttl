@@ -1155,6 +1155,45 @@
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006064-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006064-description-body-1.
+:BIB.FOT.006064-description-body-1 a oa:TextualBody;
+    rdf:value "Tower of Kuixing, the god of examinations, in the Shanxi-Shaanxi guild hall in Hankou, seen from a courtyard with potted plants. Two people in European clothes and hats stand among the plants. Small inscriptions at the sides of the boards and the board above the door are not readable."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006064-text-1 a oa:Annotation;
+    rdfs:label "Upper board, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3#xywh=2044,520,119,51>;
+    oa:hasBody :BIB.FOT.006064-text-1-body-1, :BIB.FOT.006064-text-1-body-2.
+:BIB.FOT.006064-text-1-body-1 a oa:TextualBody;
+    rdf:value "魁星樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006064-text-1-body-2 a oa:TextualBody;
+    rdf:value "Kuixing tower"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3#xywh=2044,520,119,51> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3>.
+:BIB.FOT.006064-text-2 a oa:Annotation;
+    rdfs:label "Lower board, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3#xywh=2037,751,127,44>;
+    oa:hasBody :BIB.FOT.006064-text-2-body-1, :BIB.FOT.006064-text-2-body-2.
+:BIB.FOT.006064-text-2-body-1 a oa:TextualBody;
+    rdf:value "青雲直上"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006064-text-2-body-2 a oa:TextualBody;
+    rdf:value "Straight up to the blue clouds: a wish for a rapid career, by success in the examinations"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3#xywh=2037,751,127,44> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3>.
 :photograph-BIB.FOT.006065 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
