@@ -5136,7 +5136,7 @@
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006194-text-1-body-2 a oa:TextualBody;
-    rdf:value "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937"@en;
+    rdf:value "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building, with the full name, is on BIB.FOT.006203"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292039350009161/canvas/13292039290009161?iiifVersion=3#xywh=2236,611,58,25> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292039350009161/canvas/13292039290009161?iiifVersion=3>.
@@ -5448,7 +5448,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/canvas/13291134910009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006203-description-body-1.
 :BIB.FOT.006203-description-body-1 a oa:TextualBody;
-    rdf:value "Crowd on benches and standing, in winter clothes. Some look at the camera, others hide their faces behind their hands or sleeves. Posters hang on the building at the right."@en;
+    rdf:value "Crowd on benches and standing, probably in Hankou, in winter clothes. Some look at the camera, others hide their faces behind their hands or sleeves. Posters hang on the building at the right, some probably for cigarettes."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006203-text-1 a oa:Annotation;
@@ -5462,7 +5462,7 @@
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006203-text-1-body-2 a oa:TextualBody;
-    rdf:value "Dashi trading company. Yanghang was the usual word for a foreign firm. The sign may continue outside the picture"@en;
+    rdf:value "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006194"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/canvas/13291134910009161?iiifVersion=3#xywh=2594,570,150,48> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/canvas/13291134910009161?iiifVersion=3>.
