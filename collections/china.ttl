@@ -4886,7 +4886,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291146930009161/canvas/13291146810009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006231-description-body-1.
 :BIB.FOT.006231-description-body-1 a oa:TextualBody;
-    rdf:value "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably the girl on the white horse in BIB.FOT.006273."@en;
+    rdf:value "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably the girl on the white horse in BIB.FOT.006273, probably Nadine, the daughter of Adolphe Spruyt."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006232 a schema:Photograph;
@@ -5125,7 +5125,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290624300009161/canvas/13290624060009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006241-description-body-1.
 :BIB.FOT.006241-description-body-1 a oa:TextualBody;
-    rdf:value "Man seated among wooden spoons, poles and a chest with a rolled quilt, probably a traveling trader or craftsman. Notices cover the wall behind him. One is dated autumn 1907, so the photograph was taken then or later. The same photograph as BIB.GLAS.010935."@en;
+    rdf:value "Man seated among wooden spoons, poles and a chest with a rolled quilt, probably a traveling trader or craftsman. Notices cover the wall behind him. One is dated autumn 1907, so the photograph was probably taken between then and 1908. The same photograph as BIB.GLAS.010935."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006241-text-1 a oa:Annotation;
@@ -5267,7 +5267,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292962260009161/canvas/13292962200009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006246-description-body-1.
 :BIB.FOT.006246-description-body-1 a oa:TextualBody;
-    rdf:value "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.FOT.006273."@en;
+    rdf:value "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.FOT.006273, probably Nadine, the daughter of Adolphe Spruyt."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006246-text-1 a oa:Annotation;
@@ -5548,7 +5548,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291321080009161/canvas/13291302620009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006256-description-body-1.
 :BIB.FOT.006256-description-body-1 a oa:TextualBody;
-    rdf:value "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, probably the girl on the white horse in BIB.FOT.006273."@en;
+    rdf:value "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, probably the girl on the white horse in BIB.FOT.006273, probably Nadine, the daughter of Adolphe Spruyt."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006257 a schema:Photograph;
@@ -5897,6 +5897,30 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006272-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292004230009161/canvas/13292004130009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006272-description-body-1.
+:BIB.FOT.006272-description-body-1 a oa:TextualBody;
+    rdf:value "Richly carved temple hall with statues of guards and a round opening to the shrine. The texts speak of calm water and a safe crossing, so this is probably a temple of a river or dragon god."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006272-text-1 a oa:Annotation;
+    rdfs:label "Board above the round door"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292004230009161/canvas/13292004130009161?iiifVersion=3#xywh=2288,262,145,104>;
+    oa:hasBody :BIB.FOT.006272-text-1-body-1, :BIB.FOT.006272-text-1-body-2.
+:BIB.FOT.006272-text-1-body-1 a oa:TextualBody;
+    rdf:value "普慶安瀾"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006272-text-1-body-2 a oa:TextualBody;
+    rdf:value "All rejoice in calm waters (last character partly hidden)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292004230009161/canvas/13292004130009161?iiifVersion=3#xywh=2288,262,145,104> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292004230009161/canvas/13292004130009161?iiifVersion=3>.
 :photograph-BIB.FOT.006273 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -5923,7 +5947,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291106030009161/canvas/13291093870009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006273-description-body-1.
 :BIB.FOT.006273-description-body-1 a oa:TextualBody;
-    rdf:value "Crowd in front of a public building, probably the office of a magistrate. In the middle stands a person with a short beard, in a dark jacket and a light robe, probably the same as in BIB.FOT.006255. At the right a young girl in European clothes, with a large hat, sits on a white horse."@en;
+    rdf:value "Crowd in front of a public building, probably the office of a magistrate. In the middle stands a person with a short beard, in a dark jacket and a light robe, probably the same as in BIB.FOT.006255. At the right a young girl in European clothes, with a large hat, sits on a white horse: probably Nadine, the daughter of Adolphe Spruyt."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006273-text-1 a oa:Annotation;
@@ -19649,7 +19673,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291679930009161/canvas/13291691880009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010920-description-body-1.
 :BIB.GLAS.010920-description-body-1 a oa:TextualBody;
-    rdf:value "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.GLAS.010923."@en;
+    rdf:value "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.GLAS.010923, probably Nadine, the daughter of Adolphe Spruyt."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010920-text-1 a oa:Annotation;
@@ -19737,7 +19761,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290969400009161/canvas/13290954010009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010923-description-body-1.
 :BIB.GLAS.010923-description-body-1 a oa:TextualBody;
-    rdf:value "Crowd in front of a public building, probably the office of a magistrate. In the middle stands a person with a short beard, in a dark jacket and a light robe, probably the same as in BIB.GLAS.010922. At the right a young girl in European clothes, with a large hat, sits on a white horse."@en;
+    rdf:value "Crowd in front of a public building, probably the office of a magistrate. In the middle stands a person with a short beard, in a dark jacket and a light robe, probably the same as in BIB.GLAS.010922. At the right a young girl in European clothes, with a large hat, sits on a white horse: probably Nadine, the daughter of Adolphe Spruyt."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010923-text-1 a oa:Annotation;
@@ -19947,7 +19971,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290951360009161/canvas/13290934720009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010930-description-body-1.
 :BIB.GLAS.010930-description-body-1 a oa:TextualBody;
-    rdf:value "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably the girl on the white horse in BIB.GLAS.010923."@en;
+    rdf:value "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably the girl on the white horse in BIB.GLAS.010923, probably Nadine, the daughter of Adolphe Spruyt."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010931 a schema:VisualArtwork;
@@ -19975,7 +19999,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291612350009161/canvas/13291612300009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010931-description-body-1.
 :BIB.GLAS.010931-description-body-1 a oa:TextualBody;
-    rdf:value "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, probably the girl on the white horse in BIB.GLAS.010923."@en;
+    rdf:value "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, probably the girl on the white horse in BIB.GLAS.010923, probably Nadine, the daughter of Adolphe Spruyt."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010932 a schema:VisualArtwork;
@@ -20044,7 +20068,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290927280009161/canvas/13290927180009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010934-description-body-1.
 :BIB.GLAS.010934-description-body-1 a oa:TextualBody;
-    rdf:value "Richly carved temple hall with statues of guards."@en;
+    rdf:value "Richly carved temple hall with statues of guards and a round opening to the shrine. The texts speak of calm water and a safe crossing, so this is probably a temple of a river or dragon god."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010934-text-1 a oa:Annotation;
@@ -20062,6 +20086,36 @@
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290927280009161/canvas/13290927180009161?iiifVersion=3#xywh=4819,56,434,329> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290927280009161/canvas/13290927180009161?iiifVersion=3>.
+:BIB.GLAS.010934-text-2 a oa:Annotation;
+    rdfs:label "Pillar, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290927280009161/canvas/13290927180009161?iiifVersion=3#xywh=3902,17,114,884>;
+    oa:hasBody :BIB.GLAS.010934-text-2-body-1, :BIB.GLAS.010934-text-2-body-2.
+:BIB.GLAS.010934-text-2-body-1 a oa:TextualBody;
+    rdf:value "…千里雪浪銀濤羣占利涉"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010934-text-2-body-2 a oa:TextualBody;
+    rdf:value "… a thousand miles of snowy waves and silver billows, all may cross in safety"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290927280009161/canvas/13290927180009161?iiifVersion=3#xywh=3902,17,114,884> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290927280009161/canvas/13290927180009161?iiifVersion=3>.
+:BIB.GLAS.010934-text-3 a oa:Annotation;
+    rdfs:label "Pillar, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290927280009161/canvas/13290927180009161?iiifVersion=3#xywh=5801,376,105,682>;
+    oa:hasBody :BIB.GLAS.010934-text-3-body-1, :BIB.GLAS.010934-text-3-body-2.
+:BIB.GLAS.010934-text-3-body-1 a oa:TextualBody;
+    rdf:value "…萬家黃龍保護共慶…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010934-text-3-body-2 a oa:TextualBody;
+    rdf:value "… ten thousand families, protected by the yellow dragon, together rejoice … (partly unclear, the end is hidden)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290927280009161/canvas/13290927180009161?iiifVersion=3#xywh=5801,376,105,682> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290927280009161/canvas/13290927180009161?iiifVersion=3>.
 :BIB.GLAS.010935 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010935";
     schema:identifier "BIB.GLAS.010935", "archive.ugent.be:902784C4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794924", :BIB.GLAS.010935-number;
@@ -20086,7 +20140,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291510530009161/canvas/13291497370009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010935-description-body-1.
 :BIB.GLAS.010935-description-body-1 a oa:TextualBody;
-    rdf:value "Man seated among wooden spoons, poles and a chest with a rolled quilt, probably a traveling trader or craftsman. Notices cover the wall behind him. One is dated autumn 1907, so the photograph was taken then or later. The same photograph as BIB.FOT.006241."@en;
+    rdf:value "Man seated among wooden spoons, poles and a chest with a rolled quilt, probably a traveling trader or craftsman. Notices cover the wall behind him. One is dated autumn 1907, so the photograph was probably taken between then and 1908. The same photograph as BIB.FOT.006241."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010935-text-1 a oa:Annotation;
