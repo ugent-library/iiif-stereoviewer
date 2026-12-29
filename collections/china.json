@@ -13811,6 +13811,20 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably the girl on the white horse in BIB.FOT.006273."
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291146930009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -15389,6 +15403,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, probably the girl on the white horse in BIB.FOT.006273."
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -60363,6 +60391,18 @@
        "450"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably the girl on the white horse in BIB.GLAS.010923."
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -60495,6 +60535,18 @@
      "value": {
       "none": [
        "451"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, probably the girl on the white horse in BIB.GLAS.010923."
       ]
      }
     }

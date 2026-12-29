@@ -4880,6 +4880,15 @@
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006231-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291146930009161/canvas/13291146810009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006231-description-body-1.
+:BIB.FOT.006231-description-body-1 a oa:TextualBody;
+    rdf:value "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably the girl on the white horse in BIB.FOT.006273."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006232 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -5533,6 +5542,15 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006256-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291321080009161/canvas/13291302620009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006256-description-body-1.
+:BIB.FOT.006256-description-body-1 a oa:TextualBody;
+    rdf:value "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, probably the girl on the white horse in BIB.FOT.006273."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006257 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -19923,6 +19941,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010930-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290951360009161/canvas/13290934720009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010930-description-body-1.
+:BIB.GLAS.010930-description-body-1 a oa:TextualBody;
+    rdf:value "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably the girl on the white horse in BIB.GLAS.010923."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010931 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010931";
     schema:identifier "BIB.GLAS.010931", "archive.ugent.be:8F986604-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794920", :BIB.GLAS.010931-number;
@@ -19942,6 +19969,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010931-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291612350009161/canvas/13291612300009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010931-description-body-1.
+:BIB.GLAS.010931-description-body-1 a oa:TextualBody;
+    rdf:value "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, probably the girl on the white horse in BIB.GLAS.010923."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010932 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010932";
     schema:identifier "BIB.GLAS.010932", "archive.ugent.be:8FC9F21E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794921", :BIB.GLAS.010932-number;
