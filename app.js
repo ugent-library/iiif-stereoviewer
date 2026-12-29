@@ -437,7 +437,7 @@ async function fetchLayer(url) {
 const isColored = () => !!state.layer && state.color && state.mode !== 'anaglyph';
 
 function showColor() {
-  $('color').hidden = !state.layer;
+  $('color').hidden = !state.layer || state.mode === 'anaglyph';
   $('color').setAttribute('aria-pressed', state.color);
   $('caption').hidden = !isColored();
   state.dirty = true;
