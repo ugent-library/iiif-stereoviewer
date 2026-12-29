@@ -42,8 +42,58 @@
    }
   ]
  },
+ "BIB.FOT.006108": {
+  "description": "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life.",
+  "texts": [
+   {
+    "place": "Cloth over the bier, repeated in rows",
+    "text": "壽",
+    "meaning": "Long life",
+    "region": [
+     59.21,
+     39.31,
+     9.73,
+     11.11
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006114": {
+  "description": "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs."
+ },
+ "BIB.FOT.006117": {
+  "description": "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow."
+ },
+ "BIB.FOT.006119": {
+  "description": "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671.",
+  "texts": [
+   {
+    "place": "Banner",
+    "text": "西方接引",
+    "meaning": "Received and guided to the Western Paradise (of the Buddha Amitabha)",
+    "region": [
+     68.81,
+     21.43,
+     2.73,
+     10.51
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006122": {
+  "description": "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor."
+ },
  "BIB.FOT.006123": {
   "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
+ },
+ "BIB.FOT.006124": {
+  "description": "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along."
+ },
+ "BIB.FOT.006125": {
+  "description": "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs."
+ },
+ "BIB.FOT.006128": {
+  "description": "Mourners in white in front of a brick building, probably the same funeral procession as on BIB.GLAS.010665. A bent person with a white headdress and a staff, probably a son of the deceased, is supported by two others. They walk between long white ropes or cloths, probably tied to the bier."
  },
  "BIB.FOT.006133": {
   "description": "Busy steps at the river, with shop signs on the wall.",
@@ -783,6 +833,9 @@
     ]
    }
   ]
+ },
+ "BIB.FOT.006329": {
+  "description": "Gate in a city wall, with a tower with two roofs on top. Bearers come out of the city with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."
  },
  "BIB.FOT.006350": {
   "description": "Stall of a fortune teller under an awning. He sits writing at the table, a customer with a cap stands in front of it. The banner carries his name and what he offers. Large characters are painted on the wall at the right.",
@@ -2148,6 +2201,97 @@
    }
   ]
  },
+ "BIB.GLAS.010658": {
+  "description": "Porters with baskets on carrying poles walk along a railway track. At the right a simple eating house of wood and mats, with signs for wine, pastries and small dishes. A fourth sign is hidden behind the lamp.",
+  "texts": [
+   {
+    "place": "White sign, right",
+    "text": "嘉湖細點",
+    "meaning": "Fine pastries in the style of Jiaxing and Huzhou",
+    "region": [
+     57.7,
+     46.45,
+     0.86,
+     7.33
+    ]
+   },
+   {
+    "place": "White sign, middle",
+    "text": "江浙名酒",
+    "meaning": "Famous wines of Jiangsu and Zhejiang",
+    "region": [
+     64.76,
+     47.93,
+     0.81,
+     6.05
+    ]
+   },
+   {
+    "place": "White sign, left",
+    "text": "進呈小菜",
+    "meaning": "Small dishes served (first character unclear)",
+    "region": [
+     65.89,
+     46.65,
+     0.76,
+     5.92
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010661": {
+  "description": "Young girl in a white dress and a sun hat on a donkey with a string of bells, a person in a white jacket stands behind it. The girl is perhaps Nadine, the daughter of Adolphe Spruyt, who lived in China with her parents from 1905."
+ },
+ "BIB.GLAS.010665": {
+  "description": "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671.",
+  "texts": [
+   {
+    "place": "Banner",
+    "text": "西方接引",
+    "meaning": "Received and guided to the Western Paradise (of the Buddha Amitabha)",
+    "region": [
+     81.32,
+     2.23,
+     3.08,
+     15.23
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010666": {
+  "description": "Funeral procession in a street with Western style houses, the same as on BIB.GLAS.010665. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs."
+ },
+ "BIB.GLAS.010667": {
+  "description": "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor."
+ },
+ "BIB.GLAS.010668": {
+  "description": "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow."
+ },
+ "BIB.GLAS.010669": {
+  "description": "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs."
+ },
+ "BIB.GLAS.010670": {
+  "description": "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along."
+ },
+ "BIB.GLAS.010671": {
+  "description": "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life.",
+  "texts": [
+   {
+    "place": "Cloth over the bier, repeated in rows",
+    "text": "壽",
+    "meaning": "Long life",
+    "region": [
+     86.76,
+     32.76,
+     10.9,
+     16.21
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010672": {
+  "description": "Mourners in white in front of a brick building, probably the same funeral procession as on BIB.GLAS.010665. A bent person with a white headdress and a staff, probably a son of the deceased, is supported by two others. They walk between long white ropes or cloths, probably tied to the bier."
+ },
  "BIB.GLAS.010678": {
   "description": "City gate, very probably the east gate of Wuchang.",
   "texts": [
@@ -2163,6 +2307,9 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010679": {
+  "description": "Gate in a city wall, with a tower with two roofs on top. Bearers come out of the city with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."
  },
  "BIB.GLAS.010680": {
   "description": "Railway station of Lijiazhai, on the line from Beijing to Hankou.",

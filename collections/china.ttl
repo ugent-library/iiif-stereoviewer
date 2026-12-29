@@ -1967,6 +1967,30 @@
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006108-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/canvas/13292162370009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006108-description-body-1.
+:BIB.FOT.006108-description-body-1 a oa:TextualBody;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006108-text-1 a oa:Annotation;
+    rdfs:label "Cloth over the bier, repeated in rows"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/canvas/13292162370009161?iiifVersion=3#xywh=1714,569,282,161>;
+    oa:hasBody :BIB.FOT.006108-text-1-body-1, :BIB.FOT.006108-text-1-body-2.
+:BIB.FOT.006108-text-1-body-1 a oa:TextualBody;
+    rdf:value "壽"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006108-text-1-body-2 a oa:TextualBody;
+    rdf:value "Long life"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/canvas/13292162370009161?iiifVersion=3#xywh=1714,569,282,161> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/canvas/13292162370009161?iiifVersion=3>.
 :photograph-BIB.FOT.006109 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2090,6 +2114,15 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006114-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/canvas/13291522070009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006114-description-body-1.
+:BIB.FOT.006114-description-body-1 a oa:TextualBody;
+    rdf:value "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006115 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2152,6 +2185,15 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006117-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/canvas/13291360720009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006117-description-body-1.
+:BIB.FOT.006117-description-body-1 a oa:TextualBody;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006118 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2194,6 +2236,30 @@
     schema:height 1438;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006119-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/canvas/13292256390009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006119-description-body-1.
+:BIB.FOT.006119-description-body-1 a oa:TextualBody;
+    rdf:value "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006119-text-1 a oa:Annotation;
+    rdfs:label "Banner"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/canvas/13292256390009161?iiifVersion=3#xywh=2008,308,80,151>;
+    oa:hasBody :BIB.FOT.006119-text-1-body-1, :BIB.FOT.006119-text-1-body-2.
+:BIB.FOT.006119-text-1-body-1 a oa:TextualBody;
+    rdf:value "西方接引"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006119-text-1-body-2 a oa:TextualBody;
+    rdf:value "Received and guided to the Western Paradise (of the Buddha Amitabha)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/canvas/13292256390009161?iiifVersion=3#xywh=2008,308,80,151> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/canvas/13292256390009161?iiifVersion=3>.
 :photograph-BIB.FOT.006120 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2256,6 +2322,15 @@
     schema:height 1436;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006122-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/canvas/13291817160009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006122-description-body-1.
+:BIB.FOT.006122-description-body-1 a oa:TextualBody;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006123 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2307,6 +2382,15 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006124-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/canvas/13291533990009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006124-description-body-1.
+:BIB.FOT.006124-description-body-1 a oa:TextualBody;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006125 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2328,6 +2412,15 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006125-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/canvas/13291981780009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006125-description-body-1.
+:BIB.FOT.006125-description-body-1 a oa:TextualBody;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006126 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2389,6 +2482,15 @@
     schema:height 1438;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006128-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/canvas/13293151870009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006128-description-body-1.
+:BIB.FOT.006128-description-body-1 a oa:TextualBody;
+    rdf:value "Mourners in white in front of a brick building, probably the same funeral procession as on BIB.GLAS.010665. A bent person with a white headdress and a staff, probably a son of the deceased, is supported by two others. They walk between long white ropes or cloths, probably tied to the bier."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006129 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -7677,6 +7779,15 @@
     schema:height 1438;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006329-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/canvas/13290879290009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006329-description-body-1.
+:BIB.FOT.006329-description-body-1 a oa:TextualBody;
+    rdf:value "Gate in a city wall, with a tower with two roofs on top. Bearers come out of the city with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006330 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -13245,6 +13356,60 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010658-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291209150009161/canvas/13291209030009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010658-description-body-1.
+:BIB.GLAS.010658-description-body-1 a oa:TextualBody;
+    rdf:value "Porters with baskets on carrying poles walk along a railway track. At the right a simple eating house of wood and mats, with signs for wine, pastries and small dishes. A fourth sign is hidden behind the lamp."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010658-text-1 a oa:Annotation;
+    rdfs:label "White sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291209150009161/canvas/13291209030009161?iiifVersion=3#xywh=4006,1263,60,199>;
+    oa:hasBody :BIB.GLAS.010658-text-1-body-1, :BIB.GLAS.010658-text-1-body-2.
+:BIB.GLAS.010658-text-1-body-1 a oa:TextualBody;
+    rdf:value "嘉湖細點"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010658-text-1-body-2 a oa:TextualBody;
+    rdf:value "Fine pastries in the style of Jiaxing and Huzhou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291209150009161/canvas/13291209030009161?iiifVersion=3#xywh=4006,1263,60,199> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291209150009161/canvas/13291209030009161?iiifVersion=3>.
+:BIB.GLAS.010658-text-2 a oa:Annotation;
+    rdfs:label "White sign, middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291209150009161/canvas/13291209030009161?iiifVersion=3#xywh=4496,1304,56,165>;
+    oa:hasBody :BIB.GLAS.010658-text-2-body-1, :BIB.GLAS.010658-text-2-body-2.
+:BIB.GLAS.010658-text-2-body-1 a oa:TextualBody;
+    rdf:value "江浙名酒"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010658-text-2-body-2 a oa:TextualBody;
+    rdf:value "Famous wines of Jiangsu and Zhejiang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291209150009161/canvas/13291209030009161?iiifVersion=3#xywh=4496,1304,56,165> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291209150009161/canvas/13291209030009161?iiifVersion=3>.
+:BIB.GLAS.010658-text-3 a oa:Annotation;
+    rdfs:label "White sign, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291209150009161/canvas/13291209030009161?iiifVersion=3#xywh=4574,1269,53,161>;
+    oa:hasBody :BIB.GLAS.010658-text-3-body-1, :BIB.GLAS.010658-text-3-body-2.
+:BIB.GLAS.010658-text-3-body-1 a oa:TextualBody;
+    rdf:value "進呈小菜"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010658-text-3-body-2 a oa:TextualBody;
+    rdf:value "Small dishes served (first character unclear)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291209150009161/canvas/13291209030009161?iiifVersion=3#xywh=4574,1269,53,161> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291209150009161/canvas/13291209030009161?iiifVersion=3>.
 :BIB.GLAS.010659 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010659";
     schema:identifier "BIB.GLAS.010659", "archive.ugent.be:A64B0B2C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794255", :BIB.GLAS.010659-number;
@@ -13307,6 +13472,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010661-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291229030009161/canvas/13291216820009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010661-description-body-1.
+:BIB.GLAS.010661-description-body-1 a oa:TextualBody;
+    rdf:value "Young girl in a white dress and a sun hat on a donkey with a string of bells, a person in a white jacket stands behind it. The girl is perhaps Nadine, the daughter of Adolphe Spruyt, who lived in China with her parents from 1905."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010662 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010662";
     schema:identifier "BIB.GLAS.010662", "archive.ugent.be:A67ED2EA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794258", :BIB.GLAS.010662-number;
@@ -13382,6 +13556,30 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010665-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/canvas/13291283690009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010665-description-body-1.
+:BIB.GLAS.010665-description-body-1 a oa:TextualBody;
+    rdf:value "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010665-text-1 a oa:Annotation;
+    rdfs:label "Banner"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/canvas/13291283690009161?iiifVersion=3#xywh=5638,59,214,406>;
+    oa:hasBody :BIB.GLAS.010665-text-1-body-1, :BIB.GLAS.010665-text-1-body-2.
+:BIB.GLAS.010665-text-1-body-1 a oa:TextualBody;
+    rdf:value "西方接引"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010665-text-1-body-2 a oa:TextualBody;
+    rdf:value "Received and guided to the Western Paradise (of the Buddha Amitabha)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/canvas/13291283690009161?iiifVersion=3#xywh=5638,59,214,406> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/canvas/13291283690009161?iiifVersion=3>.
 :BIB.GLAS.010666 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010666";
     schema:identifier "BIB.GLAS.010666", "archive.ugent.be:A7FF5E6E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794262", :BIB.GLAS.010666-number;
@@ -13401,6 +13599,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010666-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/canvas/13292239010009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010666-description-body-1.
+:BIB.GLAS.010666-description-body-1 a oa:TextualBody;
+    rdf:value "Funeral procession in a street with Western style houses, the same as on BIB.GLAS.010665. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010667 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010667";
     schema:identifier "BIB.GLAS.010667", "archive.ugent.be:A6DCA0E6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794263", :BIB.GLAS.010667-number;
@@ -13420,6 +13627,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010667-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/canvas/13291375940009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010667-description-body-1.
+:BIB.GLAS.010667-description-body-1 a oa:TextualBody;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010668 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010668";
     schema:identifier "BIB.GLAS.010668", "archive.ugent.be:A8337DB6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794264", :BIB.GLAS.010668-number;
@@ -13439,6 +13655,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010668-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/canvas/13292018800009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010668-description-body-1.
+:BIB.GLAS.010668-description-body-1 a oa:TextualBody;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010669 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010669";
     schema:identifier "BIB.GLAS.010669", "archive.ugent.be:A86592BA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794265", :BIB.GLAS.010669-number;
@@ -13458,6 +13683,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010669-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/canvas/13292418920009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010669-description-body-1.
+:BIB.GLAS.010669-description-body-1 a oa:TextualBody;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010670 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010670";
     schema:identifier "BIB.GLAS.010670", "archive.ugent.be:A76AA972-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794266", :BIB.GLAS.010670-number;
@@ -13477,6 +13711,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010670-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/canvas/13292099680009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010670-description-body-1.
+:BIB.GLAS.010670-description-body-1 a oa:TextualBody;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010671 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010671";
     schema:identifier "BIB.GLAS.010671", "archive.ugent.be:A70C13B2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794267", :BIB.GLAS.010671-number;
@@ -13496,6 +13739,30 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010671-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/canvas/13292554820009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010671-description-body-1.
+:BIB.GLAS.010671-description-body-1 a oa:TextualBody;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010671-text-1 a oa:Annotation;
+    rdfs:label "Cloth over the bier, repeated in rows"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/canvas/13292554820009161?iiifVersion=3#xywh=6015,873,756,432>;
+    oa:hasBody :BIB.GLAS.010671-text-1-body-1, :BIB.GLAS.010671-text-1-body-2.
+:BIB.GLAS.010671-text-1-body-1 a oa:TextualBody;
+    rdf:value "壽"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010671-text-1-body-2 a oa:TextualBody;
+    rdf:value "Long life"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/canvas/13292554820009161?iiifVersion=3#xywh=6015,873,756,432> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/canvas/13292554820009161?iiifVersion=3>.
 :BIB.GLAS.010672 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010672";
     schema:identifier "BIB.GLAS.010672", "archive.ugent.be:A73B6B6C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794268", :BIB.GLAS.010672-number;
@@ -13515,6 +13782,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010672-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/canvas/13292909950009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010672-description-body-1.
+:BIB.GLAS.010672-description-body-1 a oa:TextualBody;
+    rdf:value "Mourners in white in front of a brick building, probably the same funeral procession as on BIB.GLAS.010665. A bent person with a white headdress and a staff, probably a son of the deceased, is supported by two others. They walk between long white ropes or cloths, probably tied to the bier."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010673 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -13690,6 +13966,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010679-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/canvas/13292211640009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010679-description-body-1.
+:BIB.GLAS.010679-description-body-1 a oa:TextualBody;
+    rdf:value "Gate in a city wall, with a tower with two roofs on top. Bearers come out of the city with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010680 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
