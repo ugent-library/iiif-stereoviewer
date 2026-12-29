@@ -90,7 +90,7 @@ The less common ones are under More.
 - Map: show where the picture was taken, with links to sources, if the place is known
 - Save PNG, Save GIF: export the current view
 
-The search also covers numbers, texts and places. They come from three files next to the collection: `china-numbers.tsv`, `china-texts.json` and `china-places.json`. Run `bin/make-collection.js` after a change. The Text button shows the texts of an image, and the place if it is known. Click on a text to see where it is. Choose "With text" or "On the map" in the panel to list only the images that have texts or a place. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
+The search also covers numbers, texts and places. They come from three files next to the collection: `china-numbers.tsv`, `china-texts.json` and `china-places.json`. Run `bin/make-collection.js` after a change. The Text button shows the texts of an image, and the place if it is known. Click on a text to see where it is. Choose "With text" or "On the map" in the panel to list only the images that have texts or a place. The About link opens `china.html`, with the history of the collection. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
 
 ## Similar scenes
 
@@ -187,7 +187,7 @@ npm install
 
 The places on the map come with their own links, kept in `collections/china-places.json`. General sources on the China collection:
 
-- Philippe Spruyt, *Wuhan wanqing yingxiang* (Images of Late Qing Wuhan), Wuhan Publishing House, 2023, ISBN 9787558258282: [book page](https://book.douban.com/subject/36672900/), [article](http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html) (Chinese)
+- Ma Jianxiong, Sun Qingli and Han Shaobin, *Wuhan wanqing yingxiang* (Images of Late Qing Wuhan), Wuhan Publishing House, 2023, ISBN 9787558258282: [book page](https://book.douban.com/subject/36672900/), [article](http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html) (Chinese)
 - [Souvenirs de Chine](https://www.ugent.be/vandenhove/en/programme/exhibition-archive/souvenirs-de-chine-the-story-of-a-belgian-engineer-and-doctors-in-china-1898-1908), exhibition on the Spruyt doctors, Ghent University
 - [Natural Earth](https://www.naturalearthdata.com/), outline and rivers of the map (public domain)
 

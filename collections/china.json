@@ -22,6 +22,18 @@
    "profile": "https://github.com/ugent-library/iiif-stereoviewer#closed"
   }
  ],
+ "homepage": [
+  {
+   "id": "china.html",
+   "type": "Text",
+   "format": "text/html",
+   "label": {
+    "en": [
+     "About this collection"
+    ]
+   }
+  }
+ ],
  "seeAlso": [
   {
    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl",
@@ -43777,7 +43789,7 @@
        },
        "summary": {
         "en": [
-         "Philippe Spruyt, left, on an outing with a friend. The place on the map is approximate."
+         "Two men on an outing. A newspaper caption calls them Philippe Spruyt (left) and a friend. The place on the map is approximate."
         ]
        },
        "homepage": [

@@ -139,6 +139,7 @@ async function main() {
     summary: { en: ['Stereo photographs by Adolphe and Philippe Spruyt, early 20th century. Ghent University Library, "Onverwerkt materiaal China".'] },
     // The viewer opens no other images beside this collection.
     service: [{ id: 'https://github.com/ugent-library/iiif-stereoviewer', type: 'Service', profile: 'https://github.com/ugent-library/iiif-stereoviewer#closed' }],
+    ...fs.existsSync(beside('.html')) && { homepage: [{ id: `${name}.html`, type: 'Text', format: 'text/html', label: { en: ['About this collection'] } }] },
     ...fs.existsSync(beside('.ttl')) && { seeAlso: [{ id: `https://ugent-library.github.io/iiif-stereoviewer/collections/${name}.ttl`, type: 'Dataset', format: 'text/turtle', label: { en: ['Linked data'] } }] },
     items,
   }, null, 1) + '\n');

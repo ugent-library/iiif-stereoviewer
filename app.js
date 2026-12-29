@@ -714,7 +714,10 @@ function filterItems() {
 async function loadCollection(url) {
   const response = await get(url, { cache: 'no-cache' });
   collection = Iiif.parseCollection(await response.json(), response.url);
-  $('collection').textContent = document.title = collection.title || 'Collection';
+  const title = document.title = collection.title || 'Collection';
+  $('collection').textContent = title;
+  $('about').hidden = !collection.about;
+  if (collection.about) $('about').href = collection.about;
   $('collection').title = collection.summary;
   numberItems();
   $('order').hidden = !collection.items.some(i => i.number);

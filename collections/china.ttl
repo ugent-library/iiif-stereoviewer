@@ -150,7 +150,7 @@
     schema:longitude 114.325.
 :place-houhu-lakes-hankou-wuhan a schema:Place;
     schema:name "Houhu lakes, Hankou (Wuhan)"@en;
-    schema:description "Philippe Spruyt, left, on an outing with a friend. The place on the map is approximate."@en;
+    schema:description "Two men on an outing. A newspaper caption calls them Philippe Spruyt (left) and a friend. The place on the map is approximate."@en;
     schema:geo :place-houhu-lakes-hankou-wuhan-point;
     rdfs:seeAlso <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>.
 :place-houhu-lakes-hankou-wuhan-point a schema:GeoCoordinates;

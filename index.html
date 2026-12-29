@@ -19,7 +19,9 @@
   #browser { flex: 0 0 320px; min-width: 0; position: sticky; top: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column;
              background: var(--panel); border-right: 1px solid #54483d; }
   #browser header { display: flex; align-items: center; justify-content: space-between; padding: 12px; }
-  #browser h1 { margin: 0 16px 8px; font-size: 1.05rem; line-height: 1.25; text-wrap: balance; }
+  #heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 16px 8px; }
+  #heading a { color: var(--accent); font-size: .875rem; }
+  #browser h1 { margin: 0; font-size: 1.05rem; line-height: 1.25; text-wrap: balance; }
   #close { min-width: 44px; justify-content: center; font-size: 1.25rem; }
   #filters { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 12px; }
   #filters > * { min-width: 0; flex: 1; min-height: 44px; padding: 8px; border: 1px solid #54483d; border-radius: 8px;
@@ -165,7 +167,7 @@
     <a class="logo" href="https://lib.ugent.be"><img src="logo.svg" width="99" height="55" alt="Ghent University Library"></a>
     <button id="close" aria-label="Close the collection">&times;</button>
   </header>
-  <h1 id="collection"></h1>
+  <div id="heading"><h1 id="collection"></h1><a id="about" hidden>About</a></div>
   <div id="filters">
     <input id="search" type="search" placeholder="Search" aria-label="Search the collection">
     <select id="kind" aria-label="Kind"></select>

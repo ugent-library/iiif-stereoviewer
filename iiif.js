@@ -101,6 +101,7 @@
     return {
       title: text(collection.label).trim(),
       summary: text(collection.summary || collection.description).trim(),
+      about: list(collection.homepage).map(h => webLink(new URL(idOf(h), url).href))[0] || null,
       closed: list(collection.service).some(s => s.profile === CLOSED),
       items: items.filter(i => /Manifest$/.test(i.type || i['@type'])).map(i => ({
         id: idOf(i),
