@@ -428,7 +428,7 @@ const isColored = () => !!state.layer && state.color && state.mode !== 'anaglyph
 function showColor() {
   $('color').hidden = !state.layer;
   $('color').setAttribute('aria-pressed', state.color);
-  $('note').hidden = $('caption').hidden = !isColored();
+  $('caption').hidden = !isColored();
   state.dirty = true;
 }
 
@@ -454,28 +454,28 @@ const PLATE_NUMBER = 'Number on the plate';
 function showTexts(info) {
   const texts = (info && info.metadata || []).filter(m => m.label !== PLATE_NUMBER);
   state.region = state.spot = null;
-  for (const box of [$('texts'), $('about').lastElementChild]) {
-    box.classList.add('texts');
-    box.scrollTop = 0;
-    box.replaceChildren(...texts.map(({ label, values, region }) => {
-      const p = document.createElement(region ? 'button' : 'p'), small = document.createElement('small');
-      small.textContent = label;
-      p.append(small, ...values.map(({ lang, text }) => Object.assign(document.createElement('span'), { lang, textContent: text })));
-      if (region) {
-        p.dataset.region = region;
-        p.setAttribute('aria-pressed', false);
-        p.addEventListener('click', () => {
-          select(state.region === region ? null : region);
-          $('stage').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-        });
-      }
-      return p;
-    }));
-    const warning = document.createElement('p');
-    warning.append(Object.assign(document.createElement('small'), { textContent: 'Read and translated by a computer, not checked by an expert.' }));
-    box.append(warning);
-  }
-  $('read').hidden = $('texts').hidden = $('about').hidden = !texts.length;
+  const box = $('texts');
+  box.classList.add('texts');
+  box.scrollTop = 0;
+  box.replaceChildren(...texts.map(({ label, values, region }) => {
+    const p = document.createElement(region ? 'button' : 'p'), small = document.createElement('small');
+    small.textContent = label;
+    p.append(small, ...values.map(({ lang, text }) => Object.assign(document.createElement('span'), { lang, textContent: text })));
+    if (region) {
+      p.dataset.region = region;
+      p.setAttribute('aria-pressed', false);
+      p.addEventListener('click', () => {
+        select(state.region === region ? null : region);
+        $('stage').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      });
+    }
+    return p;
+  }));
+  const warning = document.createElement('p');
+  warning.append(Object.assign(document.createElement('small'), { textContent: 'Read and translated by a computer, not checked by an expert.' }));
+  if (texts.length) box.append(warning);
+  $('read').textContent = texts.length ? 'Text' : 'Place';
+  $('read').hidden = $('texts').hidden = !texts.length && !(info && info.place);
   showPanel();
 }
 
@@ -501,8 +501,9 @@ function drawMap(point) {
 function showPlace(place) {
   state.place = place || null;
   const inTexts = Object.assign(document.createElement('div'), { className: 'place' });
-  $('texts').prepend(inTexts);
-  for (const box of [$('map'), $('place').lastElementChild, inTexts]) {
+  $('texts').append(inTexts);
+  inTexts.hidden = !place;
+  for (const box of [$('map'), inTexts]) {
     box.replaceChildren();
     if (!place) continue;
     const add = (tag, text) => box.appendChild(Object.assign(document.createElement(tag), { textContent: text }));
@@ -511,15 +512,15 @@ function showPlace(place) {
     if (place.note) add('p', place.note);
     for (const { label, url } of place.links) Object.assign(add('a', label), { href: url, target: '_blank', rel: 'noopener' });
   }
-  $('where').hidden = !place;
   $('where').setAttribute('aria-pressed', state.mapped);
   layout();
 }
 
 const MAP_SPACE = 280, WIDE = 1000;
-const wantsMap = () => !!state.place && state.mapped && state.mode !== 'crop';
+// The panel with the texts shows the place as well.
+const wantsMap = () => !!state.place && state.mapped && state.mode !== 'crop' && !($('stage').classList.contains('reading') && state.panel === 'texts');
 
-// Beside the picture on wide screens, under it on an upright full screen, else in a panel.
+// Beside the picture on wide screens, under it on an upright full screen, else only in the panel.
 function placeMap(width, height) {
   const stage = $('stage'), full = document.fullscreenElement === stage, wanted = wantsMap();
   const pad = getComputedStyle(stage), [left, right, top, bottom] = ['Left', 'Right', 'Top', 'Bottom'].map(side => parseFloat(pad[`padding${side}`]));
@@ -528,8 +529,7 @@ function placeMap(width, height) {
     && bottom + (stage.clientHeight - top - bottom - height) / 2 >= 230;
   $('map').hidden = !wanted || !(beside || under);
   $('map').classList.toggle('under', !beside);
-  $('place').hidden = !wanted || beside;
-  $('texts').firstElementChild.hidden = !wanted || beside;
+  $('where').hidden = !state.place || !(full || stage.clientWidth >= WIDE);
 }
 
 // One side panel at a time. The choice stays when an image has nothing to show in it.
@@ -647,8 +647,9 @@ function showTwin(item) {
 function showSimilar(info) {
   const find = ids => (ids || []).map(id => collection.items.find(i => i.id === id)).filter(Boolean);
   const twins = find(info && info.twins), items = [...twins, ...find(info && info.similar)];
-  $('similar').hidden = $('alike').hidden = $('compare').hidden = !items.length;
-  for (const box of [$('similar'), $('alike')]) box.lastElementChild.replaceChildren(...items.map(i => twins.includes(i) ? showTwin(i) : showItem(i)));
+  $('alike').hidden = $('compare').hidden = !items.length;
+  $('compare').textContent = `Similar (${items.length})`;
+  $('alike').lastElementChild.replaceChildren(...items.map(i => twins.includes(i) ? showTwin(i) : showItem(i)));
   $('alike').scrollTop = 0;
   showPanel();
 }
@@ -733,7 +734,7 @@ async function loadCollection(url) {
   }
 }
 
-for (const box of [$('items'), $('similar'), $('alike')]) box.addEventListener('click', e => {
+for (const box of [$('items'), $('alike')]) box.addEventListener('click', e => {
   const a = e.target.closest('a');
   if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault();
@@ -797,6 +798,11 @@ addEventListener('popstate', () => {
 
 function hint(text) { $('hint').textContent = text; }
 
+// Smooth needs no instructions, the others do.
+const showHint = () => hint(state.mode === 'smooth' ? '' : HINTS[state.mode]);
+const modeButtons = document.querySelectorAll('[data-mode]');
+for (const b of modeButtons) b.title = HINTS[b.dataset.mode];
+
 // Shows what the page is waiting for, null when it is done.
 function busy(step, fraction = null) {
   $('busy').hidden = step === null;
@@ -811,7 +817,7 @@ function setMode(mode) {
   state.mode = mode;
   state.dirty = true;
   if (mode !== 'crop') state.view = mode;
-  for (const b of $('modes').children) b.setAttribute('aria-pressed', b.dataset.mode === mode);
+  for (const b of modeButtons) b.setAttribute('aria-pressed', b.dataset.mode === mode);
   for (const l of document.querySelectorAll('[data-for]')) l.hidden = !l.dataset.for.split(' ').includes(mode);
   if (state.speed[mode]) $('speed').value = state.speed[mode];
   $('png').hidden = mode === 'crop';
@@ -821,7 +827,7 @@ function setMode(mode) {
   cardCanvas.hidden = mode !== 'crop';
   view.classList.toggle('drag', mode === 'tilt');
   if (mode === 'tilt') startTilt();
-  hint(HINTS[mode]);
+  showHint();
   showColor();
   layout();
 }
@@ -929,7 +935,7 @@ async function startTilt() {
   window.addEventListener('deviceorientation', onTilt);
 }
 
-$('modes').addEventListener('click', async e => {
+$('controls').addEventListener('click', async e => {
   const mode = e.target.dataset.mode;
   if (!mode) return;
   if (state.cropped && mode !== 'crop') {
@@ -943,6 +949,13 @@ $('speed').addEventListener('input', e => { state.speed[state.mode] = +e.target.
 $('focus').addEventListener('input', () => { state.dirty = true; });
 $('size').addEventListener('input', layout);
 for (const id of ['speed', ...SLIDERS]) $(id).addEventListener('change', saveSettings);
+$('more').addEventListener('click', e => { if (e.target.closest('button')) $('more').open = false; });
+addEventListener('pointerdown', e => { if (!e.target.closest('#more')) $('more').open = false; });
+addEventListener('keydown', e => {
+  if (e.key !== 'Escape' || !$('more').open) return;
+  $('more').open = false;
+  $('more').firstElementChild.focus();
+});
 $('swap').addEventListener('click', () => {
   state.swap = !state.swap;
   refresh();
@@ -1009,7 +1022,7 @@ $('gif').addEventListener('click', async () => {
     frames.push(ctx.getImageData(0, 0, c.width, c.height).data);
   }
   save(new Blob([encodeGif(frames, c.width, c.height, delay, isColored())], { type: 'image/gif' }), 'iiif-stereoviewer.gif');
-  hint(HINTS[state.mode]);
+  showHint();
 });
 
 $('iiif').addEventListener('submit', e => {

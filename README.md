@@ -78,6 +78,8 @@ Set the port or color strength with `make serve PORT=9000` or `make color SATURA
 
 ## Options
 
+The less common ones are under More.
+
 - Focus: the depth that stands still
 - Depth: the strength of the effect in Smooth and Tilt
 - Size: the width of the pair in Parallel and Cross-eyed
@@ -88,11 +90,11 @@ Set the port or color strength with `make serve PORT=9000` or `make color SATURA
 - Map: show where the picture was taken, with links to sources, if the place is known
 - Save PNG, Save GIF: export the current view
 
-The search also covers numbers, texts and places. They come from three files next to the collection: `china-numbers.tsv`, `china-texts.json` and `china-places.json`. Run `bin/make-collection.js` after a change. In full screen, the Text button shows the texts of an image. Click on a text to see where it is. Choose "With text" or "On the map" in the panel to list only the images that have texts or a place. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
+The search also covers numbers, texts and places. They come from three files next to the collection: `china-numbers.tsv`, `china-texts.json` and `china-places.json`. Run `bin/make-collection.js` after a change. The Text button shows the texts of an image, and the place if it is known. Click on a text to see where it is. Choose "With text" or "On the map" in the panel to list only the images that have texts or a place. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
 
 ## Similar scenes
 
-Below an image are links to similar scenes: other prints of the photograph, and images of the same place or subject. They are found by comparing the thumbnails with the [DINOv2](https://github.com/facebookresearch/dinov2) model, not by hand. In full screen, the Similar button shows them beside the image. The result is kept in `collections/china-similar.json`. Prints of the same photograph come first, with the number on the plate. They are listed in `collections/china-twins.json`, which can be edited by hand. To compute the similar scenes again, after adding images:
+The Similar button shows links to similar scenes: other prints of the photograph, and images of the same place or subject. They are found by comparing the thumbnails with the [DINOv2](https://github.com/facebookresearch/dinov2) model, not by hand. The result is kept in `collections/china-similar.json`. Prints of the same photograph come first, with the number on the plate. They are listed in `collections/china-twins.json`, which can be edited by hand. To compute the similar scenes again, after adding images:
 
 ```
 bin/make-similar.js collections/china.json

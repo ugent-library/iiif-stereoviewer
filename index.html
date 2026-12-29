@@ -56,15 +56,14 @@
   @media (prefers-reduced-motion: reduce) { #progress.waiting { animation-duration: 4s; } }
   #stage .logo { display: none; position: absolute; top: 12px; left: 12px; }
   #stage:fullscreen .logo { display: block; }
-  #caption { display: none; position: absolute; right: 12px; bottom: 12px; margin: 0; padding: 6px 12px; border-radius: 8px;
+  #caption { position: absolute; right: 12px; bottom: 12px; margin: 0; padding: 6px 12px; border-radius: 8px;
              max-width: calc(50% - 24px); background: rgb(27 23 20 / .8); color: var(--accent); font-size: .875rem; }
   #name { display: none; position: absolute; left: 12px; bottom: 12px; margin: 0; padding: 6px 12px; border-radius: 8px;
           max-width: calc(100% - 24px); background: rgb(27 23 20 / .8); font-size: .875rem; overflow-wrap: anywhere; }
-  #stage:fullscreen #caption, #stage:fullscreen #name { display: block; }
-  #read, #compare { display: none; }
-  #stage:fullscreen :is(#read, #compare) { display: inline-flex; }
+  #stage:fullscreen #name { display: block; }
   .side { display: none; position: absolute; right: 12px; top: 68px; bottom: 12px; width: min(340px, 40%); padding: 0 16px 12px; overflow-y: auto; border-radius: 8px; background: var(--panel); }
-  #stage:fullscreen .side.open { display: block; }
+  .side.open { display: block; }
+  #stage.reading { min-height: max(45vh, 320px); }
   #alike ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
   .texts p { margin: 12px 0 0; overflow-wrap: anywhere; }
   .texts button { display: block; width: 100%; min-height: 0; margin: 4px 0 0; padding: 8px 12px; text-align: left; overflow-wrap: anywhere;
@@ -87,14 +86,7 @@
   .place strong { display: block; }
   .place p { margin: 2px 0 0; color: var(--dim); }
   .place a { display: block; padding: 4px 0; color: var(--accent); overflow-wrap: anywhere; }
-  #place { max-width: 30rem; margin: 0 auto 10px; font-size: .875rem; }
-  #place summary { text-align: center; cursor: pointer; }
-  #about { max-width: 44rem; margin: 0 auto 10px; font-size: .875rem; }
-  #about summary { text-align: center; cursor: pointer; }
-  #similar { margin: 0 auto 10px; font-size: .875rem; }
-  #similar summary { text-align: center; cursor: pointer; }
-  #similar ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none; }
-  #similar li { width: 112px; }
+  .texts .place { margin-top: 12px; font-size: .875rem; }
   .cards small { display: block; color: var(--accent); }
   .turn { display: none; position: absolute; top: 50%; transform: translateY(-50%); width: 56px; height: 88px; padding: 0 0 6px;
           justify-content: center; font-size: 2.5rem; opacity: .6; }
@@ -105,21 +97,24 @@
   #prev { left: 12px; }
   #next { right: 12px; }
   @media (orientation: landscape) {
-    #stage:fullscreen.reading { padding-right: calc(min(340px, 40%) + 92px); }
-    #stage:fullscreen.reading #caption { right: calc(min(340px, 40%) + 24px); max-width: 30%; }
-    #stage:fullscreen.reading #next { right: calc(min(340px, 40%) + 24px); }
+    #stage.reading { padding-right: calc(min(340px, 40%) + 92px); }
+    #stage.reading #caption { right: calc(min(340px, 40%) + 24px); max-width: 30%; }
+    #stage.reading #next { right: calc(min(340px, 40%) + 24px); }
   }
   @media (orientation: portrait) {
-    #caption { top: 88px; bottom: auto; max-width: calc(100% - 24px); }
-    .side { top: auto; left: 12px; width: auto; bottom: 76px; height: 42%; }
+    #stage:fullscreen #caption { top: 88px; bottom: auto; left: auto; right: 12px; transform: none; max-width: calc(100% - 24px); }
+    #caption { left: 50%; right: auto; bottom: 14px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 184px); text-align: center; }
+    .side { top: auto; left: 12px; width: auto; bottom: 76px; height: 240px; }
+    #stage:fullscreen .side { height: 42%; }
     #stage.turns { padding: var(--top) 12px 76px; min-height: min(70vh, calc(100vw + 120px)); }
     #name { left: 50%; bottom: 22px; transform: translateX(-50%); max-width: calc(100% - 184px); text-align: center; }
+    #stage.reading { min-height: calc(min(70vh, 100vw + 120px) + 250px); padding-bottom: 326px; }
     #stage:fullscreen.reading { padding: 128px 12px calc(42vh + 88px); }
     .turn { top: auto; bottom: 10px; transform: none; width: 72px; height: 56px; }
   }
   @media (max-width: 480px) {
-    #stage:fullscreen #tools { gap: 6px; }
-    #stage:fullscreen #tools button { padding: 8px 6px; font-size: .875rem; }
+    #tools { gap: 6px; }
+    #tools button { padding: 8px 6px; font-size: .875rem; }
   }
   #view, #card { display: block; touch-action: none; }
   #view.drag { cursor: ew-resize; }
@@ -130,23 +125,38 @@
   #iiif label { flex-basis: 100%; }
   #iiif input { flex: 1; min-width: 0; min-height: 44px; padding: 8px 12px; border: 1px solid #54483d; border-radius: 8px;
            background: var(--panel); color: var(--ink); font: inherit; }
-  #note { margin: 0 auto 10px; text-align: center; color: var(--accent); font-size: .875rem; }
-  #source { max-width: 42rem; margin: 0 auto 10px; text-align: center; overflow-wrap: anywhere; }
+  #source { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 12px; margin: 0 auto 8px; font-size: .875rem; overflow-wrap: anywhere; }
   #source a { color: var(--accent); }
-  #source strong { margin-right: 8px; }
-  #source details { color: var(--dim); font-size: .875rem; }
-  #source summary { min-height: 32px; cursor: pointer; }
-  #source details p { margin: 0 0 8px; text-align: left; white-space: pre-line; }
+  #source details { color: var(--dim); }
+  #source details[open] { flex-basis: 100%; max-width: 42rem; }
+  #source summary { cursor: pointer; }
+  #source details p { margin: 4px 0 8px; text-align: left; white-space: pre-line; }
   body.over #stage { outline: 3px solid var(--accent); outline-offset: -6px; }
   #panel { background: var(--panel); padding: 12px 16px; }
-  .row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 10px; }
+  #controls, #modes, #sliders { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 16px; }
+  #modes { gap: 8px; }
+  #more { position: relative; }
+  #more summary { list-style: none; }
+  #more summary::-webkit-details-marker { display: none; }
+  #more summary::after { content: ''; margin-left: 8px; border: 5px solid transparent; border-top: 0; border-bottom-color: currentColor; }
+  #more > div { position: absolute; right: 0; bottom: calc(100% + 8px); z-index: 1; display: grid; gap: 6px; width: 160px; padding: 8px;
+                border: 1px solid #54483d; border-radius: 8px; background: var(--panel); box-shadow: 0 4px 16px rgb(0 0 0 / .5); }
   button, .button { min-height: 44px; padding: 8px 14px; border: 1px solid #54483d; border-radius: 8px;
            background: #372f28; color: var(--ink); font: inherit; cursor: pointer; display: inline-flex; align-items: center; }
   button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #1b1714; }
-  button:focus-visible, input:focus-visible, select:focus-visible, .button:focus-within { outline: 2px solid var(--ink); outline-offset: 2px; }
+  button:focus-visible, input:focus-visible, select:focus-visible, .button:focus-within, .button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
   label.slider { display: flex; align-items: center; gap: 8px; color: var(--dim); }
-  label.slider input { width: 130px; min-height: 32px; accent-color: var(--accent); }
-  #hint { margin: 0 auto 10px; max-width: 42rem; min-height: 1.4em; text-align: center; color: var(--dim); }
+  label.slider input { width: 110px; min-height: 32px; accent-color: var(--accent); }
+  #hint { margin: 0 auto 8px; max-width: 42rem; text-align: center; color: var(--dim); font-size: .875rem; }
+  #hint:empty { margin: 0; }
+  @media (max-width: 600px) {
+    #modes { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; }
+    #modes button { justify-content: center; padding: 8px 4px; }
+    #controls { flex-wrap: wrap; }
+    #sliders { flex: 1; flex-wrap: nowrap; }
+    label.slider { flex: 1; min-width: 0; flex-direction: column; gap: 0; font-size: .875rem; }
+    label.slider input { width: 100%; }
+  }
 </style>
 </head>
 <body>
@@ -210,35 +220,34 @@
 </main>
 <section id="panel">
   <div id="source" hidden></div>
-  <details id="place" open hidden><summary>Place</summary><div class="place"></div></details>
-  <details id="about" hidden><summary>Text in the image</summary><div></div></details>
-  <details id="similar" open hidden><summary>Similar scenes</summary><ul class="cards"></ul></details>
-  <p id="note" hidden>The colors are guesses, not a historical record.</p>
   <p id="hint" role="status"></p>
   <div id="controls" hidden>
-    <div class="row" id="modes">
+    <div id="modes">
       <button data-mode="wiggle">Wiggle</button>
       <button data-mode="smooth">Smooth</button>
       <button data-mode="tilt">Tilt</button>
       <button data-mode="parallel">Parallel</button>
       <button data-mode="cross">Cross-eyed</button>
       <button data-mode="anaglyph">Anaglyph</button>
-      <button data-mode="crop">Crop</button>
     </div>
-    <div class="row">
+    <div id="sliders">
       <label class="slider" data-for="wiggle smooth">Speed <input id="speed" type="range" min="0.3" max="6" step="0.1"></label>
       <label class="slider" data-for="smooth tilt">Depth <input id="depth" type="range" min="0.2" max="4" step="0.1" value="1.5"></label>
       <label class="slider" data-for="wiggle smooth tilt parallel cross anaglyph">Focus <input id="focus" type="range" min="0" max="1" step="0.01" value="0.5"></label>
       <label class="slider" data-for="parallel cross">Size <input id="size" type="range" min="160" max="1600" step="10" value="440"></label>
     </div>
-    <div class="row">
-      <button id="where" aria-pressed="true" hidden>Map</button>
-      <button id="swap" aria-pressed="false">Swap eyes</button>
-      <button id="mirror" aria-pressed="false">Mirror</button>
-      <button id="png">Save PNG</button>
-      <button id="gif">Save GIF</button>
-      <button id="open">Open other</button>
-    </div>
+    <details id="more">
+      <summary class="button">More</summary>
+      <div>
+        <button id="where" aria-pressed="true" hidden>Map</button>
+        <button id="swap" aria-pressed="false">Swap eyes</button>
+        <button id="mirror" aria-pressed="false">Mirror</button>
+        <button data-mode="crop">Crop</button>
+        <button id="png">Save PNG</button>
+        <button id="gif">Save GIF</button>
+        <button id="open">Open other</button>
+      </div>
+    </details>
   </div>
 </section>
 </div>
