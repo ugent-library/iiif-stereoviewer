@@ -1,4 +1,20 @@
 {
+ "BIB.FOT.006107": {
+  "description": "Two bearers carry a closed sedan chair along a wide road with a white fence. A person in a long dark robe walks beside it, a rickshaw follows. Behind them stands a warning sign in two languages.",
+  "texts": [
+   {
+    "place": "Warning sign",
+    "text": "小心 ATTENTION",
+    "meaning": "Be careful (Chinese), attention (French or English)",
+    "region": [
+     29.19,
+     42.59,
+     1.94,
+     4.81
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006123": {
   "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
  },
@@ -2650,6 +2666,22 @@
  },
  "BIB.GLAS.010845": {
   "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
+ },
+ "BIB.GLAS.010848": {
+  "description": "Two bearers carry a closed sedan chair along a wide road with a white fence. A person in a long dark robe walks beside it, a rickshaw follows. Behind them stands a warning sign in two languages.",
+  "texts": [
+   {
+    "place": "Warning sign",
+    "text": "小心 ATTENTION",
+    "meaning": "Be careful (Chinese), attention (French or English)",
+    "region": [
+     13.11,
+     38.66,
+     2.31,
+     6.9
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010851": {
   "description": "A smiling street seller, probably of medicine, behind a table with bottles, jars, roots and a small figure on a block. Above the table hang an umbrella and a cloth with printed letters, probably from an old sack. The poster behind the cloth names a street in Hankou. The sheet on the wall is an official notice of Hankou, of which only the heading is readable. The same photograph as BIB.FOT.006210.",

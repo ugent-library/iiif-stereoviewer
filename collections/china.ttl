@@ -1867,6 +1867,30 @@
     schema:height 1452;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006107-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291358450009161/canvas/13291369880009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006107-description-body-1.
+:BIB.FOT.006107-description-body-1 a oa:TextualBody;
+    rdf:value "Two bearers carry a closed sedan chair along a wide road with a white fence. A person in a long dark robe walks beside it, a rickshaw follows. Behind them stands a warning sign in two languages."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006107-text-1 a oa:Annotation;
+    rdfs:label "Warning sign"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291358450009161/canvas/13291369880009161?iiifVersion=3#xywh=847,618,56,70>;
+    oa:hasBody :BIB.FOT.006107-text-1-body-1, :BIB.FOT.006107-text-1-body-2.
+:BIB.FOT.006107-text-1-body-1 a oa:TextualBody;
+    rdf:value "小心 ATTENTION"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006107-text-1-body-2 a oa:TextualBody;
+    rdf:value "Be careful (Chinese), attention (French or English)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291358450009161/canvas/13291369880009161?iiifVersion=3#xywh=847,618,56,70> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291358450009161/canvas/13291369880009161?iiifVersion=3>.
 :photograph-BIB.FOT.006108 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -17402,6 +17426,30 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010848-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293102500009161/canvas/13293114670009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010848-description-body-1.
+:BIB.GLAS.010848-description-body-1 a oa:TextualBody;
+    rdf:value "Two bearers carry a closed sedan chair along a wide road with a white fence. A person in a long dark robe walks beside it, a rickshaw follows. Behind them stands a warning sign in two languages."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010848-text-1 a oa:Annotation;
+    rdfs:label "Warning sign"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293102500009161/canvas/13293114670009161?iiifVersion=3#xywh=913,1040,161,186>;
+    oa:hasBody :BIB.GLAS.010848-text-1-body-1, :BIB.GLAS.010848-text-1-body-2.
+:BIB.GLAS.010848-text-1-body-1 a oa:TextualBody;
+    rdf:value "小心 ATTENTION"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010848-text-1-body-2 a oa:TextualBody;
+    rdf:value "Be careful (Chinese), attention (French or English)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293102500009161/canvas/13293114670009161?iiifVersion=3#xywh=913,1040,161,186> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293102500009161/canvas/13293114670009161?iiifVersion=3>.
 :BIB.GLAS.010849 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010849";
     schema:identifier "BIB.GLAS.010849", "archive.ugent.be:CA491136-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794838", :BIB.GLAS.010849-number;
