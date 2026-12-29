@@ -17,9 +17,9 @@ const MODEL = {
   sha256: '57976ad3000f7028a63b0cdef433a369e8dadbaee93af48db510923e1d83c808',
 };
 const SIZE = 512;
-const WEAK = 6; // mean chroma below which a photo counts as nearly gray
-const BLUR = 1.6;
-const TRIM = 0.025, PART = 0.6; // border left out and size of the enlarged parts, for --detail
+const WEAK = 8; // variety of color below which a photo counts as nearly gray
+const BLUR = 1.6, SOFT = 3;
+const TRIM = 0.025, PART = 0.6; // border left out, and size of the enlarged parts for --detail
 const STRONG = 28; // chroma that detailed colors do not pass
 
 const USAGE = `Usage: colorize [options] <card> [output]
@@ -136,10 +136,26 @@ async function predictDetail(sharp, ort, session, card, rect) {
   return out;
 }
 
-function chroma(colors) {
+// Spread of the colors. An even haze over the photo counts as none.
+function variety(colors) {
   let sum = 0;
-  for (const [a, b] of colors) for (let i = 0; i < a.length; i++) sum += Math.hypot(a[i], b[i]) / a.length;
+  for (const channels of colors) {
+    let spread = 0;
+    for (const c of channels) {
+      const mean = c.reduce((t, v) => t + v, 0) / c.length;
+      spread += c.reduce((t, v) => t + (v - mean) ** 2, 0) / c.length;
+    }
+    sum += Math.sqrt(spread);
+  }
   return sum / colors.length;
+}
+
+// Colors from the photo without its border and grain, which can make the model leave it gray.
+async function predictSoft(sharp, ort, session, card, rect) {
+  const box = { x: Math.round(rect.x + TRIM * rect.w), y: Math.round(rect.y + TRIM * rect.h), w: Math.round((1 - 2 * TRIM) * rect.w), h: Math.round((1 - 2 * TRIM) * rect.h) };
+  const ab = await predict(ort, session, await gray(sharp, card, box, SIZE, SIZE, SOFT));
+  const at = v => ((v + 0.5) / SIZE - TRIM) / (1 - 2 * TRIM) * SIZE - 0.5;
+  return ab.map(c => Float32Array.from({ length: SIZE * SIZE }, (_, i) => sample(c, SIZE, SIZE, at(i % SIZE), at(Math.floor(i / SIZE)))));
 }
 
 // Gives matching points the same color, so both eyes agree. Where the left photo
@@ -216,18 +232,17 @@ async function colorize(sharp, ort, session, card, { detail = false, tints = [] 
     return { x, y, w: Math.min(width - x, Math.round(r.w * up)), h: Math.min(height - y, Math.round(r.h * up)) };
   });
 
-  const guess = async blur => {
+  const guess = async look => {
     const colors = [];
-    for (const rect of rects) colors.push(await predict(ort, session, await gray(sharp, card, rect, SIZE, SIZE, blur)));
+    for (const rect of rects) colors.push(await look(rect));
     return colors;
   };
-  let colors = [];
-  if (detail) for (const rect of rects) colors.push(await predictDetail(sharp, ort, session, card, rect));
-  else colors = await guess();
-  // Sharp grain can make the model leave a photo gray. A slight blur often helps.
-  if (!detail && chroma(colors) < WEAK) {
-    const retry = await guess(BLUR);
-    if (chroma(retry) > chroma(colors)) colors = retry;
+  let colors = await guess(detail
+    ? rect => predictDetail(sharp, ort, session, card, rect)
+    : async rect => predict(ort, session, await gray(sharp, card, rect, SIZE, SIZE)));
+  if (!detail && variety(colors) < WEAK) {
+    const retry = await guess(rect => predictSoft(sharp, ort, session, card, rect));
+    if (variety(retry) > variety(colors)) colors = retry;
   }
 
   if (tints.length) for (const [i, rect] of rects.entries()) {
