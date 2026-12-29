@@ -16537,6 +16537,53 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Brick gate with three arches and tiled roofs, standing in the water beside walled buildings, probably a temple. On the bank are a dog, a person in a hat, probably with a gun on the back, and a smaller figure in a dark coat or dress."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461360009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461360009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the middle arch, right to left, in seal script"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "眾…之門",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Gate of all ... (first character uncertain, second not readable). Perhaps 眾妙之門, \"gate of all mysteries\", from the Daodejing",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461360009161/manifest?iiifVersion=3#xywh=pct:22.4,40.5,4.8,4.6"
+      }
+     ]
+    }
    ]
   },
   {

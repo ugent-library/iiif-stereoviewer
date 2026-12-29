@@ -216,6 +216,22 @@
    }
   ]
  },
+ "BIB.FOT.006274": {
+  "description": "Brick gate with three arches and tiled roofs, standing in the water beside walled buildings, probably a temple. On the bank are a dog, a person in a hat, probably with a gun on the back, and a smaller figure in a dark coat or dress.",
+  "texts": [
+   {
+    "place": "Board above the middle arch, right to left, in seal script",
+    "text": "眾…之門",
+    "meaning": "Gate of all ... (first character uncertain, second not readable). Perhaps 眾妙之門, \"gate of all mysteries\", from the Daodejing",
+    "region": [
+     22.4,
+     40.5,
+     4.8,
+     4.6
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006350": {
   "description": "Stall of a fortune teller under an awning. He sits writing at the table, a customer with a cap stands in front of it. The banner carries his name and what he offers. Large characters are painted on the wall at the right.",
   "texts": [
