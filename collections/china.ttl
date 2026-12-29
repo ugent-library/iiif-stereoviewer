@@ -56,6 +56,15 @@
 :place-stupa-at-the-yellow-crane-tower-wuchang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5469;
     schema:longitude 114.2969.
+:place-dazhimen-station-hankou-wuhan a schema:Place;
+    schema:name "Dazhimen station, Hankou (Wuhan)"@en;
+    schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign reads HAN-KOW-VILLE. The station building is still there."@en;
+    schema:geo :place-dazhimen-station-hankou-wuhan-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q10935672>;
+    rdfs:seeAlso <https://en.wikipedia.org/wiki/Dazhimen_railway_station>.
+:place-dazhimen-station-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5966;
+    schema:longitude 114.292.
 :place-lijiazhai-station-henan a schema:Place;
     schema:name "Lijiazhai station, Henan"@en;
     schema:description "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI."@en;
@@ -190,6 +199,14 @@
 :place-russian-municipal-council-and-police-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5905;
     schema:longitude 114.2935.
+:place-jingjie-tang-home-for-widows-hanyang-wuhan a schema:Place;
+    schema:name "Jingjie Tang, home for widows, Hanyang (Wuhan)"@en;
+    schema:description "Founded in 1866 by the prefect Zhong Qianjun at the east gate of Hanyang, according to the district gazetteer. The outer couplet on the arch matches a pillar that was found there. No longer standing, the place on the map is approximate."@en;
+    schema:geo :place-jingjie-tang-home-for-widows-hanyang-wuhan-point;
+    rdfs:seeAlso <http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1113/category_id/435522.html>, <https://wapbaike.baidu.com/tashuo/browse/content?id=caaff993d6061488ab7394e7>.
+:place-jingjie-tang-home-for-widows-hanyang-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.55;
+    schema:longitude 114.275.
 :place-guiyuan-temple-hanyang-wuhan a schema:Place;
     schema:name "Guiyuan temple, Hanyang (Wuhan)"@en;
     schema:description "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."@en;
@@ -4472,6 +4489,75 @@
     schema:height 1428;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006221-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006221-description-body-1.
+:BIB.FOT.006221-description-body-1 a oa:TextualBody;
+    rdf:value "Vegetable market in front of a row of shops. Baskets with lotus roots and greens on wooden trestles, a customer in a white coat, and someone looking out of a window above."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006221-text-1 a oa:Annotation;
+    rdfs:label "Hanging sign at the left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3#xywh=402,640,22,68>;
+    oa:hasBody :BIB.FOT.006221-text-1-body-1, :BIB.FOT.006221-text-1-body-2.
+:BIB.FOT.006221-text-1-body-1 a oa:TextualBody;
+    rdf:value "進呈小菜"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006221-text-1-body-2 a oa:TextualBody;
+    rdf:value "Pickles and side dishes, fit to offer to the court. The first character is uncertain"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3#xywh=402,640,22,68> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3>.
+:BIB.FOT.006221-text-2 a oa:Annotation;
+    rdfs:label "Narrow sign under the awning"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3#xywh=503,652,20,49>;
+    oa:hasBody :BIB.FOT.006221-text-2-body-1, :BIB.FOT.006221-text-2-body-2.
+:BIB.FOT.006221-text-2-body-1 a oa:TextualBody;
+    rdf:value "浙名酒"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006221-text-2-body-2 a oa:TextualBody;
+    rdf:value "Famous wines of Zhejiang. The last character is partly hidden behind a pole"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3#xywh=503,652,20,49> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3>.
+:BIB.FOT.006221-text-3 a oa:Annotation;
+    rdfs:label "Board under the awning, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3#xywh=645,632,49,37>;
+    oa:hasBody :BIB.FOT.006221-text-3-body-1, :BIB.FOT.006221-text-3-body-2.
+:BIB.FOT.006221-text-3-body-1 a oa:TextualBody;
+    rdf:value "福泰…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006221-text-3-body-2 a oa:TextualBody;
+    rdf:value "Futai…, probably the name of the shop. The rest is hidden behind a pole"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3#xywh=645,632,49,37> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3>.
+:BIB.FOT.006221-text-4 a oa:Annotation;
+    rdfs:label "Sign beside the window"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3#xywh=854,577,26,53>;
+    oa:hasBody :BIB.FOT.006221-text-4-body-1, :BIB.FOT.006221-text-4-body-2.
+:BIB.FOT.006221-text-4-body-1 a oa:TextualBody;
+    rdf:value "…煙局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006221-text-4-body-2 a oa:TextualBody;
+    rdf:value "Tobacco or opium shop. The characters above are not clear"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3#xywh=854,577,26,53> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/canvas/13291395070009161?iiifVersion=3>.
 :photograph-BIB.FOT.006222 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -13682,6 +13768,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-jingjie-tang-home-for-widows-hanyang-wuhan;
     schema:workExample :BIB.GLAS.010745, :BIB.GLAS.010801.
 :BIB.GLAS.010745 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010745";
@@ -13699,6 +13786,150 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010745-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010745-description-body-1.
+:BIB.GLAS.010745-description-body-1 a oa:TextualBody;
+    rdf:value "Stone memorial arch of the Jingjie Tang, a home for widows in Hanyang. Stone lions at its feet, washing on a line in front of it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010745-text-1 a oa:Annotation;
+    rdfs:label "Board in the middle, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1372,1250,445,183>;
+    oa:hasBody :BIB.GLAS.010745-text-1-body-1, :BIB.GLAS.010745-text-1-body-2.
+:BIB.GLAS.010745-text-1-body-1 a oa:TextualBody;
+    rdf:value "名節完全"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010745-text-1-body-2 a oa:TextualBody;
+    rdf:value "Good name and chastity, both kept whole"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1372,1250,445,183> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3>.
+:BIB.GLAS.010745-text-2 a oa:Annotation;
+    rdfs:label "Board at the right, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=993,1864,261,131>;
+    oa:hasBody :BIB.GLAS.010745-text-2-body-1, :BIB.GLAS.010745-text-2-body-2.
+:BIB.GLAS.010745-text-2-body-1 a oa:TextualBody;
+    rdf:value "履潔"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010745-text-2-body-2 a oa:TextualBody;
+    rdf:value "Walking in purity"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=993,1864,261,131> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3>.
+:BIB.GLAS.010745-text-3 a oa:Annotation;
+    rdfs:label "Board at the left, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1938,1808,227,139>;
+    oa:hasBody :BIB.GLAS.010745-text-3-body-1, :BIB.GLAS.010745-text-3-body-2.
+:BIB.GLAS.010745-text-3-body-1 a oa:TextualBody;
+    rdf:value "懷清"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010745-text-3-body-2 a oa:TextualBody;
+    rdf:value "Cherishing purity"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1938,1808,227,139> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3>.
+:BIB.GLAS.010745-text-4 a oa:Annotation;
+    rdfs:label "Upper couplet, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1259,1242,96,457>;
+    oa:hasBody :BIB.GLAS.010745-text-4-body-1, :BIB.GLAS.010745-text-4-body-2.
+:BIB.GLAS.010745-text-4-body-1 a oa:TextualBody;
+    rdf:value "九天恩詔傳楓陛"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010745-text-4-body-2 a oa:TextualBody;
+    rdf:value "From the highest heaven the edict of grace comes down from the palace"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1259,1242,96,457> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3>.
+:BIB.GLAS.010745-text-5 a oa:Annotation;
+    rdfs:label "Upper couplet, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1860,1233,87,470>;
+    oa:hasBody :BIB.GLAS.010745-text-5-body-1, :BIB.GLAS.010745-text-5-body-2.
+:BIB.GLAS.010745-text-5-body-1 a oa:TextualBody;
+    rdf:value "萬古綱常重柏舟"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010745-text-5-body-2 a oa:TextualBody;
+    rdf:value "For all ages the moral order honors the \"Cypress Boat\", an old song about a faithful widow"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1860,1233,87,470> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3>.
+:BIB.GLAS.010745-text-6 a oa:Annotation;
+    rdfs:label "Middle couplet, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1272,1864,87,544>;
+    oa:hasBody :BIB.GLAS.010745-text-6-body-1, :BIB.GLAS.010745-text-6-body-2.
+:BIB.GLAS.010745-text-6-body-1 a oa:TextualBody;
+    rdf:value "矢志勵冰霜廣厦宏開資庇廕"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010745-text-6-body-2 a oa:TextualBody;
+    rdf:value "Their vow is firm as ice and frost: a great house opens wide to give them shelter"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1272,1864,87,544> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3>.
+:BIB.GLAS.010745-text-7 a oa:Annotation;
+    rdfs:label "Middle couplet, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1864,1830,87,544>;
+    oa:hasBody :BIB.GLAS.010745-text-7-body-1, :BIB.GLAS.010745-text-7-body-2.
+:BIB.GLAS.010745-text-7-body-1 a oa:TextualBody;
+    rdf:value "聖朝多雨露恩綸下賁荷旌揚"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010745-text-7-body-2 a oa:TextualBody;
+    rdf:value "The holy dynasty is generous as rain and dew: its decree brings them honor"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=1864,1830,87,544> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3>.
+:BIB.GLAS.010745-text-8 a oa:Annotation;
+    rdfs:label "Outer couplet, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=889,1860,96,544>;
+    oa:hasBody :BIB.GLAS.010745-text-8-body-1, :BIB.GLAS.010745-text-8-body-2.
+:BIB.GLAS.010745-text-8-body-1 a oa:TextualBody;
+    rdf:value "湘水東流江上峯留斑竹淚"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010745-text-8-body-2 a oa:TextualBody;
+    rdf:value "The river Xiang flows east: the peaks above the river keep the tears on the spotted bamboo (of the widows of emperor Shun). The last character is uncertain"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=889,1860,96,544> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3>.
+:BIB.GLAS.010745-text-9 a oa:Annotation;
+    rdfs:label "Outer couplet, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=2165,1795,87,488>;
+    oa:hasBody :BIB.GLAS.010745-text-9-body-1, :BIB.GLAS.010745-text-9-body-2.
+:BIB.GLAS.010745-text-9-body-1 a oa:TextualBody;
+    rdf:value "夕陽西下城邊塔映石榴華"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010745-text-9-body-2 a oa:TextualBody;
+    rdf:value "The sun sets in the west: the pagoda beside the city wall shines on the pomegranate blossom (the Pomegranate Pagoda in Hanyang, for a wrongly executed daughter-in-law)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3#xywh=2165,1795,87,488> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3>.
 :BIB.GLAS.010746 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010746";
     schema:identifier "BIB.GLAS.010746", "archive.ugent.be:B545C6A8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794342";
@@ -15264,6 +15495,150 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010801-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010801-description-body-1.
+:BIB.GLAS.010801-description-body-1 a oa:TextualBody;
+    rdf:value "Stone memorial arch of the Jingjie Tang, a home for widows in Hanyang. Stone lions at its feet, washing on a line in front of it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010801-text-1 a oa:Annotation;
+    rdfs:label "Board in the middle, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1286,1286,472,140>;
+    oa:hasBody :BIB.GLAS.010801-text-1-body-1, :BIB.GLAS.010801-text-1-body-2.
+:BIB.GLAS.010801-text-1-body-1 a oa:TextualBody;
+    rdf:value "名節完全"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010801-text-1-body-2 a oa:TextualBody;
+    rdf:value "Good name and chastity, both kept whole"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1286,1286,472,140> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3>.
+:BIB.GLAS.010801-text-2 a oa:Annotation;
+    rdfs:label "Board at the right, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=910,1873,271,131>;
+    oa:hasBody :BIB.GLAS.010801-text-2-body-1, :BIB.GLAS.010801-text-2-body-2.
+:BIB.GLAS.010801-text-2-body-1 a oa:TextualBody;
+    rdf:value "履潔"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010801-text-2-body-2 a oa:TextualBody;
+    rdf:value "Walking in purity"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=910,1873,271,131> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3>.
+:BIB.GLAS.010801-text-3 a oa:Annotation;
+    rdfs:label "Board at the left, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1864,1829,228,131>;
+    oa:hasBody :BIB.GLAS.010801-text-3-body-1, :BIB.GLAS.010801-text-3-body-2.
+:BIB.GLAS.010801-text-3-body-1 a oa:TextualBody;
+    rdf:value "懷清"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010801-text-3-body-2 a oa:TextualBody;
+    rdf:value "Cherishing purity"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1864,1829,228,131> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3>.
+:BIB.GLAS.010801-text-4 a oa:Annotation;
+    rdfs:label "Upper couplet, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1206,1260,79,455>;
+    oa:hasBody :BIB.GLAS.010801-text-4-body-1, :BIB.GLAS.010801-text-4-body-2.
+:BIB.GLAS.010801-text-4-body-1 a oa:TextualBody;
+    rdf:value "九天恩詔傳楓陛"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010801-text-4-body-2 a oa:TextualBody;
+    rdf:value "From the highest heaven the edict of grace comes down from the palace"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1206,1260,79,455> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3>.
+:BIB.GLAS.010801-text-5 a oa:Annotation;
+    rdfs:label "Upper couplet, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1780,1257,79,458>;
+    oa:hasBody :BIB.GLAS.010801-text-5-body-1, :BIB.GLAS.010801-text-5-body-2.
+:BIB.GLAS.010801-text-5-body-1 a oa:TextualBody;
+    rdf:value "萬古綱常重柏舟"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010801-text-5-body-2 a oa:TextualBody;
+    rdf:value "For all ages the moral order honors the \"Cypress Boat\", an old song about a faithful widow"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1780,1257,79,458> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3>.
+:BIB.GLAS.010801-text-6 a oa:Annotation;
+    rdfs:label "Middle couplet, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1206,1846,79,507>;
+    oa:hasBody :BIB.GLAS.010801-text-6-body-1, :BIB.GLAS.010801-text-6-body-2.
+:BIB.GLAS.010801-text-6-body-1 a oa:TextualBody;
+    rdf:value "矢志勵冰霜廣厦宏開資庇廕"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010801-text-6-body-2 a oa:TextualBody;
+    rdf:value "Their vow is firm as ice and frost: a great house opens wide to give them shelter"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1206,1846,79,507> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3>.
+:BIB.GLAS.010801-text-7 a oa:Annotation;
+    rdfs:label "Middle couplet, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1780,1829,79,499>;
+    oa:hasBody :BIB.GLAS.010801-text-7-body-1, :BIB.GLAS.010801-text-7-body-2.
+:BIB.GLAS.010801-text-7-body-1 a oa:TextualBody;
+    rdf:value "聖朝多雨露恩綸下賁荷旌揚"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010801-text-7-body-2 a oa:TextualBody;
+    rdf:value "The holy dynasty is generous as rain and dew: its decree brings them honor"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=1780,1829,79,499> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3>.
+:BIB.GLAS.010801-text-8 a oa:Annotation;
+    rdfs:label "Outer couplet, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=823,1858,79,507>;
+    oa:hasBody :BIB.GLAS.010801-text-8-body-1, :BIB.GLAS.010801-text-8-body-2.
+:BIB.GLAS.010801-text-8-body-1 a oa:TextualBody;
+    rdf:value "湘水東流江上峯留斑竹淚"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010801-text-8-body-2 a oa:TextualBody;
+    rdf:value "The river Xiang flows east: the peaks above the river keep the tears on the spotted bamboo (of the widows of emperor Shun). The last character is uncertain"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=823,1858,79,507> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3>.
+:BIB.GLAS.010801-text-9 a oa:Annotation;
+    rdfs:label "Outer couplet, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=2109,1811,79,490>;
+    oa:hasBody :BIB.GLAS.010801-text-9-body-1, :BIB.GLAS.010801-text-9-body-2.
+:BIB.GLAS.010801-text-9-body-1 a oa:TextualBody;
+    rdf:value "夕陽西下城邊塔映石榴華"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010801-text-9-body-2 a oa:TextualBody;
+    rdf:value "The sun sets in the west: the pagoda beside the city wall shines on the pomegranate blossom (the Pomegranate Pagoda in Hanyang, for a wrongly executed daughter-in-law)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3#xywh=2109,1811,79,490> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291588810009161/canvas/13291576630009161?iiifVersion=3>.
 :BIB.GLAS.010802 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010802";
     schema:identifier "BIB.GLAS.010802", "archive.ugent.be:C29C99E4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794791", :BIB.GLAS.010802-number;
@@ -15358,6 +15733,75 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010806-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010806-description-body-1.
+:BIB.GLAS.010806-description-body-1 a oa:TextualBody;
+    rdf:value "Vegetable market in front of a row of shops. Baskets with lotus roots and greens on wooden trestles, a customer in a white coat, and someone looking out of a window above."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010806-text-1 a oa:Annotation;
+    rdfs:label "Hanging sign at the left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3#xywh=2380,1045,42,166>;
+    oa:hasBody :BIB.GLAS.010806-text-1-body-1, :BIB.GLAS.010806-text-1-body-2.
+:BIB.GLAS.010806-text-1-body-1 a oa:TextualBody;
+    rdf:value "進呈小菜"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010806-text-1-body-2 a oa:TextualBody;
+    rdf:value "Pickles and side dishes, fit to offer to the court. The first character is uncertain"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3#xywh=2380,1045,42,166> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3>.
+:BIB.GLAS.010806-text-2 a oa:Annotation;
+    rdfs:label "Narrow sign under the awning"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3#xywh=2107,1082,38,119>;
+    oa:hasBody :BIB.GLAS.010806-text-2-body-1, :BIB.GLAS.010806-text-2-body-2.
+:BIB.GLAS.010806-text-2-body-1 a oa:TextualBody;
+    rdf:value "浙名酒"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010806-text-2-body-2 a oa:TextualBody;
+    rdf:value "Famous wines of Zhejiang. The last character is partly hidden behind a pole"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3#xywh=2107,1082,38,119> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3>.
+:BIB.GLAS.010806-text-3 a oa:Annotation;
+    rdfs:label "Board under the awning, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3#xywh=1655,1029,119,80>;
+    oa:hasBody :BIB.GLAS.010806-text-3-body-1, :BIB.GLAS.010806-text-3-body-2.
+:BIB.GLAS.010806-text-3-body-1 a oa:TextualBody;
+    rdf:value "福泰…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010806-text-3-body-2 a oa:TextualBody;
+    rdf:value "Futai…, probably the name of the shop. The rest is hidden behind a pole"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3#xywh=1655,1029,119,80> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3>.
+:BIB.GLAS.010806-text-4 a oa:Annotation;
+    rdfs:label "Sign beside the window"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3#xywh=1150,892,52,128>;
+    oa:hasBody :BIB.GLAS.010806-text-4-body-1, :BIB.GLAS.010806-text-4-body-2.
+:BIB.GLAS.010806-text-4-body-1 a oa:TextualBody;
+    rdf:value "…煙局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010806-text-4-body-2 a oa:TextualBody;
+    rdf:value "Tobacco or opium shop. The characters above are not clear"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3#xywh=1150,892,52,128> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/canvas/13293355990009161?iiifVersion=3>.
 :BIB.GLAS.010807 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010807";
     schema:identifier "BIB.GLAS.010807", "archive.ugent.be:C1D2CCE0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794796", :BIB.GLAS.010807-number;
@@ -15762,6 +16206,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-dazhimen-station-hankou-wuhan;
     schema:workExample :BIB.GLAS.010824.
 :BIB.GLAS.010824 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010824";
@@ -15782,6 +16227,60 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010824-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292712630009161/canvas/13292712570009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010824-description-body-1.
+:BIB.GLAS.010824-description-body-1 a oa:TextualBody;
+    rdf:value "Platform of Dazhimen station in Hankou, beside a long train with a sleeping car. Travelers and porters, a sedan chair, a man in European clothes and a woman with a straw hat."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010824-text-1 a oa:Annotation;
+    rdfs:label "Station sign, the Chinese right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292712630009161/canvas/13292712570009161?iiifVersion=3#xywh=493,1271,294,84>;
+    oa:hasBody :BIB.GLAS.010824-text-1-body-1, :BIB.GLAS.010824-text-1-body-2.
+:BIB.GLAS.010824-text-1-body-1 a oa:TextualBody;
+    rdf:value "HAN-KOW-VILLE 漢口大智門"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010824-text-1-body-2 a oa:TextualBody;
+    rdf:value "Hankou city, Dazhimen (Gate of Great Wisdom)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292712630009161/canvas/13292712570009161?iiifVersion=3#xywh=493,1271,294,84> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292712630009161/canvas/13292712570009161?iiifVersion=3>.
+:BIB.GLAS.010824-text-2 a oa:Annotation;
+    rdfs:label "On the first carriage"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292712630009161/canvas/13292712570009161?iiifVersion=3#xywh=2529,1641,332,79>;
+    oa:hasBody :BIB.GLAS.010824-text-2-body-1, :BIB.GLAS.010824-text-2-body-2.
+:BIB.GLAS.010824-text-2-body-1 a oa:TextualBody;
+    rdf:value "VOITURE-LIT"@und;
+    dcterms:language "und";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010824-text-2-body-2 a oa:TextualBody;
+    rdf:value "Sleeping car (French). The first letter is hidden behind a head"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292712630009161/canvas/13292712570009161?iiifVersion=3#xywh=2529,1641,332,79> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292712630009161/canvas/13292712570009161?iiifVersion=3>.
+:BIB.GLAS.010824-text-3 a oa:Annotation;
+    rdfs:label "On the same carriage, behind a rope"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292712630009161/canvas/13292712570009161?iiifVersion=3#xywh=1880,1550,66,38>;
+    oa:hasBody :BIB.GLAS.010824-text-3-body-1, :BIB.GLAS.010824-text-3-body-2.
+:BIB.GLAS.010824-text-3-body-1 a oa:TextualBody;
+    rdf:value "…EHAN"@und;
+    dcterms:language "und";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010824-text-3-body-2 a oa:TextualBody;
+    rdf:value "Probably PEHAN: Pekin-Hankow, the name of the railway"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292712630009161/canvas/13292712570009161?iiifVersion=3#xywh=1880,1550,66,38> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292712630009161/canvas/13292712570009161?iiifVersion=3>.
 :BIB.GLAS.010825 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010825";
     schema:identifier "BIB.GLAS.010825", "archive.ugent.be:C6414B76-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794814", :BIB.GLAS.010825-number;

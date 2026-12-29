@@ -184,6 +184,55 @@
    }
   ]
  },
+ "BIB.FOT.006221": {
+  "description": "Vegetable market in front of a row of shops. Baskets with lotus roots and greens on wooden trestles, a customer in a white coat, and someone looking out of a window above.",
+  "texts": [
+   {
+    "place": "Hanging sign at the left",
+    "text": "進呈小菜",
+    "meaning": "Pickles and side dishes, fit to offer to the court. The first character is uncertain",
+    "region": [
+     13.75,
+     44.79,
+     0.75,
+     4.74
+    ]
+   },
+   {
+    "place": "Narrow sign under the awning",
+    "text": "浙名酒",
+    "meaning": "Famous wines of Zhejiang. The last character is partly hidden behind a pole",
+    "region": [
+     17.19,
+     45.69,
+     0.69,
+     3.46
+    ]
+   },
+   {
+    "place": "Board under the awning, right to left",
+    "text": "福泰…",
+    "meaning": "Futai…, probably the name of the shop. The rest is hidden behind a pole",
+    "region": [
+     22.06,
+     44.28,
+     1.69,
+     2.56
+    ]
+   },
+   {
+    "place": "Sign beside the window",
+    "text": "…煙局",
+    "meaning": "Tobacco or opium shop. The characters above are not clear",
+    "region": [
+     29.19,
+     40.44,
+     0.88,
+     3.71
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006241": {
   "description": "Man seated among wooden spoons, poles and a chest with a rolled quilt, probably a traveling trader or craftsman. Notices cover the wall behind him. One is dated autumn 1907, so the photograph was taken then or later. The same photograph as BIB.GLAS.010935.",
   "texts": [
@@ -1417,6 +1466,110 @@
    }
   ]
  },
+ "BIB.GLAS.010745": {
+  "description": "Stone memorial arch of the Jingjie Tang, a home for widows in Hanyang. Stone lions at its feet, washing on a line in front of it.",
+  "texts": [
+   {
+    "place": "Board in the middle, right to left",
+    "text": "名節完全",
+    "meaning": "Good name and chastity, both kept whole",
+    "region": [
+     19.69,
+     46.27,
+     6.38,
+     6.77
+    ]
+   },
+   {
+    "place": "Board at the right, right to left",
+    "text": "履潔",
+    "meaning": "Walking in purity",
+    "region": [
+     14.25,
+     69.0,
+     3.75,
+     4.84
+    ]
+   },
+   {
+    "place": "Board at the left, right to left",
+    "text": "懷清",
+    "meaning": "Cherishing purity",
+    "region": [
+     27.81,
+     66.91,
+     3.25,
+     5.16
+    ]
+   },
+   {
+    "place": "Upper couplet, right",
+    "text": "九天恩詔傳楓陛",
+    "meaning": "From the highest heaven the edict of grace comes down from the palace",
+    "region": [
+     18.06,
+     45.95,
+     1.38,
+     16.93
+    ]
+   },
+   {
+    "place": "Upper couplet, left",
+    "text": "萬古綱常重柏舟",
+    "meaning": "For all ages the moral order honors the \"Cypress Boat\", an old song about a faithful widow",
+    "region": [
+     26.69,
+     45.63,
+     1.25,
+     17.41
+    ]
+   },
+   {
+    "place": "Middle couplet, right",
+    "text": "矢志勵冰霜廣厦宏開資庇廕",
+    "meaning": "Their vow is firm as ice and frost: a great house opens wide to give them shelter",
+    "region": [
+     18.25,
+     69.0,
+     1.25,
+     20.15
+    ]
+   },
+   {
+    "place": "Middle couplet, left",
+    "text": "聖朝多雨露恩綸下賁荷旌揚",
+    "meaning": "The holy dynasty is generous as rain and dew: its decree brings them honor",
+    "region": [
+     26.75,
+     67.71,
+     1.25,
+     20.15
+    ]
+   },
+   {
+    "place": "Outer couplet, right",
+    "text": "湘水東流江上峯留斑竹淚",
+    "meaning": "The river Xiang flows east: the peaks above the river keep the tears on the spotted bamboo (of the widows of emperor Shun). The last character is uncertain",
+    "region": [
+     12.75,
+     68.84,
+     1.38,
+     20.15
+    ]
+   },
+   {
+    "place": "Outer couplet, left",
+    "text": "夕陽西下城邊塔映石榴華",
+    "meaning": "The sun sets in the west: the pagoda beside the city wall shines on the pomegranate blossom (the Pomegranate Pagoda in Hanyang, for a wrongly executed daughter-in-law)",
+    "region": [
+     31.06,
+     66.42,
+     1.25,
+     18.06
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010746": {
   "description": "Dining hall of a Buddhist temple, with boards of thanks above the entrance. The long wooden fish at the left is struck to call the monks to meals. The board at the far left is not readable. The same photograph as BIB.GLAS.010836.",
   "texts": [
@@ -1812,6 +1965,159 @@
    }
   ]
  },
+ "BIB.GLAS.010801": {
+  "description": "Stone memorial arch of the Jingjie Tang, a home for widows in Hanyang. Stone lions at its feet, washing on a line in front of it.",
+  "texts": [
+   {
+    "place": "Board in the middle, right to left",
+    "text": "名節完全",
+    "meaning": "Good name and chastity, both kept whole",
+    "region": [
+     18.46,
+     47.83,
+     6.78,
+     5.21
+    ]
+   },
+   {
+    "place": "Board at the right, right to left",
+    "text": "履潔",
+    "meaning": "Walking in purity",
+    "region": [
+     13.06,
+     69.64,
+     3.89,
+     4.88
+    ]
+   },
+   {
+    "place": "Board at the left, right to left",
+    "text": "懷清",
+    "meaning": "Cherishing purity",
+    "region": [
+     26.75,
+     68.01,
+     3.27,
+     4.88
+    ]
+   },
+   {
+    "place": "Upper couplet, right",
+    "text": "九天恩詔傳楓陛",
+    "meaning": "From the highest heaven the edict of grace comes down from the palace",
+    "region": [
+     17.31,
+     46.86,
+     1.13,
+     16.92
+    ]
+   },
+   {
+    "place": "Upper couplet, left",
+    "text": "萬古綱常重柏舟",
+    "meaning": "For all ages the moral order honors the \"Cypress Boat\", an old song about a faithful widow",
+    "region": [
+     25.55,
+     46.73,
+     1.13,
+     17.05
+    ]
+   },
+   {
+    "place": "Middle couplet, right",
+    "text": "矢志勵冰霜廣厦宏開資庇廕",
+    "meaning": "Their vow is firm as ice and frost: a great house opens wide to give them shelter",
+    "region": [
+     17.31,
+     68.66,
+     1.13,
+     18.87
+    ]
+   },
+   {
+    "place": "Middle couplet, left",
+    "text": "聖朝多雨露恩綸下賁荷旌揚",
+    "meaning": "The holy dynasty is generous as rain and dew: its decree brings them honor",
+    "region": [
+     25.55,
+     68.01,
+     1.13,
+     18.55
+    ]
+   },
+   {
+    "place": "Outer couplet, right",
+    "text": "湘水東流江上峯留斑竹淚",
+    "meaning": "The river Xiang flows east: the peaks above the river keep the tears on the spotted bamboo (of the widows of emperor Shun). The last character is uncertain",
+    "region": [
+     11.81,
+     69.11,
+     1.13,
+     18.87
+    ]
+   },
+   {
+    "place": "Outer couplet, left",
+    "text": "夕陽西下城邊塔映石榴華",
+    "meaning": "The sun sets in the west: the pagoda beside the city wall shines on the pomegranate blossom (the Pomegranate Pagoda in Hanyang, for a wrongly executed daughter-in-law)",
+    "region": [
+     30.27,
+     67.36,
+     1.13,
+     18.22
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010806": {
+  "description": "Vegetable market in front of a row of shops. Baskets with lotus roots and greens on wooden trestles, a customer in a white coat, and someone looking out of a window above.",
+  "texts": [
+   {
+    "place": "Hanging sign at the left",
+    "text": "進呈小菜",
+    "meaning": "Pickles and side dishes, fit to offer to the court. The first character is uncertain",
+    "region": [
+     34.16,
+     38.85,
+     0.6,
+     6.18
+    ]
+   },
+   {
+    "place": "Narrow sign under the awning",
+    "text": "浙名酒",
+    "meaning": "Famous wines of Zhejiang. The last character is partly hidden behind a pole",
+    "region": [
+     30.24,
+     40.22,
+     0.55,
+     4.43
+    ]
+   },
+   {
+    "place": "Board under the awning, right to left",
+    "text": "福泰…",
+    "meaning": "Futai…, probably the name of the shop. The rest is hidden behind a pole",
+    "region": [
+     23.76,
+     38.27,
+     1.71,
+     2.99
+    ]
+   },
+   {
+    "place": "Sign beside the window",
+    "text": "…煙局",
+    "meaning": "Tobacco or opium shop. The characters above are not clear",
+    "region": [
+     16.5,
+     33.19,
+     0.75,
+     4.75
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010814": {
   "description": "Entrance of a private road.",
   "texts": [
@@ -1851,6 +2157,44 @@
      30.84,
      0.81,
      12.77
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010824": {
+  "description": "Platform of Dazhimen station in Hankou, beside a long train with a sleeping car. Travelers and porters, a sedan chair, a man in European clothes and a woman with a straw hat.",
+  "texts": [
+   {
+    "place": "Station sign, the Chinese right to left",
+    "text": "HAN-KOW-VILLE 漢口大智門",
+    "meaning": "Hankou city, Dazhimen (Gate of Great Wisdom)",
+    "region": [
+     7.08,
+     47.25,
+     4.22,
+     3.12
+    ]
+   },
+   {
+    "place": "On the first carriage",
+    "text": "VOITURE-LIT",
+    "meaning": "Sleeping car (French). The first letter is hidden behind a head",
+    "region": [
+     36.3,
+     61.04,
+     4.77,
+     2.93
+    ]
+   },
+   {
+    "place": "On the same carriage, behind a rope",
+    "text": "…EHAN",
+    "meaning": "Probably PEHAN: Pekin-Hankow, the name of the railway",
+    "region": [
+     26.98,
+     57.66,
+     0.95,
+     1.43
     ]
    }
   ]

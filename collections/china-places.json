@@ -74,6 +74,24 @@
   ]
  },
  {
+  "name": "Dazhimen station, Hankou (Wuhan)",
+  "wikidata": "Q10935672",
+  "note": "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign reads HAN-KOW-VILLE. The station building is still there.",
+  "point": [
+   114.292,
+   30.5966
+  ],
+  "images": [
+   "BIB.GLAS.010824"
+  ],
+  "links": [
+   {
+    "label": "Dazhimen station on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dazhimen_railway_station"
+   }
+  ]
+ },
+ {
   "name": "Lijiazhai station, Henan",
   "wikidata": "Q11096135",
   "note": "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI.",
@@ -411,6 +429,28 @@
    {
     "label": "Wuhan local history (Chinese)",
     "url": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1091/category_id/417107.html"
+   }
+  ]
+ },
+ {
+  "name": "Jingjie Tang, home for widows, Hanyang (Wuhan)",
+  "note": "Founded in 1866 by the prefect Zhong Qianjun at the east gate of Hanyang, according to the district gazetteer. The outer couplet on the arch matches a pillar that was found there. No longer standing, the place on the map is approximate.",
+  "point": [
+   114.275,
+   30.55
+  ],
+  "images": [
+   "BIB.GLAS.010745",
+   "BIB.GLAS.010801"
+  ],
+  "links": [
+   {
+    "label": "Hanyang district gazetteer (Chinese)",
+    "url": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1113/category_id/435522.html"
+   },
+   {
+    "label": "Essay on old Hanyang, with the pillar (Chinese)",
+    "url": "https://wapbaike.baidu.com/tashuo/browse/content?id=caaff993d6061488ab7394e7"
    }
   ]
  },
