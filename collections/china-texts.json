@@ -110,6 +110,12 @@
    }
   ]
  },
+ "BIB.FOT.006057": {
+  "description": "Soldiers in dark uniforms and white leggings march across a field with rifles on the shoulder."
+ },
+ "BIB.FOT.006058": {
+  "description": "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword."
+ },
  "BIB.FOT.006061": {
   "description": "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two people in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. The four characters on the board above the middle relief and the couplet beside it are not readable."
  },
@@ -306,6 +312,102 @@
  "BIB.FOT.006078": {
   "description": "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."
  },
+ "BIB.FOT.006084": {
+  "description": "Soldiers in light uniforms with pack animals, mules or donkeys and horses, carrying loads on wooden frames. Low buildings and a ridge of hills stand behind them."
+ },
+ "BIB.FOT.006085": {
+  "description": "Army camp with long rows of pointed tents. Soldiers sit on the ground beside their packs, the rifles stand together in stacks. A furled flag with characters hangs beside them, only partly visible."
+ },
+ "BIB.FOT.006086": {
+  "description": "Soldiers with field bags stand around large earthenware jars at a shelter of woven mats, some reach into the jars. Tents stand in the background. Probably the same army camp as in BIB.FOT.006085."
+ },
+ "BIB.FOT.006087": {
+  "description": "Soldier with a bicycle, a rolled blanket on the handlebar and a bag in the frame. A porter with a carrying pole walks past, a ship lies behind them."
+ },
+ "BIB.FOT.006088": {
+  "description": "Soldiers eat from bowls, squatting in a circle between pointed tents. Others stand around them, one with a sword. Probably the same army camp as in BIB.FOT.006085."
+ },
+ "BIB.FOT.006089": {
+  "description": "Soldier in shirtsleeves mends or folds clothes in front of a tent, another stands beside the tent. Straw lies on the ground inside. Probably the same army camp as in BIB.FOT.006085."
+ },
+ "BIB.FOT.006090": {
+  "description": "Soldiers and two people in European clothes stand around a large canvas funnel with spouts, hung from three poles above basins and buckets at the water. Probably a filter for drinking water. One of the soldiers wears a white armband with a dark sign. Sacks are stacked at the left."
+ },
+ "BIB.FOT.006091": {
+  "description": "Horses, and soldiers with full packs, between pointed tents. Probably the same army camp as in BIB.FOT.006085."
+ },
+ "BIB.FOT.006092": {
+  "description": "Soldiers pack or unpack in front of their tents, with blankets, straps and knapsacks on the ground. Probably the same army camp as in BIB.FOT.006085."
+ },
+ "BIB.FOT.006093": {
+  "description": "Horses tied to ropes between rows of poles. In front lies a long row of knapsacks, each with a mess tin and a pair of shoes, guarded by soldiers. Probably the same army camp as in BIB.FOT.006085."
+ },
+ "BIB.FOT.006094": {
+  "description": "Field kitchen in an army camp, with large pans, buckets and bowls on a wooden chest. Behind it stand two-wheeled carts with covered loads, tents and a row of houses. Probably the same army camp as in BIB.FOT.006085.",
+  "texts": [
+   {
+    "place": "White bucket",
+    "text": "步二三左一",
+    "meaning": "Infantry, two, three, left, one: probably the number of a unit. Companies of the Chinese New Army had names such as front, rear, left and right",
+    "region": [
+     79.51,
+     69.55,
+     1.36,
+     3.02
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006095": {
+  "description": "Long column of soldiers with packs on the bank of a wide river. People watch at the waterside."
+ },
+ "BIB.FOT.006097": {
+  "description": "Visitors in European dress on the veranda of the clubhouse at the race course of Hankou. Flowers decorate the broad steps."
+ },
+ "BIB.FOT.006098": {
+  "description": "People in turbans, probably Sikhs, sit and talk in groups on the grass of a race course. Others in dark uniforms and caps sit on a white fence. Behind them stands a small raised lodge with a tiled roof, probably for the judges of the races. Several of the Sikhs in Hankou worked for the police of the foreign concessions."
+ },
+ "BIB.FOT.006099": {
+  "description": "Rider in uniform with a striped turban on a white horse, on a road along a white fence. Probably a Sikh of the police of a foreign concession in Hankou."
+ },
+ "BIB.FOT.006100": {
+  "description": "Spectators with umbrellas behind a white fence at the race course of Hankou. A person in uniform with a striped turban, probably a Sikh of the police of a foreign concession, stands on guard."
+ },
+ "BIB.FOT.006102": {
+  "description": "Rider in a striped shirt on a dark horse at the race course of Hankou. Behind the horse stands the clubhouse with its pointed tower.",
+  "texts": [
+   {
+    "place": "Flag above the clubhouse, seen from behind, right to left (uncertain)",
+    "text": "HR…C",
+    "meaning": "Probably Hankow Race Club",
+    "region": [
+     72.37,
+     35.5,
+     2.02,
+     3.64
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006103": {
+  "description": "Women in Japanese kimonos with wide sashes on the veranda of the clubhouse at the race course of Hankou. Visitors in European dress sit beside them. Hankou had a Japanese concession from 1898."
+ },
+ "BIB.FOT.006104": {
+  "description": "Visitors in European dress on the lawn in front of the clubhouse at the race course of Hankou. One carries binoculars, others hold booklets, probably the program of the races.",
+  "texts": [
+   {
+    "place": "Flag above the clubhouse, seen from behind, right to left (uncertain)",
+    "text": "HR…C",
+    "meaning": "Probably Hankow Race Club",
+    "region": [
+     70.71,
+     28.13,
+     2.06,
+     3.97
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006107": {
   "description": "Two bearers carry a closed sedan chair along a wide road with a white fence. A person in a long dark robe walks beside it, a rickshaw follows. Behind them stands a warning sign in two languages.",
   "texts": [
@@ -440,8 +542,53 @@
    }
   ]
  },
+ "BIB.FOT.006145": {
+  "description": "Street along the river front of Hankou. In the middle the brick house of the merchant Panoff with its corner tower, on the right a part of the Banque de l'Indochine."
+ },
+ "BIB.FOT.006146": {
+  "description": "A person in a dark suit and a light hat stands with two dogs on the steps of the Banque de l'Indochine in Hankou, between pots of chrysanthemums."
+ },
+ "BIB.FOT.006147": {
+  "description": "Houses along the river in the German concession of Hankou. A rickshaw puller rests in the shafts."
+ },
+ "BIB.FOT.006148": {
+  "description": "Horse carriage with two attendants on the Bund of Hankou. The building behind it was probably the house of the German traders Melchers."
+ },
+ "BIB.FOT.006152": {
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street."
+ },
+ "BIB.FOT.006154": {
+  "description": "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."
+ },
+ "BIB.FOT.006157": {
+  "description": "Office of the Beijing-Hankou railway in Hankou, with wooden verandas and bamboo blinds. A traveler passes in a rickshaw."
+ },
+ "BIB.FOT.006158": {
+  "description": "The municipal council of the Russian concession in Hankou, with a clock tower and a flag on the smaller tower."
+ },
+ "BIB.FOT.006159": {
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou."
+ },
+ "BIB.FOT.006160": {
+  "description": "The British consulate of Hankou in its garden."
+ },
+ "BIB.FOT.006162": {
+  "description": "The French Club of Hankou, seen over the street. According to a Chinese book the person beside the telegraph pole is a prisoner who wears a wooden collar as punishment."
+ },
  "BIB.FOT.006163": {
   "description": "View from a hill over the roofs of Hanyang to the Yangtze, with the Qingchuan pavilion on its mound at the water. On the other side lies Wuchang."
+ },
+ "BIB.FOT.006164": {
+  "description": "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police."
+ },
+ "BIB.FOT.006165": {
+  "description": "The Yokohama Specie Bank on the Bund of Hankou, a brick building with pointed gables and two floors of arches. Rickshaws and a person with a large load on the shoulder pass in front of it."
+ },
+ "BIB.FOT.006166": {
+  "description": "The Bund, the street along the river in the British concession of Hankou, seen from above. People stand in long rows along the lawn, as if they wait for something. On the left the trading houses, on the right the Yangtze."
+ },
+ "BIB.FOT.006167": {
+  "description": "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."
  },
  "BIB.FOT.006168": {
   "description": "Crowd around a wooden cage, very probably a standing cage (zhanlong), an instrument of punishment. The prisoner stood on bricks with the neck held at the top. The notice beside it and the paper strip on the post are not readable at this resolution."
@@ -494,6 +641,9 @@
     ]
    }
   ]
+ },
+ "BIB.FOT.006176": {
+  "description": "Two porters with large crates tied to a beam, on open ground at the edge of the French concession of Hankou."
  },
  "BIB.FOT.006178": {
   "description": "Street performers in a ring of spectators, probably acrobats or conjurers. A bare-chested man holds a small white object to his mouth, a child with bare chest stands at the right. In front a man squats with a sheet of paper in his hands, beside a pan, a bundle of cloth and a long pole. White houses on the hill behind."
@@ -692,6 +842,9 @@
     ]
    }
   ]
+ },
+ "BIB.FOT.006213": {
+  "description": "Long row of porters with baskets on carrying poles, on open ground at the edge of the French concession of Hankou."
  },
  "BIB.FOT.006215": {
   "description": "A child in a padded jacket searches the hair of someone who bends over, probably for lice. Another person sleeps on the stones at the right. Behind them are a hut of mats and the house of a trading firm.",
@@ -1875,8 +2028,20 @@
    }
   ]
  },
+ "BIB.GLAS.010597": {
+  "description": "Office of the Beijing-Hankou railway in Hankou, with wooden verandas and bamboo blinds. A traveler passes in a rickshaw."
+ },
+ "BIB.GLAS.010598": {
+  "description": "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."
+ },
+ "BIB.GLAS.010599": {
+  "description": "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."
+ },
  "BIB.GLAS.010603": {
   "description": "View from a hill over the roofs of Hanyang to the Yangtze, with the Qingchuan pavilion on its mound at the water. On the other side lies Wuchang."
+ },
+ "BIB.GLAS.010607": {
+  "description": "Street along the river front of Hankou. In the middle the brick house of the merchant Panoff with its corner tower, on the right a part of the Banque de l'Indochine."
  },
  "BIB.GLAS.010628": {
   "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the top sits a figure with a crown, probably the bodhisattva Dizang, with an old man and a monk with a staff beside him. Below are a judge at a table, officials, jailers and the dead. At the right is the mirror that shows the deeds of the dead.",
@@ -2010,6 +2175,24 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010636": {
+  "description": "The British consulate of Hankou in its garden."
+ },
+ "BIB.GLAS.010638": {
+  "description": "House with verandas and a flagpole in the Russian concession of Hankou."
+ },
+ "BIB.GLAS.010639": {
+  "description": "The Yokohama Specie Bank on the Bund of Hankou, a brick building with pointed gables and two floors of arches. Rickshaws and a person with a large load on the shoulder pass in front of it."
+ },
+ "BIB.GLAS.010640": {
+  "description": "The French Club of Hankou, seen over the street. According to a Chinese book the person beside the telegraph pole is a prisoner who wears a wooden collar as punishment."
+ },
+ "BIB.GLAS.010641": {
+  "description": "A person in a dark suit and a light hat stands with two dogs on the steps of the Banque de l'Indochine in Hankou, between pots of chrysanthemums."
+ },
+ "BIB.GLAS.010642": {
+  "description": "A person in a dark suit and a light hat strokes two dogs on the steps of the Banque de l'Indochine in Hankou, between pots of chrysanthemums."
  },
  "BIB.GLAS.010648": {
   "description": "Gate of a temple or monastery.",
@@ -2538,6 +2721,12 @@
    }
   ]
  },
+ "BIB.GLAS.010659": {
+  "description": "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword."
+ },
+ "BIB.GLAS.010660": {
+  "description": "Soldiers in dark uniforms and white leggings march across a field with rifles on the shoulder."
+ },
  "BIB.GLAS.010661": {
   "description": "Young girl in a white dress and a sun hat on a donkey with a string of bells, a person in a white jacket stands behind it. The girl is perhaps Nadine, the daughter of Adolphe Spruyt, who lived in China with her parents from 1905."
  },
@@ -2715,6 +2904,9 @@
    }
   ]
  },
+ "BIB.GLAS.010696": {
+  "description": "The Bund, the street along the river in the British concession of Hankou, seen from above. Many people and rickshaws stand along the lawn, as if they wait for something. On the left the trading houses, the nearest two of Jardine Matheson."
+ },
  "BIB.GLAS.010700": {
   "description": "Stone pillar and incense burner in front of a Buddhist temple.",
   "texts": [
@@ -2752,6 +2944,12 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010702": {
+  "description": "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."
+ },
+ "BIB.GLAS.010704": {
+  "description": "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."
  },
  "BIB.GLAS.010713": {
   "description": "Shop with a row of lanterns and a butcher in front.",
@@ -2826,6 +3024,25 @@
    }
   ]
  },
+ "BIB.GLAS.010734": {
+  "description": "People in turbans, probably Sikhs, sit and talk in groups on the grass of a race course. Others in dark uniforms and caps sit on a white fence. Behind them stands a small raised lodge with a tiled roof, probably for the judges of the races. Several of the Sikhs in Hankou worked for the police of the foreign concessions."
+ },
+ "BIB.GLAS.010735": {
+  "description": "Rider in a striped shirt on a dark horse at the race course of Hankou. Behind the horse stands the clubhouse with its pointed tower.",
+  "texts": [
+   {
+    "place": "Flag above the clubhouse, seen from behind, right to left (uncertain)",
+    "text": "HR…C",
+    "meaning": "Probably Hankow Race Club",
+    "region": [
+     18.28,
+     24.81,
+     1.88,
+     4.15
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010736": {
   "description": "Stone gate at a landing on the river.",
   "texts": [
@@ -2871,6 +3088,22 @@
      68.44,
      2.92,
      4.26
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010743": {
+  "description": "Visitors in European dress on the lawn in front of the clubhouse at the race course of Hankou. One carries binoculars, others hold booklets, probably the program of the races.",
+  "texts": [
+   {
+    "place": "Flag above the clubhouse, seen from behind, right to left (uncertain)",
+    "text": "HR…C",
+    "meaning": "Probably Hankow Race Club",
+    "region": [
+     23.45,
+     18.07,
+     2.13,
+     4.66
     ]
    }
   ]
@@ -3153,6 +3386,12 @@
    }
   ]
  },
+ "BIB.GLAS.010751": {
+  "description": "Visitors in European dress on the veranda of the clubhouse at the race course of Hankou. Flowers decorate the broad steps."
+ },
+ "BIB.GLAS.010752": {
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street."
+ },
  "BIB.GLAS.010753": {
   "description": "Shop with a row of lanterns and a butcher in front.",
   "texts": [
@@ -3256,6 +3495,21 @@
    }
   ]
  },
+ "BIB.GLAS.010759": {
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou."
+ },
+ "BIB.GLAS.010761": {
+  "description": "Horses tied to ropes between rows of poles. In front lies a long row of knapsacks, each with a mess tin and a pair of shoes, guarded by soldiers. Probably the same army camp as in BIB.FOT.006085."
+ },
+ "BIB.GLAS.010762": {
+  "description": "Soldier in shirtsleeves mends or folds clothes in front of a tent, another stands beside the tent. Straw lies on the ground inside. Probably the same army camp as in BIB.FOT.006085."
+ },
+ "BIB.GLAS.010763": {
+  "description": "Soldiers pack or unpack in front of their tents, with blankets, straps and knapsacks on the ground. Probably the same army camp as in BIB.FOT.006085."
+ },
+ "BIB.GLAS.010764": {
+  "description": "Army camp with long rows of pointed tents. Soldiers sit on the ground beside their packs, the rifles stand together in stacks. A furled flag with characters hangs beside them, only partly visible."
+ },
  "BIB.GLAS.010768": {
   "description": "Gate of a temple or hall, with a couplet on the front pillars and painted guardians on the inner doors. A girl crosses the paved yard, a carrying pole with ropes sticks into the picture at the left. The columns beside the door are too dark to read.",
   "texts": [
@@ -3295,6 +3549,28 @@
      10.95,
      2.63,
      10.31
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010772": {
+  "description": "Soldiers and two people in European clothes stand around a large canvas funnel with spouts, hung from three poles above basins and buckets at the water. Probably a filter for drinking water. One of the soldiers wears a white armband with a dark sign. Sacks are stacked at the left."
+ },
+ "BIB.GLAS.010773": {
+  "description": "Soldier with a bicycle, a rolled blanket on the handlebar and a bag in the frame. A porter with a carrying pole walks past, a ship lies behind them."
+ },
+ "BIB.GLAS.010774": {
+  "description": "Field kitchen in an army camp, with large pans, buckets and bowls on a wooden chest. Behind it stand two-wheeled carts with covered loads, tents and a row of houses. Probably the same army camp as in BIB.FOT.006085.",
+  "texts": [
+   {
+    "place": "White bucket",
+    "text": "步二三左一",
+    "meaning": "Infantry, two, three, left, one: probably the number of a unit. Companies of the Chinese New Army had names such as front, rear, left and right",
+    "region": [
+     13.81,
+     69.3,
+     1.0,
+     3.76
     ]
    }
   ]
@@ -3918,6 +4194,9 @@
    }
   ]
  },
+ "BIB.GLAS.010840": {
+  "description": "Three riders on small horses, on open ground at the edge of the French concession of Hankou. A railway track runs in the corner."
+ },
  "BIB.GLAS.010841": {
   "description": "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. The barber's braid is wound around the head. Slabs of food, probably bean curd, lie on a round tray. Advertisements hang at the left.",
   "texts": [
@@ -4030,6 +4309,12 @@
  "BIB.GLAS.010845": {
   "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
  },
+ "BIB.GLAS.010846": {
+  "description": "Rider in uniform with a striped turban on a white horse, on a road along a white fence. Probably a Sikh of the police of a foreign concession in Hankou."
+ },
+ "BIB.GLAS.010847": {
+  "description": "Spectators with umbrellas behind a white fence at the race course of Hankou. A person in uniform with a striped turban, probably a Sikh of the police of a foreign concession, stands on guard."
+ },
  "BIB.GLAS.010848": {
   "description": "Two bearers carry a closed sedan chair along a wide road with a white fence. A person in a long dark robe walks beside it, a rickshaw follows. Behind them stands a warning sign in two languages.",
   "texts": [
@@ -4045,6 +4330,9 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010850": {
+  "description": "Horse carriage with two attendants on the Bund of Hankou. The building behind it was probably the house of the German traders Melchers."
  },
  "BIB.GLAS.010851": {
   "description": "A smiling street seller, probably of medicine, behind a table with bottles, jars, roots and a small figure on a block. Above the table hang an umbrella and a cloth with printed letters, probably from an old sack. The poster behind the cloth names a street in Hankou. The sheet on the wall is an official notice of Hankou, of which only the heading is readable. The same photograph as BIB.FOT.006210.",
@@ -4203,6 +4491,9 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010868": {
+  "description": "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police."
  },
  "BIB.GLAS.010871": {
   "description": "Shopping street with signs for silk, seafood, pipes and opium. The same street as BIB.GLAS.010656.",

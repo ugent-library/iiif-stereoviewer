@@ -1969,6 +1969,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldiers in dark uniforms and white leggings march across a field with rifles on the shoulder."
+      ]
+     }
+    }
    ]
   },
   {
@@ -2057,6 +2071,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword."
+      ]
+     }
     }
    ]
   },
@@ -4869,6 +4897,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldiers in light uniforms with pack animals, mules or donkeys and horses, carrying loads on wooden frames. Low buildings and a ridge of hills stand behind them."
+      ]
+     }
+    }
    ]
   },
   {
@@ -4959,6 +5001,20 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Army camp with long rows of pointed tents. Soldiers sit on the ground beside their packs, the rifles stand together in stacks. A furled flag with characters hangs beside them, only partly visible."
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301430009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -5028,7 +5084,62 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldiers with field bags stand around large earthenware jars at a shelter of woven mats, some reach into the jars. Tents stand in the background. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292874000009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292874000009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Army camp near Jiang'an station, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Training camp of the New Army. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.325,
+        30.635
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291029950009161/manifest?iiifVersion=3",
@@ -5066,6 +5177,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldier with a bicycle, a rolled blanket on the handlebar and a bag in the frame. A porter with a carrying pole walks past, a ship lies behind them."
+      ]
+     }
     }
    ]
   },
@@ -5156,7 +5281,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldiers eat from bowls, squatting in a circle between pointed tents. Others stand around them, one with a sword. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291386760009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291386760009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Army camp near Jiang'an station, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Training camp of the New Army. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.325,
+        30.635
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291817860009161/manifest?iiifVersion=3",
@@ -5245,7 +5425,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldier in shirtsleeves mends or folds clothes in front of a tent, another stands beside the tent. Straw lies on the ground inside. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291817860009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291817860009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Army camp near Jiang'an station, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Training camp of the New Army. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.325,
+        30.635
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292585800009161/manifest?iiifVersion=3",
@@ -5283,6 +5518,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldiers and two people in European clothes stand around a large canvas funnel with spouts, hung from three poles above basins and buckets at the water. Probably a filter for drinking water. One of the soldiers wears a white armband with a dark sign. Sacks are stacked at the left."
+      ]
+     }
     }
    ]
   },
@@ -5353,7 +5602,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Horses, and soldiers with full packs, between pointed tents. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292497000009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292497000009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Army camp near Jiang'an station, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Training camp of the New Army. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.325,
+        30.635
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292577190009161/manifest?iiifVersion=3",
@@ -5442,7 +5746,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldiers pack or unpack in front of their tents, with blankets, straps and knapsacks on the ground. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292577190009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292577190009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Army camp near Jiang'an station, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Training camp of the New Army. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.325,
+        30.635
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293078220009161/manifest?iiifVersion=3",
@@ -5501,7 +5860,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Horses tied to ropes between rows of poles. In front lies a long row of knapsacks, each with a mess tin and a pair of shoes, guarded by soldiers. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293078220009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293078220009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Army camp near Jiang'an station, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Training camp of the New Army. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.325,
+        30.635
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291580320009161/manifest?iiifVersion=3",
@@ -5550,7 +5964,95 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Field kitchen in an army camp, with large pans, buckets and bowls on a wooden chest. Behind it stand two-wheeled carts with covered loads, tents and a row of houses. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291580320009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291580320009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White bucket"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "步二三左一",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Infantry, two, three, left, one: probably the number of a unit. Companies of the Chinese New Army had names such as front, rear, left and right",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291580320009161/manifest?iiifVersion=3#xywh=pct:79.51,69.55,1.36,3.02"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291580320009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291580320009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Army camp near Jiang'an station, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Training camp of the New Army. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.325,
+        30.635
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292021420009161/manifest?iiifVersion=3",
@@ -5598,6 +6100,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Long column of soldiers with packs on the bank of a wide river. People watch at the waterside."
+      ]
+     }
     }
    ]
   },
@@ -5717,7 +6233,72 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Visitors in European dress on the veranda of the clubhouse at the race course of Hankou. Flowers decorate the broad steps."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292380070009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292380070009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293100960009161/manifest?iiifVersion=3",
@@ -5756,7 +6337,72 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "People in turbans, probably Sikhs, sit and talk in groups on the grass of a race course. Others in dark uniforms and caps sit on a white fence. Behind them stands a small raised lodge with a tiled roof, probably for the judges of the races. Several of the Sikhs in Hankou worked for the police of the foreign concessions."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293100960009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293100960009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292624570009161/manifest?iiifVersion=3",
@@ -5805,6 +6451,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Rider in uniform with a striped turban on a white horse, on a road along a white fence. Probably a Sikh of the police of a foreign concession in Hankou."
+      ]
+     }
+    }
    ]
   },
   {
@@ -5844,7 +6504,72 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Spectators with umbrellas behind a white fence at the race course of Hankou. A person in uniform with a striped turban, probably a Sikh of the police of a foreign concession, stands on guard."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290860570009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290860570009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292303030009161/manifest?iiifVersion=3",
@@ -5972,7 +6697,105 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Rider in a striped shirt on a dark horse at the race course of Hankou. Behind the horse stands the clubhouse with its pointed tower."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425710009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425710009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Flag above the clubhouse, seen from behind, right to left (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "HR…C",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Probably Hankow Race Club",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425710009161/manifest?iiifVersion=3#xywh=pct:72.37,35.5,2.02,3.64"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425710009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425710009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291640010009161/manifest?iiifVersion=3",
@@ -6021,7 +6844,72 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Women in Japanese kimonos with wide sashes on the veranda of the clubhouse at the race course of Hankou. Visitors in European dress sit beside them. Hankou had a Japanese concession from 1898."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291640010009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291640010009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291460590009161/manifest?iiifVersion=3",
@@ -6060,7 +6948,105 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Visitors in European dress on the lawn in front of the clubhouse at the race course of Hankou. One carries binoculars, others hold booklets, probably the program of the races."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291460590009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291460590009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Flag above the clubhouse, seen from behind, right to left (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "HR…C",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Probably Hankow Race Club",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291460590009161/manifest?iiifVersion=3#xywh=pct:70.71,28.13,2.06,3.97"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291460590009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291460590009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291540070009161/manifest?iiifVersion=3",
@@ -9138,7 +10124,72 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Street along the river front of Hankou. In the middle the brick house of the merchant Panoff with its corner tower, on the right a part of the Banque de l'Indochine."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "House of Panoff, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "House of the Russian merchant J.K. Panoff on the river front of the Russian concession, later rented by the American consulate. The building still stands."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 232"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2978,
+        30.5912
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292944800009161/manifest?iiifVersion=3",
@@ -9187,7 +10238,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A person in a dark suit and a light hat stands with two dogs on the steps of the Banque de l'Indochine in Hankou, between pots of chrysanthemums."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292944800009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292944800009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Banque de l'Indochine, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2981,
+        30.5915
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290894010009161/manifest?iiifVersion=3",
@@ -9226,7 +10332,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Houses along the river in the German concession of Hankou. A rickshaw puller rests in the shafts."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290894010009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290894010009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River street, German concession, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Between today's Siwei Road and Liuhe Road. The Belgian consulate rented one of these houses for some time, others served as consulates of the Netherlands, the United States and Italy. Destroyed by American bombs in December 1944. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3035,
+        30.6005
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291737570009161/manifest?iiifVersion=3",
@@ -9265,7 +10426,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Horse carriage with two attendants on the Bund of Hankou. The building behind it was probably the house of the German traders Melchers."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291737570009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291737570009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Melchers & Co., Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "A map of 1909 gives this place on the Bund, near today's Qingdao Road, to the German trading house Melchers (美最时). The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2944,
+        30.5829
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023430009161/manifest?iiifVersion=3",
@@ -9561,7 +10777,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Banque de l'Indochine, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2981,
+        30.5915
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292036770009161/manifest?iiifVersion=3",
@@ -9649,7 +10920,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291435540009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291435540009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank, German concession, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3,
+        30.5944
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292232000009161/manifest?iiifVersion=3",
@@ -9846,7 +11172,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Office of the Beijing-Hankou railway in Hankou, with wooden verandas and bamboo blinds. A traveler passes in a rickshaw."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292896970009161/manifest?iiifVersion=3",
@@ -9936,6 +11317,20 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The municipal council of the Russian concession in Hankou, with a clock tower and a flag on the smaller tower."
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292896970009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -9951,7 +11346,7 @@
        },
        "summary": {
         "en": [
-         "Built in 1902 on the corner of today's Shengli Street and Lihuangpi Road. Very probably this building: the clock tower, the lookout tower with the flag and the arcades match its description. No longer standing."
+         "Built in 1902 on the corner of today's Shengli Street and Lihuangpi Road. No longer standing."
         ]
        },
        "homepage": [
@@ -9961,6 +11356,16 @@
          "label": {
           "en": [
            "Wuhan local history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
           ]
          },
          "format": "text/html"
@@ -10065,7 +11470,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Russian consulate, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Built in 1902 or 1903 (the sources differ). The building still stands, with floors added."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2974,
+        30.5908
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292253950009161/manifest?iiifVersion=3",
@@ -10134,7 +11594,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The British consulate of Hankou in its garden."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292253950009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292253950009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "British consulate, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "On the Bund near today's Tianjin Road. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2949,
+        30.5854
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293181630009161/manifest?iiifVersion=3",
@@ -10353,7 +11868,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The French Club of Hankou, seen over the street. According to a Chinese book the person beside the telegraph pole is a prisoner who wears a wooden collar as punishment."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292868040009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292868040009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "French Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Founded in 1899, in the French concession, at the corner of today's Shengli Street and Chezhan Road."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2951,
+        30.5922
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291545410009161/manifest?iiifVersion=3",
@@ -10536,6 +12106,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police."
+      ]
+     }
+    }
    ]
   },
   {
@@ -10625,7 +12209,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The Yokohama Specie Bank on the Bund of Hankou, a brick building with pointed gables and two floors of arches. Rickshaws and a person with a large load on the shoulder pass in front of it."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290975910009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290975910009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Yokohama Specie Bank, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "First branch building of the Japanese bank, on the Bund at the corner of today's Nanjing Road. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2936,
+        30.5816
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291774120009161/manifest?iiifVersion=3",
@@ -10664,7 +12303,72 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The Bund, the street along the river in the British concession of Hankou, seen from above. People stand in long rows along the lawn, as if they wait for something. On the left the trading houses, on the right the Yangtze."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291774120009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291774120009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "The Bund, British concession, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "The river street (河街) of the British concession, today Yanjiang Avenue (沿江大道). According to a Chinese book on these photographs the view is from the building of the British municipal council. The Belgian book prints it mirrored, as the German Bund."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The same view with an old map (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 231"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2928,
+        30.5795
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292201880009161/manifest?iiifVersion=3",
@@ -10713,7 +12417,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292201880009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292201880009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River street, French concession, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2988,
+        30.5928
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/manifest?iiifVersion=3",
@@ -11431,7 +13190,62 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two porters with large crates tied to a beam, on open ground at the edge of the French concession of Hankou."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292361970009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292361970009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Open ground near Sandeli, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2946,
+        30.5945
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292565800009161/manifest?iiifVersion=3",
@@ -13897,7 +15711,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Long row of porters with baskets on carrying poles, on open ground at the edge of the French concession of Hankou."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293296010009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293296010009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Open ground near Sandeli, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2946,
+        30.5945
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3",
@@ -31293,8 +33162,61 @@
        "241"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Office of the Beijing-Hankou railway in Hankou, with wooden verandas and bamboo blinds. A traveler passes in a rickshaw."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292635550009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292635550009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291052150009161/manifest?iiifVersion=3",
@@ -31356,8 +33278,61 @@
        "242"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291052150009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291052150009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River street, French concession, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2988,
+        30.5928
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291226520009161/manifest?iiifVersion=3",
@@ -31419,8 +33394,61 @@
        "243"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291226520009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291226520009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank, German concession, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3,
+        30.5944
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292343270009161/manifest?iiifVersion=3",
@@ -32116,8 +34144,71 @@
        "251"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Street along the river front of Hankou. In the middle the brick house of the merchant Panoff with its corner tower, on the right a part of the Banque de l'Indochine."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291827750009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291827750009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "House of Panoff, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "House of the Russian merchant J.K. Panoff on the river front of the Russian concession, later rented by the American consulate. The building still stands."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 232"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2978,
+        30.5912
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292919140009161/manifest?iiifVersion=3",
@@ -35024,8 +37115,61 @@
        "282"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The British consulate of Hankou in its garden."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291532250009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291532250009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "British consulate, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "On the Bund near today's Tianjin Road. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2949,
+        30.5854
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291418850009161/manifest?iiifVersion=3",
@@ -35271,8 +37415,61 @@
        "284"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "House with verandas and a flagpole in the Russian concession of Hankou."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291044330009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291044330009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Corner of Lihuangpi Road and Dongting Street, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "A building in the Russian concession. The Lutheran building (信义大楼) stands here today."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.295,
+        30.5897
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291728330009161/manifest?iiifVersion=3",
@@ -35374,8 +37571,61 @@
        "285"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The Yokohama Specie Bank on the Bund of Hankou, a brick building with pointed gables and two floors of arches. Rickshaws and a person with a large load on the shoulder pass in front of it."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291728330009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291728330009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Yokohama Specie Bank, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "First branch building of the Japanese bank, on the Bund at the corner of today's Nanjing Road. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2936,
+        30.5816
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/manifest?iiifVersion=3",
@@ -35477,8 +37727,61 @@
        "286"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The French Club of Hankou, seen over the street. According to a Chinese book the person beside the telegraph pole is a prisoner who wears a wooden collar as punishment."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "French Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Founded in 1899, in the French concession, at the corner of today's Shengli Street and Chezhan Road."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2951,
+        30.5922
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292749520009161/manifest?iiifVersion=3",
@@ -35540,8 +37843,61 @@
        "287"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A person in a dark suit and a light hat stands with two dogs on the steps of the Banque de l'Indochine in Hankou, between pots of chrysanthemums."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292749520009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292749520009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Banque de l'Indochine, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2981,
+        30.5915
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290943830009161/manifest?iiifVersion=3",
@@ -35603,8 +37959,61 @@
        "288"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A person in a dark suit and a light hat strokes two dogs on the steps of the Banque de l'Indochine in Hankou, between pots of chrysanthemums."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290943830009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290943830009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Banque de l'Indochine, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2981,
+        30.5915
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293197340009161/manifest?iiifVersion=3",
@@ -38365,6 +40774,18 @@
        "463"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword."
+      ]
+     }
     }
    ]
   },
@@ -38436,6 +40857,18 @@
      "value": {
       "none": [
        "464"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldiers in dark uniforms and white leggings march across a field with rifles on the shoulder."
       ]
      }
     }
@@ -41720,7 +44153,72 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The Bund, the street along the river in the British concession of Hankou, seen from above. Many people and rickshaws stand along the lawn, as if they wait for something. On the left the trading houses, the nearest two of Jardine Matheson."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293127840009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293127840009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "The Bund, British concession, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "The river street (河街) of the British concession, today Yanjiang Avenue (沿江大道). According to a Chinese book on these photographs the view is from the building of the British municipal council. The Belgian book prints it mirrored, as the German Bund."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The same view with an old map (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 231"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2928,
+        30.5795
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/manifest?iiifVersion=3",
@@ -42208,7 +44706,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293239110009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293239110009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River street, French concession, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2988,
+        30.5928
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292304680009161/manifest?iiifVersion=3",
@@ -42293,7 +44846,62 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291728160009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291728160009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank, German concession, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3,
+        30.5944
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292625260009161/manifest?iiifVersion=3",
@@ -44774,7 +47382,72 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "People in turbans, probably Sikhs, sit and talk in groups on the grass of a race course. Others in dark uniforms and caps sit on a white fence. Behind them stands a small raised lodge with a tiled roof, probably for the judges of the races. Several of the Sikhs in Hankou worked for the police of the foreign concessions."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293119490009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293119490009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/manifest?iiifVersion=3",
@@ -44830,7 +47503,105 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Rider in a striped shirt on a dark horse at the race course of Hankou. Behind the horse stands the clubhouse with its pointed tower."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Flag above the clubhouse, seen from behind, right to left (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "HR…C",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Probably Hankow Race Club",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/manifest?iiifVersion=3#xywh=pct:18.28,24.81,1.88,4.15"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292686130009161/manifest?iiifVersion=3",
@@ -45449,7 +48220,105 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Visitors in European dress on the lawn in front of the clubhouse at the race course of Hankou. One carries binoculars, others hold booklets, probably the program of the races."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292845630009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292845630009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Flag above the clubhouse, seen from behind, right to left (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "HR…C",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Probably Hankow Race Club",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292845630009161/manifest?iiifVersion=3#xywh=pct:23.45,18.07,2.13,4.66"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292845630009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292845630009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292257480009161/manifest?iiifVersion=3",
@@ -46893,7 +49762,72 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Visitors in European dress on the veranda of the clubhouse at the race course of Hankou. Flowers decorate the broad steps."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845160009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845160009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/manifest?iiifVersion=3",
@@ -46982,7 +49916,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Banque de l'Indochine, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2981,
+        30.5915
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293314990009161/manifest?iiifVersion=3",
@@ -47729,7 +50718,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Russian consulate, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Built in 1902 or 1903 (the sources differ). The building still stands, with floors added."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2974,
+        30.5908
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291254250009161/manifest?iiifVersion=3",
@@ -47797,7 +50841,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Horses tied to ropes between rows of poles. In front lies a long row of knapsacks, each with a mess tin and a pair of shoes, guarded by soldiers. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293381950009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293381950009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Army camp near Jiang'an station, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Training camp of the New Army. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.325,
+        30.635
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293058780009161/manifest?iiifVersion=3",
@@ -47893,7 +50992,62 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldier in shirtsleeves mends or folds clothes in front of a tent, another stands beside the tent. Straw lies on the ground inside. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293058780009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293058780009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Army camp near Jiang'an station, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Training camp of the New Army. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.325,
+        30.635
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292271420009161/manifest?iiifVersion=3",
@@ -47982,7 +51136,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldiers pack or unpack in front of their tents, with blankets, straps and knapsacks on the ground. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292271420009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292271420009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Army camp near Jiang'an station, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Training camp of the New Army. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.325,
+        30.635
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292127920009161/manifest?iiifVersion=3",
@@ -48070,6 +51279,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Army camp with long rows of pointed tents. Soldiers sit on the ground beside their packs, the rifles stand together in stacks. A furled flag with characters hangs beside them, only partly visible."
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -48671,6 +51894,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldiers and two people in European clothes stand around a large canvas funnel with spouts, hung from three poles above basins and buckets at the water. Probably a filter for drinking water. One of the soldiers wears a white armband with a dark sign. Sacks are stacked at the left."
+      ]
+     }
+    }
    ]
   },
   {
@@ -48709,6 +51946,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Soldier with a bicycle, a rolled blanket on the handlebar and a bag in the frame. A porter with a carrying pole walks past, a ship lies behind them."
+      ]
+     }
     }
    ]
   },
@@ -48749,7 +52000,95 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Field kitchen in an army camp, with large pans, buckets and bowls on a wooden chest. Behind it stand two-wheeled carts with covered loads, tents and a row of houses. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291642630009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291642630009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White bucket"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "步二三左一",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Infantry, two, three, left, one: probably the number of a unit. Companies of the Chinese New Army had names such as front, rear, left and right",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291642630009161/manifest?iiifVersion=3#xywh=pct:13.81,69.3,1,3.76"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291642630009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291642630009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Army camp near Jiang'an station, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Training camp of the New Army. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.325,
+        30.635
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291092990009161/manifest?iiifVersion=3",
@@ -55691,8 +59030,61 @@
        "357"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Three riders on small horses, on open ground at the edge of the French concession of Hankou. A railway track runs in the corner."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291573540009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291573540009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Open ground near Sandeli, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2946,
+        30.5945
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3",
@@ -56507,6 +59899,18 @@
        "366"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Rider in uniform with a striped turban on a white horse, on a road along a white fence. Probably a Sikh of the police of a foreign concession in Hankou."
+      ]
+     }
     }
    ]
   },
@@ -56560,8 +59964,71 @@
        "367"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Spectators with umbrellas behind a white fence at the race course of Hankou. A person in uniform with a striped turban, probably a Sikh of the police of a foreign concession, stands on guard."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293447820009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293447820009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293102500009161/manifest?iiifVersion=3",
@@ -56784,8 +60251,61 @@
        "370"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Horse carriage with two attendants on the Bund of Hankou. The building behind it was probably the house of the German traders Melchers."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291730050009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291730050009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Melchers & Co., Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "A map of 1909 gives this place on the Bund, near today's Qingdao Road, to the German trading house Melchers (美最时). The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2944,
+        30.5829
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740910009161/manifest?iiifVersion=3",
@@ -58564,6 +62084,18 @@
      "value": {
       "none": [
        "388"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police."
       ]
      }
     }

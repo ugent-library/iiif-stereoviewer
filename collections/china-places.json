@@ -372,7 +372,18 @@
   ],
   "images": [
    "BIB.GLAS.010764",
-   "BIB.FOT.006085"
+   "BIB.FOT.006085",
+   "BIB.FOT.006086",
+   "BIB.FOT.006088",
+   "BIB.FOT.006089",
+   "BIB.FOT.006091",
+   "BIB.FOT.006092",
+   "BIB.FOT.006093",
+   "BIB.FOT.006094",
+   "BIB.GLAS.010762",
+   "BIB.GLAS.010763",
+   "BIB.GLAS.010761",
+   "BIB.GLAS.010774"
   ],
   "links": [
    {
@@ -476,7 +487,7 @@
  },
  {
   "name": "Russian municipal council and police, Hankou (Wuhan)",
-  "note": "Built in 1902 on the corner of today's Shengli Street and Lihuangpi Road. Very probably this building: the clock tower, the lookout tower with the flag and the arcades match its description. No longer standing.",
+  "note": "Built in 1902 on the corner of today's Shengli Street and Lihuangpi Road. No longer standing.",
   "point": [
    114.2935,
    30.5905
@@ -488,6 +499,10 @@
    {
     "label": "Wuhan local history (Chinese)",
     "url": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1091/category_id/417107.html"
+   },
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
    }
   ]
  },
@@ -542,6 +557,301 @@
    {
     "label": "The incense burner today, on Wikimedia Commons",
     "url": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10159964655).jpg"
+   }
+  ]
+ },
+ {
+  "name": "Hankow Race Club, Hankou (Wuhan)",
+  "note": "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park.",
+  "point": [
+   114.2938,
+   30.6106
+  ],
+  "images": [
+   "BIB.FOT.006097",
+   "BIB.GLAS.010751",
+   "BIB.FOT.006100",
+   "BIB.GLAS.010847",
+   "BIB.FOT.006102",
+   "BIB.GLAS.010735",
+   "BIB.FOT.006103",
+   "BIB.FOT.006104",
+   "BIB.GLAS.010743",
+   "BIB.FOT.006098",
+   "BIB.GLAS.010734"
+  ],
+  "links": [
+   {
+    "label": "Photograph of the clubhouse, 1910-1920",
+    "url": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004"
+   },
+   {
+    "label": "History of the park (Chinese)",
+    "url": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD"
+   }
+  ]
+ },
+ {
+  "name": "Banque de l'Indochine, Hankou (Wuhan)",
+  "note": "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands.",
+  "point": [
+   114.2981,
+   30.5915
+  ],
+  "images": [
+   "BIB.FOT.006152",
+   "BIB.GLAS.010752",
+   "BIB.FOT.006146",
+   "BIB.GLAS.010641",
+   "BIB.GLAS.010642"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "House of Panoff, Hankou (Wuhan)",
+  "note": "House of the Russian merchant J.K. Panoff on the river front of the Russian concession, later rented by the American consulate. The building still stands.",
+  "point": [
+   114.2978,
+   30.5912
+  ],
+  "images": [
+   "BIB.FOT.006145",
+   "BIB.GLAS.010607"
+  ],
+  "links": [
+   {
+    "label": "A Belgian passage to China, p. 232",
+    "url": "https://biblio.ugent.be/publication/8687556"
+   },
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "Russian consulate, Hankou (Wuhan)",
+  "note": "Built in 1902 or 1903 (the sources differ). The building still stands, with floors added.",
+  "point": [
+   114.2974,
+   30.5908
+  ],
+  "images": [
+   "BIB.FOT.006159",
+   "BIB.GLAS.010759"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "The Bund, British concession, Hankou (Wuhan)",
+  "note": "The river street (河街) of the British concession, today Yanjiang Avenue (沿江大道). According to a Chinese book on these photographs the view is from the building of the British municipal council. The Belgian book prints it mirrored, as the German Bund.",
+  "point": [
+   114.2928,
+   30.5795
+  ],
+  "images": [
+   "BIB.FOT.006166",
+   "BIB.GLAS.010696"
+  ],
+  "links": [
+   {
+    "label": "The same view with an old map (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   },
+   {
+    "label": "A Belgian passage to China, p. 231",
+    "url": "https://biblio.ugent.be/publication/8687556"
+   }
+  ]
+ },
+ {
+  "name": "Yokohama Specie Bank, Hankou (Wuhan)",
+  "note": "First branch building of the Japanese bank, on the Bund at the corner of today's Nanjing Road. The place on the map is approximate.",
+  "point": [
+   114.2936,
+   30.5816
+  ],
+  "images": [
+   "BIB.FOT.006165",
+   "BIB.GLAS.010639"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "Melchers & Co., Hankou (Wuhan)",
+  "note": "A map of 1909 gives this place on the Bund, near today's Qingdao Road, to the German trading house Melchers (美最时). The place on the map is approximate.",
+  "point": [
+   114.2944,
+   30.5829
+  ],
+  "images": [
+   "BIB.FOT.006148",
+   "BIB.GLAS.010850"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "British consulate, Hankou (Wuhan)",
+  "note": "On the Bund near today's Tianjin Road. The place on the map is approximate.",
+  "point": [
+   114.2949,
+   30.5854
+  ],
+  "images": [
+   "BIB.FOT.006160",
+   "BIB.GLAS.010636"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "Corner of Lihuangpi Road and Dongting Street, Hankou (Wuhan)",
+  "note": "A building in the Russian concession. The Lutheran building (信义大楼) stands here today.",
+  "point": [
+   114.295,
+   30.5897
+  ],
+  "images": [
+   "BIB.GLAS.010638"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "French Club, Hankou (Wuhan)",
+  "note": "Founded in 1899, in the French concession, at the corner of today's Shengli Street and Chezhan Road.",
+  "point": [
+   114.2951,
+   30.5922
+  ],
+  "images": [
+   "BIB.FOT.006162",
+   "BIB.GLAS.010640"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "Office of the Beijing-Hankou railway, Hankou (Wuhan)",
+  "note": "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate.",
+  "point": [
+   114.2954,
+   30.5925
+  ],
+  "images": [
+   "BIB.FOT.006157",
+   "BIB.GLAS.010597"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "River street, French concession, Hankou (Wuhan)",
+  "note": "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate.",
+  "point": [
+   114.2988,
+   30.5928
+  ],
+  "images": [
+   "BIB.FOT.006167",
+   "BIB.GLAS.010598",
+   "BIB.GLAS.010702"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "River bank, German concession, Hankou (Wuhan)",
+  "note": "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession.",
+  "point": [
+   114.3,
+   30.5944
+  ],
+  "images": [
+   "BIB.FOT.006154",
+   "BIB.GLAS.010599",
+   "BIB.GLAS.010704"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "River street, German concession, Hankou (Wuhan)",
+  "note": "Between today's Siwei Road and Liuhe Road. The Belgian consulate rented one of these houses for some time, others served as consulates of the Netherlands, the United States and Italy. Destroyed by American bombs in December 1944. The place on the map is approximate.",
+  "point": [
+   114.3035,
+   30.6005
+  ],
+  "images": [
+   "BIB.FOT.006147"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
+   }
+  ]
+ },
+ {
+  "name": "Open ground near Sandeli, Hankou (Wuhan)",
+  "note": "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate.",
+  "point": [
+   114.2946,
+   30.5945
+  ],
+  "images": [
+   "BIB.FOT.006213",
+   "BIB.FOT.006176",
+   "BIB.GLAS.010840"
+  ],
+  "links": [
+   {
+    "label": "Old photographs of Hankou with captions (Chinese)",
+    "url": "https://www.sohu.com/a/768284619_121123867"
    }
   ]
  }

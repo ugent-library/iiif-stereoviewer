@@ -217,9 +217,9 @@
     schema:longitude 114.29.
 :place-russian-municipal-council-and-police-hankou-wuhan a schema:Place;
     schema:name "Russian municipal council and police, Hankou (Wuhan)"@en;
-    schema:description "Built in 1902 on the corner of today's Shengli Street and Lihuangpi Road. Very probably this building: the clock tower, the lookout tower with the flag and the arcades match its description. No longer standing."@en;
+    schema:description "Built in 1902 on the corner of today's Shengli Street and Lihuangpi Road. No longer standing."@en;
     schema:geo :place-russian-municipal-council-and-police-hankou-wuhan-point;
-    rdfs:seeAlso <http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1091/category_id/417107.html>.
+    rdfs:seeAlso <http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1091/category_id/417107.html>, <https://www.sohu.com/a/768284619_121123867>.
 :place-russian-municipal-council-and-police-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5905;
     schema:longitude 114.2935.
@@ -240,6 +240,126 @@
 :place-guiyuan-temple-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5481;
     schema:longitude 114.2547.
+:place-hankow-race-club-hankou-wuhan a schema:Place;
+    schema:name "Hankow Race Club, Hankou (Wuhan)"@en;
+    schema:description "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."@en;
+    schema:geo :place-hankow-race-club-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004>, <https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD>.
+:place-hankow-race-club-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.6106;
+    schema:longitude 114.2938.
+:place-banque-de-l-indochine-hankou-wuhan a schema:Place;
+    schema:name "Banque de l'Indochine, Hankou (Wuhan)"@en;
+    schema:description "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."@en;
+    schema:geo :place-banque-de-l-indochine-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-banque-de-l-indochine-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5915;
+    schema:longitude 114.2981.
+:place-house-of-panoff-hankou-wuhan a schema:Place;
+    schema:name "House of Panoff, Hankou (Wuhan)"@en;
+    schema:description "House of the Russian merchant J.K. Panoff on the river front of the Russian concession, later rented by the American consulate. The building still stands."@en;
+    schema:geo :place-house-of-panoff-hankou-wuhan-point;
+    rdfs:seeAlso <https://biblio.ugent.be/publication/8687556>, <https://www.sohu.com/a/768284619_121123867>.
+:place-house-of-panoff-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5912;
+    schema:longitude 114.2978.
+:place-russian-consulate-hankou-wuhan a schema:Place;
+    schema:name "Russian consulate, Hankou (Wuhan)"@en;
+    schema:description "Built in 1902 or 1903 (the sources differ). The building still stands, with floors added."@en;
+    schema:geo :place-russian-consulate-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-russian-consulate-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5908;
+    schema:longitude 114.2974.
+:place-the-bund-british-concession-hankou-wuhan a schema:Place;
+    schema:name "The Bund, British concession, Hankou (Wuhan)"@en;
+    schema:description "The river street (河街) of the British concession, today Yanjiang Avenue (沿江大道). According to a Chinese book on these photographs the view is from the building of the British municipal council. The Belgian book prints it mirrored, as the German Bund."@en;
+    schema:geo :place-the-bund-british-concession-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>, <https://biblio.ugent.be/publication/8687556>.
+:place-the-bund-british-concession-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5795;
+    schema:longitude 114.2928.
+:place-yokohama-specie-bank-hankou-wuhan a schema:Place;
+    schema:name "Yokohama Specie Bank, Hankou (Wuhan)"@en;
+    schema:description "First branch building of the Japanese bank, on the Bund at the corner of today's Nanjing Road. The place on the map is approximate."@en;
+    schema:geo :place-yokohama-specie-bank-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-yokohama-specie-bank-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5816;
+    schema:longitude 114.2936.
+:place-melchers-co-hankou-wuhan a schema:Place;
+    schema:name "Melchers & Co., Hankou (Wuhan)"@en;
+    schema:description "A map of 1909 gives this place on the Bund, near today's Qingdao Road, to the German trading house Melchers (美最时). The place on the map is approximate."@en;
+    schema:geo :place-melchers-co-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-melchers-co-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5829;
+    schema:longitude 114.2944.
+:place-british-consulate-hankou-wuhan a schema:Place;
+    schema:name "British consulate, Hankou (Wuhan)"@en;
+    schema:description "On the Bund near today's Tianjin Road. The place on the map is approximate."@en;
+    schema:geo :place-british-consulate-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-british-consulate-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5854;
+    schema:longitude 114.2949.
+:place-corner-of-lihuangpi-road-and-dongting-street-hankou-wuhan a schema:Place;
+    schema:name "Corner of Lihuangpi Road and Dongting Street, Hankou (Wuhan)"@en;
+    schema:description "A building in the Russian concession. The Lutheran building (信义大楼) stands here today."@en;
+    schema:geo :place-corner-of-lihuangpi-road-and-dongting-street-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-corner-of-lihuangpi-road-and-dongting-street-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5897;
+    schema:longitude 114.295.
+:place-french-club-hankou-wuhan a schema:Place;
+    schema:name "French Club, Hankou (Wuhan)"@en;
+    schema:description "Founded in 1899, in the French concession, at the corner of today's Shengli Street and Chezhan Road."@en;
+    schema:geo :place-french-club-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-french-club-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5922;
+    schema:longitude 114.2951.
+:place-office-of-the-beijing-hankou-railway-hankou-wuhan a schema:Place;
+    schema:name "Office of the Beijing-Hankou railway, Hankou (Wuhan)"@en;
+    schema:description "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."@en;
+    schema:geo :place-office-of-the-beijing-hankou-railway-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-office-of-the-beijing-hankou-railway-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5925;
+    schema:longitude 114.2954.
+:place-river-street-french-concession-hankou-wuhan a schema:Place;
+    schema:name "River street, French concession, Hankou (Wuhan)"@en;
+    schema:description "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate."@en;
+    schema:geo :place-river-street-french-concession-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-river-street-french-concession-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5928;
+    schema:longitude 114.2988.
+:place-river-bank-german-concession-hankou-wuhan a schema:Place;
+    schema:name "River bank, German concession, Hankou (Wuhan)"@en;
+    schema:description "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession."@en;
+    schema:geo :place-river-bank-german-concession-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-river-bank-german-concession-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5944;
+    schema:longitude 114.3.
+:place-river-street-german-concession-hankou-wuhan a schema:Place;
+    schema:name "River street, German concession, Hankou (Wuhan)"@en;
+    schema:description "Between today's Siwei Road and Liuhe Road. The Belgian consulate rented one of these houses for some time, others served as consulates of the Netherlands, the United States and Italy. Destroyed by American bombs in December 1944. The place on the map is approximate."@en;
+    schema:geo :place-river-street-german-concession-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-river-street-german-concession-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.6005;
+    schema:longitude 114.3035.
+:place-open-ground-near-sandeli-hankou-wuhan a schema:Place;
+    schema:name "Open ground near Sandeli, Hankou (Wuhan)"@en;
+    schema:description "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."@en;
+    schema:geo :place-open-ground-near-sandeli-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+:place-open-ground-near-sandeli-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5945;
+    schema:longitude 114.2946.
 :photograph-BIB.FOT.006029 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1005,6 +1125,15 @@
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006057-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292110740009161/canvas/13292098340009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006057-description-body-1.
+:BIB.FOT.006057-description-body-1 a oa:TextualBody;
+    rdf:value "Soldiers in dark uniforms and white leggings march across a field with rifles on the shoulder."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006058 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1026,6 +1155,15 @@
     schema:height 1432;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006058-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290960980009161/canvas/13290960930009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006058-description-body-1.
+:BIB.FOT.006058-description-body-1 a oa:TextualBody;
+    rdf:value "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006059 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1875,6 +2013,15 @@
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006084-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291508780009161/canvas/13291495740009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006084-description-body-1.
+:BIB.FOT.006084-description-body-1 a oa:TextualBody;
+    rdf:value "Soldiers in light uniforms with pack animals, mules or donkeys and horses, carrying loads on wooden frames. Low buildings and a ridge of hills stand behind them."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006085 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1897,10 +2044,20 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006085-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301430009161/canvas/13291283240009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006085-description-body-1.
+:BIB.FOT.006085-description-body-1 a oa:TextualBody;
+    rdf:value "Army camp with long rows of pointed tents. Soldiers sit on the ground beside their packs, the rifles stand together in stacks. A furled flag with characters hangs beside them, only partly visible."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006086 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006086.
 :BIB.FOT.006086 a schema:VisualArtwork;
     schema:name "BIB.FOT.006086";
@@ -1917,6 +2074,15 @@
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006086-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292874000009161/canvas/13292890090009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006086-description-body-1.
+:BIB.FOT.006086-description-body-1 a oa:TextualBody;
+    rdf:value "Soldiers with field bags stand around large earthenware jars at a shelter of woven mats, some reach into the jars. Tents stand in the background. Probably the same army camp as in BIB.FOT.006085."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006087 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1937,10 +2103,20 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006087-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291029950009161/canvas/13291029820009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006087-description-body-1.
+:BIB.FOT.006087-description-body-1 a oa:TextualBody;
+    rdf:value "Soldier with a bicycle, a rolled blanket on the handlebar and a bag in the frame. A porter with a carrying pole walks past, a ship lies behind them."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006088 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006088.
 :BIB.FOT.006088 a schema:VisualArtwork;
     schema:name "BIB.FOT.006088";
@@ -1958,10 +2134,20 @@
     schema:height 1458;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006088-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291386760009161/canvas/13291386660009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006088-description-body-1.
+:BIB.FOT.006088-description-body-1 a oa:TextualBody;
+    rdf:value "Soldiers eat from bowls, squatting in a circle between pointed tents. Others stand around them, one with a sword. Probably the same army camp as in BIB.FOT.006085."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006089 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006089, :BIB.GLAS.010762.
 :BIB.FOT.006089 a schema:VisualArtwork;
     schema:name "BIB.FOT.006089";
@@ -1979,6 +2165,15 @@
     schema:height 1458;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006089-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291817860009161/canvas/13291817780009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006089-description-body-1.
+:BIB.FOT.006089-description-body-1 a oa:TextualBody;
+    rdf:value "Soldier in shirtsleeves mends or folds clothes in front of a tent, another stands beside the tent. Straw lies on the ground inside. Probably the same army camp as in BIB.FOT.006085."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006090 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1999,10 +2194,20 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006090-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292585800009161/canvas/13292571970009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006090-description-body-1.
+:BIB.FOT.006090-description-body-1 a oa:TextualBody;
+    rdf:value "Soldiers and two people in European clothes stand around a large canvas funnel with spouts, hung from three poles above basins and buckets at the water. Probably a filter for drinking water. One of the soldiers wears a white armband with a dark sign. Sacks are stacked at the left."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006091 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006091.
 :BIB.FOT.006091 a schema:VisualArtwork;
     schema:name "BIB.FOT.006091";
@@ -2020,10 +2225,20 @@
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006091-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292497000009161/canvas/13292496890009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006091-description-body-1.
+:BIB.FOT.006091-description-body-1 a oa:TextualBody;
+    rdf:value "Horses, and soldiers with full packs, between pointed tents. Probably the same army camp as in BIB.FOT.006085."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006092 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006092, :BIB.GLAS.010763.
 :BIB.FOT.006092 a schema:VisualArtwork;
     schema:name "BIB.FOT.006092";
@@ -2041,10 +2256,20 @@
     schema:height 1446;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006092-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292577190009161/canvas/13292577110009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006092-description-body-1.
+:BIB.FOT.006092-description-body-1 a oa:TextualBody;
+    rdf:value "Soldiers pack or unpack in front of their tents, with blankets, straps and knapsacks on the ground. Probably the same army camp as in BIB.FOT.006085."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006093 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006093, :BIB.GLAS.010761.
 :BIB.FOT.006093 a schema:VisualArtwork;
     schema:name "BIB.FOT.006093";
@@ -2062,10 +2287,20 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006093-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293078220009161/canvas/13293064930009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006093-description-body-1.
+:BIB.FOT.006093-description-body-1 a oa:TextualBody;
+    rdf:value "Horses tied to ropes between rows of poles. In front lies a long row of knapsacks, each with a mess tin and a pair of shoes, guarded by soldiers. Probably the same army camp as in BIB.FOT.006085."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006094 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006094, :BIB.GLAS.010774.
 :BIB.FOT.006094 a schema:VisualArtwork;
     schema:name "BIB.FOT.006094";
@@ -2083,6 +2318,30 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006094-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291580320009161/canvas/13291591930009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006094-description-body-1.
+:BIB.FOT.006094-description-body-1 a oa:TextualBody;
+    rdf:value "Field kitchen in an army camp, with large pans, buckets and bowls on a wooden chest. Behind it stand two-wheeled carts with covered loads, tents and a row of houses. Probably the same army camp as in BIB.FOT.006085."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006094-text-1 a oa:Annotation;
+    rdfs:label "White bucket"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291580320009161/canvas/13291591930009161?iiifVersion=3#xywh=2319,1002,40,43>;
+    oa:hasBody :BIB.FOT.006094-text-1-body-1, :BIB.FOT.006094-text-1-body-2.
+:BIB.FOT.006094-text-1-body-1 a oa:TextualBody;
+    rdf:value "步二三左一"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006094-text-1-body-2 a oa:TextualBody;
+    rdf:value "Infantry, two, three, left, one: probably the number of a unit. Companies of the Chinese New Army had names such as front, rear, left and right"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291580320009161/canvas/13291591930009161?iiifVersion=3#xywh=2319,1002,40,43> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291580320009161/canvas/13291591930009161?iiifVersion=3>.
 :photograph-BIB.FOT.006095 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2104,6 +2363,15 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006095-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292021420009161/canvas/13292002650009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006095-description-body-1.
+:BIB.FOT.006095-description-body-1 a oa:TextualBody;
+    rdf:value "Long column of soldiers with packs on the bank of a wide river. People watch at the waterside."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006096 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2129,6 +2397,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006097, :BIB.GLAS.010751.
 :BIB.FOT.006097 a schema:VisualArtwork;
     schema:name "BIB.FOT.006097";
@@ -2146,10 +2415,20 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006097-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292380070009161/canvas/13292380030009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006097-description-body-1.
+:BIB.FOT.006097-description-body-1 a oa:TextualBody;
+    rdf:value "Visitors in European dress on the veranda of the clubhouse at the race course of Hankou. Flowers decorate the broad steps."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006098 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006098, :BIB.GLAS.010734.
 :BIB.FOT.006098 a schema:VisualArtwork;
     schema:name "BIB.FOT.006098";
@@ -2166,6 +2445,15 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006098-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293100960009161/canvas/13293100950009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006098-description-body-1.
+:BIB.FOT.006098-description-body-1 a oa:TextualBody;
+    rdf:value "People in turbans, probably Sikhs, sit and talk in groups on the grass of a race course. Others in dark uniforms and caps sit on a white fence. Behind them stands a small raised lodge with a tiled roof, probably for the judges of the races. Several of the Sikhs in Hankou worked for the police of the foreign concessions."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006099 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2187,10 +2475,20 @@
     schema:height 1452;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006099-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292624570009161/canvas/13292641190009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006099-description-body-1.
+:BIB.FOT.006099-description-body-1 a oa:TextualBody;
+    rdf:value "Rider in uniform with a striped turban on a white horse, on a road along a white fence. Probably a Sikh of the police of a foreign concession in Hankou."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006100 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006100, :BIB.GLAS.010847.
 :BIB.FOT.006100 a schema:VisualArtwork;
     schema:name "BIB.FOT.006100";
@@ -2207,6 +2505,15 @@
     schema:height 1464;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006100-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290860570009161/canvas/13290869930009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006100-description-body-1.
+:BIB.FOT.006100-description-body-1 a oa:TextualBody;
+    rdf:value "Spectators with umbrellas behind a white fence at the race course of Hankou. A person in uniform with a striped turban, probably a Sikh of the police of a foreign concession, stands on guard."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006101 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2232,6 +2539,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006102, :BIB.GLAS.010735.
 :BIB.FOT.006102 a schema:VisualArtwork;
     schema:name "BIB.FOT.006102";
@@ -2248,10 +2556,35 @@
     schema:height 1438;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006102-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425710009161/canvas/13292441380009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006102-description-body-1.
+:BIB.FOT.006102-description-body-1 a oa:TextualBody;
+    rdf:value "Rider in a striped shirt on a dark horse at the race course of Hankou. Behind the horse stands the clubhouse with its pointed tower."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006102-text-1 a oa:Annotation;
+    rdfs:label "Flag above the clubhouse, seen from behind, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425710009161/canvas/13292441380009161?iiifVersion=3#xywh=2115,510,59,52>;
+    oa:hasBody :BIB.FOT.006102-text-1-body-1, :BIB.FOT.006102-text-1-body-2.
+:BIB.FOT.006102-text-1-body-1 a oa:TextualBody;
+    rdf:value "HR…C"@und;
+    dcterms:language "und";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006102-text-1-body-2 a oa:TextualBody;
+    rdf:value "Probably Hankow Race Club"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425710009161/canvas/13292441380009161?iiifVersion=3#xywh=2115,510,59,52> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425710009161/canvas/13292441380009161?iiifVersion=3>.
 :photograph-BIB.FOT.006103 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006103.
 :BIB.FOT.006103 a schema:VisualArtwork;
     schema:name "BIB.FOT.006103";
@@ -2269,10 +2602,20 @@
     schema:height 1454;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006103-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291640010009161/canvas/13291651890009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006103-description-body-1.
+:BIB.FOT.006103-description-body-1 a oa:TextualBody;
+    rdf:value "Women in Japanese kimonos with wide sashes on the veranda of the clubhouse at the race course of Hankou. Visitors in European dress sit beside them. Hankou had a Japanese concession from 1898."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006104 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006104, :BIB.GLAS.010743.
 :BIB.FOT.006104 a schema:VisualArtwork;
     schema:name "BIB.FOT.006104";
@@ -2289,6 +2632,30 @@
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006104-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291460590009161/canvas/13291460490009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006104-description-body-1.
+:BIB.FOT.006104-description-body-1 a oa:TextualBody;
+    rdf:value "Visitors in European dress on the lawn in front of the clubhouse at the race course of Hankou. One carries binoculars, others hold booklets, probably the program of the races."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006104-text-1 a oa:Annotation;
+    rdfs:label "Flag above the clubhouse, seen from behind, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291460590009161/canvas/13291460490009161?iiifVersion=3#xywh=2051,408,60,58>;
+    oa:hasBody :BIB.FOT.006104-text-1-body-1, :BIB.FOT.006104-text-1-body-2.
+:BIB.FOT.006104-text-1-body-1 a oa:TextualBody;
+    rdf:value "HR…C"@und;
+    dcterms:language "und";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006104-text-1-body-2 a oa:TextualBody;
+    rdf:value "Probably Hankow Race Club"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291460590009161/canvas/13291460490009161?iiifVersion=3#xywh=2051,408,60,58> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291460590009161/canvas/13291460490009161?iiifVersion=3>.
 :photograph-BIB.FOT.006105 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3350,6 +3717,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-house-of-panoff-hankou-wuhan;
     schema:workExample :BIB.FOT.006145, :BIB.GLAS.010607.
 :BIB.FOT.006145 a schema:VisualArtwork;
     schema:name "BIB.FOT.006145";
@@ -3367,10 +3735,20 @@
     schema:height 1436;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006145-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/canvas/13290947250009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006145-description-body-1.
+:BIB.FOT.006145-description-body-1 a oa:TextualBody;
+    rdf:value "Street along the river front of Hankou. In the middle the brick house of the merchant Panoff with its corner tower, on the right a part of the Banque de l'Indochine."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006146 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-banque-de-l-indochine-hankou-wuhan;
     schema:workExample :BIB.FOT.006146, :BIB.GLAS.010641.
 :BIB.FOT.006146 a schema:VisualArtwork;
     schema:name "BIB.FOT.006146";
@@ -3388,10 +3766,20 @@
     schema:height 1454;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006146-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292944800009161/canvas/13292959250009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006146-description-body-1.
+:BIB.FOT.006146-description-body-1 a oa:TextualBody;
+    rdf:value "A person in a dark suit and a light hat stands with two dogs on the steps of the Banque de l'Indochine in Hankou, between pots of chrysanthemums."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006147 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-street-german-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006147.
 :BIB.FOT.006147 a schema:VisualArtwork;
     schema:name "BIB.FOT.006147";
@@ -3409,10 +3797,20 @@
     schema:height 1458;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006147-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290894010009161/canvas/13290893960009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006147-description-body-1.
+:BIB.FOT.006147-description-body-1 a oa:TextualBody;
+    rdf:value "Houses along the river in the German concession of Hankou. A rickshaw puller rests in the shafts."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006148 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-melchers-co-hankou-wuhan;
     schema:workExample :BIB.FOT.006148, :BIB.GLAS.010850.
 :BIB.FOT.006148 a schema:VisualArtwork;
     schema:name "BIB.FOT.006148";
@@ -3429,6 +3827,15 @@
     schema:height 1456;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006148-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291737570009161/canvas/13291748400009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006148-description-body-1.
+:BIB.FOT.006148-description-body-1 a oa:TextualBody;
+    rdf:value "Horse carriage with two attendants on the Bund of Hankou. The building behind it was probably the house of the German traders Melchers."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006149 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3496,6 +3903,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-banque-de-l-indochine-hankou-wuhan;
     schema:workExample :BIB.FOT.006152, :BIB.GLAS.010752.
 :BIB.FOT.006152 a schema:VisualArtwork;
     schema:name "BIB.FOT.006152";
@@ -3513,6 +3921,15 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006152-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/canvas/13291197090009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006152-description-body-1.
+:BIB.FOT.006152-description-body-1 a oa:TextualBody;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006153 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3537,6 +3954,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-bank-german-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006154, :BIB.GLAS.010599, :BIB.GLAS.010704.
 :BIB.FOT.006154 a schema:VisualArtwork;
     schema:name "BIB.FOT.006154";
@@ -3553,6 +3971,15 @@
     schema:height 1432;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006154-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291435540009161/canvas/13291435470009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006154-description-body-1.
+:BIB.FOT.006154-description-body-1 a oa:TextualBody;
+    rdf:value "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006155 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3599,6 +4026,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
     schema:workExample :BIB.FOT.006157, :BIB.GLAS.010597.
 :BIB.FOT.006157 a schema:VisualArtwork;
     schema:name "BIB.FOT.006157";
@@ -3616,6 +4044,15 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006157-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/canvas/13292560660009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006157-description-body-1.
+:BIB.FOT.006157-description-body-1 a oa:TextualBody;
+    rdf:value "Office of the Beijing-Hankou railway in Hankou, with wooden verandas and bamboo blinds. A traveler passes in a rickshaw."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006158 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3638,10 +4075,20 @@
     schema:height 1432;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006158-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292896970009161/canvas/13292896890009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006158-description-body-1.
+:BIB.FOT.006158-description-body-1 a oa:TextualBody;
+    rdf:value "The municipal council of the Russian concession in Hankou, with a clock tower and a flag on the smaller tower."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006159 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-russian-consulate-hankou-wuhan;
     schema:workExample :BIB.FOT.006159, :BIB.GLAS.010759.
 :BIB.FOT.006159 a schema:VisualArtwork;
     schema:name "BIB.FOT.006159";
@@ -3659,10 +4106,20 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006159-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/canvas/13290888830009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006159-description-body-1.
+:BIB.FOT.006159-description-body-1 a oa:TextualBody;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006160 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-british-consulate-hankou-wuhan;
     schema:workExample :BIB.FOT.006160, :BIB.GLAS.010636.
 :BIB.FOT.006160 a schema:VisualArtwork;
     schema:name "BIB.FOT.006160";
@@ -3680,6 +4137,15 @@
     schema:height 1456;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006160-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292253950009161/canvas/13292264450009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006160-description-body-1.
+:BIB.FOT.006160-description-body-1 a oa:TextualBody;
+    rdf:value "The British consulate of Hankou in its garden."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006161 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3706,6 +4172,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-french-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006162, :BIB.GLAS.010640.
 :BIB.FOT.006162 a schema:VisualArtwork;
     schema:name "BIB.FOT.006162";
@@ -3723,6 +4190,15 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006162-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292868040009161/canvas/13292867920009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006162-description-body-1.
+:BIB.FOT.006162-description-body-1 a oa:TextualBody;
+    rdf:value "The French Club of Hankou, seen over the street. According to a Chinese book the person beside the telegraph pole is a prisoner who wears a wooden collar as punishment."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006163 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3775,10 +4251,20 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006164-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291525120009161/canvas/13291541770009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006164-description-body-1.
+:BIB.FOT.006164-description-body-1 a oa:TextualBody;
+    rdf:value "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006165 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-yokohama-specie-bank-hankou-wuhan;
     schema:workExample :BIB.FOT.006165, :BIB.GLAS.010639.
 :BIB.FOT.006165 a schema:VisualArtwork;
     schema:name "BIB.FOT.006165";
@@ -3796,10 +4282,20 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006165-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290975910009161/canvas/13290990810009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006165-description-body-1.
+:BIB.FOT.006165-description-body-1 a oa:TextualBody;
+    rdf:value "The Yokohama Specie Bank on the Bund of Hankou, a brick building with pointed gables and two floors of arches. Rickshaws and a person with a large load on the shoulder pass in front of it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006166 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-the-bund-british-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006166.
 :BIB.FOT.006166 a schema:VisualArtwork;
     schema:name "BIB.FOT.006166";
@@ -3817,10 +4313,20 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006166-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291774120009161/canvas/13291774060009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006166-description-body-1.
+:BIB.FOT.006166-description-body-1 a oa:TextualBody;
+    rdf:value "The Bund, the street along the river in the British concession of Hankou, seen from above. People stand in long rows along the lawn, as if they wait for something. On the left the trading houses, on the right the Yangtze."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006167 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-street-french-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006167, :BIB.GLAS.010598, :BIB.GLAS.010702.
 :BIB.FOT.006167 a schema:VisualArtwork;
     schema:name "BIB.FOT.006167";
@@ -3837,6 +4343,15 @@
     schema:height 1428;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006167-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292201880009161/canvas/13292201820009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006167-description-body-1.
+:BIB.FOT.006167-description-body-1 a oa:TextualBody;
+    rdf:value "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006168 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -4085,6 +4600,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-open-ground-near-sandeli-hankou-wuhan;
     schema:workExample :BIB.FOT.006176.
 :BIB.FOT.006176 a schema:VisualArtwork;
     schema:name "BIB.FOT.006176";
@@ -4101,6 +4617,15 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006176-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292361970009161/canvas/13292391890009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006176-description-body-1.
+:BIB.FOT.006176-description-body-1 a oa:TextualBody;
+    rdf:value "Two porters with large crates tied to a beam, on open ground at the edge of the French concession of Hankou."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006177 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -5129,6 +5654,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-open-ground-near-sandeli-hankou-wuhan;
     schema:workExample :BIB.FOT.006213.
 :BIB.FOT.006213 a schema:VisualArtwork;
     schema:name "BIB.FOT.006213";
@@ -5146,6 +5672,15 @@
     schema:height 1446;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006213-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293296010009161/canvas/13293285820009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006213-description-body-1.
+:BIB.FOT.006213-description-body-1 a oa:TextualBody;
+    rdf:value "Long row of porters with baskets on carrying poles, on open ground at the edge of the French concession of Hankou."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006214 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -11616,6 +12151,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010597-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292635550009161/canvas/13292647870009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010597-description-body-1.
+:BIB.GLAS.010597-description-body-1 a oa:TextualBody;
+    rdf:value "Office of the Beijing-Hankou railway in Hankou, with wooden verandas and bamboo blinds. A traveler passes in a rickshaw."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010598 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010598";
     schema:identifier "BIB.GLAS.010598", "archive.ugent.be:98CBDA6C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794194", :BIB.GLAS.010598-number;
@@ -11634,6 +12178,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010598-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291052150009161/canvas/13291052080009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010598-description-body-1.
+:BIB.GLAS.010598-description-body-1 a oa:TextualBody;
+    rdf:value "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010599 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010599";
     schema:identifier "BIB.GLAS.010599", "archive.ugent.be:99FE9758-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794195", :BIB.GLAS.010599-number;
@@ -11652,6 +12205,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010599-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291226520009161/canvas/13291226430009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010599-description-body-1.
+:BIB.GLAS.010599-description-body-1 a oa:TextualBody;
+    rdf:value "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010600 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -11821,6 +12383,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010607-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291827750009161/canvas/13291816360009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010607-description-body-1.
+:BIB.GLAS.010607-description-body-1 a oa:TextualBody;
+    rdf:value "Street along the river front of Hankou. In the middle the brick house of the merchant Panoff with its corner tower, on the right a part of the Banque de l'Indochine."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010608 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010608";
     schema:identifier "BIB.GLAS.010608", "archive.ugent.be:9B94F71A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794204", :BIB.GLAS.010608-number;
@@ -12674,6 +13245,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010636-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291532250009161/canvas/13291532130009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010636-description-body-1.
+:BIB.GLAS.010636-description-body-1 a oa:TextualBody;
+    rdf:value "The British consulate of Hankou in its garden."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010637 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010637";
     schema:identifier "BIB.GLAS.010637", "archive.ugent.be:A0EE6570-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794233", :BIB.GLAS.010637-number;
@@ -12697,6 +13277,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-corner-of-lihuangpi-road-and-dongting-street-hankou-wuhan;
     schema:workExample :BIB.GLAS.010638.
 :BIB.GLAS.010638 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010638";
@@ -12717,6 +13298,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010638-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291044330009161/canvas/13291061830009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010638-description-body-1.
+:BIB.GLAS.010638-description-body-1 a oa:TextualBody;
+    rdf:value "House with verandas and a flagpole in the Russian concession of Hankou."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010639 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010639";
     schema:identifier "BIB.GLAS.010639", "archive.ugent.be:A239A034-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794235", :BIB.GLAS.010639-number;
@@ -12736,6 +13326,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010639-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291728330009161/canvas/13291728200009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010639-description-body-1.
+:BIB.GLAS.010639-description-body-1 a oa:TextualBody;
+    rdf:value "The Yokohama Specie Bank on the Bund of Hankou, a brick building with pointed gables and two floors of arches. Rickshaws and a person with a large load on the shoulder pass in front of it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010640 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010640";
     schema:identifier "BIB.GLAS.010640", "archive.ugent.be:A270A840-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794236", :BIB.GLAS.010640-number;
@@ -12755,6 +13354,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010640-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/canvas/13290972910009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010640-description-body-1.
+:BIB.GLAS.010640-description-body-1 a oa:TextualBody;
+    rdf:value "The French Club of Hankou, seen over the street. According to a Chinese book the person beside the telegraph pole is a prisoner who wears a wooden collar as punishment."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010641 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010641";
     schema:identifier "BIB.GLAS.010641", "archive.ugent.be:A20E486C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794237", :BIB.GLAS.010641-number;
@@ -12774,10 +13382,20 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010641-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292749520009161/canvas/13292749420009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010641-description-body-1.
+:BIB.GLAS.010641-description-body-1 a oa:TextualBody;
+    rdf:value "A person in a dark suit and a light hat stands with two dogs on the steps of the Banque de l'Indochine in Hankou, between pots of chrysanthemums."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010642 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-banque-de-l-indochine-hankou-wuhan;
     schema:workExample :BIB.GLAS.010642.
 :BIB.GLAS.010642 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010642";
@@ -12798,6 +13416,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010642-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290943830009161/canvas/13290958200009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010642-description-body-1.
+:BIB.GLAS.010642-description-body-1 a oa:TextualBody;
+    rdf:value "A person in a dark suit and a light hat strokes two dogs on the steps of the Banque de l'Indochine in Hankou, between pots of chrysanthemums."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010643 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010643";
     schema:identifier "BIB.GLAS.010643", "archive.ugent.be:A1B574D0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794239", :BIB.GLAS.010643-number;
@@ -13889,6 +14516,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010659-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292129390009161/canvas/13292117760009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010659-description-body-1.
+:BIB.GLAS.010659-description-body-1 a oa:TextualBody;
+    rdf:value "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010660 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010660";
     schema:identifier "BIB.GLAS.010660", "archive.ugent.be:A58CD346-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794256", :BIB.GLAS.010660-number;
@@ -13908,6 +14544,15 @@
     schema:height 2683;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010660-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291940050009161/canvas/13291939960009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010660-description-body-1.
+:BIB.GLAS.010660-description-body-1 a oa:TextualBody;
+    rdf:value "Soldiers in dark uniforms and white leggings march across a field with rifles on the shoulder."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010661 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -14929,6 +15574,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-the-bund-british-concession-hankou-wuhan;
     schema:workExample :BIB.GLAS.010696.
 :BIB.GLAS.010696 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010696";
@@ -14946,6 +15592,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010696-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293127840009161/canvas/13293127800009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010696-description-body-1.
+:BIB.GLAS.010696-description-body-1 a oa:TextualBody;
+    rdf:value "The Bund, the street along the river in the British concession of Hankou, seen from above. Many people and rickshaws stand along the lawn, as if they wait for something. On the left the trading houses, the nearest two of Jardine Matheson."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010697 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -15111,6 +15766,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010702-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293239110009161/canvas/13293239060009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010702-description-body-1.
+:BIB.GLAS.010702-description-body-1 a oa:TextualBody;
+    rdf:value "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010703 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -15145,6 +15809,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010704-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291728160009161/canvas/13291728110009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010704-description-body-1.
+:BIB.GLAS.010704-description-body-1 a oa:TextualBody;
+    rdf:value "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010705 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010705";
     schema:identifier "BIB.GLAS.010705", "archive.ugent.be:ADCBD246-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794301";
@@ -15761,6 +16434,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010734-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293119490009161/canvas/13293119410009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010734-description-body-1.
+:BIB.GLAS.010734-description-body-1 a oa:TextualBody;
+    rdf:value "People in turbans, probably Sikhs, sit and talk in groups on the grass of a race course. Others in dark uniforms and caps sit on a white fence. Behind them stands a small raised lodge with a tiled roof, probably for the judges of the races. Several of the Sikhs in Hankou worked for the police of the foreign concessions."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010735 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010735";
     schema:identifier "BIB.GLAS.010735", "archive.ugent.be:B4244B0A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794331";
@@ -15777,6 +16459,30 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010735-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/canvas/13292651620009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010735-description-body-1.
+:BIB.GLAS.010735-description-body-1 a oa:TextualBody;
+    rdf:value "Rider in a striped shirt on a dark horse at the race course of Hankou. Behind the horse stands the clubhouse with its pointed tower."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010735-text-1 a oa:Annotation;
+    rdfs:label "Flag above the clubhouse, seen from behind, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/canvas/13292651620009161?iiifVersion=3#xywh=1274,670,131,112>;
+    oa:hasBody :BIB.GLAS.010735-text-1-body-1, :BIB.GLAS.010735-text-1-body-2.
+:BIB.GLAS.010735-text-1-body-1 a oa:TextualBody;
+    rdf:value "HR…C"@und;
+    dcterms:language "und";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010735-text-1-body-2 a oa:TextualBody;
+    rdf:value "Probably Hankow Race Club"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/canvas/13292651620009161?iiifVersion=3#xywh=1274,670,131,112> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/canvas/13292651620009161?iiifVersion=3>.
 :BIB.GLAS.010736 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010736";
     schema:identifier "BIB.GLAS.010736", "archive.ugent.be:B47AEAAA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794332";
@@ -15971,6 +16677,30 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010743-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292845630009161/canvas/13292845560009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010743-description-body-1.
+:BIB.GLAS.010743-description-body-1 a oa:TextualBody;
+    rdf:value "Visitors in European dress on the lawn in front of the clubhouse at the race course of Hankou. One carries binoculars, others hold booklets, probably the program of the races."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010743-text-1 a oa:Annotation;
+    rdfs:label "Flag above the clubhouse, seen from behind, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292845630009161/canvas/13292845560009161?iiifVersion=3#xywh=1634,488,148,126>;
+    oa:hasBody :BIB.GLAS.010743-text-1-body-1, :BIB.GLAS.010743-text-1-body-2.
+:BIB.GLAS.010743-text-1-body-1 a oa:TextualBody;
+    rdf:value "HR…C"@und;
+    dcterms:language "und";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010743-text-1-body-2 a oa:TextualBody;
+    rdf:value "Probably Hankow Race Club"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292845630009161/canvas/13292845560009161?iiifVersion=3#xywh=1634,488,148,126> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292845630009161/canvas/13292845560009161?iiifVersion=3>.
 :BIB.GLAS.010744 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010744";
     schema:identifier "BIB.GLAS.010744", "archive.ugent.be:B661FE44-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794340";
@@ -16494,6 +17224,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010751-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845160009161/canvas/13291832700009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010751-description-body-1.
+:BIB.GLAS.010751-description-body-1 a oa:TextualBody;
+    rdf:value "Visitors in European dress on the veranda of the clubhouse at the race course of Hankou. Flowers decorate the broad steps."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010752 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010752";
     schema:identifier "BIB.GLAS.010752", "archive.ugent.be:B8141376-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794348";
@@ -16510,6 +17249,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010752-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/canvas/13291466690009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010752-description-body-1.
+:BIB.GLAS.010752-description-body-1 a oa:TextualBody;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010753 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010753";
     schema:identifier "BIB.GLAS.010753", "archive.ugent.be:B75DA172-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794349";
@@ -16780,6 +17528,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010759-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/canvas/13291716640009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010759-description-body-1.
+:BIB.GLAS.010759-description-body-1 a oa:TextualBody;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010760 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -16814,6 +17571,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010761-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293381950009161/canvas/13293392620009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010761-description-body-1.
+:BIB.GLAS.010761-description-body-1 a oa:TextualBody;
+    rdf:value "Horses tied to ropes between rows of poles. In front lies a long row of knapsacks, each with a mess tin and a pair of shoes, guarded by soldiers. Probably the same army camp as in BIB.FOT.006085."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010762 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010762";
     schema:identifier "BIB.GLAS.010762", "archive.ugent.be:B84B74F6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794358";
@@ -16830,6 +17596,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010762-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293058780009161/canvas/13293044920009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010762-description-body-1.
+:BIB.GLAS.010762-description-body-1 a oa:TextualBody;
+    rdf:value "Soldier in shirtsleeves mends or folds clothes in front of a tent, another stands beside the tent. Straw lies on the ground inside. Probably the same army camp as in BIB.FOT.006085."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010763 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010763";
     schema:identifier "BIB.GLAS.010763", "archive.ugent.be:B877C0EC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794359";
@@ -16846,6 +17621,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010763-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292271420009161/canvas/13292271370009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010763-description-body-1.
+:BIB.GLAS.010763-description-body-1 a oa:TextualBody;
+    rdf:value "Soldiers pack or unpack in front of their tents, with blankets, straps and knapsacks on the ground. Probably the same army camp as in BIB.FOT.006085."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010764 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010764";
     schema:identifier "BIB.GLAS.010764", "archive.ugent.be:B97744C2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794360";
@@ -16862,6 +17646,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010764-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292127920009161/canvas/13292116150009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010764-description-body-1.
+:BIB.GLAS.010764-description-body-1 a oa:TextualBody;
+    rdf:value "Army camp with long rows of pointed tents. Soldiers sit on the ground beside their packs, the rifles stand together in stacks. A furled flag with characters hangs beside them, only partly visible."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010765 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -17070,6 +17863,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010772-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236040009161/canvas/13293235900009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010772-description-body-1.
+:BIB.GLAS.010772-description-body-1 a oa:TextualBody;
+    rdf:value "Soldiers and two people in European clothes stand around a large canvas funnel with spouts, hung from three poles above basins and buckets at the water. Probably a filter for drinking water. One of the soldiers wears a white armband with a dark sign. Sacks are stacked at the left."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010773 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010773";
     schema:identifier "BIB.GLAS.010773", "archive.ugent.be:BA96D48A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794369";
@@ -17085,6 +17887,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010773-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293160380009161/canvas/13293160300009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010773-description-body-1.
+:BIB.GLAS.010773-description-body-1 a oa:TextualBody;
+    rdf:value "Soldier with a bicycle, a rolled blanket on the handlebar and a bag in the frame. A porter with a carrying pole walks past, a ship lies behind them."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010774 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010774";
     schema:identifier "BIB.GLAS.010774", "archive.ugent.be:BBF126D2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794370";
@@ -17100,6 +17911,30 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010774-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291642630009161/canvas/13291661170009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010774-description-body-1.
+:BIB.GLAS.010774-description-body-1 a oa:TextualBody;
+    rdf:value "Field kitchen in an army camp, with large pans, buckets and bowls on a wooden chest. Behind it stand two-wheeled carts with covered loads, tents and a row of houses. Probably the same army camp as in BIB.FOT.006085."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010774-text-1 a oa:Annotation;
+    rdfs:label "White bucket"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291642630009161/canvas/13291661170009161?iiifVersion=3#xywh=963,1872,70,102>;
+    oa:hasBody :BIB.GLAS.010774-text-1-body-1, :BIB.GLAS.010774-text-1-body-2.
+:BIB.GLAS.010774-text-1-body-1 a oa:TextualBody;
+    rdf:value "步二三左一"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010774-text-1-body-2 a oa:TextualBody;
+    rdf:value "Infantry, two, three, left, one: probably the number of a unit. Companies of the Chinese New Army had names such as front, rear, left and right"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291642630009161/canvas/13291661170009161?iiifVersion=3#xywh=963,1872,70,102> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291642630009161/canvas/13291661170009161?iiifVersion=3>.
 :BIB.GLAS.010775 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010775";
     schema:identifier "BIB.GLAS.010775", "archive.ugent.be:BD5357AC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794371";
@@ -19249,6 +20084,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-open-ground-near-sandeli-hankou-wuhan;
     schema:workExample :BIB.GLAS.010840.
 :BIB.GLAS.010840 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010840";
@@ -19269,6 +20105,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010840-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291573540009161/canvas/13291585720009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010840-description-body-1.
+:BIB.GLAS.010840-description-body-1 a oa:TextualBody;
+    rdf:value "Three riders on small horses, on open ground at the edge of the French concession of Hankou. A railway track runs in the corner."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010841 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010841";
     schema:identifier "BIB.GLAS.010841", "archive.ugent.be:C879FC58-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794830", :BIB.GLAS.010841-number;
@@ -19544,6 +20389,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010846-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291176150009161/canvas/13291186990009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010846-description-body-1.
+:BIB.GLAS.010846-description-body-1 a oa:TextualBody;
+    rdf:value "Rider in uniform with a striped turban on a white horse, on a road along a white fence. Probably a Sikh of the police of a foreign concession in Hankou."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010847 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010847";
     schema:identifier "BIB.GLAS.010847", "archive.ugent.be:CB7A7298-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794836", :BIB.GLAS.010847-number;
@@ -19562,6 +20416,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010847-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293447820009161/canvas/13293447740009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010847-description-body-1.
+:BIB.GLAS.010847-description-body-1 a oa:TextualBody;
+    rdf:value "Spectators with umbrellas behind a white fence at the race course of Hankou. A person in uniform with a striped turban, probably a Sikh of the police of a foreign concession, stands on guard."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010848 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010848";
     schema:identifier "BIB.GLAS.010848", "archive.ugent.be:CBC27304-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794837", :BIB.GLAS.010848-number;
@@ -19641,6 +20504,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010850-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291730050009161/canvas/13291730000009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010850-description-body-1.
+:BIB.GLAS.010850-description-body-1 a oa:TextualBody;
+    rdf:value "Horse carriage with two attendants on the Bund of Hankou. The building behind it was probably the house of the German traders Melchers."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010851 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010851";
     schema:identifier "BIB.GLAS.010851", "archive.ugent.be:CAAADD62-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794840", :BIB.GLAS.010851-number;
@@ -20197,6 +21069,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010868-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291805760009161/canvas/13291795660009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010868-description-body-1.
+:BIB.GLAS.010868-description-body-1 a oa:TextualBody;
+    rdf:value "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010869 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010869";
     schema:identifier "BIB.GLAS.010869", "archive.ugent.be:D167E03C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794858", :BIB.GLAS.010869-number;
