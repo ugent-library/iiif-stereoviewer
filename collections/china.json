@@ -11897,7 +11897,7 @@
      },
      "value": {
       "en": [
-       "A smiling street seller, probably of medicine, behind a table with bottles, jars, roots and a small figure on a block. Above the table hang an umbrella and a cloth with printed letters, probably from an old sack. The poster behind the cloth names a street in Hankou. The printed sheet on the wall is too small to read."
+       "A smiling street seller, probably of medicine, behind a table with bottles, jars, roots and a small figure on a block. Above the table hang an umbrella and a cloth with printed letters, probably from an old sack. The poster behind the cloth names a street in Hankou. The sheet on the wall is an official notice of Hankou, of which only the heading is readable."
       ]
      }
     }
@@ -11988,7 +11988,7 @@
        "motivation": "supplementing",
        "label": {
         "en": [
-         "Paper behind the seller (uncertain)"
+         "Paper behind the seller"
         ]
        },
        "body": [
@@ -12006,6 +12006,31 @@
         }
        ],
        "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292757390009161/manifest?iiifVersion=3#xywh=pct:27.62,39.64,1.24,5.39"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292757390009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Notice on the wall, heading, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…夏口…分府伍示",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Notice of sub-prefect Wu (伍) of Xiakou, the district of Hankou (partly uncertain)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292757390009161/manifest?iiifVersion=3#xywh=pct:31.8,34.3,3,1.8"
       }
      ]
     }
@@ -23909,6 +23934,53 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Group of people, young and old, on a stone bridge with carved railings in a courtyard, very probably of a Confucian temple. Such temples had a shrine like this and a bridge over a half-round pool. The same photograph as BIB.GLAS.010838."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291419160009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291419160009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the door at the back, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "名宦祠",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Shrine of eminent officials, honoring good administrators of the region (last character partly hidden)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291419160009161/manifest?iiifVersion=3#xywh=pct:21.1,48.9,2.8,3.2"
+      }
+     ]
     }
    ]
   },
@@ -41447,6 +41519,53 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Group of people, young and old, on a stone bridge with carved railings in a courtyard, very probably of a Confucian temple. Such temples had a shrine like this and a bridge over a half-round pool. The same photograph as BIB.GLAS.010838."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291978390009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291978390009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the door at the back, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "名宦祠",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Shrine of eminent officials, honoring good administrators of the region (last character partly hidden)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291978390009161/manifest?iiifVersion=3#xywh=pct:81.3,40.3,2.7,3.5"
+      }
+     ]
+    }
    ]
   },
   {
@@ -49495,6 +49614,51 @@
        "355"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Group of people, young and old, on a stone bridge with carved railings in a courtyard, very probably of a Confucian temple. Such temples had a shrine like this and a bridge over a half-round pool."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291446010009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291446010009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the door at the back, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "名宦祠",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Shrine of eminent officials, honoring good administrators of the region (last character partly hidden)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291446010009161/manifest?iiifVersion=3#xywh=pct:81.9,39.1,2.6,3.3"
+      }
+     ]
     }
    ]
   },
@@ -50523,7 +50687,7 @@
      },
      "value": {
       "en": [
-       "Street stall against a wooden wall."
+       "A smiling street seller, probably of medicine, behind a table with bottles, jars, roots and a small figure on a block. Above the table hang an umbrella and a cloth with printed letters, probably from an old sack. The poster behind the cloth names a street in Hankou. The sheet on the wall is an official notice of Hankou, of which only the heading is readable. The same photograph as BIB.FOT.006210."
       ]
      }
     }
@@ -50539,24 +50703,124 @@
        "motivation": "supplementing",
        "label": {
         "en": [
-         "White board"
+         "Poster, large characters"
         ]
        },
        "body": [
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "…天和老… 今遷移華景… 漢昌里上首…",
+         "value": "天和老…",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "...tianhe, old... Now moved to Huajing (street), next to Hanchang lane",
+         "value": "Tianhe Lao..., name of a shop. The rest is hidden behind the cloth",
          "language": "en"
         }
        ],
-       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740910009161/manifest?iiifVersion=3#xywh=pct:64.74,2,2.9,13.93"
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740910009161/manifest?iiifVersion=3#xywh=pct:65.3,1.9,1.6,14.1"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740910009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster, right column"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "今遷移華景…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Now moved to Huajing, probably Huajing Street (華景街) in Hankou, today a part of Zhongshan Avenue",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740910009161/manifest?iiifVersion=3#xywh=pct:64.7,3,0.8,12.6"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740910009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster, left column"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "漢昌里上首…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "At the upper end of Hanchang Lane",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740910009161/manifest?iiifVersion=3#xywh=pct:66.8,3,0.8,12.6"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740910009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Paper behind the seller"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "祖…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Perhaps the start of 祖傳, handed down from the ancestors, common on signs for medicine",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740910009161/manifest?iiifVersion=3#xywh=pct:75.2,34.2,1.5,7.8"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740910009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Notice on the wall, heading, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…夏口…分府伍示",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Notice of sub-prefect Wu (伍) of Xiakou, the district of Hankou (partly uncertain)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740910009161/manifest?iiifVersion=3#xywh=pct:68.8,26.4,3.2,2.4"
       }
      ]
     }

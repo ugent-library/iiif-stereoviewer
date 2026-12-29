@@ -109,7 +109,7 @@
   ]
  },
  "BIB.FOT.006210": {
-  "description": "A smiling street seller, probably of medicine, behind a table with bottles, jars, roots and a small figure on a block. Above the table hang an umbrella and a cloth with printed letters, probably from an old sack. The poster behind the cloth names a street in Hankou. The printed sheet on the wall is too small to read.",
+  "description": "A smiling street seller, probably of medicine, behind a table with bottles, jars, roots and a small figure on a block. Above the table hang an umbrella and a cloth with printed letters, probably from an old sack. The poster behind the cloth names a street in Hankou. The sheet on the wall is an official notice of Hankou, of which only the heading is readable.",
   "texts": [
    {
     "place": "Poster, large characters",
@@ -145,7 +145,7 @@
     ]
    },
    {
-    "place": "Paper behind the seller (uncertain)",
+    "place": "Paper behind the seller",
     "text": "祖…",
     "meaning": "Perhaps the start of 祖傳, handed down from the ancestors, common on signs for medicine",
     "region": [
@@ -153,6 +153,17 @@
      39.64,
      1.24,
      5.39
+    ]
+   },
+   {
+    "place": "Notice on the wall, heading, right to left",
+    "text": "…夏口…分府伍示",
+    "meaning": "Notice of sub-prefect Wu (伍) of Xiakou, the district of Hankou (partly uncertain)",
+    "region": [
+     31.8,
+     34.3,
+     3,
+     1.8
     ]
    }
   ]
@@ -443,6 +454,22 @@
      39.3,
      2.8,
      2.5
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006380": {
+  "description": "Group of people, young and old, on a stone bridge with carved railings in a courtyard, very probably of a Confucian temple. Such temples had a shrine like this and a bridge over a half-round pool. The same photograph as BIB.GLAS.010838.",
+  "texts": [
+   {
+    "place": "Board above the door at the back, right to left",
+    "text": "名宦祠",
+    "meaning": "Shrine of eminent officials, honoring good administrators of the region (last character partly hidden)",
+    "region": [
+     21.1,
+     48.9,
+     2.8,
+     3.2
     ]
    }
   ]
@@ -1488,6 +1515,22 @@
    }
   ]
  },
+ "BIB.GLAS.010748": {
+  "description": "Group of people, young and old, on a stone bridge with carved railings in a courtyard, very probably of a Confucian temple. Such temples had a shrine like this and a bridge over a half-round pool. The same photograph as BIB.GLAS.010838.",
+  "texts": [
+   {
+    "place": "Board above the door at the back, right to left",
+    "text": "名宦祠",
+    "meaning": "Shrine of eminent officials, honoring good administrators of the region (last character partly hidden)",
+    "region": [
+     81.3,
+     40.3,
+     2.7,
+     3.5
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010750": {
   "description": "Courtyard of the Guiyuan temple in Hanyang, with an iron or bronze incense burner in front of a painted wall. Two young people sit on a bench at the left. The burner is still in the temple. The same photograph as BIB.GLAS.010835.",
   "texts": [
@@ -1986,6 +2029,22 @@
    }
   ]
  },
+ "BIB.GLAS.010838": {
+  "description": "Group of people, young and old, on a stone bridge with carved railings in a courtyard, very probably of a Confucian temple. Such temples had a shrine like this and a bridge over a half-round pool.",
+  "texts": [
+   {
+    "place": "Board above the door at the back, right to left",
+    "text": "名宦祠",
+    "meaning": "Shrine of eminent officials, honoring good administrators of the region (last character partly hidden)",
+    "region": [
+     81.9,
+     39.1,
+     2.6,
+     3.3
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010842": {
   "description": "Row of shops along the city wall.",
   "texts": [
@@ -2036,17 +2095,61 @@
   ]
  },
  "BIB.GLAS.010851": {
-  "description": "Street stall against a wooden wall.",
+  "description": "A smiling street seller, probably of medicine, behind a table with bottles, jars, roots and a small figure on a block. Above the table hang an umbrella and a cloth with printed letters, probably from an old sack. The poster behind the cloth names a street in Hankou. The sheet on the wall is an official notice of Hankou, of which only the heading is readable. The same photograph as BIB.FOT.006210.",
   "texts": [
    {
-    "place": "White board",
-    "text": "…天和老… 今遷移華景… 漢昌里上首…",
-    "meaning": "...tianhe, old... Now moved to Huajing (street), next to Hanchang lane",
+    "place": "Poster, large characters",
+    "text": "天和老…",
+    "meaning": "Tianhe Lao..., name of a shop. The rest is hidden behind the cloth",
     "region": [
-     64.74,
-     2.0,
-     2.9,
-     13.93
+     65.3,
+     1.9,
+     1.6,
+     14.1
+    ]
+   },
+   {
+    "place": "Poster, right column",
+    "text": "今遷移華景…",
+    "meaning": "Now moved to Huajing, probably Huajing Street (華景街) in Hankou, today a part of Zhongshan Avenue",
+    "region": [
+     64.7,
+     3,
+     0.8,
+     12.6
+    ]
+   },
+   {
+    "place": "Poster, left column",
+    "text": "漢昌里上首…",
+    "meaning": "At the upper end of Hanchang Lane",
+    "region": [
+     66.8,
+     3,
+     0.8,
+     12.6
+    ]
+   },
+   {
+    "place": "Paper behind the seller",
+    "text": "祖…",
+    "meaning": "Perhaps the start of 祖傳, handed down from the ancestors, common on signs for medicine",
+    "region": [
+     75.2,
+     34.2,
+     1.5,
+     7.8
+    ]
+   },
+   {
+    "place": "Notice on the wall, heading, right to left",
+    "text": "…夏口…分府伍示",
+    "meaning": "Notice of sub-prefect Wu (伍) of Xiakou, the district of Hankou (partly uncertain)",
+    "region": [
+     68.8,
+     26.4,
+     3.2,
+     2.4
     ]
    }
   ]
