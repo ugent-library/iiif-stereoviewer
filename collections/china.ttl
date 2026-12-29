@@ -82,7 +82,7 @@
     schema:longitude 114.299.
 :place-dazhimen-station-hankou-wuhan a schema:Place;
     schema:name "Dazhimen station, Hankou (Wuhan)"@en;
-    schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign reads HAN-KOW-VILLE. The station building is still there."@en;
+    schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. The station building is still there."@en;
     schema:geo :place-dazhimen-station-hankou-wuhan-point;
     schema:sameAs <http://www.wikidata.org/entity/Q10935672>;
     rdfs:seeAlso <https://en.wikipedia.org/wiki/Dazhimen_railway_station>.
@@ -570,6 +570,15 @@
     schema:height 1452;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006044-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293105770009161/canvas/13293117820009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006044-description-body-1.
+:BIB.FOT.006044-description-body-1 a oa:TextualBody;
+    rdf:value "Food sellers with portable kitchens and tables beside a train at a station, on a winter day. A person in a white jacket with a dark cloud pattern, probably a uniform, stands among them. A row of characters and two larger ones below it are on the back of the jacket, but they are too small to read. The sign on the carriage gives the class, as on BIB.GLAS.010694, but which class is not readable. The station is unknown."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006045 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -632,6 +641,60 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006047-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006047-description-body-1.
+:BIB.FOT.006047-description-body-1 a oa:TextualBody;
+    rdf:value "Dozens of rickshaws wait in front of a brick building of the Chinese railway company, probably a station. It is the same building as on BIB.GLAS.010596. In front walks someone with an umbrella and others with baskets."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006047-text-1 a oa:Annotation;
+    rdfs:label "Sign on the roof, French"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3#xywh=2195,698,150,21>;
+    oa:hasBody :BIB.FOT.006047-text-1-body-1, :BIB.FOT.006047-text-1-body-2.
+:BIB.FOT.006047-text-1-body-1 a oa:TextualBody;
+    rdf:value "Cie Ile des CHins de FER CHINOIS"@und;
+    dcterms:language "und";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006047-text-1-body-2 a oa:TextualBody;
+    rdf:value "Compagnie Imperiale des Chemins de Fer Chinois, Imperial Chinese Railway Company"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3#xywh=2195,698,150,21> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3>.
+:BIB.FOT.006047-text-2 a oa:Annotation;
+    rdfs:label "Sign on the roof, Chinese, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3#xywh=2204,716,143,18>;
+    oa:hasBody :BIB.FOT.006047-text-2-body-1, :BIB.FOT.006047-text-2-body-2.
+:BIB.FOT.006047-text-2-body-1 a oa:TextualBody;
+    rdf:value "…中國鐵路總公司"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006047-text-2-body-2 a oa:TextualBody;
+    rdf:value "General company of the Chinese railways. A character at the right is partly hidden"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3#xywh=2204,716,143,18> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3>.
+:BIB.FOT.006047-text-3 a oa:Annotation;
+    rdfs:label "Small board at the left corner, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3#xywh=1730,853,31,16>;
+    oa:hasBody :BIB.FOT.006047-text-3-body-1, :BIB.FOT.006047-text-3-body-2.
+:BIB.FOT.006047-text-3-body-1 a oa:TextualBody;
+    rdf:value "大清郵政…局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006047-text-3-body-2 a oa:TextualBody;
+    rdf:value "Probably the post office of the Qing empire, with a line in Latin letters below. Read on BIB.GLAS.010596, where it is sharper"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3#xywh=1730,853,31,16> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3>.
 :photograph-BIB.FOT.006048 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -678,6 +741,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-dazhimen-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006050, :BIB.GLAS.010693.
 :BIB.FOT.006050 a schema:VisualArtwork;
     schema:name "BIB.FOT.006050";
@@ -695,6 +759,45 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006050-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291911700009161/canvas/13291899350009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006050-description-body-1.
+:BIB.FOT.006050-description-body-1 a oa:TextualBody;
+    rdf:value "Porters and travelers load bundles and baskets through the windows of a train, a person climbs out of or into a carriage. The jackets of the porters name the railway and Dazhimen, so this is probably Dazhimen station in Hankou. A shield with a coat of arms hangs on the carriage."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006050-text-1 a oa:Annotation;
+    rdfs:label "Back of a jacket, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291911700009161/canvas/13291899350009161?iiifVersion=3#xywh=833,934,35,89>;
+    oa:hasBody :BIB.FOT.006050-text-1-body-1, :BIB.FOT.006050-text-1-body-2.
+:BIB.FOT.006050-text-1-body-1 a oa:TextualBody;
+    rdf:value "大智門 天字第三號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006050-text-1-body-2 a oa:TextualBody;
+    rdf:value "Dazhimen, Tian (heaven) series, no. 3. The number is uncertain."@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291911700009161/canvas/13291899350009161?iiifVersion=3#xywh=833,934,35,89> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291911700009161/canvas/13291899350009161?iiifVersion=3>.
+:BIB.FOT.006050-text-2 a oa:Annotation;
+    rdfs:label "Back of a jacket, left, partly hidden"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291911700009161/canvas/13291899350009161?iiifVersion=3#xywh=684,893,38,43>;
+    oa:hasBody :BIB.FOT.006050-text-2-body-1, :BIB.FOT.006050-text-2-body-2.
+:BIB.FOT.006050-text-2-body-1 a oa:TextualBody;
+    rdf:value "鐵路"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006050-text-2-body-2 a oa:TextualBody;
+    rdf:value "Railway"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291911700009161/canvas/13291899350009161?iiifVersion=3#xywh=684,893,38,43> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291911700009161/canvas/13291899350009161?iiifVersion=3>.
 :photograph-BIB.FOT.006051 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -6797,6 +6900,15 @@
     schema:height 1430;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006297-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/canvas/13290916130009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006297-description-body-1.
+:BIB.FOT.006297-description-body-1 a oa:TextualBody;
+    rdf:value "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006298 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -11114,11 +11226,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357490009161/canvas/13292371510009161?iiifVersion=3#xywh=5171,680,387,79>;
     oa:hasBody :BIB.GLAS.010596-text-2-body-1, :BIB.GLAS.010596-text-2-body-2.
 :BIB.GLAS.010596-text-2-body-1 a oa:TextualBody;
-    rdf:value "中國鐵路總公司"@zh-hant;
+    rdf:value "…中國鐵路總公司"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.GLAS.010596-text-2-body-2 a oa:TextualBody;
-    rdf:value "General company of the Chinese railways"@en;
+    rdf:value "General company of the Chinese railways. A character at the right is partly hidden"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357490009161/canvas/13292371510009161?iiifVersion=3#xywh=5171,680,387,79> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357490009161/canvas/13292371510009161?iiifVersion=3>.
@@ -14086,6 +14198,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010683-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740890009161/canvas/13292740800009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010683-description-body-1.
+:BIB.GLAS.010683-description-body-1 a oa:TextualBody;
+    rdf:value "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010684 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010684";
     schema:identifier "BIB.GLAS.010684", "archive.ugent.be:AA7ABFA8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794280", :BIB.GLAS.010684-number;
@@ -14310,6 +14431,45 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010693-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926420009161/canvas/13292941160009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010693-description-body-1.
+:BIB.GLAS.010693-description-body-1 a oa:TextualBody;
+    rdf:value "Porters and travelers load bundles and baskets through the windows of a train, a person climbs out of or into a carriage. The jackets of the porters name the railway and Dazhimen, so this is probably Dazhimen station in Hankou. A shield with a coat of arms hangs on the carriage."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010693-text-1 a oa:Annotation;
+    rdfs:label "Back of a jacket, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926420009161/canvas/13292941160009161?iiifVersion=3#xywh=1094,1687,94,238>;
+    oa:hasBody :BIB.GLAS.010693-text-1-body-1, :BIB.GLAS.010693-text-1-body-2.
+:BIB.GLAS.010693-text-1-body-1 a oa:TextualBody;
+    rdf:value "大智門 天字第三號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010693-text-1-body-2 a oa:TextualBody;
+    rdf:value "Dazhimen, Tian (heaven) series, no. 3. The number is uncertain."@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926420009161/canvas/13292941160009161?iiifVersion=3#xywh=1094,1687,94,238> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926420009161/canvas/13292941160009161?iiifVersion=3>.
+:BIB.GLAS.010693-text-2 a oa:Annotation;
+    rdfs:label "Back of a jacket, left, partly hidden"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926420009161/canvas/13292941160009161?iiifVersion=3#xywh=1488,1577,101,115>;
+    oa:hasBody :BIB.GLAS.010693-text-2-body-1, :BIB.GLAS.010693-text-2-body-2.
+:BIB.GLAS.010693-text-2-body-1 a oa:TextualBody;
+    rdf:value "鐵路"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010693-text-2-body-2 a oa:TextualBody;
+    rdf:value "Railway"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926420009161/canvas/13292941160009161?iiifVersion=3#xywh=1488,1577,101,115> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926420009161/canvas/13292941160009161?iiifVersion=3>.
 :BIB.GLAS.010694 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010694";
     schema:identifier "BIB.GLAS.010694", "archive.ugent.be:AD3FFE74-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794290", :BIB.GLAS.010694-number;

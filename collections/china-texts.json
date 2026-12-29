@@ -1,4 +1,72 @@
 {
+ "BIB.FOT.006044": {
+  "description": "Food sellers with portable kitchens and tables beside a train at a station, on a winter day. A person in a white jacket with a dark cloud pattern, probably a uniform, stands among them. A row of characters and two larger ones below it are on the back of the jacket, but they are too small to read. The sign on the carriage gives the class, as on BIB.GLAS.010694, but which class is not readable. The station is unknown."
+ },
+ "BIB.FOT.006047": {
+  "description": "Dozens of rickshaws wait in front of a brick building of the Chinese railway company, probably a station. It is the same building as on BIB.GLAS.010596. In front walks someone with an umbrella and others with baskets.",
+  "texts": [
+   {
+    "place": "Sign on the roof, French",
+    "text": "Cie Ile des CHins de FER CHINOIS",
+    "meaning": "Compagnie Imperiale des Chemins de Fer Chinois, Imperial Chinese Railway Company",
+    "region": [
+     75.79,
+     48.37,
+     5.18,
+     1.47
+    ]
+   },
+   {
+    "place": "Sign on the roof, Chinese, right to left",
+    "text": "…中國鐵路總公司",
+    "meaning": "General company of the Chinese railways. A character at the right is partly hidden",
+    "region": [
+     76.09,
+     49.61,
+     4.94,
+     1.24
+    ]
+   },
+   {
+    "place": "Small board at the left corner, right to left (uncertain)",
+    "text": "大清郵政…局",
+    "meaning": "Probably the post office of the Qing empire, with a line in Latin letters below. Read on BIB.GLAS.010596, where it is sharper",
+    "region": [
+     59.74,
+     59.05,
+     1.06,
+     1.12
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006050": {
+  "description": "Porters and travelers load bundles and baskets through the windows of a train, a person climbs out of or into a carriage. The jackets of the porters name the railway and Dazhimen, so this is probably Dazhimen station in Hankou. A shield with a coat of arms hangs on the carriage.",
+  "texts": [
+   {
+    "place": "Back of a jacket, right",
+    "text": "大智門 天字第三號",
+    "meaning": "Dazhimen, Tian (heaven) series, no. 3. The number is uncertain.",
+    "region": [
+     28.52,
+     64.71,
+     1.2,
+     6.14
+    ]
+   },
+   {
+    "place": "Back of a jacket, left, partly hidden",
+    "text": "鐵路",
+    "meaning": "Railway",
+    "region": [
+     23.41,
+     61.87,
+     1.29,
+     2.98
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006051": {
   "description": "Railway carriages.",
   "texts": [
@@ -626,6 +694,9 @@
     ]
    }
   ]
+ },
+ "BIB.FOT.006297": {
+  "description": "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680."
  },
  "BIB.FOT.006305": {
   "description": "Formal greeting between Chinese officials and foreigners in white uniforms, on the steps of a pavilion hung with flags. An old official with a white beard raises joined hands, an officer with a sword salutes. The official at the right wears a square badge of rank and a string of court beads. Probably the same reception as in BIB.GLAS.010890."
@@ -1554,8 +1625,8 @@
    },
    {
     "place": "Sign on the roof, Chinese, right to left",
-    "text": "中國鐵路總公司",
-    "meaning": "General company of the Chinese railways",
+    "text": "…中國鐵路總公司",
+    "meaning": "General company of the Chinese railways. A character at the right is partly hidden",
     "region": [
      74.68,
      24.99,
@@ -2327,6 +2398,9 @@
    }
   ]
  },
+ "BIB.GLAS.010683": {
+  "description": "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680."
+ },
  "BIB.GLAS.010692": {
   "description": "Railway carriage.",
   "texts": [
@@ -2339,6 +2413,33 @@
      28.09,
      4.81,
      5.94
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010693": {
+  "description": "Porters and travelers load bundles and baskets through the windows of a train, a person climbs out of or into a carriage. The jackets of the porters name the railway and Dazhimen, so this is probably Dazhimen station in Hankou. A shield with a coat of arms hangs on the carriage.",
+  "texts": [
+   {
+    "place": "Back of a jacket, right",
+    "text": "大智門 天字第三號",
+    "meaning": "Dazhimen, Tian (heaven) series, no. 3. The number is uncertain.",
+    "region": [
+     15.78,
+     63.3,
+     1.36,
+     8.93
+    ]
+   },
+   {
+    "place": "Back of a jacket, left, partly hidden",
+    "text": "鐵路",
+    "meaning": "Railway",
+    "region": [
+     21.46,
+     59.17,
+     1.46,
+     4.33
     ]
    }
   ]

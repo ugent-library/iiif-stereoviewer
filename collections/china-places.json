@@ -131,12 +131,14 @@
  {
   "name": "Dazhimen station, Hankou (Wuhan)",
   "wikidata": "Q10935672",
-  "note": "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign reads HAN-KOW-VILLE. The station building is still there.",
+  "note": "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. The station building is still there.",
   "point": [
    114.292,
    30.5966
   ],
   "images": [
+   "BIB.FOT.006050",
+   "BIB.GLAS.010693",
    "BIB.GLAS.010824"
   ],
   "links": [
