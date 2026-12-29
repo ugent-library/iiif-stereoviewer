@@ -6250,6 +6250,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
+      ]
+     }
+    }
    ]
   },
   {
@@ -9678,7 +9692,7 @@
      },
      "value": {
       "en": [
-       "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. His braid is wound around his head. Shop signs hang at the left, most of them not readable at this resolution."
+       "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. The barber's braid is wound around the head. Slabs of food, probably bean curd, lie on a round tray. Advertisements hang at the left. The plate BIB.GLAS.010841 also shows a street sign of Huajing Street in Hankou."
       ]
      }
     }
@@ -9694,28 +9708,144 @@
        "motivation": "supplementing",
        "label": {
         "en": [
-         "Hanging sign at the left (uncertain)"
+         "Hanging sign"
         ]
        },
        "body": [
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "…春…",
+         "value": "…肥皂公司",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Only the character for \"spring\" can be made out, probably part of a shop name",
+         "value": "… soap company",
          "language": "en"
         }
        ],
-       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/manifest?iiifVersion=3#xywh=pct:7.8,30.6,1.5,6.7"
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/manifest?iiifVersion=3#xywh=pct:5.39,24.03,1.37,6.2"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging sign beside it"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…東洋車子… …洋釘…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Rickshaws (\"carts from Japan\") and nails. The other characters are not clear",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/manifest?iiifVersion=3#xywh=pct:6.41,24.12,1.56,8.65"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging sign, torn at the top"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…臨泰藥局",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "… Lintai pharmacy",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/manifest?iiifVersion=3#xywh=pct:7.94,30.67,1.46,6.47"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Lowest hanging sign"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…定打巧樣…件… …東洋車子…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Parts of fine design made to order, rickshaws. The other characters are not clear",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/manifest?iiifVersion=3#xywh=pct:9.08,33.38,1.31,9.7"
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Huajing Street, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "The name is on a street sign. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the history of the street (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.299,
+        30.597
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291083730009161/manifest?iiifVersion=3",
@@ -43196,7 +43326,7 @@
      },
      "value": {
       "en": [
-       "Busy street with a sedan chair."
+       "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read."
       ]
      }
     }
@@ -43212,6 +43342,56 @@
        "motivation": "supplementing",
        "label": {
         "en": [
+         "Paper strip at the left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "本號各土大減價",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "This shop: big price cut on all kinds of opium (called \"earth\"). Smaller lines below seem to give the kinds and the prices",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/manifest?iiifVersion=3#xywh=pct:36.88,10.04,1.15,17.49"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Tall board in the middle"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…辦川雲貴土",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "… supplies opium from Sichuan, Yunnan and Guizhou. The first characters are not clear, the last is partly hidden",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/manifest?iiifVersion=3#xywh=pct:21.79,1.94,1.66,39.51"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
          "Dark sign, right"
         ]
        },
@@ -43219,13 +43399,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "九如齋",
+         "value": "旭記 九如齋 自造京扇",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Jiuruzhai (name of a shop)",
+         "value": "Jiuruzhai of the house of Xu: Beijing fans, made here. A fan is painted below. The small characters are uncertain",
          "language": "en"
         }
        ],
@@ -44027,6 +44207,78 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Gate of a temple or hall, with a couplet on the front pillars and painted guardians on the inner doors. A girl crosses the paved yard, a carrying pole with ropes sticks into the picture at the left. The columns beside the door are too dark to read."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet on the front pillar, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…水繞前川任他雪浪銀濤…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "… water winds past the river in front: let its snowy waves and silver billows … The first character is unclear, perhaps \"Han\", the lower part is worn away",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/manifest?iiifVersion=3#xywh=pct:15.39,37.56,0.85,23.32"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet on the front pillar, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "陽春…大地聽到銅琶鐵板…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Warm spring … the great earth: one hears the bronze lute and the iron clappers …, an old image for the powerful poems of Su Shi. The lower part is worn away",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/manifest?iiifVersion=3#xywh=pct:27.67,37.69,0.8,23.32"
+      }
+     ]
     }
    ]
   },
@@ -49494,7 +49746,7 @@
      },
      "value": {
       "en": [
-       "Busy street with a sedan chair."
+       "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read."
       ]
      }
     }
@@ -49510,6 +49762,56 @@
        "motivation": "supplementing",
        "label": {
         "en": [
+         "Paper strip at the left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "本號各土大減價",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "This shop: big price cut on all kinds of opium (called \"earth\"). Smaller lines below seem to give the kinds and the prices",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/manifest?iiifVersion=3#xywh=pct:35.77,11.06,1.36,17.05"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Tall board in the middle"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…辦川雲貴土",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "… supplies opium from Sichuan, Yunnan and Guizhou. The first characters are not clear, the last is partly hidden",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/manifest?iiifVersion=3#xywh=pct:21.02,3.25,1.76,41.65"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
          "Dark sign, right"
         ]
        },
@@ -49517,13 +49819,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "九如齋",
+         "value": "旭記 九如齋 自造京扇",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Jiuruzhai (name of a shop)",
+         "value": "Jiuruzhai of the house of Xu: Beijing fans, made here. A fan is painted below. The small characters are uncertain",
          "language": "en"
         }
        ],
@@ -49968,6 +50270,76 @@
        "349"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Gate of a temple or hall, with a couplet on the front pillars and painted guardians on the inner doors. A girl crosses the paved yard, a carrying pole with ropes sticks into the picture at the left. The columns beside the door are too dark to read."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet on the front pillar, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…水繞前川任他雪浪銀濤…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "… water winds past the river in front: let its snowy waves and silver billows … The first character is unclear, perhaps \"Han\", the lower part is worn away",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/manifest?iiifVersion=3#xywh=pct:15.12,38.07,0.85,23.43"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet on the front pillar, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "陽春…大地聽到銅琶鐵板…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Warm spring … the great earth: one hears the bronze lute and the iron clappers …, an old image for the powerful poems of Su Shi. The lower part is worn away",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/manifest?iiifVersion=3#xywh=pct:27.38,38.07,0.8,23.43"
+      }
+     ]
     }
    ]
   },
@@ -51277,8 +51649,194 @@
        "358"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. The barber's braid is wound around the head. Slabs of food, probably bean curd, lie on a round tray. Advertisements hang at the left."
+      ]
+     }
     }
-   ]
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Street sign, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "四局三區 華景街",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Huajing Street, fourth bureau, third district (of the police). A street in Hankou, today a part of Zhongshan Avenue",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#xywh=pct:42.95,19.91,2.26,3.9"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging sign"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…肥皂公司",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "… soap company",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#xywh=pct:41.04,9.44,1.63,8.92"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging sign beside it"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…東洋車子… …洋釘…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Rickshaws (\"carts from Japan\") and nails. The other characters are not clear",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#xywh=pct:39.69,9.44,1.71,12.56"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging sign, torn at the top"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…臨泰藥局",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "… Lintai pharmacy",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#xywh=pct:38.03,18.74,1.61,9.5"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Lowest hanging sign"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…定打巧樣…件… …東洋車子…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Parts of fine design made to order, rickshaws. The other characters are not clear",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#xywh=pct:36.85,22.65,1.56,13.93"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Huajing Street, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "The name is on a street sign. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the history of the street (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.299,
+        30.597
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/manifest?iiifVersion=3",
@@ -51717,6 +52275,18 @@
      "value": {
       "none": [
        "365"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
       ]
      }
     }

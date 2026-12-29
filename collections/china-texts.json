@@ -1,19 +1,55 @@
 {
+ "BIB.FOT.006123": {
+  "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
+ },
  "BIB.FOT.006168": {
   "description": "Crowd around a wooden cage, very probably a standing cage (zhanlong), an instrument of punishment. The prisoner stood on bricks with the neck held at the top. The notice beside it and the paper strip on the post are not readable at this resolution."
  },
  "BIB.FOT.006172": {
-  "description": "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. His braid is wound around his head. Shop signs hang at the left, most of them not readable at this resolution.",
+  "description": "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. The barber's braid is wound around the head. Slabs of food, probably bean curd, lie on a round tray. Advertisements hang at the left. The plate BIB.GLAS.010841 also shows a street sign of Huajing Street in Hankou.",
   "texts": [
    {
-    "place": "Hanging sign at the left (uncertain)",
-    "text": "…春…",
-    "meaning": "Only the character for \"spring\" can be made out, probably part of a shop name",
+    "place": "Hanging sign",
+    "text": "…肥皂公司",
+    "meaning": "… soap company",
     "region": [
-     7.8,
-     30.6,
-     1.5,
-     6.7
+     5.39,
+     24.03,
+     1.37,
+     6.2
+    ]
+   },
+   {
+    "place": "Hanging sign beside it",
+    "text": "…東洋車子… …洋釘…",
+    "meaning": "Rickshaws (\"carts from Japan\") and nails. The other characters are not clear",
+    "region": [
+     6.41,
+     24.12,
+     1.56,
+     8.65
+    ]
+   },
+   {
+    "place": "Hanging sign, torn at the top",
+    "text": "…臨泰藥局",
+    "meaning": "… Lintai pharmacy",
+    "region": [
+     7.94,
+     30.67,
+     1.46,
+     6.47
+    ]
+   },
+   {
+    "place": "Lowest hanging sign",
+    "text": "…定打巧樣…件… …東洋車子…",
+    "meaning": "Parts of fine design made to order, rickshaws. The other characters are not clear",
+    "region": [
+     9.08,
+     33.38,
+     1.31,
+     9.7
     ]
    }
   ]
@@ -1810,17 +1846,66 @@
   ]
  },
  "BIB.GLAS.010757": {
-  "description": "Busy street with a sedan chair.",
+  "description": "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read.",
   "texts": [
    {
+    "place": "Paper strip at the left",
+    "text": "本號各土大減價",
+    "meaning": "This shop: big price cut on all kinds of opium (called \"earth\"). Smaller lines below seem to give the kinds and the prices",
+    "region": [
+     36.88,
+     10.04,
+     1.15,
+     17.49
+    ]
+   },
+   {
+    "place": "Tall board in the middle",
+    "text": "…辦川雲貴土",
+    "meaning": "… supplies opium from Sichuan, Yunnan and Guizhou. The first characters are not clear, the last is partly hidden",
+    "region": [
+     21.79,
+     1.94,
+     1.66,
+     39.51
+    ]
+   },
+   {
     "place": "Dark sign, right",
-    "text": "九如齋",
-    "meaning": "Jiuruzhai (name of a shop)",
+    "text": "旭記 九如齋 自造京扇",
+    "meaning": "Jiuruzhai of the house of Xu: Beijing fans, made here. A fan is painted below. The small characters are uncertain",
     "region": [
      63.39,
      24.4,
      1.72,
      16.53
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010768": {
+  "description": "Gate of a temple or hall, with a couplet on the front pillars and painted guardians on the inner doors. A girl crosses the paved yard, a carrying pole with ropes sticks into the picture at the left. The columns beside the door are too dark to read.",
+  "texts": [
+   {
+    "place": "Couplet on the front pillar, right",
+    "text": "…水繞前川任他雪浪銀濤…",
+    "meaning": "… water winds past the river in front: let its snowy waves and silver billows … The first character is unclear, perhaps \"Han\", the lower part is worn away",
+    "region": [
+     15.39,
+     37.56,
+     0.85,
+     23.32
+    ]
+   },
+   {
+    "place": "Couplet on the front pillar, left",
+    "text": "陽春…大地聽到銅琶鐵板…",
+    "meaning": "Warm spring … the great earth: one hears the bronze lute and the iron clappers …, an old image for the powerful poems of Su Shi. The lower part is worn away",
+    "region": [
+     27.67,
+     37.69,
+     0.8,
+     23.32
     ]
    }
   ]
@@ -2200,12 +2285,34 @@
   ]
  },
  "BIB.GLAS.010828": {
-  "description": "Busy street with a sedan chair.",
+  "description": "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read.",
   "texts": [
    {
+    "place": "Paper strip at the left",
+    "text": "本號各土大減價",
+    "meaning": "This shop: big price cut on all kinds of opium (called \"earth\"). Smaller lines below seem to give the kinds and the prices",
+    "region": [
+     35.77,
+     11.06,
+     1.36,
+     17.05
+    ]
+   },
+   {
+    "place": "Tall board in the middle",
+    "text": "…辦川雲貴土",
+    "meaning": "… supplies opium from Sichuan, Yunnan and Guizhou. The first characters are not clear, the last is partly hidden",
+    "region": [
+     21.02,
+     3.25,
+     1.76,
+     41.65
+    ]
+   },
+   {
     "place": "Dark sign, right",
-    "text": "九如齋",
-    "meaning": "Jiuruzhai (name of a shop)",
+    "text": "旭記 九如齋 自造京扇",
+    "meaning": "Jiuruzhai of the house of Xu: Beijing fans, made here. A fan is painted below. The small characters are uncertain",
     "region": [
      63.79,
      26.34,
@@ -2227,6 +2334,33 @@
      9.53,
      2.63,
      10.31
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010832": {
+  "description": "Gate of a temple or hall, with a couplet on the front pillars and painted guardians on the inner doors. A girl crosses the paved yard, a carrying pole with ropes sticks into the picture at the left. The columns beside the door are too dark to read.",
+  "texts": [
+   {
+    "place": "Couplet on the front pillar, right",
+    "text": "…水繞前川任他雪浪銀濤…",
+    "meaning": "… water winds past the river in front: let its snowy waves and silver billows … The first character is unclear, perhaps \"Han\", the lower part is worn away",
+    "region": [
+     15.12,
+     38.07,
+     0.85,
+     23.43
+    ]
+   },
+   {
+    "place": "Couplet on the front pillar, left",
+    "text": "陽春…大地聽到銅琶鐵板…",
+    "meaning": "Warm spring … the great earth: one hears the bronze lute and the iron clappers …, an old image for the powerful poems of Su Shi. The lower part is worn away",
+    "region": [
+     27.38,
+     38.07,
+     0.8,
+     23.43
     ]
    }
   ]
@@ -2405,6 +2539,66 @@
    }
   ]
  },
+ "BIB.GLAS.010841": {
+  "description": "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. The barber's braid is wound around the head. Slabs of food, probably bean curd, lie on a round tray. Advertisements hang at the left.",
+  "texts": [
+   {
+    "place": "Street sign, right to left",
+    "text": "四局三區 華景街",
+    "meaning": "Huajing Street, fourth bureau, third district (of the police). A street in Hankou, today a part of Zhongshan Avenue",
+    "region": [
+     42.95,
+     19.91,
+     2.26,
+     3.9
+    ]
+   },
+   {
+    "place": "Hanging sign",
+    "text": "…肥皂公司",
+    "meaning": "… soap company",
+    "region": [
+     41.04,
+     9.44,
+     1.63,
+     8.92
+    ]
+   },
+   {
+    "place": "Hanging sign beside it",
+    "text": "…東洋車子… …洋釘…",
+    "meaning": "Rickshaws (\"carts from Japan\") and nails. The other characters are not clear",
+    "region": [
+     39.69,
+     9.44,
+     1.71,
+     12.56
+    ]
+   },
+   {
+    "place": "Hanging sign, torn at the top",
+    "text": "…臨泰藥局",
+    "meaning": "… Lintai pharmacy",
+    "region": [
+     38.03,
+     18.74,
+     1.61,
+     9.5
+    ]
+   },
+   {
+    "place": "Lowest hanging sign",
+    "text": "…定打巧樣…件… …東洋車子…",
+    "meaning": "Parts of fine design made to order, rickshaws. The other characters are not clear",
+    "region": [
+     36.85,
+     22.65,
+     1.56,
+     13.93
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010842": {
   "description": "Row of shops along the city wall.",
   "texts": [
@@ -2453,6 +2647,9 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010845": {
+  "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
  },
  "BIB.GLAS.010851": {
   "description": "A smiling street seller, probably of medicine, behind a table with bottles, jars, roots and a small figure on a block. Above the table hang an umbrella and a cloth with printed letters, probably from an old sack. The poster behind the cloth names a street in Hankou. The sheet on the wall is an official notice of Hankou, of which only the heading is readable. The same photograph as BIB.FOT.006210.",

@@ -74,6 +74,24 @@
   ]
  },
  {
+  "name": "Huajing Street, Hankou (Wuhan)",
+  "note": "The name is on a street sign. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate.",
+  "point": [
+   114.299,
+   30.597
+  ],
+  "images": [
+   "BIB.GLAS.010841",
+   "BIB.FOT.006172"
+  ],
+  "links": [
+   {
+    "label": "Article on the history of the street (Chinese)",
+    "url": "http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html"
+   }
+  ]
+ },
+ {
   "name": "Dazhimen station, Hankou (Wuhan)",
   "wikidata": "Q10935672",
   "note": "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign reads HAN-KOW-VILLE. The station building is still there.",

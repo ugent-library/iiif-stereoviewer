@@ -56,6 +56,14 @@
 :place-stupa-at-the-yellow-crane-tower-wuchang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5469;
     schema:longitude 114.2969.
+:place-huajing-street-hankou-wuhan a schema:Place;
+    schema:name "Huajing Street, Hankou (Wuhan)"@en;
+    schema:description "The name is on a street sign. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."@en;
+    schema:geo :place-huajing-street-hankou-wuhan-point;
+    rdfs:seeAlso <http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html>.
+:place-huajing-street-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.597;
+    schema:longitude 114.299.
 :place-dazhimen-station-hankou-wuhan a schema:Place;
     schema:name "Dazhimen station, Hankou (Wuhan)"@en;
     schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign reads HAN-KOW-VILLE. The station building is still there."@en;
@@ -2190,6 +2198,15 @@
     schema:height 1456;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006123-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/canvas/13292104890009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006123-description-body-1.
+:BIB.FOT.006123-description-body-1 a oa:TextualBody;
+    rdf:value "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006124 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3204,6 +3221,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-huajing-street-hankou-wuhan;
     schema:workExample :BIB.FOT.006172, :BIB.GLAS.010841.
 :BIB.FOT.006172 a schema:VisualArtwork;
     schema:name "BIB.FOT.006172";
@@ -3227,24 +3245,69 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006172-description-body-1.
 :BIB.FOT.006172-description-body-1 a oa:TextualBody;
-    rdf:value "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. His braid is wound around his head. Shop signs hang at the left, most of them not readable at this resolution."@en;
+    rdf:value "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. The barber's braid is wound around the head. Slabs of food, probably bean curd, lie on a round tray. Advertisements hang at the left. The plate BIB.GLAS.010841 also shows a street sign of Huajing Street in Hankou."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006172-text-1 a oa:Annotation;
-    rdfs:label "Hanging sign at the left (uncertain)"@en;
+    rdfs:label "Hanging sign"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
-    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3#xywh=228,439,44,96>;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3#xywh=158,345,40,89>;
     oa:hasBody :BIB.FOT.006172-text-1-body-1, :BIB.FOT.006172-text-1-body-2.
 :BIB.FOT.006172-text-1-body-1 a oa:TextualBody;
-    rdf:value "…春…"@zh-hant;
+    rdf:value "…肥皂公司"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006172-text-1-body-2 a oa:TextualBody;
-    rdf:value "Only the character for \"spring\" can be made out, probably part of a shop name"@en;
+    rdf:value "… soap company"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3#xywh=228,439,44,96> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3>.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3#xywh=158,345,40,89> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3>.
+:BIB.FOT.006172-text-2 a oa:Annotation;
+    rdfs:label "Hanging sign beside it"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3#xywh=187,346,46,124>;
+    oa:hasBody :BIB.FOT.006172-text-2-body-1, :BIB.FOT.006172-text-2-body-2.
+:BIB.FOT.006172-text-2-body-1 a oa:TextualBody;
+    rdf:value "…東洋車子… …洋釘…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006172-text-2-body-2 a oa:TextualBody;
+    rdf:value "Rickshaws (\"carts from Japan\") and nails. The other characters are not clear"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3#xywh=187,346,46,124> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3>.
+:BIB.FOT.006172-text-3 a oa:Annotation;
+    rdfs:label "Hanging sign, torn at the top"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3#xywh=232,440,43,93>;
+    oa:hasBody :BIB.FOT.006172-text-3-body-1, :BIB.FOT.006172-text-3-body-2.
+:BIB.FOT.006172-text-3-body-1 a oa:TextualBody;
+    rdf:value "…臨泰藥局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006172-text-3-body-2 a oa:TextualBody;
+    rdf:value "… Lintai pharmacy"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3#xywh=232,440,43,93> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3>.
+:BIB.FOT.006172-text-4 a oa:Annotation;
+    rdfs:label "Lowest hanging sign"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3#xywh=265,479,38,139>;
+    oa:hasBody :BIB.FOT.006172-text-4-body-1, :BIB.FOT.006172-text-4-body-2.
+:BIB.FOT.006172-text-4-body-1 a oa:TextualBody;
+    rdf:value "…定打巧樣…件… …東洋車子…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006172-text-4-body-2 a oa:TextualBody;
+    rdf:value "Parts of fine design made to order, rickshaws. The other characters are not clear"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3#xywh=265,479,38,139> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3>.
 :photograph-BIB.FOT.006173 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -14478,21 +14541,51 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010757-description-body-1.
 :BIB.GLAS.010757-description-body-1 a oa:TextualBody;
-    rdf:value "Busy street with a sedan chair."@en;
+    rdf:value "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010757-text-1 a oa:Annotation;
+    rdfs:label "Paper strip at the left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3#xywh=2571,271,80,473>;
+    oa:hasBody :BIB.GLAS.010757-text-1-body-1, :BIB.GLAS.010757-text-1-body-2.
+:BIB.GLAS.010757-text-1-body-1 a oa:TextualBody;
+    rdf:value "本號各土大減價"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010757-text-1-body-2 a oa:TextualBody;
+    rdf:value "This shop: big price cut on all kinds of opium (called \"earth\"). Smaller lines below seem to give the kinds and the prices"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3#xywh=2571,271,80,473> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3>.
+:BIB.GLAS.010757-text-2 a oa:Annotation;
+    rdfs:label "Tall board in the middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3#xywh=1519,52,116,1068>;
+    oa:hasBody :BIB.GLAS.010757-text-2-body-1, :BIB.GLAS.010757-text-2-body-2.
+:BIB.GLAS.010757-text-2-body-1 a oa:TextualBody;
+    rdf:value "…辦川雲貴土"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010757-text-2-body-2 a oa:TextualBody;
+    rdf:value "… supplies opium from Sichuan, Yunnan and Guizhou. The first characters are not clear, the last is partly hidden"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3#xywh=1519,52,116,1068> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3>.
+:BIB.GLAS.010757-text-3 a oa:Annotation;
     rdfs:label "Dark sign, right"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3#xywh=4418,659,120,447>;
-    oa:hasBody :BIB.GLAS.010757-text-1-body-1, :BIB.GLAS.010757-text-1-body-2.
-:BIB.GLAS.010757-text-1-body-1 a oa:TextualBody;
-    rdf:value "九如齋"@zh-hant;
+    oa:hasBody :BIB.GLAS.010757-text-3-body-1, :BIB.GLAS.010757-text-3-body-2.
+:BIB.GLAS.010757-text-3-body-1 a oa:TextualBody;
+    rdf:value "旭記 九如齋 自造京扇"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
-:BIB.GLAS.010757-text-1-body-2 a oa:TextualBody;
-    rdf:value "Jiuruzhai (name of a shop)"@en;
+:BIB.GLAS.010757-text-3-body-2 a oa:TextualBody;
+    rdf:value "Jiuruzhai of the house of Xu: Beijing fans, made here. A fan is painted below. The small characters are uncertain"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3#xywh=4418,659,120,447> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3>.
@@ -14684,6 +14777,45 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010768-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/canvas/13291765070009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010768-description-body-1.
+:BIB.GLAS.010768-description-body-1 a oa:TextualBody;
+    rdf:value "Gate of a temple or hall, with a couplet on the front pillars and painted guardians on the inner doors. A girl crosses the paved yard, a carrying pole with ropes sticks into the picture at the left. The columns beside the door are too dark to read."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010768-text-1 a oa:Annotation;
+    rdfs:label "Couplet on the front pillar, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/canvas/13291765070009161?iiifVersion=3#xywh=1073,1015,59,630>;
+    oa:hasBody :BIB.GLAS.010768-text-1-body-1, :BIB.GLAS.010768-text-1-body-2.
+:BIB.GLAS.010768-text-1-body-1 a oa:TextualBody;
+    rdf:value "…水繞前川任他雪浪銀濤…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010768-text-1-body-2 a oa:TextualBody;
+    rdf:value "… water winds past the river in front: let its snowy waves and silver billows … The first character is unclear, perhaps \"Han\", the lower part is worn away"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/canvas/13291765070009161?iiifVersion=3#xywh=1073,1015,59,630> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/canvas/13291765070009161?iiifVersion=3>.
+:BIB.GLAS.010768-text-2 a oa:Annotation;
+    rdfs:label "Couplet on the front pillar, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/canvas/13291765070009161?iiifVersion=3#xywh=1929,1018,56,630>;
+    oa:hasBody :BIB.GLAS.010768-text-2-body-1, :BIB.GLAS.010768-text-2-body-2.
+:BIB.GLAS.010768-text-2-body-1 a oa:TextualBody;
+    rdf:value "陽春…大地聽到銅琶鐵板…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010768-text-2-body-2 a oa:TextualBody;
+    rdf:value "Warm spring … the great earth: one hears the bronze lute and the iron clappers …, an old image for the powerful poems of Su Shi. The lower part is worn away"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/canvas/13291765070009161?iiifVersion=3#xywh=1929,1018,56,630> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/canvas/13291765070009161?iiifVersion=3>.
 :BIB.GLAS.010769 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010769";
     schema:identifier "BIB.GLAS.010769", "archive.ugent.be:BBB5C6FA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794365";
@@ -16371,21 +16503,51 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/canvas/13291735950009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010828-description-body-1.
 :BIB.GLAS.010828-description-body-1 a oa:TextualBody;
-    rdf:value "Busy street with a sedan chair."@en;
+    rdf:value "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010828-text-1 a oa:Annotation;
+    rdfs:label "Paper strip at the left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/canvas/13291735950009161?iiifVersion=3#xywh=2492,297,95,458>;
+    oa:hasBody :BIB.GLAS.010828-text-1-body-1, :BIB.GLAS.010828-text-1-body-2.
+:BIB.GLAS.010828-text-1-body-1 a oa:TextualBody;
+    rdf:value "本號各土大減價"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010828-text-1-body-2 a oa:TextualBody;
+    rdf:value "This shop: big price cut on all kinds of opium (called \"earth\"). Smaller lines below seem to give the kinds and the prices"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/canvas/13291735950009161?iiifVersion=3#xywh=2492,297,95,458> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/canvas/13291735950009161?iiifVersion=3>.
+:BIB.GLAS.010828-text-2 a oa:Annotation;
+    rdfs:label "Tall board in the middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/canvas/13291735950009161?iiifVersion=3#xywh=1464,87,123,1120>;
+    oa:hasBody :BIB.GLAS.010828-text-2-body-1, :BIB.GLAS.010828-text-2-body-2.
+:BIB.GLAS.010828-text-2-body-1 a oa:TextualBody;
+    rdf:value "…辦川雲貴土"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010828-text-2-body-2 a oa:TextualBody;
+    rdf:value "… supplies opium from Sichuan, Yunnan and Guizhou. The first characters are not clear, the last is partly hidden"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/canvas/13291735950009161?iiifVersion=3#xywh=1464,87,123,1120> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/canvas/13291735950009161?iiifVersion=3>.
+:BIB.GLAS.010828-text-3 a oa:Annotation;
     rdfs:label "Dark sign, right"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/canvas/13291735950009161?iiifVersion=3#xywh=4444,708,120,444>;
-    oa:hasBody :BIB.GLAS.010828-text-1-body-1, :BIB.GLAS.010828-text-1-body-2.
-:BIB.GLAS.010828-text-1-body-1 a oa:TextualBody;
-    rdf:value "九如齋"@zh-hant;
+    oa:hasBody :BIB.GLAS.010828-text-3-body-1, :BIB.GLAS.010828-text-3-body-2.
+:BIB.GLAS.010828-text-3-body-1 a oa:TextualBody;
+    rdf:value "旭記 九如齋 自造京扇"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
-:BIB.GLAS.010828-text-1-body-2 a oa:TextualBody;
-    rdf:value "Jiuruzhai (name of a shop)"@en;
+:BIB.GLAS.010828-text-3-body-2 a oa:TextualBody;
+    rdf:value "Jiuruzhai of the house of Xu: Beijing fans, made here. A fan is painted below. The small characters are uncertain"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/canvas/13291735950009161?iiifVersion=3#xywh=4444,708,120,444> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/canvas/13291735950009161?iiifVersion=3>.
@@ -16489,6 +16651,45 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010832-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/canvas/13293118280009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010832-description-body-1.
+:BIB.GLAS.010832-description-body-1 a oa:TextualBody;
+    rdf:value "Gate of a temple or hall, with a couplet on the front pillars and painted guardians on the inner doors. A girl crosses the paved yard, a carrying pole with ropes sticks into the picture at the left. The columns beside the door are too dark to read."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010832-text-1 a oa:Annotation;
+    rdfs:label "Couplet on the front pillar, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/canvas/13293118280009161?iiifVersion=3#xywh=1053,1024,59,630>;
+    oa:hasBody :BIB.GLAS.010832-text-1-body-1, :BIB.GLAS.010832-text-1-body-2.
+:BIB.GLAS.010832-text-1-body-1 a oa:TextualBody;
+    rdf:value "…水繞前川任他雪浪銀濤…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010832-text-1-body-2 a oa:TextualBody;
+    rdf:value "… water winds past the river in front: let its snowy waves and silver billows … The first character is unclear, perhaps \"Han\", the lower part is worn away"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/canvas/13293118280009161?iiifVersion=3#xywh=1053,1024,59,630> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/canvas/13293118280009161?iiifVersion=3>.
+:BIB.GLAS.010832-text-2 a oa:Annotation;
+    rdfs:label "Couplet on the front pillar, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/canvas/13293118280009161?iiifVersion=3#xywh=1908,1024,56,630>;
+    oa:hasBody :BIB.GLAS.010832-text-2-body-1, :BIB.GLAS.010832-text-2-body-2.
+:BIB.GLAS.010832-text-2-body-1 a oa:TextualBody;
+    rdf:value "陽春…大地聽到銅琶鐵板…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010832-text-2-body-2 a oa:TextualBody;
+    rdf:value "Warm spring … the great earth: one hears the bronze lute and the iron clappers …, an old image for the powerful poems of Su Shi. The lower part is worn away"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/canvas/13293118280009161?iiifVersion=3#xywh=1908,1024,56,630> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/canvas/13293118280009161?iiifVersion=3>.
 :BIB.GLAS.010833 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010833";
     schema:identifier "BIB.GLAS.010833", "archive.ugent.be:C740C182-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794822", :BIB.GLAS.010833-number;
@@ -16909,6 +17110,90 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010841-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010841-description-body-1.
+:BIB.GLAS.010841-description-body-1 a oa:TextualBody;
+    rdf:value "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. The barber's braid is wound around the head. Slabs of food, probably bean curd, lie on a round tray. Advertisements hang at the left."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010841-text-1 a oa:Annotation;
+    rdfs:label "Street sign, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3#xywh=2992,535,157,105>;
+    oa:hasBody :BIB.GLAS.010841-text-1-body-1, :BIB.GLAS.010841-text-1-body-2.
+:BIB.GLAS.010841-text-1-body-1 a oa:TextualBody;
+    rdf:value "四局三區 華景街"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010841-text-1-body-2 a oa:TextualBody;
+    rdf:value "Huajing Street, fourth bureau, third district (of the police). A street in Hankou, today a part of Zhongshan Avenue"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3#xywh=2992,535,157,105> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3>.
+:BIB.GLAS.010841-text-2 a oa:Annotation;
+    rdfs:label "Hanging sign"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3#xywh=2859,254,114,240>;
+    oa:hasBody :BIB.GLAS.010841-text-2-body-1, :BIB.GLAS.010841-text-2-body-2.
+:BIB.GLAS.010841-text-2-body-1 a oa:TextualBody;
+    rdf:value "…肥皂公司"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010841-text-2-body-2 a oa:TextualBody;
+    rdf:value "… soap company"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3#xywh=2859,254,114,240> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3>.
+:BIB.GLAS.010841-text-3 a oa:Annotation;
+    rdfs:label "Hanging sign beside it"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3#xywh=2765,254,119,338>;
+    oa:hasBody :BIB.GLAS.010841-text-3-body-1, :BIB.GLAS.010841-text-3-body-2.
+:BIB.GLAS.010841-text-3-body-1 a oa:TextualBody;
+    rdf:value "…東洋車子… …洋釘…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010841-text-3-body-2 a oa:TextualBody;
+    rdf:value "Rickshaws (\"carts from Japan\") and nails. The other characters are not clear"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3#xywh=2765,254,119,338> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3>.
+:BIB.GLAS.010841-text-4 a oa:Annotation;
+    rdfs:label "Hanging sign, torn at the top"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3#xywh=2650,504,112,255>;
+    oa:hasBody :BIB.GLAS.010841-text-4-body-1, :BIB.GLAS.010841-text-4-body-2.
+:BIB.GLAS.010841-text-4-body-1 a oa:TextualBody;
+    rdf:value "…臨泰藥局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010841-text-4-body-2 a oa:TextualBody;
+    rdf:value "… Lintai pharmacy"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3#xywh=2650,504,112,255> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3>.
+:BIB.GLAS.010841-text-5 a oa:Annotation;
+    rdfs:label "Lowest hanging sign"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3#xywh=2567,609,109,375>;
+    oa:hasBody :BIB.GLAS.010841-text-5-body-1, :BIB.GLAS.010841-text-5-body-2.
+:BIB.GLAS.010841-text-5-body-1 a oa:TextualBody;
+    rdf:value "…定打巧樣…件… …東洋車子…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010841-text-5-body-2 a oa:TextualBody;
+    rdf:value "Parts of fine design made to order, rickshaws. The other characters are not clear"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3#xywh=2567,609,109,375> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292044130009161/canvas/13292032190009161?iiifVersion=3>.
 :BIB.GLAS.010842 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010842";
     schema:identifier "BIB.GLAS.010842", "archive.ugent.be:C97D3566-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794831", :BIB.GLAS.010842-number;
@@ -17053,6 +17338,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010845-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/canvas/13293154820009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010845-description-body-1.
+:BIB.GLAS.010845-description-body-1 a oa:TextualBody;
+    rdf:value "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010846 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010846";
     schema:identifier "BIB.GLAS.010846", "archive.ugent.be:CB30FA8C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794835", :BIB.GLAS.010846-number;
