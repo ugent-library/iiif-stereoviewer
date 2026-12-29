@@ -288,6 +288,22 @@
    }
   ]
  },
+ "BIB.FOT.006232": {
+  "description": "Rock face of the Longmen Grottoes with a large cave and many niches with Buddhist figures, beside an unpaved road. A stone slab with two large characters stands against the rock.",
+  "texts": [
+   {
+    "place": "Stone slab against the rock",
+    "text": "王公…",
+    "meaning": "\"The honorable Wang\" or \"princes and dukes\". The text perhaps goes on below the ground",
+    "region": [
+     25.31,
+     53.26,
+     2.19,
+     6.24
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006241": {
   "description": "Man seated among wooden spoons, poles and a chest with a rolled quilt, probably a traveling trader or craftsman. Notices cover the wall behind him. One is dated autumn 1907, so the photograph was taken then or later. The same photograph as BIB.GLAS.010935.",
   "texts": [
@@ -3240,6 +3256,22 @@
      15.96,
      1.56,
      16.41
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010929": {
+  "description": "Rock face of the Longmen Grottoes with a large cave and many niches with Buddhist figures, beside an unpaved road. A stone slab with two large characters stands against the rock.",
+  "texts": [
+   {
+    "place": "Stone slab against the rock",
+    "text": "王公…",
+    "meaning": "\"The honorable Wang\" or \"princes and dukes\". The text perhaps goes on below the ground",
+    "region": [
+     18.77,
+     47.1,
+     2.31,
+     8.62
     ]
    }
   ]

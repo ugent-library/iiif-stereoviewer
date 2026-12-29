@@ -4902,6 +4902,30 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006232-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291509500009161/canvas/13291496470009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006232-description-body-1.
+:BIB.FOT.006232-description-body-1 a oa:TextualBody;
+    rdf:value "Rock face of the Longmen Grottoes with a large cave and many niches with Buddhist figures, beside an unpaved road. A stone slab with two large characters stands against the rock."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006232-text-1 a oa:Annotation;
+    rdfs:label "Stone slab against the rock"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291509500009161/canvas/13291496470009161?iiifVersion=3#xywh=738,768,64,90>;
+    oa:hasBody :BIB.FOT.006232-text-1-body-1, :BIB.FOT.006232-text-1-body-2.
+:BIB.FOT.006232-text-1-body-1 a oa:TextualBody;
+    rdf:value "王公…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006232-text-1-body-2 a oa:TextualBody;
+    rdf:value "\"The honorable Wang\" or \"princes and dukes\". The text perhaps goes on below the ground"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291509500009161/canvas/13291496470009161?iiifVersion=3#xywh=738,768,64,90> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291509500009161/canvas/13291496470009161?iiifVersion=3>.
 :photograph-BIB.FOT.006233 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -19856,6 +19880,30 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010929-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291180350009161/canvas/13291180280009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010929-description-body-1.
+:BIB.GLAS.010929-description-body-1 a oa:TextualBody;
+    rdf:value "Rock face of the Longmen Grottoes with a large cave and many niches with Buddhist figures, beside an unpaved road. A stone slab with two large characters stands against the rock."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010929-text-1 a oa:Annotation;
+    rdfs:label "Stone slab against the rock"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291180350009161/canvas/13291180280009161?iiifVersion=3#xywh=1309,1281,161,234>;
+    oa:hasBody :BIB.GLAS.010929-text-1-body-1, :BIB.GLAS.010929-text-1-body-2.
+:BIB.GLAS.010929-text-1-body-1 a oa:TextualBody;
+    rdf:value "王公…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010929-text-1-body-2 a oa:TextualBody;
+    rdf:value "\"The honorable Wang\" or \"princes and dukes\". The text perhaps goes on below the ground"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291180350009161/canvas/13291180280009161?iiifVersion=3#xywh=1309,1281,161,234> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291180350009161/canvas/13291180280009161?iiifVersion=3>.
 :BIB.GLAS.010930 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010930";
     schema:identifier "BIB.GLAS.010930", "archive.ugent.be:8F6B173A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794919", :BIB.GLAS.010930-number;
