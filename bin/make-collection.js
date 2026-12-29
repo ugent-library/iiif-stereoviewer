@@ -12,12 +12,13 @@ made from the images in <directory> and stored in a directory next to the
 collection. Color layers written by make-colors are linked as well. The collection
 links to the manifests for the images themselves.
 
-Three optional files next to the collection add to the images:
+Four optional files next to the collection add to the images:
   <collection>-numbers.tsv   image, number written on the plate, remark
   <collection>-texts.json    descriptions and texts that can be read in the image,
                              region is [left, top, width, height] in percent of the scan
   <collection>-places.json   places with their images and reference links,
                              point is [longitude, latitude]
+  <collection>-similar.json  similar scenes per image, written by make-similar
 `;
 
 const KINDS = { GLAS: 'Glass plate', FOT: 'Photo on card' };
@@ -89,10 +90,13 @@ async function main() {
 
   const places = new Map(readOptional(beside('-places.json'), JSON.parse, []).flatMap(p => p.images.map(image => [image, p])));
 
+  const similar = readOptional(beside('-similar.json'), JSON.parse, {});
+
+  const lines = fs.readFileSync(path.join(directory, 'list.tsv'), 'utf8').split('\n').filter(Boolean).map(line => line.split('\t'));
+  const ids = new Map(lines.map(([file, id]) => [path.parse(file).name, id]));
   const items = [];
   let missing = 0;
-  for (const line of fs.readFileSync(path.join(directory, 'list.tsv'), 'utf8').split('\n').filter(Boolean)) {
-    const [file, id] = line.split('\t');
+  for (const [file, id] of lines) {
     const label = path.parse(file).name, kind = KINDS[label.split('.')[1]];
     const input = path.join(directory, file), thumbnail = path.join(thumbnails, `${label}.jpg`);
     if (!fs.existsSync(thumbnail) && fs.existsSync(input)) await makeThumbnail(sharp, input, thumbnail);
@@ -103,6 +107,12 @@ async function main() {
     const color = `${name}-color/${label}.jpg`;
     if (fs.existsSync(path.join(path.dirname(output), color))) {
       item.seeAlso = [{ id: color, type: 'Image', format: 'image/jpeg', profile: 'https://github.com/ugent-library/iiif-stereoviewer#color-layer' }];
+    }
+    const alike = (similar[label] || []).filter(name => ids.has(name));
+    if (alike.length) {
+      item.seeAlso = [...item.seeAlso || [], ...alike.map(name => ({
+        id: ids.get(name), type: 'Manifest', label: { none: [name] }, profile: 'https://github.com/ugent-library/iiif-stereoviewer#similar',
+      }))];
     }
     const metadata = makeMetadata(numbers.get(label), texts[label]);
     if (metadata.length) item.metadata = metadata;

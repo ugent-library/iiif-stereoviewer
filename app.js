@@ -543,6 +543,7 @@ function showSource(info) {
   $('name').textContent = info ? (info.name || plain(info.title)) + (number ? ` (no.\u00a0${number.values[0].text})` : '') : '';
   showTexts(info);
   showPlace(info && info.place);
+  showSimilar(info && info.similar);
   $('name').hidden = !$('name').textContent;
   if (!info) return;
   const add = (parent, tag, content) => {
@@ -577,7 +578,7 @@ async function loadManifest(ref, page = 1) {
     const image = await download(info.image, ticket);
     info.color = await color;
     const item = await findItem(response.url);
-    if (item) Object.assign(info, { name: item.label, metadata: item.metadata, place: item.place });
+    if (item) Object.assign(info, { name: item.label, metadata: item.metadata, place: item.place, similar: item.similar });
     if (image && ticket === latest) await load(image, info, ticket);
   } catch (error) {
     if (ticket !== latest) return;
@@ -621,6 +622,12 @@ function showItem(item) {
   a.append(thumb, item.label);
   li.append(a);
   return li;
+}
+
+function showSimilar(ids) {
+  const items = (ids || []).map(id => collection.items.find(i => i.id === id)).filter(Boolean);
+  $('similar').hidden = !items.length;
+  $('similar').lastElementChild.replaceChildren(...items.map(showItem));
 }
 
 function manifestLink(ref) {
@@ -669,12 +676,14 @@ async function loadCollection(url) {
   }
 }
 
-$('items').addEventListener('click', e => {
+for (const box of [$('items'), $('similar')]) box.addEventListener('click', e => {
   const a = e.target.closest('a');
   if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault();
   if (isNarrow()) openBrowser(false);
   openItem(a);
+  const current = $('items').querySelector('[aria-current]');
+  if (current) current.scrollIntoView({ block: 'nearest' });
 });
 
 function openItem(a) {

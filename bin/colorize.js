@@ -2,22 +2,20 @@
 'use strict';
 
 const fs = require('fs');
-const os = require('os');
 const path = require('path');
-const crypto = require('crypto');
-const { Readable } = require('stream');
-const { pipeline } = require('stream/promises');
 const { parseArgs } = require('util');
 const Stereo = require('../stereo.js');
+const { fetchModel } = require('./fetch-model.js');
 const { applyTints } = require('./tint.js');
 
 // DDColor (Kang et al., ICCV 2023), Apache-2.0
 const MODEL = {
+  name: 'color',
   file: 'ddcolor-artistic-512-mixed.onnx',
+  size: '470 MB',
   url: 'https://huggingface.co/irhamtri/ddcolor-onnx/resolve/69aab83e33f971e8683940681d307b9c71078911/ddcolor-artistic-512-mixed.onnx',
   sha256: '57976ad3000f7028a63b0cdef433a369e8dadbaee93af48db510923e1d83c808',
 };
-const CACHE = path.join(process.env.XDG_CACHE_HOME || path.join(os.homedir(), '.cache'), 'iiif-stereoviewer');
 const SIZE = 512;
 const WEAK = 6; // mean chroma below which a photo counts as nearly gray
 const BLUR = 1.6;
@@ -34,28 +32,6 @@ Options:
   --detail                  look at enlarged parts as well, slower
   -h, --help                show this help
 `;
-
-async function fetchModel() {
-  const { url, sha256 } = MODEL;
-  const file = path.join(CACHE, MODEL.file);
-  if (fs.existsSync(file)) return file;
-  console.error(`Downloading the color model (470 MB) to ${file}`);
-  fs.mkdirSync(CACHE, { recursive: true });
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`download failed: ${response.status} ${response.statusText}`);
-  const part = `${file}.${process.pid}.part`;
-  const hash = crypto.createHash('sha256');
-  try {
-    await pipeline(Readable.fromWeb(response.body), async function* (chunks) {
-      for await (const chunk of chunks) { hash.update(chunk); yield chunk; }
-    }, fs.createWriteStream(part));
-    if (hash.digest('hex') !== sha256) throw new Error('the downloaded model has the wrong checksum');
-    fs.renameSync(part, file);
-  } finally {
-    fs.rmSync(part, { force: true });
-  }
-  return file;
-}
 
 // --- Color: sRGB in 0..1 and CIE Lab (D65) ---
 
@@ -224,7 +200,7 @@ function readCard(sharp, input, width) {
 }
 
 async function openModel(ort) {
-  return ort.InferenceSession.create(await fetchModel(), { logSeverityLevel: 3 });
+  return ort.InferenceSession.create(await fetchModel(MODEL), { logSeverityLevel: 3 });
 }
 
 // Returns the frames of the two photos and their predicted colors.

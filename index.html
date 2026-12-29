@@ -26,12 +26,12 @@
   #count { margin: 8px 16px; color: var(--dim); font-size: .875rem; }
   #items { flex: 1; overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 4px 12px 16px; list-style: none;
            display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-content: start; }
-  #items a { display: block; padding: 4px; border: 2px solid transparent; border-radius: 8px; color: var(--dim);
+  .cards a { display: block; padding: 4px; border: 2px solid transparent; border-radius: 8px; color: var(--dim);
              font-size: .75rem; text-align: center; text-decoration: none; overflow-wrap: anywhere; }
-  #items a:hover { background: #372f28; }
-  #items a:focus-visible { outline: 2px solid var(--ink); }
-  #items a[aria-current] { border-color: var(--accent); color: var(--ink); }
-  #items .thumb { display: block; width: 100%; aspect-ratio: 7 / 6; margin-bottom: 4px; border-radius: 4px; background: var(--bg); object-fit: cover; }
+  .cards a:hover { background: #372f28; }
+  .cards a:focus-visible { outline: 2px solid var(--ink); }
+  .cards a[aria-current] { border-color: var(--accent); color: var(--ink); }
+  .cards .thumb { display: block; width: 100%; aspect-ratio: 7 / 6; margin-bottom: 4px; border-radius: 4px; background: var(--bg); object-fit: cover; }
   @media (max-width: 760px) {
     #browser { position: fixed; inset: 0; z-index: 2; height: auto; border: 0; }
     #items { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
@@ -87,6 +87,10 @@
   #place summary { text-align: center; cursor: pointer; }
   #about { max-width: 44rem; margin: 0 auto 10px; font-size: .875rem; }
   #about summary { text-align: center; cursor: pointer; }
+  #similar { margin: 0 auto 10px; font-size: .875rem; }
+  #similar summary { text-align: center; cursor: pointer; }
+  #similar ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none; }
+  #similar li { width: 112px; }
   .turn { display: none; position: absolute; top: 50%; transform: translateY(-50%); width: 56px; height: 88px; padding: 0 0 6px;
           justify-content: center; font-size: 2.5rem; opacity: .6; }
   #stage.turns .turn { display: inline-flex; }
@@ -147,7 +151,7 @@
     <select id="kind" aria-label="Kind"></select>
   </div>
   <p id="count" role="status"></p>
-  <ul id="items"></ul>
+  <ul id="items" class="cards"></ul>
 </aside>
 <div id="page">
 <header id="bar">
@@ -192,6 +196,7 @@
   <div id="source" hidden></div>
   <details id="place" open hidden><summary>Place</summary><div class="place"></div></details>
   <details id="about" hidden><summary>Text in the image</summary><div></div></details>
+  <details id="similar" open hidden><summary>Similar scenes</summary><ul class="cards"></ul></details>
   <p id="note" hidden>The colors are guesses, not a historical record.</p>
   <p id="hint" role="status"></p>
   <div id="controls" hidden>

@@ -90,6 +90,15 @@ Set the port or color strength with `make serve PORT=9000` or `make color SATURA
 
 The search also covers numbers, texts and places. They come from three files next to the collection: `china-numbers.tsv`, `china-texts.json` and `china-places.json`. Run `bin/make-collection.js` after a change. In full screen, the Text button shows the texts of an image. Click on a text to see where it is. Choose "With text" or "On the map" in the panel to list only the images that have texts or a place.
 
+## Similar scenes
+
+Below an image are links to similar scenes: other prints of the photograph, and images of the same place or subject. They are found by comparing the thumbnails with the [DINOv2](https://github.com/facebookresearch/dinov2) model, not by hand. The result is kept in `collections/china-similar.json`. To compute it again, after adding images:
+
+```
+bin/make-similar.js collections/china.json
+bin/make-collection.js images/china collections/china.json
+```
+
 ## Colors
 
 Images with a color layer have a Color button. The colors are guesses by the [DDColor](https://github.com/piddnad/DDColor) model, not a historical record. A layer is a small image that the browser adds to the scan. Parts of an image can get a chosen color in `collections/china-tints.json`.
@@ -133,7 +142,7 @@ It takes about half an hour. The music in the film file is [Imperial China Cinem
 git clone https://github.com/ugent-library/iiif-stereoviewer.git
 ```
 
-The viewer has no dependencies. `bin/colorize.js` needs Node.js 20.9 or newer and:
+The viewer has no dependencies. `bin/colorize.js` and `bin/make-similar.js` need Node.js 20.9 or newer and:
 
 ```
 npm install
