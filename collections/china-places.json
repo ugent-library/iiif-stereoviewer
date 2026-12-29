@@ -408,16 +408,19 @@
  },
  {
   "name": "Guiyuan temple, Hanyang (Wuhan)",
-  "note": "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate and the pond are still there.",
+  "note": "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there.",
   "point": [
    114.2547,
    30.5481
   ],
   "images": [
    "BIB.GLAS.010834",
+   "BIB.GLAS.010835",
    "BIB.GLAS.010747",
-   "BIB.FOT.006371",
-   "BIB.FOT.006360"
+   "BIB.GLAS.010750",
+   "BIB.FOT.006356",
+   "BIB.FOT.006360",
+   "BIB.FOT.006371"
   ],
   "links": [
    {
@@ -427,6 +430,10 @@
    {
     "label": "The tower and the round gate today, on Wikimedia Commons",
     "url": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple_Wuhan3.jpg"
+   },
+   {
+    "label": "The incense burner today, on Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10159964655).jpg"
    }
   ]
  }

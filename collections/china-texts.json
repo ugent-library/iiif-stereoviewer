@@ -341,6 +341,33 @@
    }
   ]
  },
+ "BIB.FOT.006356": {
+  "description": "Courtyard of the Guiyuan temple in Hanyang, with an iron or bronze incense burner in front of a painted wall. Two young people sit on a bench at the left. The burner is still in the temple. The same photograph as BIB.GLAS.010835, where the texts on the burner can be read.",
+  "texts": [
+   {
+    "place": "Large characters on the wall, right to left",
+    "text": "彌陀佛",
+    "meaning": "Amitabha Buddha, the end of 南無阿彌陀佛, \"Homage to Amitabha Buddha\". The first characters are outside the picture",
+    "region": [
+     31.2,
+     27.4,
+     10.4,
+     13.4
+    ]
+   },
+   {
+    "place": "Small characters, left",
+    "text": "曹生謙敬題",
+    "meaning": "Respectfully written by Cao Shengqian",
+    "region": [
+     29.2,
+     33.2,
+     1.6,
+     9.8
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006360": {
   "description": "People lean on the stone railing around the pond of the Guiyuan temple in Hanyang. The gable and the small shrine at the left are also on BIB.GLAS.010834."
  },
@@ -1380,12 +1407,12 @@
   ]
  },
  "BIB.GLAS.010750": {
-  "description": "Painted wall of a temple.",
+  "description": "Courtyard of the Guiyuan temple in Hanyang, with an iron or bronze incense burner in front of a painted wall. Two young people sit on a bench at the left. The burner is still in the temple. The same photograph as BIB.GLAS.010835.",
   "texts": [
    {
-    "place": "Large characters",
+    "place": "Large characters on the wall, right to left",
     "text": "彌陀佛",
-    "meaning": "Amitabha Buddha (probably the end of a longer text)",
+    "meaning": "Amitabha Buddha, the end of 南無阿彌陀佛, \"Homage to Amitabha Buddha\". The first characters are outside the picture",
     "region": [
      59.5,
      14.09,
@@ -1402,6 +1429,39 @@
      24.02,
      0.85,
      12.74
+    ]
+   },
+   {
+    "place": "Body of the burner, right to left, in seal script",
+    "text": "寶鼎爇名香 普徧十方 虔誠奉獻法中王…",
+    "meaning": "Start of a hymn sung when incense is offered: \"In the precious vessel fine incense burns, it spreads in all ten directions, offered with devotion to the King of the Dharma ...\" (the end is not clear)",
+    "region": [
+     77.6,
+     57.2,
+     3.6,
+     7
+    ]
+   },
+   {
+    "place": "Rim of the burner, right to left",
+    "text": "阿弥陀佛",
+    "meaning": "Amitabha Buddha",
+    "region": [
+     75.4,
+     47.2,
+     4.1,
+     2.3
+    ]
+   },
+   {
+    "place": "Both sides of the opening",
+    "text": "香…千… / 金…重霄",
+    "meaning": "Pair of verses: \"Incense ... thousand ...\" and \"Gold ... the highest heavens\" (partly readable)",
+    "region": [
+     75.9,
+     38.2,
+     3.6,
+     8.6
     ]
    }
   ]
@@ -1703,12 +1763,12 @@
   ]
  },
  "BIB.GLAS.010835": {
-  "description": "Painted wall of a temple.",
+  "description": "Courtyard of the Guiyuan temple in Hanyang, with an iron or bronze incense burner in front of a painted wall. Two young people sit on a bench at the left. The burner is still in the temple.",
   "texts": [
    {
-    "place": "Large characters",
+    "place": "Large characters on the wall, right to left",
     "text": "彌陀佛",
-    "meaning": "Amitabha Buddha (probably the end of a longer text)",
+    "meaning": "Amitabha Buddha, the end of 南無阿彌陀佛, \"Homage to Amitabha Buddha\". The first characters are outside the picture",
     "region": [
      56.8,
      14.09,
@@ -1725,6 +1785,39 @@
      23.89,
      0.85,
      12.74
+    ]
+   },
+   {
+    "place": "Body of the burner, right to left, in seal script",
+    "text": "寶鼎爇名香 普徧十方 虔誠奉獻法中王…",
+    "meaning": "Start of a hymn sung when incense is offered: \"In the precious vessel fine incense burns, it spreads in all ten directions, offered with devotion to the King of the Dharma ...\" (the end is not clear)",
+    "region": [
+     78.1,
+     57.6,
+     3.6,
+     6.6
+    ]
+   },
+   {
+    "place": "Rim of the burner, right to left",
+    "text": "阿弥陀佛",
+    "meaning": "Amitabha Buddha",
+    "region": [
+     75.5,
+     47.3,
+     4.1,
+     2.3
+    ]
+   },
+   {
+    "place": "Both sides of the opening",
+    "text": "香…千… / 金…重霄",
+    "meaning": "Pair of verses: \"Incense ... thousand ...\" and \"Gold ... the highest heavens\" (partly readable)",
+    "region": [
+     76.1,
+     38.2,
+     3.5,
+     8.5
     ]
    }
   ]

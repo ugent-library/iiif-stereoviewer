@@ -21940,7 +21940,140 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Courtyard of the Guiyuan temple in Hanyang, with an iron or bronze incense burner in front of a painted wall. Two young people sit on a bench at the left. The burner is still in the temple. The same photograph as BIB.GLAS.010835, where the texts on the burner can be read."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Large characters on the wall, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "彌陀佛",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Amitabha Buddha, the end of 南無阿彌陀佛, \"Homage to Amitabha Buddha\". The first characters are outside the picture",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#xywh=pct:31.2,27.4,10.4,13.4"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Small characters, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "曹生謙敬題",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Respectfully written by Cao Shengqian",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#xywh=pct:29.2,33.2,1.6,9.8"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guiyuan temple, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Guiyuan_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guiyuan Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple_Wuhan3.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The tower and the round gate today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10159964655).jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The incense burner today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2547,
+        30.5481
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293069820009161/manifest?iiifVersion=3",
@@ -22116,7 +22249,7 @@
        },
        "summary": {
         "en": [
-         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate and the pond are still there."
+         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
         ]
        },
        "homepage": [
@@ -22136,6 +22269,16 @@
          "label": {
           "en": [
            "The tower and the round gate today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10159964655).jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The incense burner today, on Wikimedia Commons"
           ]
          },
          "format": "text/html"
@@ -23044,7 +23187,7 @@
        },
        "summary": {
         "en": [
-         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate and the pond are still there."
+         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
         ]
        },
        "homepage": [
@@ -23064,6 +23207,16 @@
          "label": {
           "en": [
            "The tower and the round gate today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10159964655).jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The incense burner today, on Wikimedia Commons"
           ]
          },
          "format": "text/html"
@@ -40963,7 +41116,7 @@
        },
        "summary": {
         "en": [
-         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate and the pond are still there."
+         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
         ]
        },
        "homepage": [
@@ -40983,6 +41136,16 @@
          "label": {
           "en": [
            "The tower and the round gate today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10159964655).jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The incense burner today, on Wikimedia Commons"
           ]
          },
          "format": "text/html"
@@ -41195,7 +41358,7 @@
      },
      "value": {
       "en": [
-       "Painted wall of a temple."
+       "Courtyard of the Guiyuan temple in Hanyang, with an iron or bronze incense burner in front of a painted wall. Two young people sit on a bench at the left. The burner is still in the temple. The same photograph as BIB.GLAS.010835."
       ]
      }
     }
@@ -41211,7 +41374,7 @@
        "motivation": "supplementing",
        "label": {
         "en": [
-         "Large characters"
+         "Large characters on the wall, right to left"
         ]
        },
        "body": [
@@ -41224,7 +41387,7 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Amitabha Buddha (probably the end of a longer text)",
+         "value": "Amitabha Buddha, the end of 南無阿彌陀佛, \"Homage to Amitabha Buddha\". The first characters are outside the picture",
          "language": "en"
         }
        ],
@@ -41254,10 +41417,146 @@
         }
        ],
        "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291747600009161/manifest?iiifVersion=3#xywh=pct:72.25,24.02,0.85,12.74"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291747600009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Body of the burner, right to left, in seal script"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "寶鼎爇名香 普徧十方 虔誠奉獻法中王…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Start of a hymn sung when incense is offered: \"In the precious vessel fine incense burns, it spreads in all ten directions, offered with devotion to the King of the Dharma ...\" (the end is not clear)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291747600009161/manifest?iiifVersion=3#xywh=pct:77.6,57.2,3.6,7"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291747600009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Rim of the burner, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "阿弥陀佛",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Amitabha Buddha",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291747600009161/manifest?iiifVersion=3#xywh=pct:75.4,47.2,4.1,2.3"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291747600009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Both sides of the opening"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "香…千… / 金…重霄",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Pair of verses: \"Incense ... thousand ...\" and \"Gold ... the highest heavens\" (partly readable)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291747600009161/manifest?iiifVersion=3#xywh=pct:75.9,38.2,3.6,8.6"
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291747600009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291747600009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guiyuan temple, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Guiyuan_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guiyuan Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple_Wuhan3.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The tower and the round gate today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10159964655).jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The incense burner today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2547,
+        30.5481
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845160009161/manifest?iiifVersion=3",
@@ -48202,7 +48501,7 @@
        },
        "summary": {
         "en": [
-         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate and the pond are still there."
+         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
         ]
        },
        "homepage": [
@@ -48222,6 +48521,16 @@
          "label": {
           "en": [
            "The tower and the round gate today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10159964655).jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The incense burner today, on Wikimedia Commons"
           ]
          },
          "format": "text/html"
@@ -48308,7 +48617,7 @@
      },
      "value": {
       "en": [
-       "Painted wall of a temple."
+       "Courtyard of the Guiyuan temple in Hanyang, with an iron or bronze incense burner in front of a painted wall. Two young people sit on a bench at the left. The burner is still in the temple."
       ]
      }
     }
@@ -48324,7 +48633,7 @@
        "motivation": "supplementing",
        "label": {
         "en": [
-         "Large characters"
+         "Large characters on the wall, right to left"
         ]
        },
        "body": [
@@ -48337,7 +48646,7 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Amitabha Buddha (probably the end of a longer text)",
+         "value": "Amitabha Buddha, the end of 南無阿彌陀佛, \"Homage to Amitabha Buddha\". The first characters are outside the picture",
          "language": "en"
         }
        ],
@@ -48367,10 +48676,146 @@
         }
        ],
        "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292374110009161/manifest?iiifVersion=3#xywh=pct:72.25,23.89,0.85,12.74"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292374110009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Body of the burner, right to left, in seal script"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "寶鼎爇名香 普徧十方 虔誠奉獻法中王…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Start of a hymn sung when incense is offered: \"In the precious vessel fine incense burns, it spreads in all ten directions, offered with devotion to the King of the Dharma ...\" (the end is not clear)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292374110009161/manifest?iiifVersion=3#xywh=pct:78.1,57.6,3.6,6.6"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292374110009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Rim of the burner, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "阿弥陀佛",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Amitabha Buddha",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292374110009161/manifest?iiifVersion=3#xywh=pct:75.5,47.3,4.1,2.3"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292374110009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Both sides of the opening"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "香…千… / 金…重霄",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Pair of verses: \"Incense ... thousand ...\" and \"Gold ... the highest heavens\" (partly readable)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292374110009161/manifest?iiifVersion=3#xywh=pct:76.1,38.2,3.5,8.5"
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292374110009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292374110009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guiyuan temple, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Guiyuan_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guiyuan Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple_Wuhan3.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The tower and the round gate today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10159964655).jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The incense burner today, on Wikimedia Commons"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2547,
+        30.5481
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291989300009161/manifest?iiifVersion=3",
