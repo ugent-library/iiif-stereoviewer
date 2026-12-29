@@ -560,6 +560,9 @@
  "BIB.FOT.006154": {
   "description": "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."
  },
+ "BIB.FOT.006155": {
+  "description": "River bank of Hankou at low water, with boats and the large houses of the Bund. Dark smoke rises behind the houses, perhaps from a fire."
+ },
  "BIB.FOT.006157": {
   "description": "Office of the Beijing-Hankou railway in Hankou, with wooden verandas and bamboo blinds. A traveler passes in a rickshaw."
  },
@@ -1664,6 +1667,81 @@
  "BIB.FOT.006329": {
   "description": "Gate in a city wall, with a tower with two roofs on top. Bearers come out of the city with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."
  },
+ "BIB.FOT.006340": {
+  "description": "People have climbed a high wooden fence to watch a fire. Thick smoke rises from the roof of a large building behind it. A person with a stick stands in the street, probably to keep the crowd back. BIB.FOT.006346 probably shows the same fire from further away."
+ },
+ "BIB.FOT.006341": {
+  "description": "Workers on the roof of a row of wooden houses take off the tiles, while others with poles and ladders stand below. Perhaps the houses are pulled down to stop a fire: the photograph is among those of a large fire."
+ },
+ "BIB.FOT.006342": {
+  "description": "Crowd among furniture, chests, bedding and baskets piled up in the open, probably saved from a fire. Behind them a wooden shed with mats and a fence."
+ },
+ "BIB.FOT.006343": {
+  "description": "Crowd before a brick building that has burned out: the roof is gone and the sky shows through the windows. On the left men in white uniforms with sticks, probably police. BIB.FOT.006344 shows the same corner.",
+  "texts": [
+   {
+    "place": "White sign with a picture of a boot",
+    "text": "へんり號",
+    "meaning": "Henry (Japanese), probably a shoe shop",
+    "region": [
+     67.28,
+     34.07,
+     1.17,
+     8.3
+    ]
+   },
+   {
+    "place": "Dark hanging sign, right",
+    "text": "華洋映相館",
+    "meaning": "Probably: Chinese and Foreign photo studio. The third character is hard to read",
+    "region": [
+     86.57,
+     29.37,
+     1.55,
+     11.82
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006344": {
+  "description": "Chinese firefighters in wide hats work a hand pump with a thick hose. On the right a row of brick buildings that has burned out. The writing on their hats and vests, probably the name of their brigade, is not legible. BIB.FOT.006343 shows the same corner.",
+  "texts": [
+   {
+    "place": "White sign with a picture of a boot",
+    "text": "へんり號",
+    "meaning": "Henry (Japanese), probably a shoe shop",
+    "region": [
+     89.18,
+     43.3,
+     0.77,
+     4.73
+    ]
+   },
+   {
+    "place": "Dark hanging sign, right",
+    "text": "華洋映相館",
+    "meaning": "Probably: Chinese and Foreign photo studio. The third character is hard to read",
+    "region": [
+     91.64,
+     40.88,
+     0.9,
+     7.15
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006346": {
+  "description": "Crowd on open ground with long stone or wooden beams, watching a large fire. A column of dark smoke rises behind a wall and houses. BIB.FOT.006340 probably shows the same fire from close by."
+ },
+ "BIB.FOT.006347": {
+  "description": "Onlookers in a row on a stack of heavy beams. A boy in an embroidered jacket looks at the camera. They probably watch the fire of BIB.FOT.006346."
+ },
+ "BIB.FOT.006348": {
+  "description": "Large crowd on open ground, with a column of dark smoke from a fire behind the houses. On the right furniture and baskets, probably brought to safety."
+ },
+ "BIB.FOT.006349": {
+  "description": "Western firefighters in helmets. Two walk by while others kneel to join the hoses in the street. Probably the fire brigade of one of the concessions."
+ },
  "BIB.FOT.006350": {
   "description": "Stall of a fortune teller under an awning. He sits writing at the table, a customer with a cap stands in front of it. The banner carries his name and what he offers. Large characters are painted on the wall at the right.",
   "texts": [
@@ -2414,6 +2492,9 @@
  },
  "BIB.GLAS.010603": {
   "description": "View from a hill over the roofs of Hanyang to the Yangtze, with the Qingchuan pavilion on its mound at the water. On the other side lies Wuchang."
+ },
+ "BIB.GLAS.010605": {
+  "description": "River bank of Hankou at low water, with boats and the large houses of the Bund. Dark smoke rises behind the houses, perhaps from a fire."
  },
  "BIB.GLAS.010607": {
   "description": "Street along the river front of Hankou. In the middle the brick house of the merchant Panoff with its corner tower, on the right a part of the Banque de l'Indochine."
@@ -3412,6 +3493,28 @@
    }
   ]
  },
+ "BIB.GLAS.010727": {
+  "description": "Crowd among furniture, chests, bedding and baskets piled up in the open, probably saved from a fire. Behind them a wooden shed with mats and a fence."
+ },
+ "BIB.GLAS.010729": {
+  "description": "People have climbed a high wooden fence to watch a fire. Thick smoke rises from the roof of a large building behind it. A person with a stick stands in the street, probably to keep the crowd back. BIB.GLAS.010740 probably shows the same fire from further away."
+ },
+ "BIB.GLAS.010731": {
+  "description": "Chinese firefighters in wide hats work a hand pump with a thick hose. On the right a row of brick buildings that has burned out. The writing on their hats and vests, probably the name of their brigade, is not legible. BIB.FOT.006343 shows the same corner.",
+  "texts": [
+   {
+    "place": "White sign with a picture of a boot",
+    "text": "へんり號",
+    "meaning": "Henry (Japanese), probably a shoe shop",
+    "region": [
+     95.98,
+     33.9,
+     0.92,
+     6.96
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010734": {
   "description": "People in turbans, probably Sikhs, sit and talk in groups on the grass of a race course. Others in dark uniforms and caps sit on a white fence. Behind them stands a small raised lodge with a tiled roof, probably for the judges of the races. Several of the Sikhs in Hankou worked for the police of the foreign concessions."
  },
@@ -3479,6 +3582,9 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010740": {
+  "description": "Crowd on open ground with long stone or wooden beams, watching a large fire. A column of dark smoke rises behind a wall and houses. BIB.GLAS.010729 probably shows the same fire from close by."
  },
  "BIB.GLAS.010743": {
   "description": "Visitors in European dress on the lawn in front of the clubhouse at the race course of Hankou. One carries binoculars, others hold booklets, probably the program of the races.",
@@ -3968,6 +4074,9 @@
  },
  "BIB.GLAS.010776": {
   "description": "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."
+ },
+ "BIB.GLAS.010782": {
+  "description": "Onlookers in a row on a stack of heavy beams. A boy in an embroidered jacket looks at the camera. They probably watch the fire of BIB.GLAS.010740."
  },
  "BIB.GLAS.010785": {
   "description": "Fruit seller at a brick building.",

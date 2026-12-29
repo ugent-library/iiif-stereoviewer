@@ -11054,6 +11054,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "River bank of Hankou at low water, with boats and the large houses of the Bund. Dark smoke rises behind the houses, perhaps from a fire."
+      ]
+     }
+    }
    ]
   },
   {
@@ -26460,6 +26474,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "People have climbed a high wooden fence to watch a fire. Thick smoke rises from the roof of a large building behind it. A person with a stick stands in the street, probably to keep the crowd back. BIB.FOT.006346 probably shows the same fire from further away."
+      ]
+     }
+    }
    ]
   },
   {
@@ -26488,6 +26516,20 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Workers on the roof of a row of wooden houses take off the tiles, while others with poles and ladders stand below. Perhaps the houses are pulled down to stop a fire: the photograph is among those of a large fire."
+      ]
+     }
     }
    ]
   },
@@ -26548,6 +26590,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowd among furniture, chests, bedding and baskets piled up in the open, probably saved from a fire. Behind them a wooden shed with mats and a fence."
+      ]
+     }
+    }
    ]
   },
   {
@@ -26576,6 +26632,78 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowd before a brick building that has burned out: the roof is gone and the sky shows through the windows. On the left men in white uniforms with sticks, probably police. BIB.FOT.006344 shows the same corner."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign with a picture of a boot"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "へんり號",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Henry (Japanese), probably a shoe shop",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/manifest?iiifVersion=3#xywh=pct:67.28,34.07,1.17,8.3"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark hanging sign, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "華洋映相館",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Probably: Chinese and Foreign photo studio. The third character is hard to read",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/manifest?iiifVersion=3#xywh=pct:86.57,29.37,1.55,11.82"
+      }
+     ]
     }
    ]
   },
@@ -26615,6 +26743,78 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Chinese firefighters in wide hats work a hand pump with a thick hose. On the right a row of brick buildings that has burned out. The writing on their hats and vests, probably the name of their brigade, is not legible. BIB.FOT.006343 shows the same corner."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign with a picture of a boot"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "へんり號",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Henry (Japanese), probably a shoe shop",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/manifest?iiifVersion=3#xywh=pct:89.18,43.3,0.77,4.73"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark hanging sign, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "華洋映相館",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Probably: Chinese and Foreign photo studio. The third character is hard to read",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/manifest?iiifVersion=3#xywh=pct:91.64,40.88,0.9,7.15"
+      }
+     ]
     }
    ]
   },
@@ -26704,6 +26904,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowd on open ground with long stone or wooden beams, watching a large fire. A column of dark smoke rises behind a wall and houses. BIB.FOT.006340 probably shows the same fire from close by."
+      ]
+     }
+    }
    ]
   },
   {
@@ -26742,6 +26956,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Onlookers in a row on a stack of heavy beams. A boy in an embroidered jacket looks at the camera. They probably watch the fire of BIB.FOT.006346."
+      ]
+     }
     }
    ]
   },
@@ -26792,6 +27020,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Large crowd on open ground, with a column of dark smoke from a fire behind the houses. On the right furniture and baskets, probably brought to safety."
+      ]
+     }
+    }
    ]
   },
   {
@@ -26820,6 +27062,20 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Western firefighters in helmets. Two walk by while others kneel to join the hoses in the street. Probably the fire brigade of one of the concessions."
+      ]
+     }
     }
    ]
   },
@@ -35021,6 +35277,18 @@
      "value": {
       "none": [
        "249"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "River bank of Hankou at low water, with boats and the large houses of the Bund. Dark smoke rises behind the houses, perhaps from a fire."
       ]
      }
     }
@@ -48172,6 +48440,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowd among furniture, chests, bedding and baskets piled up in the open, probably saved from a fire. Behind them a wooden shed with mats and a fence."
+      ]
+     }
+    }
    ]
   },
   {
@@ -48264,6 +48546,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "People have climbed a high wooden fence to watch a fire. Thick smoke rises from the roof of a large building behind it. A person with a stick stands in the street, probably to keep the crowd back. BIB.GLAS.010740 probably shows the same fire from further away."
+      ]
+     }
+    }
    ]
   },
   {
@@ -48331,6 +48627,53 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Chinese firefighters in wide hats work a hand pump with a thick hose. On the right a row of brick buildings that has burned out. The writing on their hats and vests, probably the name of their brigade, is not legible. BIB.FOT.006343 shows the same corner."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291824680009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291824680009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign with a picture of a boot"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "へんり號",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Henry (Japanese), probably a shoe shop",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291824680009161/manifest?iiifVersion=3#xywh=pct:95.98,33.9,0.92,6.96"
+      }
+     ]
     }
    ]
   },
@@ -49163,6 +49506,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowd on open ground with long stone or wooden beams, watching a large fire. A column of dark smoke rises behind a wall and houses. BIB.GLAS.010729 probably shows the same fire from close by."
+      ]
+     }
     }
    ]
   },
@@ -53922,6 +54279,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Onlookers in a row on a stack of heavy beams. A boy in an embroidered jacket looks at the camera. They probably watch the fire of BIB.GLAS.010740."
+      ]
+     }
     }
    ]
   },

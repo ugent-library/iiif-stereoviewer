@@ -4001,6 +4001,15 @@
     schema:height 1430;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006155-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292232000009161/canvas/13292261930009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006155-description-body-1.
+:BIB.FOT.006155-description-body-1 a oa:TextualBody;
+    rdf:value "River bank of Hankou at low water, with boats and the large houses of the Bund. Dark smoke rises behind the houses, perhaps from a fire."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006156 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -9557,6 +9566,15 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006340-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291441200009161/canvas/13291424190009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006340-description-body-1.
+:BIB.FOT.006340-description-body-1 a oa:TextualBody;
+    rdf:value "People have climbed a high wooden fence to watch a fire. Thick smoke rises from the roof of a large building behind it. A person with a stick stands in the street, probably to keep the crowd back. BIB.FOT.006346 probably shows the same fire from further away."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006341 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -9577,6 +9595,15 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006341-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293300700009161/canvas/13293290380009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006341-description-body-1.
+:BIB.FOT.006341-description-body-1 a oa:TextualBody;
+    rdf:value "Workers on the roof of a row of wooden houses take off the tiles, while others with poles and ladders stand below. Perhaps the houses are pulled down to stop a fire: the photograph is among those of a large fire."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006342 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -9598,6 +9625,15 @@
     schema:height 1434;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006342-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293083760009161/canvas/13293096380009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006342-description-body-1.
+:BIB.FOT.006342-description-body-1 a oa:TextualBody;
+    rdf:value "Crowd among furniture, chests, bedding and baskets piled up in the open, probably saved from a fire. Behind them a wooden shed with mats and a fence."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006343 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -9618,6 +9654,45 @@
     schema:height 1446;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006343-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/canvas/13292283290009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006343-description-body-1.
+:BIB.FOT.006343-description-body-1 a oa:TextualBody;
+    rdf:value "Crowd before a brick building that has burned out: the roof is gone and the sky shows through the windows. On the left men in white uniforms with sticks, probably police. BIB.FOT.006344 shows the same corner."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006343-text-1 a oa:Annotation;
+    rdfs:label "White sign with a picture of a boot"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/canvas/13292283290009161?iiifVersion=3#xywh=1966,493,34,120>;
+    oa:hasBody :BIB.FOT.006343-text-1-body-1, :BIB.FOT.006343-text-1-body-2.
+:BIB.FOT.006343-text-1-body-1 a oa:TextualBody;
+    rdf:value "へんり號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006343-text-1-body-2 a oa:TextualBody;
+    rdf:value "Henry (Japanese), probably a shoe shop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/canvas/13292283290009161?iiifVersion=3#xywh=1966,493,34,120> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/canvas/13292283290009161?iiifVersion=3>.
+:BIB.FOT.006343-text-2 a oa:Annotation;
+    rdfs:label "Dark hanging sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/canvas/13292283290009161?iiifVersion=3#xywh=2530,425,45,171>;
+    oa:hasBody :BIB.FOT.006343-text-2-body-1, :BIB.FOT.006343-text-2-body-2.
+:BIB.FOT.006343-text-2-body-1 a oa:TextualBody;
+    rdf:value "華洋映相館"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006343-text-2-body-2 a oa:TextualBody;
+    rdf:value "Probably: Chinese and Foreign photo studio. The third character is hard to read"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/canvas/13292283290009161?iiifVersion=3#xywh=2530,425,45,171> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283350009161/canvas/13292283290009161?iiifVersion=3>.
 :photograph-BIB.FOT.006344 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -9638,6 +9713,45 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006344-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/canvas/13293142770009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006344-description-body-1.
+:BIB.FOT.006344-description-body-1 a oa:TextualBody;
+    rdf:value "Chinese firefighters in wide hats work a hand pump with a thick hose. On the right a row of brick buildings that has burned out. The writing on their hats and vests, probably the name of their brigade, is not legible. BIB.FOT.006343 shows the same corner."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006344-text-1 a oa:Annotation;
+    rdfs:label "White sign with a picture of a boot"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/canvas/13293142770009161?iiifVersion=3#xywh=2592,625,22,68>;
+    oa:hasBody :BIB.FOT.006344-text-1-body-1, :BIB.FOT.006344-text-1-body-2.
+:BIB.FOT.006344-text-1-body-1 a oa:TextualBody;
+    rdf:value "へんり號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006344-text-1-body-2 a oa:TextualBody;
+    rdf:value "Henry (Japanese), probably a shoe shop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/canvas/13293142770009161?iiifVersion=3#xywh=2592,625,22,68> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/canvas/13293142770009161?iiifVersion=3>.
+:BIB.FOT.006344-text-2 a oa:Annotation;
+    rdfs:label "Dark hanging sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/canvas/13293142770009161?iiifVersion=3#xywh=2663,590,26,103>;
+    oa:hasBody :BIB.FOT.006344-text-2-body-1, :BIB.FOT.006344-text-2-body-2.
+:BIB.FOT.006344-text-2-body-1 a oa:TextualBody;
+    rdf:value "華洋映相館"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006344-text-2-body-2 a oa:TextualBody;
+    rdf:value "Probably: Chinese and Foreign photo studio. The third character is hard to read"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/canvas/13293142770009161?iiifVersion=3#xywh=2663,590,26,103> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293153520009161/canvas/13293142770009161?iiifVersion=3>.
 :photograph-BIB.FOT.006345 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -9679,6 +9793,15 @@
     schema:height 1434;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006346-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293200380009161/canvas/13293190510009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006346-description-body-1.
+:BIB.FOT.006346-description-body-1 a oa:TextualBody;
+    rdf:value "Crowd on open ground with long stone or wooden beams, watching a large fire. A column of dark smoke rises behind a wall and houses. BIB.FOT.006340 probably shows the same fire from close by."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006347 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -9699,6 +9822,15 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006347-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292895690009161/canvas/13292881980009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006347-description-body-1.
+:BIB.FOT.006347-description-body-1 a oa:TextualBody;
+    rdf:value "Onlookers in a row on a stack of heavy beams. A boy in an embroidered jacket looks at the camera. They probably watch the fire of BIB.FOT.006346."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006348 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -9720,6 +9852,15 @@
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006348-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293367010009161/canvas/13293366940009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006348-description-body-1.
+:BIB.FOT.006348-description-body-1 a oa:TextualBody;
+    rdf:value "Large crowd on open ground, with a column of dark smoke from a fire behind the houses. On the right furniture and baskets, probably brought to safety."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006349 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -9740,6 +9881,15 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006349-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291366720009161/canvas/13291366640009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006349-description-body-1.
+:BIB.FOT.006349-description-body-1 a oa:TextualBody;
+    rdf:value "Western firefighters in helmets. Two walk by while others kneel to join the hoses in the street. Probably the fire brigade of one of the concessions."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006350 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -12890,6 +13040,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010605-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293077800009161/canvas/13293064340009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010605-description-body-1.
+:BIB.GLAS.010605-description-body-1 a oa:TextualBody;
+    rdf:value "River bank of Hankou at low water, with boats and the large houses of the Bund. Dark smoke rises behind the houses, perhaps from a fire."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010606 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010606";
     schema:identifier "BIB.GLAS.010606", "archive.ugent.be:9ACC8028-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794202", :BIB.GLAS.010606-number;
@@ -16885,6 +17044,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010727-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290895960009161/canvas/13290895830009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010727-description-body-1.
+:BIB.GLAS.010727-description-body-1 a oa:TextualBody;
+    rdf:value "Crowd among furniture, chests, bedding and baskets piled up in the open, probably saved from a fire. Behind them a wooden shed with mats and a fence."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010728 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010728";
     schema:identifier "BIB.GLAS.010728", "archive.ugent.be:B2687836-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794324";
@@ -16915,6 +17083,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010729-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291902380009161/canvas/13291920370009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010729-description-body-1.
+:BIB.GLAS.010729-description-body-1 a oa:TextualBody;
+    rdf:value "People have climbed a high wooden fence to watch a fire. Thick smoke rises from the roof of a large building behind it. A person with a stick stands in the street, probably to keep the crowd back. BIB.GLAS.010740 probably shows the same fire from further away."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010730 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -16949,6 +17126,30 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010731-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291824680009161/canvas/13291824610009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010731-description-body-1.
+:BIB.GLAS.010731-description-body-1 a oa:TextualBody;
+    rdf:value "Chinese firefighters in wide hats work a hand pump with a thick hose. On the right a row of brick buildings that has burned out. The writing on their hats and vests, probably the name of their brigade, is not legible. BIB.FOT.006343 shows the same corner."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010731-text-1 a oa:Annotation;
+    rdfs:label "White sign with a picture of a boot"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291824680009161/canvas/13291824610009161?iiifVersion=3#xywh=6690,916,64,188>;
+    oa:hasBody :BIB.GLAS.010731-text-1-body-1, :BIB.GLAS.010731-text-1-body-2.
+:BIB.GLAS.010731-text-1-body-1 a oa:TextualBody;
+    rdf:value "へんり號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010731-text-1-body-2 a oa:TextualBody;
+    rdf:value "Henry (Japanese), probably a shoe shop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291824680009161/canvas/13291824610009161?iiifVersion=3#xywh=6690,916,64,188> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291824680009161/canvas/13291824610009161?iiifVersion=3>.
 :BIB.GLAS.010732 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010732";
     schema:identifier "BIB.GLAS.010732", "archive.ugent.be:B39142D8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794328";
@@ -17191,6 +17392,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010740-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202240009161/canvas/13293202110009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010740-description-body-1.
+:BIB.GLAS.010740-description-body-1 a oa:TextualBody;
+    rdf:value "Crowd on open ground with long stone or wooden beams, watching a large fire. A column of dark smoke rises behind a wall and houses. BIB.GLAS.010729 probably shows the same fire from close by."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010741 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010741";
     schema:identifier "BIB.GLAS.010741", "archive.ugent.be:B4D6AADE-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794337";
@@ -18640,6 +18850,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010782-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292232600009161/canvas/13292232490009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010782-description-body-1.
+:BIB.GLAS.010782-description-body-1 a oa:TextualBody;
+    rdf:value "Onlookers in a row on a stack of heavy beams. A boy in an embroidered jacket looks at the camera. They probably watch the fire of BIB.GLAS.010740."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010783 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
