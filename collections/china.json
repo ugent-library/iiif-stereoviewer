@@ -1794,6 +1794,53 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Large crowd on a square in front of a long white building, probably about a thousand people. Those in the front rows laugh and push to get into the picture. Awnings and large umbrellas stand at the back. The reason for the gathering is unknown."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293327650009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293327650009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White wall in the background, right to left (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…公司",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Company. The first two characters are too small to read",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293327650009161/manifest?iiifVersion=3#xywh=pct:35.83,49.97,1.77,0.69"
+      }
+     ]
+    }
    ]
   },
   {
@@ -12528,6 +12575,53 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowd on benches and standing, in winter clothes. Some look at the camera, others hide their faces behind their hands or sleeves. Posters hang on the building at the right."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Building at the right, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "大石洋行",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Dashi trading company. Yanghang was the usual word for a foreign firm. The sign may continue outside the picture",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/manifest?iiifVersion=3#xywh=pct:88.9,39.58,5.14,3.33"
+      }
+     ]
     }
    ]
   },
@@ -43708,6 +43802,53 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Large crowd on a square in front of a long white building, probably about a thousand people. Those in the front rows laugh and push to get into the picture. Awnings and large umbrellas stand at the back. The reason for the gathering is unknown."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White wall in the background, right to left (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…公司",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Company. The first two characters are too small to read",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/manifest?iiifVersion=3#xywh=pct:34.12,46.37,1.98,1"
+      }
+     ]
     }
    ]
   },

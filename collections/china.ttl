@@ -939,6 +939,30 @@
     schema:height 1456;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006055-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293327650009161/canvas/13293327600009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006055-description-body-1.
+:BIB.FOT.006055-description-body-1 a oa:TextualBody;
+    rdf:value "Large crowd on a square in front of a long white building, probably about a thousand people. Those in the front rows laugh and push to get into the picture. Awnings and large umbrellas stand at the back. The reason for the gathering is unknown."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006055-text-1 a oa:Annotation;
+    rdfs:label "White wall in the background, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293327650009161/canvas/13293327600009161?iiifVersion=3#xywh=1034,728,51,10>;
+    oa:hasBody :BIB.FOT.006055-text-1-body-1, :BIB.FOT.006055-text-1-body-2.
+:BIB.FOT.006055-text-1-body-1 a oa:TextualBody;
+    rdf:value "…公司"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006055-text-1-body-2 a oa:TextualBody;
+    rdf:value "Company. The first two characters are too small to read"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293327650009161/canvas/13293327600009161?iiifVersion=3#xywh=1034,728,51,10> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293327650009161/canvas/13293327600009161?iiifVersion=3>.
 :photograph-BIB.FOT.006056 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -4456,6 +4480,30 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006203-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/canvas/13291134910009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006203-description-body-1.
+:BIB.FOT.006203-description-body-1 a oa:TextualBody;
+    rdf:value "Crowd on benches and standing, in winter clothes. Some look at the camera, others hide their faces behind their hands or sleeves. Posters hang on the building at the right."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006203-text-1 a oa:Annotation;
+    rdfs:label "Building at the right, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/canvas/13291134910009161?iiifVersion=3#xywh=2594,570,150,48>;
+    oa:hasBody :BIB.FOT.006203-text-1-body-1, :BIB.FOT.006203-text-1-body-2.
+:BIB.FOT.006203-text-1-body-1 a oa:TextualBody;
+    rdf:value "大石洋行"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006203-text-1-body-2 a oa:TextualBody;
+    rdf:value "Dashi trading company. Yanghang was the usual word for a foreign firm. The sign may continue outside the picture"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/canvas/13291134910009161?iiifVersion=3#xywh=2594,570,150,48> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/canvas/13291134910009161?iiifVersion=3>.
 :photograph-BIB.FOT.006204 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -15238,6 +15286,30 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010726-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/canvas/13291023560009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010726-description-body-1.
+:BIB.GLAS.010726-description-body-1 a oa:TextualBody;
+    rdf:value "Large crowd on a square in front of a long white building, probably about a thousand people. Those in the front rows laugh and push to get into the picture. Awnings and large umbrellas stand at the back. The reason for the gathering is unknown."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010726-text-1 a oa:Annotation;
+    rdfs:label "White wall in the background, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/canvas/13291023560009161?iiifVersion=3#xywh=2378,1253,138,27>;
+    oa:hasBody :BIB.GLAS.010726-text-1-body-1, :BIB.GLAS.010726-text-1-body-2.
+:BIB.GLAS.010726-text-1-body-1 a oa:TextualBody;
+    rdf:value "…公司"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010726-text-1-body-2 a oa:TextualBody;
+    rdf:value "Company. The first two characters are too small to read"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/canvas/13291023560009161?iiifVersion=3#xywh=2378,1253,138,27> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/canvas/13291023560009161?iiifVersion=3>.
 :BIB.GLAS.010727 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010727";
     schema:identifier "BIB.GLAS.010727", "archive.ugent.be:B2FDA7BC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794323";

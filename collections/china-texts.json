@@ -94,6 +94,22 @@
    }
   ]
  },
+ "BIB.FOT.006055": {
+  "description": "Large crowd on a square in front of a long white building, probably about a thousand people. Those in the front rows laugh and push to get into the picture. Awnings and large umbrellas stand at the back. The reason for the gathering is unknown.",
+  "texts": [
+   {
+    "place": "White wall in the background, right to left (uncertain)",
+    "text": "…公司",
+    "meaning": "Company. The first two characters are too small to read",
+    "region": [
+     35.83,
+     49.97,
+     1.77,
+     0.69
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006107": {
   "description": "Two bearers carry a closed sedan chair along a wide road with a white fence. A person in a long dark robe walks beside it, a rickshaw follows. Behind them stands a warning sign in two languages.",
   "texts": [
@@ -363,6 +379,22 @@
      27.25,
      2.35,
      15.57
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006203": {
+  "description": "Crowd on benches and standing, in winter clothes. Some look at the camera, others hide their faces behind their hands or sleeves. Posters hang on the building at the right.",
+  "texts": [
+   {
+    "place": "Building at the right, right to left",
+    "text": "大石洋行",
+    "meaning": "Dashi trading company. Yanghang was the usual word for a foreign firm. The sign may continue outside the picture",
+    "region": [
+     88.9,
+     39.58,
+     5.14,
+     3.33
     ]
    }
   ]
@@ -2569,6 +2601,22 @@
      29.77,
      4.79,
      5.49
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010726": {
+  "description": "Large crowd on a square in front of a long white building, probably about a thousand people. Those in the front rows laugh and push to get into the picture. Awnings and large umbrellas stand at the back. The reason for the gathering is unknown.",
+  "texts": [
+   {
+    "place": "White wall in the background, right to left (uncertain)",
+    "text": "…公司",
+    "meaning": "Company. The first two characters are too small to read",
+    "region": [
+     34.12,
+     46.37,
+     1.98,
+     1.0
     ]
    }
   ]
