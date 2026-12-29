@@ -18,6 +18,9 @@
  "BIB.FOT.006123": {
   "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
  },
+ "BIB.FOT.006163": {
+  "description": "View from a hill over the roofs of Hanyang to the Yangtze, with the Qingchuan pavilion on its mound at the water. On the other side lies Wuchang."
+ },
  "BIB.FOT.006168": {
   "description": "Crowd around a wooden cage, very probably a standing cage (zhanlong), an instrument of punishment. The prisoner stood on bricks with the neck held at the top. The notice beside it and the paper strip on the post are not readable at this resolution."
  },
@@ -312,6 +315,49 @@
    }
   ]
  },
+ "BIB.FOT.006246": {
+  "description": "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left.",
+  "texts": [
+   {
+    "place": "Tablet above the arch, right to left",
+    "text": "光聯太乙",
+    "meaning": "Its light joins Taiyi (a star god, linked to learning)",
+    "region": [
+     30.86,
+     57.86,
+     2.02,
+     2.52
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006251": {
+  "description": "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right.",
+  "texts": [
+   {
+    "place": "Sign behind the rider",
+    "text": "德興… 鹽厰",
+    "meaning": "Dexing..., salt depot. The last character of the name is unclear",
+    "region": [
+     13.78,
+     51.17,
+     1.48,
+     4.3
+    ]
+   },
+   {
+    "place": "Sign further down the street",
+    "text": "…道生…",
+    "meaning": "Daosheng ..., probably part of a shop name. The rest is unclear or hidden",
+    "region": [
+     15.84,
+     53.12,
+     0.85,
+     3.52
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006273": {
   "description": "Crowd in front of a public building, with a white horse. The columns also carry texts, too small to read here. The same photograph as BIB.GLAS.010923.",
   "texts": [
@@ -489,6 +535,9 @@
  "BIB.FOT.006360": {
   "description": "People lean on the stone railing around the pond of the Guiyuan temple in Hanyang. The gable and the small shrine at the left are also on BIB.GLAS.010834."
  },
+ "BIB.FOT.006368": {
+  "description": "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A child leads a person with a stick and a stringed instrument, probably a blind musician."
+ },
  "BIB.FOT.006371": {
   "description": "Pond of the Guiyuan temple in Hanyang, with a two-storey tower and a round gate behind a stone railing. A bamboo raft floats on the water. The same photograph as BIB.GLAS.010834.",
   "texts": [
@@ -641,6 +690,9 @@
    }
   ]
  },
+ "BIB.GLAS.010593": {
+  "description": "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A street lamp stands beside it."
+ },
  "BIB.GLAS.010596": {
   "description": "Brick building of the Chinese railway company, probably a station, with arcades, a slate roof and round windows. Food stalls stand under awnings at both sides of the square. Someone with a cloth over the head walks towards the camera.",
   "texts": [
@@ -678,6 +730,9 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010603": {
+  "description": "View from a hill over the roofs of Hanyang to the Yangtze, with the Qingchuan pavilion on its mound at the water. On the other side lies Wuchang."
  },
  "BIB.GLAS.010628": {
   "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the top sits a figure with a crown, probably the bodhisattva Dizang, with an old man and a monk with a staff beside him. Below are a judge at a table, officials, jailers and the dead. At the right is the mirror that shows the deeds of the dead.",
@@ -898,6 +953,9 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010650": {
+  "description": "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A child leads a person with a stick and a stringed instrument, probably a blind musician."
  },
  "BIB.GLAS.010653": {
   "description": "Shopping street with signs for embroidery, silk trimmings and ceremonial goods.",
@@ -3073,6 +3131,49 @@
      2.0,
      1.31,
      14.17
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010919": {
+  "description": "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right.",
+  "texts": [
+   {
+    "place": "Sign behind the rider",
+    "text": "德興… 鹽厰",
+    "meaning": "Dexing..., salt depot. The last character of the name is unclear",
+    "region": [
+     32.9,
+     42.33,
+     1.61,
+     5.92
+    ]
+   },
+   {
+    "place": "Sign further down the street",
+    "text": "…道生…",
+    "meaning": "Daosheng ..., probably part of a shop name. The rest is unclear or hidden",
+    "region": [
+     31.25,
+     44.91,
+     0.9,
+     4.89
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010920": {
+  "description": "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left.",
+  "texts": [
+   {
+    "place": "Tablet above the arch, right to left",
+    "text": "光聯太乙",
+    "meaning": "Its light joins Taiyi (a star god, linked to learning)",
+    "region": [
+     13.57,
+     53.71,
+     1.96,
+     2.24
     ]
    }
   ]

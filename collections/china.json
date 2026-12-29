@@ -9194,7 +9194,72 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "View from a hill over the roofs of Hanyang to the Yangtze, with the Qingchuan pavilion on its mound at the water. On the other side lies Wuchang."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291545410009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291545410009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Qingchuan pavilion, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E6%99%B4%E5%B7%9D%E9%96%A3",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Qingchuan pavilion on Wikipedia (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2798,
+        30.5587
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291525120009161/manifest?iiifVersion=3",
@@ -14594,7 +14659,95 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292962260009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292962260009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Tablet above the arch, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "光聯太乙",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Its light joins Taiyi (a star god, linked to learning)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292962260009161/manifest?iiifVersion=3#xywh=pct:30.86,57.86,2.02,2.52"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292962260009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292962260009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Kuixing tower near Guanlin, Luoyang"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this tower, after the caption of a photograph of 1907 by Edouard Chavannes. The place on the map is approximate: the temple of Guanlin."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/677600471_121124575",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article with the photograph of 1907, the second tower, after a click on 展开全文 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.4774,
+        34.6097
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290861940009161/manifest?iiifVersion=3",
@@ -14838,6 +14991,78 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291220500009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291220500009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign behind the rider"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "德興… 鹽厰",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Dexing..., salt depot. The last character of the name is unclear",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291220500009161/manifest?iiifVersion=3#xywh=pct:13.78,51.17,1.48,4.3"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291220500009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign further down the street"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…道生…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Daosheng ..., probably part of a shop name. The rest is unclear or hidden",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291220500009161/manifest?iiifVersion=3#xywh=pct:15.84,53.12,0.85,3.52"
+      }
+     ]
     }
    ]
   },
@@ -23300,7 +23525,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A child leads a person with a stick and a stringed instrument, probably a blind musician."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293398330009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293398330009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Buqian pavilion, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this pavilion, also called the hexagonal pavilion. Built in 1846 at the end of Tortoise Hill, rebuilt later and demolished in 1955 for the Yangtze bridge. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1061/category_id/404837.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Buqian pavilion in the Wuhan gazetteer (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.263,
+        30.556
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291467300009161/manifest?iiifVersion=3",
@@ -27483,8 +27763,61 @@
        "237"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A street lamp stands beside it."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291767250009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291767250009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Buqian pavilion, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this pavilion, also called the hexagonal pavilion. Built in 1846 at the end of Tortoise Hill, rebuilt later and demolished in 1955 for the Yangtze bridge. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1061/category_id/404837.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Buqian pavilion in the Wuhan gazetteer (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.263,
+        30.556
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291792910009161/manifest?iiifVersion=3",
@@ -28238,8 +28571,71 @@
        "247"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "View from a hill over the roofs of Hanyang to the Yangtze, with the Qingchuan pavilion on its mound at the water. On the other side lies Wuchang."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293434380009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293434380009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Qingchuan pavilion, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E6%99%B4%E5%B7%9D%E9%96%A3",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Qingchuan pavilion on Wikipedia (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2798,
+        30.5587
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291272690009161/manifest?iiifVersion=3",
@@ -33027,8 +33423,61 @@
        "298"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A child leads a person with a stick and a stringed instrument, probably a blind musician."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291799350009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291799350009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Buqian pavilion, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this pavilion, also called the hexagonal pavilion. Built in 1846 at the end of Tortoise Hill, rebuilt later and demolished in 1955 for the Yangtze bridge. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1061/category_id/404837.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Buqian pavilion in the Wuhan gazetteer (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.263,
+        30.556
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293344760009161/manifest?iiifVersion=3",
@@ -58731,6 +59180,76 @@
        "439"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292215420009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292215420009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign behind the rider"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "德興… 鹽厰",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Dexing..., salt depot. The last character of the name is unclear",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292215420009161/manifest?iiifVersion=3#xywh=pct:32.9,42.33,1.61,5.92"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292215420009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign further down the street"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…道生…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Daosheng ..., probably part of a shop name. The rest is unclear or hidden",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292215420009161/manifest?iiifVersion=3#xywh=pct:31.25,44.91,0.9,4.89"
+      }
+     ]
     }
    ]
   },
@@ -58784,8 +59303,94 @@
        "440"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left."
+      ]
+     }
     }
-   ]
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291679930009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291679930009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Tablet above the arch, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "光聯太乙",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Its light joins Taiyi (a star god, linked to learning)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291679930009161/manifest?iiifVersion=3#xywh=pct:13.57,53.71,1.96,2.24"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291679930009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291679930009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Kuixing tower near Guanlin, Luoyang"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this tower, after the caption of a photograph of 1907 by Edouard Chavannes. The place on the map is approximate: the temple of Guanlin."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/677600471_121124575",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article with the photograph of 1907, the second tower, after a click on 展开全文 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.4774,
+        34.6097
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292095360009161/manifest?iiifVersion=3",

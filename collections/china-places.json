@@ -52,6 +52,43 @@
   ]
  },
  {
+  "name": "Kuixing tower near Guanlin, Luoyang",
+  "note": "Probably this tower, after the caption of a photograph of 1907 by Edouard Chavannes. The place on the map is approximate: the temple of Guanlin.",
+  "point": [
+   112.4774,
+   34.6097
+  ],
+  "images": [
+   "BIB.GLAS.010920",
+   "BIB.FOT.006246"
+  ],
+  "links": [
+   {
+    "label": "Article with the photograph of 1907, the second tower, after a click on 展开全文 (Chinese)",
+    "url": "https://www.sohu.com/a/677600471_121124575"
+   }
+  ]
+ },
+ {
+  "name": "Buqian pavilion, Hanyang (Wuhan)",
+  "note": "Probably this pavilion, also called the hexagonal pavilion. Built in 1846 at the end of Tortoise Hill, rebuilt later and demolished in 1955 for the Yangtze bridge. The place on the map is approximate.",
+  "point": [
+   114.263,
+   30.556
+  ],
+  "images": [
+   "BIB.GLAS.010593",
+   "BIB.GLAS.010650",
+   "BIB.FOT.006368"
+  ],
+  "links": [
+   {
+    "label": "Buqian pavilion in the Wuhan gazetteer (Chinese)",
+    "url": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1061/category_id/404837.html"
+   }
+  ]
+ },
+ {
   "name": "Stupa at the Yellow Crane Tower, Wuchang (Wuhan)",
   "note": "White stupa on the bank of the Yangtze.",
   "point": [
@@ -219,7 +256,9 @@
   ],
   "images": [
    "BIB.GLAS.010830",
-   "BIB.FOT.006365"
+   "BIB.FOT.006365",
+   "BIB.GLAS.010603",
+   "BIB.FOT.006163"
   ],
   "links": [
    {
