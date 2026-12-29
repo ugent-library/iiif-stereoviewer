@@ -74,7 +74,7 @@ Set the port or color strength with `make serve PORT=9000` or `make color SATURA
 | Tilt | Look around by dragging or tilting the phone | https for tilting |
 | Parallel | Left and right photo side by side | Relaxed eyes or a viewer |
 | Cross-eyed | The same, swapped | Crossed eyes |
-| Anaglyph | Red/cyan image | Red/cyan glasses |
+| Anaglyph | Red/cyan or red/blue image | Red/cyan or red/blue glasses |
 
 ## Options
 
@@ -83,6 +83,9 @@ The less common ones are under More.
 - Focus: the depth that stands still
 - Depth: the strength of the effect in Smooth and Tilt
 - Size: the width of the pair in Parallel and Cross-eyed
+- Glasses: the colors of the glasses in Anaglyph. Red/blue leaves out the green, which some red glasses let through
+- Ghost: removes the faint second outline that the red eye sees in Anaglyph. Raise it until the outline is gone
+- Fill: covers the whole screen in Full screen. Drag to see the parts that fall outside
 - Crop: place the frames by hand
 - Swap eyes: exchange the photos. Reversed pairs, common on glass plates, are swapped automatically
 - Mirror: flip the picture, keeping the depth. Glass plates are mirrored automatically. Exceptions are listed in `collections/china-reversed.txt`

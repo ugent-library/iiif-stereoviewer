@@ -9,13 +9,13 @@ const HINTS = {
   tilt: 'Drag across the photo, or tilt your phone, to look around.',
   parallel: 'Relax your eyes as if looking far behind the screen until a third, middle image appears.',
   cross: 'Cross your eyes slightly until a third, middle image appears.',
-  anaglyph: 'Needs red/cyan glasses, red on the left eye.',
+  anaglyph: 'Red goes on the left eye. If it sees double, choose Red/blue or raise Ghost under More.',
   crop: 'Drag the frames onto the two photos. Drag a bottom right corner to resize both.',
 };
 const DEFAULT_SPEED = { wiggle: 3, smooth: 0.7 };
 
 const state = {
-  card: null, rects: null, detected: true, mode: 'smooth', view: 'smooth', color: false, layer: null, panel: null, mapped: true, place: null, region: null, spot: null, swap: false, mirror: false,
+  card: null, rects: null, detected: true, mode: 'smooth', view: 'smooth', color: false, fill: false, pan: [0.5, 0.5], layer: null, panel: null, mapped: true, place: null, region: null, spot: null, swap: false, mirror: false,
   speed: { ...DEFAULT_SPEED }, w: 0, h: 0, near: 0, far: 0, look: 0, target: 0, dirty: false,
 };
 
@@ -23,11 +23,11 @@ const state = {
 
 const STORE = 'iiif-stereoviewer';
 const PANELS = { texts: 'read', alike: 'compare' }; // side panels of the full screen, with their buttons
-const SLIDERS = ['depth', 'focus', 'size'];
+const SLIDERS = ['depth', 'focus', 'size', 'ghost'];
 
 // Storage may be blocked, the settings then last as long as the page.
 function saveSettings() {
-  const settings = { order: $('order').value, view: state.view, color: state.color, panel: state.panel, mapped: state.mapped, speed: state.speed };
+  const settings = { order: $('order').value, glasses: $('glasses').value, view: state.view, color: state.color, fill: state.fill, panel: state.panel, mapped: state.mapped, speed: state.speed };
   for (const id of SLIDERS) settings[id] = $(id).value;
   try { localStorage.setItem(STORE, JSON.stringify(settings)); } catch (error) { /* not remembered */ }
 }
@@ -38,7 +38,9 @@ function restoreSettings() {
   if (!settings) return;
   if (HINTS[settings.view] && settings.view !== 'crop') state.view = settings.view;
   if (settings.order === 'number') $('order').value = settings.order;
+  if (settings.glasses === 'blue') $('glasses').value = settings.glasses;
   state.color = settings.color === true;
+  state.fill = settings.fill === true;
   if (PANELS[settings.panel]) state.panel = settings.panel;
   state.mapped = settings.mapped !== false;
   for (const mode in DEFAULT_SPEED) {
@@ -63,7 +65,7 @@ precision highp float;
 varying vec2 uv;
 uniform sampler2D left, right, depth, leftTint, rightTint;
 uniform vec2 range;
-uniform float focus, t, zoom, gap, tint;
+uniform float focus, t, zoom, gap, tint, green, ghost;
 uniform int kind;
 float disparity(vec2 p) { return mix(range.x, range.y, texture2D(depth, p).r); }
 float luma(vec3 c) { return dot(c, vec3(.299, .587, .114)); }
@@ -106,7 +108,13 @@ void main() {
     p = (p - .5) * zoom + .5;
     if (kind == 0) c = eye(p, t);
     else if (kind == 1) c = between(p);
-    else c = vec3(luma(eye(p, 0.)), vec2(luma(eye(p, 1.))));
+    else {
+      // The red glass lets through a share (ghost) of the right photo. Lift the left photo by
+      // that share and subtract the right one, in linear light.
+      float l = pow(luma(eye(p, 0.)), 2.2), r = luma(eye(p, 1.));
+      l = ghost + (1. - ghost) * l - ghost * pow(r, 2.2);
+      c = vec3(pow(max(l, 0.), 1. / 2.2), r * green, r);
+    }
   }
   gl_FragColor = vec4(c, 1.);
 }`;
@@ -131,7 +139,7 @@ function setupGl() {
   const p = gl.getAttribLocation(program, 'p');
   gl.enableVertexAttribArray(p);
   gl.vertexAttribPointer(p, 2, gl.FLOAT, false, 0, 0);
-  for (const name of [...TEXTURES, 'range', 'focus', 't', 'zoom', 'gap', 'tint', 'kind']) {
+  for (const name of [...TEXTURES, 'range', 'focus', 't', 'zoom', 'gap', 'tint', 'green', 'ghost', 'kind']) {
     uniforms[name] = gl.getUniformLocation(program, name);
   }
   TEXTURES.forEach((name, unit) => {
@@ -166,6 +174,8 @@ function draw(t) {
   gl.uniform1f(uniforms.zoom, zoom);
   gl.uniform1f(uniforms.gap, 0.02);
   gl.uniform1f(uniforms.tint, isColored() ? 1 : 0);
+  gl.uniform1f(uniforms.green, $('glasses').value === 'blue' ? 0 : 1);
+  gl.uniform1f(uniforms.ghost, +$('ghost').value);
   gl.uniform1i(uniforms.kind, { wiggle: 0, smooth: 1, tilt: 1, parallel: 2, cross: 2, anaglyph: 3 }[mode]);
   gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
   drawMarks(t, focus, zoom);
@@ -353,6 +363,7 @@ async function load(source, info = null, ticket = ++latest) {
     const image = await createImageBitmap(source);
     const layer = info && info.color ? await createImageBitmap(info.color) : null;
     if (ticket !== latest) return;
+    state.pan = [0.5, 0.5];
     const s = Math.min(1, 5000 / Math.max(image.width, image.height));
     const card = makeCanvas(image.width * s, image.height * s);
     card.getContext('2d').drawImage(image, 0, 0, card.width, card.height);
@@ -862,6 +873,13 @@ function layout() {
     return drawCrop();
   }
   if (!state.w) return;
+  const fillable = document.fullscreenElement === box && !isPair(state.mode);
+  $('fill').hidden = !fillable;
+  $('fill').setAttribute('aria-pressed', state.fill);
+  box.classList.toggle('filled', fillable && state.fill);
+  view.style.left = view.style.top = '';
+  if (fillable && state.fill) return fillScreen();
+  view.style.height = 0; // the old size must not stretch the stage
   const pair = isPair(state.mode), wide = wantsMap() && !document.fullscreenElement && box.clientWidth >= WIDE;
   const w = pair ? state.w * 2 / 0.98 : state.w;
   const limit = Math.min(pair ? +$('size').value : Infinity, wide ? box.clientWidth - 2 * MAP_SPACE : Infinity);
@@ -874,6 +892,35 @@ function layout() {
   view.height = Math.round(state.h * s);
   state.dirty = true;
 }
+
+// Covers the whole screen. What falls outside is reached by dragging.
+function fillScreen() {
+  const box = $('stage'), k = Math.max(box.clientWidth / state.w, box.clientHeight / state.h), s = Math.min(1, 2048 / state.w);
+  box.classList.remove('topped');
+  view.style.width = state.w * k + 'px';
+  view.style.height = state.h * k + 'px';
+  view.width = Math.round(state.w * s);
+  view.height = Math.round(state.h * s);
+  placeMap(state.w * k, state.h * k);
+  pan(0, 0);
+}
+
+function pan(dx, dy) {
+  const box = $('stage'), room = [box.clientWidth - view.offsetWidth, box.clientHeight - view.offsetHeight];
+  state.pan = state.pan.map((p, i) => room[i] < -1 ? Math.max(0, Math.min(1, p + [dx, dy][i] / room[i])) : 0.5);
+  view.style.left = room[0] * state.pan[0] + 'px';
+  view.style.top = room[1] * state.pan[1] + 'px';
+  state.dirty = true;
+}
+
+// The buttons on a filled screen fade when nothing moves.
+let idle = 0;
+function wake() {
+  clearTimeout(idle);
+  $('stage').classList.remove('idle');
+  idle = setTimeout(() => $('stage').classList.add('idle'), 2500);
+}
+for (const type of ['pointermove', 'pointerdown', 'keydown']) addEventListener(type, wake);
 
 function drawCrop() {
   const ctx = cardCanvas.getContext('2d'), s = cardCanvas.width / state.card.width;
@@ -915,7 +962,11 @@ cardCanvas.addEventListener('pointermove', e => {
 });
 for (const type of ['pointerup', 'pointercancel']) cardCanvas.addEventListener(type, () => { grab = null; });
 
+view.addEventListener('pointerdown', e => {
+  if ($('stage').classList.contains('filled')) view.setPointerCapture(e.pointerId);
+});
 view.addEventListener('pointermove', e => {
+  if (view.hasPointerCapture(e.pointerId)) pan(e.movementX, e.movementY);
   if (state.mode === 'tilt') state.target = Math.max(-1, Math.min(1, 2 * e.offsetX / view.clientWidth - 1));
 });
 
@@ -949,7 +1000,7 @@ $('controls').addEventListener('click', async e => {
   saveSettings();
 });
 $('speed').addEventListener('input', e => { state.speed[state.mode] = +e.target.value; });
-$('focus').addEventListener('input', () => { state.dirty = true; });
+for (const id of ['focus', 'ghost']) $(id).addEventListener('input', () => { state.dirty = true; });
 $('size').addEventListener('input', layout);
 for (const id of ['speed', ...SLIDERS]) $(id).addEventListener('change', saveSettings);
 $('more').addEventListener('click', e => { if (e.target.closest('button')) $('more').open = false; });
@@ -958,6 +1009,16 @@ addEventListener('keydown', e => {
   if (e.key !== 'Escape' || !$('more').open) return;
   $('more').open = false;
   $('more').firstElementChild.focus();
+});
+$('fill').addEventListener('click', () => {
+  state.fill = !state.fill;
+  layout();
+  wake();
+  saveSettings();
+});
+$('glasses').addEventListener('change', () => {
+  state.dirty = true;
+  saveSettings();
 });
 $('swap').addEventListener('click', () => {
   state.swap = !state.swap;

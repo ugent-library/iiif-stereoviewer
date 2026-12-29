@@ -120,6 +120,10 @@
   }
   #view, #card { display: block; touch-action: none; }
   #view.drag { cursor: ew-resize; }
+  .filled #view { position: absolute; cursor: grab; }
+  .filled > :not(#view, #busy) { transition: opacity .4s; }
+  .filled.idle > :not(#view, #busy, .side, .mark, :focus-within) { opacity: 0; }
+  .filled.idle #view { cursor: none; }
   #start { width: 100%; max-width: 30rem; }
   #drop { display: block; padding: 40px 24px; text-align: center; border: 2px dashed var(--dim); border-radius: 12px; cursor: pointer; }
   #drop strong { display: block; font-size: 1.25rem; margin-bottom: 6px; }
@@ -148,6 +152,8 @@
   button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #1b1714; }
   button:focus-visible, input:focus-visible, select:focus-visible, .button:focus-within, .button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
   label.slider { display: flex; align-items: center; gap: 8px; color: var(--dim); }
+  #more input { width: 90px; }
+  #glasses { min-height: 44px; padding: 0 8px; border: 1px solid #54483d; border-radius: 8px; background: #372f28; color: var(--ink); font: inherit; }
   label.slider input { width: 110px; min-height: 32px; accent-color: var(--accent); }
   #hint { margin: 0 auto 8px; max-width: 42rem; text-align: center; color: var(--dim); font-size: .875rem; }
   #hint:empty { margin: 0; }
@@ -210,6 +216,7 @@
     <button id="color" aria-pressed="false" hidden>Color</button>
     <button id="read" aria-pressed="false" aria-controls="texts" hidden>Text</button>
     <button id="compare" aria-pressed="false" aria-controls="alike" hidden>Similar</button>
+    <button id="fill" aria-pressed="false" hidden>Fill</button>
     <button id="full">Full screen</button>
   </div>
   <aside id="texts" class="side" aria-label="Text in the image" hidden></aside>
@@ -237,10 +244,12 @@
       <label class="slider" data-for="smooth tilt">Depth <input id="depth" type="range" min="0.2" max="4" step="0.1" value="1.5"></label>
       <label class="slider" data-for="wiggle smooth tilt parallel cross anaglyph">Focus <input id="focus" type="range" min="0" max="1" step="0.01" value="0.5"></label>
       <label class="slider" data-for="parallel cross">Size <input id="size" type="range" min="160" max="1600" step="10" value="440"></label>
+      <label class="slider" data-for="anaglyph"><select id="glasses" aria-label="Glasses"><option value="cyan">Red/cyan</option><option value="blue">Red/blue</option></select></label>
     </div>
     <details id="more">
       <summary class="button">More</summary>
       <div>
+        <label class="slider" data-for="anaglyph">Ghost <input id="ghost" type="range" min="0" max="0.3" step="0.01" value="0"></label>
         <button id="where" aria-pressed="true" hidden>Map</button>
         <button id="swap" aria-pressed="false">Swap eyes</button>
         <button id="mirror" aria-pressed="false">Mirror</button>
