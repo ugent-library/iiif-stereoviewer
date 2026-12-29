@@ -2236,6 +2236,20 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two people in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. The four characters on the board above the middle relief and the couplet beside it are not readable."
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -2444,6 +2458,53 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two people in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board at the left edge, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "明…日…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Bright ... sun ... The character in between is not readable; the board continues outside the photograph",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3#xywh=pct:4.11,24.45,4.87,3.43"
+      }
+     ]
     }
    ],
    "navPlace": {
@@ -2818,6 +2879,53 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Corner of a courtyard in the Shanxi-Shaanxi guild hall in Hankou, with a two-storey pavilion, a round relief in the wall and a stone railing."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board at the left edge, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "陟降…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Ascending and descending ...: words from the Book of Songs, said of the spirit of King Wen. The rest is outside the photograph",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3#xywh=pct:6.18,46.63,5.37,7.94"
+      }
+     ]
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -3087,6 +3195,128 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. The couplet half on the pillar at the far left is not readable."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the stage, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…觀",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "... view. The first character is not readable",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3#xywh=pct:70.2,47.78,3.07,3.4"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Outer pillar, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "唱一曲白雪陽春大江東去",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Sing a song: White Snow, Spring Sun, The Great River Flows East. The first two are famous old melodies, the last is the opening of a poem by Su Shi",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3#xywh=pct:82.49,56.84,1.21,13.77"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Inner pillar, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "陳迹興懷古今人豈云不相及",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Traces of the past stir the heart: who says that people of old and of today cannot reach each other?",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3#xywh=pct:76.69,55.1,1.08,15.69"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Inner pillar, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…天下事當作如是觀",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "... the affairs of the world should be looked at in this way. The first four characters are not readable",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3#xywh=pct:66.04,56.49,1.08,14.47"
+      }
+     ]
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -3237,6 +3467,53 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Altar with carved dragons on the pillars in the Shanxi-Shaanxi guild hall in Hankou. A spiral of incense hangs at the left, a drum stands at the right. The couplets on the pillars and scrolls are not readable."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the altar, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "人倫之至",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "The highest in human relations: words of Mencius on the sage",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3#xywh=pct:72.45,32.33,3.42,4.17"
+      }
+     ]
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -3385,6 +3662,153 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, the same as in BIB.FOT.006068, with a cloth above it, tables on the stage and rows of cords hanging at the sides. A timber frame rises above the roofs at the left."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the stage, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…觀",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "... view. The first character is not readable",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3#xywh=pct:72.36,46.13,3.07,4.02"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Outer pillar, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "唱一曲白雪陽春大江東(去)",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Sing a song: White Snow, Spring Sun, The Great River Flows East. The first two are famous old melodies, the last is the opening of a poem by Su Shi. A sign hides the last character",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3#xywh=pct:86.64,57.22,1.6,18.6"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Inner pillar, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "陳迹興懷古今人豈云不相及",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Traces of the past stir the heart: who says that people of old and of today cannot reach each other?",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3#xywh=pct:79.2,54.86,1.43,21.13"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Inner pillar, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…天下事當作如是觀",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "... the affairs of the world should be looked at in this way. The first four characters are not readable",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3#xywh=pct:68.36,57.31,1.41,17.29"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign on the outer pillar, left column"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…重地",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Probably: important place, a usual warning to keep out. The right column is not readable",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3#xywh=pct:86.86,75.3,1.77,4.98"
+      }
+     ]
     }
    ],
    "navPlace": {

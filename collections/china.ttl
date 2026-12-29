@@ -1090,6 +1090,15 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006061-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006061-description-body-1.
+:BIB.FOT.006061-description-body-1 a oa:TextualBody;
+    rdf:value "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two people in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. The four characters on the board above the middle relief and the couplet beside it are not readable."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006062 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1133,6 +1142,30 @@
     schema:height 1456;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006063-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006063-description-body-1.
+:BIB.FOT.006063-description-body-1 a oa:TextualBody;
+    rdf:value "Two people in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006063-text-1 a oa:Annotation;
+    rdfs:label "Board at the left edge, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3#xywh=119,356,141,50>;
+    oa:hasBody :BIB.FOT.006063-text-1-body-1, :BIB.FOT.006063-text-1-body-2.
+:BIB.FOT.006063-text-1-body-1 a oa:TextualBody;
+    rdf:value "明…日…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006063-text-1-body-2 a oa:TextualBody;
+    rdf:value "Bright ... sun ... The character in between is not readable; the board continues outside the photograph"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3#xywh=119,356,141,50> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3>.
 :photograph-BIB.FOT.006064 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1216,6 +1249,30 @@
     schema:height 1458;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006065-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/canvas/13292671660009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006065-description-body-1.
+:BIB.FOT.006065-description-body-1 a oa:TextualBody;
+    rdf:value "Corner of a courtyard in the Shanxi-Shaanxi guild hall in Hankou, with a two-storey pavilion, a round relief in the wall and a stone railing."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006065-text-1 a oa:Annotation;
+    rdfs:label "Board at the left edge, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/canvas/13292671660009161?iiifVersion=3#xywh=179,680,155,116>;
+    oa:hasBody :BIB.FOT.006065-text-1-body-1, :BIB.FOT.006065-text-1-body-2.
+:BIB.FOT.006065-text-1-body-1 a oa:TextualBody;
+    rdf:value "陟降…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006065-text-1-body-2 a oa:TextualBody;
+    rdf:value "Ascending and descending ...: words from the Book of Songs, said of the spirit of King Wen. The rest is outside the photograph"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/canvas/13292671660009161?iiifVersion=3#xywh=179,680,155,116> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/canvas/13292671660009161?iiifVersion=3>.
 :photograph-BIB.FOT.006066 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1279,6 +1336,75 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006068-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006068-description-body-1.
+:BIB.FOT.006068-description-body-1 a oa:TextualBody;
+    rdf:value "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. The couplet half on the pillar at the far left is not readable."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006068-text-1 a oa:Annotation;
+    rdfs:label "Board above the stage, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=2036,688,89,49>;
+    oa:hasBody :BIB.FOT.006068-text-1-body-1, :BIB.FOT.006068-text-1-body-2.
+:BIB.FOT.006068-text-1-body-1 a oa:TextualBody;
+    rdf:value "…觀"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006068-text-1-body-2 a oa:TextualBody;
+    rdf:value "... view. The first character is not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=2036,688,89,49> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>.
+:BIB.FOT.006068-text-2 a oa:Annotation;
+    rdfs:label "Outer pillar, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=2392,818,35,198>;
+    oa:hasBody :BIB.FOT.006068-text-2-body-1, :BIB.FOT.006068-text-2-body-2.
+:BIB.FOT.006068-text-2-body-1 a oa:TextualBody;
+    rdf:value "唱一曲白雪陽春大江東去"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006068-text-2-body-2 a oa:TextualBody;
+    rdf:value "Sing a song: White Snow, Spring Sun, The Great River Flows East. The first two are famous old melodies, the last is the opening of a poem by Su Shi"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=2392,818,35,198> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>.
+:BIB.FOT.006068-text-3 a oa:Annotation;
+    rdfs:label "Inner pillar, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=2224,793,31,226>;
+    oa:hasBody :BIB.FOT.006068-text-3-body-1, :BIB.FOT.006068-text-3-body-2.
+:BIB.FOT.006068-text-3-body-1 a oa:TextualBody;
+    rdf:value "陳迹興懷古今人豈云不相及"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006068-text-3-body-2 a oa:TextualBody;
+    rdf:value "Traces of the past stir the heart: who says that people of old and of today cannot reach each other?"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=2224,793,31,226> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>.
+:BIB.FOT.006068-text-4 a oa:Annotation;
+    rdfs:label "Inner pillar, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=1915,813,31,208>;
+    oa:hasBody :BIB.FOT.006068-text-4-body-1, :BIB.FOT.006068-text-4-body-2.
+:BIB.FOT.006068-text-4-body-1 a oa:TextualBody;
+    rdf:value "…天下事當作如是觀"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006068-text-4-body-2 a oa:TextualBody;
+    rdf:value "... the affairs of the world should be looked at in this way. The first four characters are not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=1915,813,31,208> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>.
 :photograph-BIB.FOT.006069 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1301,6 +1427,30 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006069-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/canvas/13290852700009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006069-description-body-1.
+:BIB.FOT.006069-description-body-1 a oa:TextualBody;
+    rdf:value "Altar with carved dragons on the pillars in the Shanxi-Shaanxi guild hall in Hankou. A spiral of incense hangs at the left, a drum stands at the right. The couplets on the pillars and scrolls are not readable."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006069-text-1 a oa:Annotation;
+    rdfs:label "Board above the altar, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/canvas/13290852700009161?iiifVersion=3#xywh=2094,466,99,60>;
+    oa:hasBody :BIB.FOT.006069-text-1-body-1, :BIB.FOT.006069-text-1-body-2.
+:BIB.FOT.006069-text-1-body-1 a oa:TextualBody;
+    rdf:value "人倫之至"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006069-text-1-body-2 a oa:TextualBody;
+    rdf:value "The highest in human relations: words of Mencius on the sage"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/canvas/13290852700009161?iiifVersion=3#xywh=2094,466,99,60> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/canvas/13290852700009161?iiifVersion=3>.
 :photograph-BIB.FOT.006070 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1323,6 +1473,90 @@
     schema:height 1446;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006070-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006070-description-body-1.
+:BIB.FOT.006070-description-body-1 a oa:TextualBody;
+    rdf:value "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, the same as in BIB.FOT.006068, with a cloth above it, tables on the stage and rows of cords hanging at the sides. A timber frame rises above the roofs at the left."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006070-text-1 a oa:Annotation;
+    rdfs:label "Board above the stage, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=2111,667,90,58>;
+    oa:hasBody :BIB.FOT.006070-text-1-body-1, :BIB.FOT.006070-text-1-body-2.
+:BIB.FOT.006070-text-1-body-1 a oa:TextualBody;
+    rdf:value "…觀"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006070-text-1-body-2 a oa:TextualBody;
+    rdf:value "... view. The first character is not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=2111,667,90,58> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3>.
+:BIB.FOT.006070-text-2 a oa:Annotation;
+    rdfs:label "Outer pillar, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=2528,827,47,269>;
+    oa:hasBody :BIB.FOT.006070-text-2-body-1, :BIB.FOT.006070-text-2-body-2.
+:BIB.FOT.006070-text-2-body-1 a oa:TextualBody;
+    rdf:value "唱一曲白雪陽春大江東(去)"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006070-text-2-body-2 a oa:TextualBody;
+    rdf:value "Sing a song: White Snow, Spring Sun, The Great River Flows East. The first two are famous old melodies, the last is the opening of a poem by Su Shi. A sign hides the last character"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=2528,827,47,269> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3>.
+:BIB.FOT.006070-text-3 a oa:Annotation;
+    rdfs:label "Inner pillar, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=2311,793,42,306>;
+    oa:hasBody :BIB.FOT.006070-text-3-body-1, :BIB.FOT.006070-text-3-body-2.
+:BIB.FOT.006070-text-3-body-1 a oa:TextualBody;
+    rdf:value "陳迹興懷古今人豈云不相及"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006070-text-3-body-2 a oa:TextualBody;
+    rdf:value "Traces of the past stir the heart: who says that people of old and of today cannot reach each other?"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=2311,793,42,306> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3>.
+:BIB.FOT.006070-text-4 a oa:Annotation;
+    rdfs:label "Inner pillar, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=1995,829,41,250>;
+    oa:hasBody :BIB.FOT.006070-text-4-body-1, :BIB.FOT.006070-text-4-body-2.
+:BIB.FOT.006070-text-4-body-1 a oa:TextualBody;
+    rdf:value "…天下事當作如是觀"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006070-text-4-body-2 a oa:TextualBody;
+    rdf:value "... the affairs of the world should be looked at in this way. The first four characters are not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=1995,829,41,250> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3>.
+:BIB.FOT.006070-text-5 a oa:Annotation;
+    rdfs:label "Sign on the outer pillar, left column"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=2535,1089,52,72>;
+    oa:hasBody :BIB.FOT.006070-text-5-body-1, :BIB.FOT.006070-text-5-body-2.
+:BIB.FOT.006070-text-5-body-1 a oa:TextualBody;
+    rdf:value "…重地"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006070-text-5-body-2 a oa:TextualBody;
+    rdf:value "Probably: important place, a usual warning to keep out. The right column is not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=2535,1089,52,72> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3>.
 :photograph-BIB.FOT.006071 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
