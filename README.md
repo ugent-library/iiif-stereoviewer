@@ -13,7 +13,7 @@ python3 -m http.server 8000
 ```
 
 ```
-http://localhost:8000/?src=images/card.jpg
+http://localhost:8000/?collection=none&src=images/card.jpg
 ```
 
 To use a phone on the same network, replace `localhost` with the address of your computer.
@@ -23,7 +23,7 @@ To use a phone on the same network, replace `localhost` with the address of your
 The viewer opens images from any library that offers IIIF manifests and allows other sites to read them:
 
 ```
-http://localhost:8000/?manifest=https://example.org/iiif/manifest.json
+http://localhost:8000/?collection=none&manifest=https://example.org/iiif/manifest.json
 ```
 
 - `manifest`: address of a manifest (version 2 or 3), or the number of a Ghent University Library image such as `12291449080009161`
@@ -38,6 +38,20 @@ The panel on the left shows the images of a IIIF Collection. The default is `col
 ```
 http://localhost:8000/?collection=https://example.org/iiif/collection.json
 ```
+
+Use `collection=none` to start without a collection.
+
+A closed collection only shows its own images: files, `src` and other manifests are refused. Souvenirs de Chine is closed. To close another collection, add this to its JSON:
+
+```
+"service": [{
+  "id": "https://github.com/ugent-library/iiif-stereoviewer",
+  "type": "Service",
+  "profile": "https://github.com/ugent-library/iiif-stereoviewer#closed"
+}]
+```
+
+Leave it out to also allow other images.
 
 ## Make
 

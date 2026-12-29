@@ -4,6 +4,7 @@
 
   const UGENT = id => `https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/${id}/manifest?iiifVersion=3`;
   const COLOR_LAYER = 'https://github.com/ugent-library/iiif-stereoviewer#color-layer';
+  const CLOSED = 'https://github.com/ugent-library/iiif-stereoviewer#closed';
   const list = v => v === undefined || v === null ? [] : Array.isArray(v) ? v : [v];
   const idOf = v => typeof v === 'string' ? v : v && (v.id || v['@id']);
 
@@ -97,6 +98,7 @@
     return {
       title: text(collection.label).trim(),
       summary: text(collection.summary || collection.description).trim(),
+      closed: list(collection.service).some(s => s.profile === CLOSED),
       items: items.filter(i => /Manifest$/.test(i.type || i['@type'])).map(i => ({
         id: idOf(i),
         label: text(i.label).trim(),

@@ -23,7 +23,7 @@ start: color serve
 color: $(COLORED)
 
 serve:
-	@echo "Open http://localhost:$(PORT)/"
+	@echo "Open http://localhost:$(PORT)/ or, for your own cards, http://localhost:$(PORT)/?collection=none"
 	@python3 -m http.server $(PORT)
 
 clean:

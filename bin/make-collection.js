@@ -119,6 +119,8 @@ async function main() {
     type: 'Collection',
     label: { fr: ['Souvenirs de Chine'] },
     summary: { en: ['Stereo photographs by Adolphe and Philippe Spruyt, early 20th century. Ghent University Library, "Onverwerkt materiaal China".'] },
+    // The viewer opens no other images beside this collection.
+    service: [{ id: 'https://github.com/ugent-library/iiif-stereoviewer', type: 'Service', profile: 'https://github.com/ugent-library/iiif-stereoviewer#closed' }],
     items,
   }, null, 1) + '\n');
   console.log(`${items.length} images, ${missing} without a thumbnail`);

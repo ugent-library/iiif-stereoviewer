@@ -401,6 +401,18 @@ async function findItem(url) {
   return collection && collection.items.find(i => i.id === url);
 }
 
+// A closed collection only shows its own images. Files have no address.
+async function mayOpen(url = null) {
+  const item = await findItem(url);
+  if (!isClosed() || item) return true;
+  hint('Only images of this collection can be opened.');
+  return false;
+}
+
+async function openFile(file) {
+  if (file && await mayOpen()) load(file);
+}
+
 // The color layer of a manifest, if the collection has one. Always the current one, not an old copy.
 async function fetchLayer(url) {
   const item = await findItem(url);
@@ -420,6 +432,7 @@ function showColor() {
 
 async function loadUrl(url) {
   const ticket = ++latest;
+  if (!await mayOpen() || ticket !== latest) return;
   try {
     const image = await download(url, ticket);
     if (image) await load(image, null, ticket);
@@ -553,7 +566,9 @@ async function loadManifest(ref, page = 1) {
   markCurrent(ref);
   busy('Asking the library');
   try {
-    const url = Iiif.manifestUrl(ref.trim());
+    const url = Iiif.manifestUrl(ref.trim()), allowed = await mayOpen(url);
+    if (ticket !== latest) return;
+    if (!allowed) return busy(null);
     const response = await get(url);
     // Each photo is shown at 2048 pixels at most, phones need less.
     const info = Iiif.parse(await response.json(), response.url, page, Math.min(screen.width, screen.height) < 600 ? 3000 : 5000);
@@ -578,6 +593,7 @@ async function loadManifest(ref, page = 1) {
 
 const isNarrow = () => matchMedia('(max-width: 760px)').matches;
 let collection = null, collectionReady = null;
+const isClosed = () => !!collection && collection.closed;
 
 function openBrowser(open) {
   $('browser').hidden = !open;
@@ -931,15 +947,15 @@ $('iiif').addEventListener('submit', e => {
 });
 $('open').addEventListener('click', () => $('file').click());
 $('file').addEventListener('change', e => {
-  if (e.target.files[0]) load(e.target.files[0]);
+  openFile(e.target.files[0]);
   e.target.value = '';
 });
-addEventListener('dragover', e => { e.preventDefault(); document.body.classList.add('over'); });
+addEventListener('dragover', e => { e.preventDefault(); if (!isClosed()) document.body.classList.add('over'); });
 addEventListener('dragleave', () => document.body.classList.remove('over'));
 addEventListener('drop', e => {
   e.preventDefault();
   document.body.classList.remove('over');
-  if (e.dataTransfer.files[0]) load(e.dataTransfer.files[0]);
+  openFile(e.dataTransfer.files[0]);
 });
 new ResizeObserver(layout).observe($('stage'));
 
@@ -950,7 +966,14 @@ if (gl) {
   const query = new URLSearchParams(location.search), src = query.get('src');
   // The default collection is optional: pages opened as a file cannot read it.
   const shelf = query.get('collection');
-  collectionReady = loadCollection(shelf || 'collections/china.json').catch(() => { if (shelf) hint('Could not open the collection.'); });
+  $('start').hidden = true;
+  collectionReady = (shelf === 'none' ? Promise.resolve() : loadCollection(shelf || 'collections/china.json'))
+    .catch(() => { if (shelf) hint('Could not open the collection.'); })
+    .then(() => {
+      $('start').hidden = isClosed() || !!state.card;
+      $('open').hidden = isClosed();
+      if (isClosed() && !state.card) hint('Choose an image from the collection.');
+    });
   if (query.get('manifest')) loadManifest(query.get('manifest'), Number(query.get('page')) || 1);
   else if (src) loadUrl(src);
 } else {
