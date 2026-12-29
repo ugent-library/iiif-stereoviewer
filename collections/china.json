@@ -1302,6 +1302,78 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Railway carriages."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "頭等客座 PREMIERE CLASSE",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "First class",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/manifest?iiifVersion=3#xywh=pct:62.94,37.08,3.41,4.25"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "叁等客座 TROISIEME CLASSE",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Third class",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/manifest?iiifVersion=3#xywh=pct:80.11,34.22,4.89,5.12"
+      }
+     ]
+    }
    ]
   },
   {
@@ -6901,6 +6973,128 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Busy steps at the river, with shop signs on the wall."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "天寶銀樓",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Tianbao, silversmith",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/manifest?iiifVersion=3#xywh=pct:69.09,43.62,0.46,3.77"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign, middle"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "寶慶銀樓",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Baoqing, silversmith (partly uncertain)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/manifest?iiifVersion=3#xywh=pct:74.61,41.33,0.46,3.77"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "泰記洋行",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Taiji, foreign goods",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/manifest?iiifVersion=3#xywh=pct:84.07,42,0.38,4.69"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Building, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "裕商",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Prosperous trade (name on the building)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/manifest?iiifVersion=3#xywh=pct:85.15,39.88,1.06,1.28"
+      }
+     ]
+    }
    ]
   },
   {
@@ -7512,6 +7706,53 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Wooden gate at a landing on the river."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290612550009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290612550009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board on the gate"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "龍王廟碼頭",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Landing of the Dragon King Temple",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290612550009161/manifest?iiifVersion=3#xywh=pct:18.69,31.4,6.43,5.23"
+      }
+     ]
     }
    ],
    "navPlace": {
@@ -11457,6 +11698,53 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Shop with a row of lanterns and a butcher in front."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291449080009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291449080009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark board"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…福雜貨…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Groceries from (Guangdong and) Fujian",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291449080009161/manifest?iiifVersion=3#xywh=pct:33.3,33.36,1.73,13.79"
+      }
+     ]
+    }
    ]
   },
   {
@@ -11584,6 +11872,53 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Butcher in front of a grocery shop."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292493410009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292493410009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark board"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…福雜貨…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Groceries from (Guangdong and) Fujian",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292493410009161/manifest?iiifVersion=3#xywh=pct:72.3,27.25,2.35,15.57"
+      }
+     ]
     }
    ]
   },
@@ -19333,6 +19668,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Official celebration or reception at a brick pavilion with a veranda, hung with flags. Guests, some in official dress, walk along a terrace with potted plants. At the edge hangs the dragon flag, the national flag of China under the Qing dynasty."
+      ]
+     }
+    }
    ]
   },
   {
@@ -19411,6 +19760,128 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Row of shops along the city wall."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White board, middle"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "一言堂 曹萬興 貨真價實 不悞主顧 包管回換",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Cao Wanxing. Fixed prices, genuine goods, customers are not disappointed, exchange guaranteed",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3#xywh=pct:37.6,42.2,1.94,26.33"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White board, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "一言堂 曹萬興 貨真價實 不悞主顧",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Cao Wanxing. Fixed prices, genuine goods, customers are not disappointed",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3#xywh=pct:31.54,45.3,1.59,11.12"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White board, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "永盛隆",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Yongshenglong (name of a shop)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3#xywh=pct:39.54,38.77,1.59,14.2"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Small sign behind the rickshaw"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…竹簾老店",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "...bamboo blinds, old established shop",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3#xywh=pct:24.7,50.29,0.99,5.21"
+      }
+     ]
     }
    ]
   },
@@ -19810,6 +20281,53 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the left is a brick terrace with stairs, from which the dead look back at their home for the last time. At the right the dead lie among sharp rocks and a dog or another animal waits in front. From the same series as BIB.GLAS.010628."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign on the terrace, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "望鄉臺",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Terrace for looking at the home village",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/manifest?iiifVersion=3#xywh=pct:61.33,68.26,1.56,1.97"
+      }
+     ]
+    }
    ]
   },
   {
@@ -19998,6 +20516,53 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Interior of a temple, very probably the temple on BIB.GLAS.010858."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290974630009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290974630009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White board, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "這裏…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Here... (rest hidden)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290974630009161/manifest?iiifVersion=3#xywh=pct:58.74,28.6,5.46,7.57"
+      }
+     ]
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290974630009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -20126,6 +20691,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. The dead are punished: one lies on a brick oven, one hangs upside down from a post, others lie on the ground or on a rock at the right. The sign on the oven is not sharp enough to read. From the same series as BIB.GLAS.010628."
+      ]
+     }
     }
    ]
   },
@@ -20326,6 +20905,53 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "City gate, very probably the east gate of Wuchang."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Stone above the gate"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "賓陽門",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Binyang gate",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/manifest?iiifVersion=3#xywh=pct:21.95,43.2,1.43,2.53"
+      }
+     ]
     }
    ],
    "navPlace": {
@@ -20674,6 +21300,53 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Gate of a temple or monastery."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290973190009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290973190009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Stone above the gate"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "名尊震旦",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "A name honored throughout China",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290973190009161/manifest?iiifVersion=3#xywh=pct:21.43,40.33,4.23,3.81"
+      }
+     ]
+    }
    ]
   },
   {
@@ -20801,6 +21474,203 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Entrance of the temple of the Eastern Peak (Dongyue), the same as on BIB.GLAS.010649."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "功高無量",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Merit high beyond measure",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#xywh=pct:63.92,33.03,6.34,6.01"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board, middle"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "東嶽天齊行宮",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Temporary palace of the Eastern Peak, Equal to Heaven",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#xywh=pct:70.93,34.46,5.89,4.91"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "福與天齊",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Blessings equal to Heaven",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#xywh=pct:76.67,36.93,4.48,4.6"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "到這裏即是陰陽界",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Once you arrive here, it is the border of yin and yang (last character partly hidden)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#xywh=pct:75.96,40.05,0.7,10.07"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "向那個逃脫善惡…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "To whom could you turn to escape good and evil... (end hidden, see BIB.GLAS.010649)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#xywh=pct:69.56,38.73,0.62,10.92"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#text-6",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Narrow strip, right door"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "這條路誰人不走",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "This road, who does not walk it?",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#xywh=pct:80.17,43.18,0.35,5.85"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#text-7",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Narrow strip, left door"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "那件事…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "That matter... (rest uncertain)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/manifest?iiifVersion=3#xywh=pct:63.93,40.37,0.39,7.48"
+      }
+     ]
     }
    ],
    "navPlace": {
@@ -22205,6 +23075,278 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark board, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "慎餘 制錢",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Shenyu: copper cash (money changer)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#xywh=pct:63.87,28.41,3.43,14.02"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging board"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "裕泰糟坊",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Yutai distillery",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#xywh=pct:69.44,21.44,2.51,20.25"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging board, middle"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "裕泰齋",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Yutaizhai (name of a shop)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#xywh=pct:73.69,21.44,3.47,20.43"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark cloth, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "金腿南貨",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Ham and southern delicacies",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#xywh=pct:79.72,21.44,4.29,27.86"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "八音",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Eight sounds (music, perhaps music boxes)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#xywh=pct:76.94,35.32,2.87,4.99"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#text-6",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign with a clock face"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "修理鐘表 巷內",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Clocks and watches repaired, in the alley",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#xywh=pct:76.84,40.14,2.65,3.76"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#text-7",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark sign"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "兌換赤金",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Pure gold exchanged",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#xywh=pct:72.77,40.59,1.24,8.43"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#text-8",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…春銀樓",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "...chun, silversmith",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#xywh=pct:70.95,41.6,1.42,6.19"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#text-9",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Narrow sign, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "祥記白煤銀炭巴…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Xiangji: anthracite, charcoal...",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#xywh=pct:80.41,49.26,0.86,10.27"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#text-10",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Narrow board, middle"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…菜蔴油號",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "...rapeseed and sesame oil",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/manifest?iiifVersion=3#xywh=pct:72.33,47.52,0.82,8.89"
+      }
+     ]
+    }
    ]
   },
   {
@@ -22301,6 +23443,128 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Shopping street with signs for medicine, hardware and southern groceries."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Banner across the street"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "開泰藥局",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Kaitai pharmacy",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/manifest?iiifVersion=3#xywh=pct:71.01,41.45,10.02,5.37"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Tall board, foreground"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "自運廣洋銅鐵螺絲鎖鉸…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Own import from Guangdong and overseas: copper and iron screws, locks, hinges...",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/manifest?iiifVersion=3#xywh=pct:7.33,20.26,5.06,39.51"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Tall dark board"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "浙甯 大昌號廣福雜貨發…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Zhejiang and Ningbo. Dachang: groceries from Guangdong and Fujian, for sale",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/manifest?iiifVersion=3#xywh=pct:84.27,34.01,1.59,25.34"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Small board behind the banner"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "蒙自貢桂",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Fine cinnamon from Mengzi (partly uncertain)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/manifest?iiifVersion=3#xywh=pct:80.96,40.22,1.29,9.89"
+      }
+     ]
+    }
    ]
   },
   {
@@ -22390,6 +23654,228 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Shopping street with signs for embroidery, silk trimmings and ceremonial goods."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Large board, top left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…蟒袍圍屏 …旗傘俱全 局",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "...dragon robes, screens, ...banners and parasols, all in stock. Workshop",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#xywh=pct:62.28,23.3,4.75,18.5"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Next to it"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "彩絡 發客",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Colored silk cords and trimmings, for sale",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#xywh=pct:67.8,23.31,3.82,12.65"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White pillar, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "杭線琢帶",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Hangzhou thread and ribbons (partly uncertain)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#xywh=pct:66.21,34.92,2.15,23.8"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Behind the pillar"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "王… 燈鬚 發客",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Wang...: lantern fringes, for sale",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#xywh=pct:70.08,31.58,2.47,11.61"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging in the middle"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "乾泰元繡局",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Qiantaiyuan embroidery workshop",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#xywh=pct:77.19,32.63,1.62,12.11"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#text-6",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark board"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "椅靠枕頂裙子發客",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Chair backs, pillow ends and skirts, for sale",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#xywh=pct:79.01,36.95,1.42,11.45"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#text-7",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "胡元豐 彩絡 發客",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Hu Yuanfeng: colored silk cords and trimmings, for sale",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#xywh=pct:79.96,35.28,2.28,10.36"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#text-8",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Tall board, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "鄧椿華 定做三星…人物一應俱全",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Deng Chunhua. Made to order: the Three Stars... figures, everything available",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/manifest?iiifVersion=3#xywh=pct:82.37,34.28,1.65,24.47"
+      }
+     ]
+    }
    ]
   },
   {
@@ -22478,6 +23964,203 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Shopping street with signs for seafood, preserved eggs, pipes and opium."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign, top left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…陽 巷…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "(Lao San)yang, in the alley. The whole sign can be read on BIB.GLAS.010871",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#xywh=pct:56.69,20.02,4.25,6.78"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Banner across the street"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "同福昌海味號",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Tongfuchang, dried seafood",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#xywh=pct:71.15,42.84,9,4.74"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging board"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "松花彩蛋",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Preserved eggs with pine flower pattern",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#xywh=pct:69.74,31.18,1.38,11.06"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign with a shadow"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…腿",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "...ham",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#xywh=pct:64.04,20.11,2.4,14.04"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark board, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "同福昌魚…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Tongfuchang, fish...",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#xywh=pct:59.14,34.66,2.31,16.96"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#text-6",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark board, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "福昌生土號",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Fuchang, raw opium",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#xywh=pct:80.61,37.68,1.76,18.03"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#text-7",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Small sign in the distance"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "煙袋",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Tobacco pipes",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/manifest?iiifVersion=3#xywh=pct:75.53,48,1.02,3.44"
+      }
+     ]
     }
    ]
   },
@@ -23552,6 +25235,128 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Stone gate at a landing on the river."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Stone above the gate"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "湘鄉碼頭",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Landing of Xiangxiang (a place in Hunan)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/manifest?iiifVersion=3#xywh=pct:22.28,58.74,6.87,5.73"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "湘水流長萬頃波濤齊滙漢",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "The river Xiang flows far, its endless waves all join the Han",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/manifest?iiifVersion=3#xywh=pct:29.43,55.95,0.91,19.97"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "鄉關話舊一帆風雨且停橈",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Speaking of home and old times: after wind and rain, rest your oars a while",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/manifest?iiifVersion=3#xywh=pct:21.15,53.99,1.12,21.92"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Side stones"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "枕江 襟漢",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Resting on the Yangtze, bordered by the Han",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/manifest?iiifVersion=3#xywh=pct:30.35,68.79,2.6,2.93"
+      }
+     ]
     }
    ]
   },
@@ -24699,6 +26504,53 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Gate of a government office."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Papers above the door"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…陽府",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Prefecture of ...yang, perhaps Hanyang",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/manifest?iiifVersion=3#xywh=pct:70.96,26.81,2.34,7.17"
+      }
+     ]
     }
    ]
   },

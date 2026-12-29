@@ -1,4 +1,31 @@
 {
+ "BIB.FOT.006051": {
+  "description": "Railway carriages.",
+  "texts": [
+   {
+    "place": "Sign, left",
+    "text": "頭等客座 PREMIERE CLASSE",
+    "meaning": "First class",
+    "region": [
+     62.94,
+     37.08,
+     3.41,
+     4.25
+    ]
+   },
+   {
+    "place": "Sign, right",
+    "text": "叁等客座 TROISIEME CLASSE",
+    "meaning": "Third class",
+    "region": [
+     80.11,
+     34.22,
+     4.89,
+     5.12
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006107": {
   "description": "Two bearers carry a closed sedan chair along a wide road with a white fence. A person in a long dark robe walks beside it, a rickshaw follows. Behind them stands a warning sign in two languages.",
   "texts": [
@@ -17,6 +44,71 @@
  },
  "BIB.FOT.006123": {
   "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
+ },
+ "BIB.FOT.006133": {
+  "description": "Busy steps at the river, with shop signs on the wall.",
+  "texts": [
+   {
+    "place": "White sign, left",
+    "text": "天寶銀樓",
+    "meaning": "Tianbao, silversmith",
+    "region": [
+     69.09,
+     43.62,
+     0.46,
+     3.77
+    ]
+   },
+   {
+    "place": "White sign, middle",
+    "text": "寶慶銀樓",
+    "meaning": "Baoqing, silversmith (partly uncertain)",
+    "region": [
+     74.61,
+     41.33,
+     0.46,
+     3.77
+    ]
+   },
+   {
+    "place": "White sign, right",
+    "text": "泰記洋行",
+    "meaning": "Taiji, foreign goods",
+    "region": [
+     84.07,
+     42,
+     0.38,
+     4.69
+    ]
+   },
+   {
+    "place": "Building, right",
+    "text": "裕商",
+    "meaning": "Prosperous trade (name on the building)",
+    "region": [
+     85.15,
+     39.88,
+     1.06,
+     1.28
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006141": {
+  "description": "Wooden gate at a landing on the river.",
+  "texts": [
+   {
+    "place": "Board on the gate",
+    "text": "龍王廟碼頭",
+    "meaning": "Landing of the Dragon King Temple",
+    "region": [
+     18.69,
+     31.4,
+     6.43,
+     5.23
+    ]
+   }
+  ]
  },
  "BIB.FOT.006163": {
   "description": "View from a hill over the roofs of Hanyang to the Yangtze, with the Qingchuan pavilion on its mound at the water. On the other side lies Wuchang."
@@ -121,6 +213,38 @@
      22.09,
      4.13,
      7.01
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006198": {
+  "description": "Shop with a row of lanterns and a butcher in front.",
+  "texts": [
+   {
+    "place": "Dark board",
+    "text": "…福雜貨…",
+    "meaning": "Groceries from (Guangdong and) Fujian",
+    "region": [
+     33.3,
+     33.36,
+     1.73,
+     13.79
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006200": {
+  "description": "Butcher in front of a grocery shop.",
+  "texts": [
+   {
+    "place": "Dark board",
+    "text": "…福雜貨…",
+    "meaning": "Groceries from (Guangdong and) Fujian",
+    "region": [
+     72.3,
+     27.25,
+     2.35,
+     15.57
     ]
    }
   ]
@@ -456,8 +580,209 @@
  "BIB.FOT.006305": {
   "description": "Formal greeting between Chinese officials and foreigners in white uniforms, on the steps of a pavilion hung with flags. An old official with a white beard raises joined hands, an officer with a sword salutes. The official at the right wears a square badge of rank and a string of court beads. Probably the same reception as in BIB.GLAS.010890."
  },
+ "BIB.FOT.006310": {
+  "description": "Official celebration or reception at a brick pavilion with a veranda, hung with flags. Guests, some in official dress, walk along a terrace with potted plants. At the edge hangs the dragon flag, the national flag of China under the Qing dynasty."
+ },
+ "BIB.FOT.006311": {
+  "description": "Row of shops along the city wall.",
+  "texts": [
+   {
+    "place": "White board, middle",
+    "text": "一言堂 曹萬興 貨真價實 不悞主顧 包管回換",
+    "meaning": "Cao Wanxing. Fixed prices, genuine goods, customers are not disappointed, exchange guaranteed",
+    "region": [
+     37.6,
+     42.2,
+     1.94,
+     26.33
+    ]
+   },
+   {
+    "place": "White board, left",
+    "text": "一言堂 曹萬興 貨真價實 不悞主顧",
+    "meaning": "Cao Wanxing. Fixed prices, genuine goods, customers are not disappointed",
+    "region": [
+     31.54,
+     45.3,
+     1.59,
+     11.12
+    ]
+   },
+   {
+    "place": "White board, right",
+    "text": "永盛隆",
+    "meaning": "Yongshenglong (name of a shop)",
+    "region": [
+     39.54,
+     38.77,
+     1.59,
+     14.2
+    ]
+   },
+   {
+    "place": "Small sign behind the rickshaw",
+    "text": "…竹簾老店",
+    "meaning": "...bamboo blinds, old established shop",
+    "region": [
+     24.7,
+     50.29,
+     0.99,
+     5.21
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006315": {
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the left is a brick terrace with stairs, from which the dead look back at their home for the last time. At the right the dead lie among sharp rocks and a dog or another animal waits in front. From the same series as BIB.GLAS.010628.",
+  "texts": [
+   {
+    "place": "Sign on the terrace, right to left",
+    "text": "望鄉臺",
+    "meaning": "Terrace for looking at the home village",
+    "region": [
+     61.33,
+     68.26,
+     1.56,
+     1.97
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006318": {
+  "description": "Interior of a temple, very probably the temple on BIB.GLAS.010858.",
+  "texts": [
+   {
+    "place": "White board, left",
+    "text": "這裏…",
+    "meaning": "Here... (rest hidden)",
+    "region": [
+     58.74,
+     28.6,
+     5.46,
+     7.57
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006319": {
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. The dead are punished: one lies on a brick oven, one hangs upside down from a post, others lie on the ground or on a rock at the right. The sign on the oven is not sharp enough to read. From the same series as BIB.GLAS.010628."
+ },
  "BIB.FOT.006322": {
   "description": "Official celebration or reception at a brick pavilion with a veranda, hung with flags. A military brass band plays in front of it, guests stand on the veranda."
+ },
+ "BIB.FOT.006323": {
+  "description": "City gate, very probably the east gate of Wuchang.",
+  "texts": [
+   {
+    "place": "Stone above the gate",
+    "text": "賓陽門",
+    "meaning": "Binyang gate",
+    "region": [
+     21.95,
+     43.2,
+     1.43,
+     2.53
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006326": {
+  "description": "Gate of a temple or monastery.",
+  "texts": [
+   {
+    "place": "Stone above the gate",
+    "text": "名尊震旦",
+    "meaning": "A name honored throughout China",
+    "region": [
+     21.43,
+     40.33,
+     4.23,
+     3.81
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006328": {
+  "description": "Entrance of the temple of the Eastern Peak (Dongyue), the same as on BIB.GLAS.010649.",
+  "texts": [
+   {
+    "place": "Board, left",
+    "text": "功高無量",
+    "meaning": "Merit high beyond measure",
+    "region": [
+     63.92,
+     33.03,
+     6.34,
+     6.01
+    ]
+   },
+   {
+    "place": "Board, middle",
+    "text": "東嶽天齊行宮",
+    "meaning": "Temporary palace of the Eastern Peak, Equal to Heaven",
+    "region": [
+     70.93,
+     34.46,
+     5.89,
+     4.91
+    ]
+   },
+   {
+    "place": "Board, right",
+    "text": "福與天齊",
+    "meaning": "Blessings equal to Heaven",
+    "region": [
+     76.67,
+     36.93,
+     4.48,
+     4.6
+    ]
+   },
+   {
+    "place": "Couplet, right",
+    "text": "到這裏即是陰陽界",
+    "meaning": "Once you arrive here, it is the border of yin and yang (last character partly hidden)",
+    "region": [
+     75.96,
+     40.05,
+     0.7,
+     10.07
+    ]
+   },
+   {
+    "place": "Couplet, left",
+    "text": "向那個逃脫善惡…",
+    "meaning": "To whom could you turn to escape good and evil... (end hidden, see BIB.GLAS.010649)",
+    "region": [
+     69.56,
+     38.73,
+     0.62,
+     10.92
+    ]
+   },
+   {
+    "place": "Narrow strip, right door",
+    "text": "這條路誰人不走",
+    "meaning": "This road, who does not walk it?",
+    "region": [
+     80.17,
+     43.18,
+     0.35,
+     5.85
+    ]
+   },
+   {
+    "place": "Narrow strip, left door",
+    "text": "那件事…",
+    "meaning": "That matter... (rest uncertain)",
+    "region": [
+     63.93,
+     40.37,
+     0.39,
+     7.48
+    ]
+   }
+  ]
  },
  "BIB.FOT.006350": {
   "description": "Stall of a fortune teller under an awning. He sits writing at the table, a customer with a cap stands in front of it. The banner carries his name and what he offers. Large characters are painted on the wall at the right.",
@@ -504,6 +829,345 @@
      23.65,
      1.71,
      1.88
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006351": {
+  "description": "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel.",
+  "texts": [
+   {
+    "place": "Dark board, left",
+    "text": "慎餘 制錢",
+    "meaning": "Shenyu: copper cash (money changer)",
+    "region": [
+     63.87,
+     28.41,
+     3.43,
+     14.02
+    ]
+   },
+   {
+    "place": "Hanging board",
+    "text": "裕泰糟坊",
+    "meaning": "Yutai distillery",
+    "region": [
+     69.44,
+     21.44,
+     2.51,
+     20.25
+    ]
+   },
+   {
+    "place": "Hanging board, middle",
+    "text": "裕泰齋",
+    "meaning": "Yutaizhai (name of a shop)",
+    "region": [
+     73.69,
+     21.44,
+     3.47,
+     20.43
+    ]
+   },
+   {
+    "place": "Dark cloth, right",
+    "text": "金腿南貨",
+    "meaning": "Ham and southern delicacies",
+    "region": [
+     79.72,
+     21.44,
+     4.29,
+     27.86
+    ]
+   },
+   {
+    "place": "White sign",
+    "text": "八音",
+    "meaning": "Eight sounds (music, perhaps music boxes)",
+    "region": [
+     76.94,
+     35.32,
+     2.87,
+     4.99
+    ]
+   },
+   {
+    "place": "Sign with a clock face",
+    "text": "修理鐘表 巷內",
+    "meaning": "Clocks and watches repaired, in the alley",
+    "region": [
+     76.84,
+     40.14,
+     2.65,
+     3.76
+    ]
+   },
+   {
+    "place": "Dark sign",
+    "text": "兌換赤金",
+    "meaning": "Pure gold exchanged",
+    "region": [
+     72.77,
+     40.59,
+     1.24,
+     8.43
+    ]
+   },
+   {
+    "place": "White sign",
+    "text": "…春銀樓",
+    "meaning": "...chun, silversmith",
+    "region": [
+     70.95,
+     41.6,
+     1.42,
+     6.19
+    ]
+   },
+   {
+    "place": "Narrow sign, right",
+    "text": "祥記白煤銀炭巴…",
+    "meaning": "Xiangji: anthracite, charcoal...",
+    "region": [
+     80.41,
+     49.26,
+     0.86,
+     10.27
+    ]
+   },
+   {
+    "place": "Narrow board, middle",
+    "text": "…菜蔴油號",
+    "meaning": "...rapeseed and sesame oil",
+    "region": [
+     72.33,
+     47.52,
+     0.82,
+     8.89
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006352": {
+  "description": "Shopping street with signs for medicine, hardware and southern groceries.",
+  "texts": [
+   {
+    "place": "Banner across the street",
+    "text": "開泰藥局",
+    "meaning": "Kaitai pharmacy",
+    "region": [
+     71.01,
+     41.45,
+     10.02,
+     5.37
+    ]
+   },
+   {
+    "place": "Tall board, foreground",
+    "text": "自運廣洋銅鐵螺絲鎖鉸…",
+    "meaning": "Own import from Guangdong and overseas: copper and iron screws, locks, hinges...",
+    "region": [
+     7.33,
+     20.26,
+     5.06,
+     39.51
+    ]
+   },
+   {
+    "place": "Tall dark board",
+    "text": "浙甯 大昌號廣福雜貨發…",
+    "meaning": "Zhejiang and Ningbo. Dachang: groceries from Guangdong and Fujian, for sale",
+    "region": [
+     84.27,
+     34.01,
+     1.59,
+     25.34
+    ]
+   },
+   {
+    "place": "Small board behind the banner",
+    "text": "蒙自貢桂",
+    "meaning": "Fine cinnamon from Mengzi (partly uncertain)",
+    "region": [
+     80.96,
+     40.22,
+     1.29,
+     9.89
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006353": {
+  "description": "Shopping street with signs for embroidery, silk trimmings and ceremonial goods.",
+  "texts": [
+   {
+    "place": "Large board, top left",
+    "text": "…蟒袍圍屏 …旗傘俱全 局",
+    "meaning": "...dragon robes, screens, ...banners and parasols, all in stock. Workshop",
+    "region": [
+     62.28,
+     23.3,
+     4.75,
+     18.5
+    ]
+   },
+   {
+    "place": "Next to it",
+    "text": "彩絡 發客",
+    "meaning": "Colored silk cords and trimmings, for sale",
+    "region": [
+     67.8,
+     23.31,
+     3.82,
+     12.65
+    ]
+   },
+   {
+    "place": "White pillar, left",
+    "text": "杭線琢帶",
+    "meaning": "Hangzhou thread and ribbons (partly uncertain)",
+    "region": [
+     66.21,
+     34.92,
+     2.15,
+     23.8
+    ]
+   },
+   {
+    "place": "Behind the pillar",
+    "text": "王… 燈鬚 發客",
+    "meaning": "Wang...: lantern fringes, for sale",
+    "region": [
+     70.08,
+     31.58,
+     2.47,
+     11.61
+    ]
+   },
+   {
+    "place": "Hanging in the middle",
+    "text": "乾泰元繡局",
+    "meaning": "Qiantaiyuan embroidery workshop",
+    "region": [
+     77.19,
+     32.63,
+     1.62,
+     12.11
+    ]
+   },
+   {
+    "place": "Dark board",
+    "text": "椅靠枕頂裙子發客",
+    "meaning": "Chair backs, pillow ends and skirts, for sale",
+    "region": [
+     79.01,
+     36.95,
+     1.42,
+     11.45
+    ]
+   },
+   {
+    "place": "White sign, right",
+    "text": "胡元豐 彩絡 發客",
+    "meaning": "Hu Yuanfeng: colored silk cords and trimmings, for sale",
+    "region": [
+     79.96,
+     35.28,
+     2.28,
+     10.36
+    ]
+   },
+   {
+    "place": "Tall board, right",
+    "text": "鄧椿華 定做三星…人物一應俱全",
+    "meaning": "Deng Chunhua. Made to order: the Three Stars... figures, everything available",
+    "region": [
+     82.37,
+     34.28,
+     1.65,
+     24.47
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006354": {
+  "description": "Shopping street with signs for seafood, preserved eggs, pipes and opium.",
+  "texts": [
+   {
+    "place": "White sign, top left",
+    "text": "…陽 巷…",
+    "meaning": "(Lao San)yang, in the alley. The whole sign can be read on BIB.GLAS.010871",
+    "region": [
+     56.69,
+     20.02,
+     4.25,
+     6.78
+    ]
+   },
+   {
+    "place": "Banner across the street",
+    "text": "同福昌海味號",
+    "meaning": "Tongfuchang, dried seafood",
+    "region": [
+     71.15,
+     42.84,
+     9,
+     4.74
+    ]
+   },
+   {
+    "place": "Hanging board",
+    "text": "松花彩蛋",
+    "meaning": "Preserved eggs with pine flower pattern",
+    "region": [
+     69.74,
+     31.18,
+     1.38,
+     11.06
+    ]
+   },
+   {
+    "place": "White sign with a shadow",
+    "text": "…腿",
+    "meaning": "...ham",
+    "region": [
+     64.04,
+     20.11,
+     2.4,
+     14.04
+    ]
+   },
+   {
+    "place": "Dark board, left",
+    "text": "同福昌魚…",
+    "meaning": "Tongfuchang, fish...",
+    "region": [
+     59.14,
+     34.66,
+     2.31,
+     16.96
+    ]
+   },
+   {
+    "place": "Dark board, right",
+    "text": "福昌生土號",
+    "meaning": "Fuchang, raw opium",
+    "region": [
+     80.61,
+     37.68,
+     1.76,
+     18.03
+    ]
+   },
+   {
+    "place": "Small sign in the distance",
+    "text": "煙袋",
+    "meaning": "Tobacco pipes",
+    "region": [
+     75.53,
+     48,
+     1.02,
+     3.44
     ]
    }
   ]
@@ -598,6 +1262,55 @@
  "BIB.FOT.006360": {
   "description": "People lean on the stone railing around the pond of the Guiyuan temple in Hanyang. The gable and the small shrine at the left are also on BIB.GLAS.010834."
  },
+ "BIB.FOT.006366": {
+  "description": "Stone gate at a landing on the river.",
+  "texts": [
+   {
+    "place": "Stone above the gate",
+    "text": "湘鄉碼頭",
+    "meaning": "Landing of Xiangxiang (a place in Hunan)",
+    "region": [
+     22.28,
+     58.74,
+     6.87,
+     5.73
+    ]
+   },
+   {
+    "place": "Couplet, right",
+    "text": "湘水流長萬頃波濤齊滙漢",
+    "meaning": "The river Xiang flows far, its endless waves all join the Han",
+    "region": [
+     29.43,
+     55.95,
+     0.91,
+     19.97
+    ]
+   },
+   {
+    "place": "Couplet, left",
+    "text": "鄉關話舊一帆風雨且停橈",
+    "meaning": "Speaking of home and old times: after wind and rain, rest your oars a while",
+    "region": [
+     21.15,
+     53.99,
+     1.12,
+     21.92
+    ]
+   },
+   {
+    "place": "Side stones",
+    "text": "枕江 襟漢",
+    "meaning": "Resting on the Yangtze, bordered by the Han",
+    "region": [
+     30.35,
+     68.79,
+     2.6,
+     2.93
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006368": {
   "description": "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A child leads a person with a stick and a stringed instrument, probably a blind musician."
  },
@@ -673,6 +1386,22 @@
      39.3,
      2.8,
      2.5
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006379": {
+  "description": "Gate of a government office.",
+  "texts": [
+   {
+    "place": "Papers above the door",
+    "text": "…陽府",
+    "meaning": "Prefecture of ...yang, perhaps Hanyang",
+    "region": [
+     70.96,
+     26.81,
+     2.34,
+     7.17
     ]
    }
   ]

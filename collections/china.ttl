@@ -716,6 +716,45 @@
     schema:height 1438;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006051-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/canvas/13290953180009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006051-description-body-1.
+:BIB.FOT.006051-description-body-1 a oa:TextualBody;
+    rdf:value "Railway carriages."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006051-text-1 a oa:Annotation;
+    rdfs:label "Sign, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/canvas/13290953180009161?iiifVersion=3#xywh=1828,533,99,61>;
+    oa:hasBody :BIB.FOT.006051-text-1-body-1, :BIB.FOT.006051-text-1-body-2.
+:BIB.FOT.006051-text-1-body-1 a oa:TextualBody;
+    rdf:value "頭等客座 PREMIERE CLASSE"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006051-text-1-body-2 a oa:TextualBody;
+    rdf:value "First class"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/canvas/13290953180009161?iiifVersion=3#xywh=1828,533,99,61> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/canvas/13290953180009161?iiifVersion=3>.
+:BIB.FOT.006051-text-2 a oa:Annotation;
+    rdfs:label "Sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/canvas/13290953180009161?iiifVersion=3#xywh=2326,492,142,74>;
+    oa:hasBody :BIB.FOT.006051-text-2-body-1, :BIB.FOT.006051-text-2-body-2.
+:BIB.FOT.006051-text-2-body-1 a oa:TextualBody;
+    rdf:value "叁等客座 TROISIEME CLASSE"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006051-text-2-body-2 a oa:TextualBody;
+    rdf:value "Third class"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/canvas/13290953180009161?iiifVersion=3#xywh=2326,492,142,74> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953250009161/canvas/13290953180009161?iiifVersion=3>.
 :photograph-BIB.FOT.006052 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2454,6 +2493,75 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006133-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006133-description-body-1.
+:BIB.FOT.006133-description-body-1 a oa:TextualBody;
+    rdf:value "Busy steps at the river, with shop signs on the wall."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006133-text-1 a oa:Annotation;
+    rdfs:label "White sign, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3#xywh=1997,629,13,54>;
+    oa:hasBody :BIB.FOT.006133-text-1-body-1, :BIB.FOT.006133-text-1-body-2.
+:BIB.FOT.006133-text-1-body-1 a oa:TextualBody;
+    rdf:value "天寶銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006133-text-1-body-2 a oa:TextualBody;
+    rdf:value "Tianbao, silversmith"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3#xywh=1997,629,13,54> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3>.
+:BIB.FOT.006133-text-2 a oa:Annotation;
+    rdfs:label "White sign, middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3#xywh=2156,596,13,54>;
+    oa:hasBody :BIB.FOT.006133-text-2-body-1, :BIB.FOT.006133-text-2-body-2.
+:BIB.FOT.006133-text-2-body-1 a oa:TextualBody;
+    rdf:value "寶慶銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006133-text-2-body-2 a oa:TextualBody;
+    rdf:value "Baoqing, silversmith (partly uncertain)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3#xywh=2156,596,13,54> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3>.
+:BIB.FOT.006133-text-3 a oa:Annotation;
+    rdfs:label "White sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3#xywh=2430,606,11,68>;
+    oa:hasBody :BIB.FOT.006133-text-3-body-1, :BIB.FOT.006133-text-3-body-2.
+:BIB.FOT.006133-text-3-body-1 a oa:TextualBody;
+    rdf:value "泰記洋行"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006133-text-3-body-2 a oa:TextualBody;
+    rdf:value "Taiji, foreign goods"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3#xywh=2430,606,11,68> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3>.
+:BIB.FOT.006133-text-4 a oa:Annotation;
+    rdfs:label "Building, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3#xywh=2461,575,31,18>;
+    oa:hasBody :BIB.FOT.006133-text-4-body-1, :BIB.FOT.006133-text-4-body-2.
+:BIB.FOT.006133-text-4-body-1 a oa:TextualBody;
+    rdf:value "裕商"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006133-text-4-body-2 a oa:TextualBody;
+    rdf:value "Prosperous trade (name on the building)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3#xywh=2461,575,31,18> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3>.
 :photograph-BIB.FOT.006134 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2622,6 +2730,30 @@
     schema:height 1462;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006141-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290612550009161/canvas/13290617790009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006141-description-body-1.
+:BIB.FOT.006141-description-body-1 a oa:TextualBody;
+    rdf:value "Wooden gate at a landing on the river."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006141-text-1 a oa:Annotation;
+    rdfs:label "Board on the gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290612550009161/canvas/13290617790009161?iiifVersion=3#xywh=540,459,186,76>;
+    oa:hasBody :BIB.FOT.006141-text-1-body-1, :BIB.FOT.006141-text-1-body-2.
+:BIB.FOT.006141-text-1-body-1 a oa:TextualBody;
+    rdf:value "龍王廟碼頭"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006141-text-1-body-2 a oa:TextualBody;
+    rdf:value "Landing of the Dragon King Temple"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290612550009161/canvas/13290617790009161?iiifVersion=3#xywh=540,459,186,76> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290612550009161/canvas/13290617790009161?iiifVersion=3>.
 :photograph-BIB.FOT.006142 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3968,6 +4100,30 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006198-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291449080009161/canvas/13291435860009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006198-description-body-1.
+:BIB.FOT.006198-description-body-1 a oa:TextualBody;
+    rdf:value "Shop with a row of lanterns and a butcher in front."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006198-text-1 a oa:Annotation;
+    rdfs:label "Dark board"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291449080009161/canvas/13291435860009161?iiifVersion=3#xywh=973,482,51,199>;
+    oa:hasBody :BIB.FOT.006198-text-1-body-1, :BIB.FOT.006198-text-1-body-2.
+:BIB.FOT.006198-text-1-body-1 a oa:TextualBody;
+    rdf:value "…福雜貨…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006198-text-1-body-2 a oa:TextualBody;
+    rdf:value "Groceries from (Guangdong and) Fujian"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291449080009161/canvas/13291435860009161?iiifVersion=3#xywh=973,482,51,199> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291449080009161/canvas/13291435860009161?iiifVersion=3>.
 :photograph-BIB.FOT.006199 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -4009,6 +4165,30 @@
     schema:height 1426;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006200-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292493410009161/canvas/13292493300009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006200-description-body-1.
+:BIB.FOT.006200-description-body-1 a oa:TextualBody;
+    rdf:value "Butcher in front of a grocery shop."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006200-text-1 a oa:Annotation;
+    rdfs:label "Dark board"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292493410009161/canvas/13292493300009161?iiifVersion=3#xywh=2114,389,69,222>;
+    oa:hasBody :BIB.FOT.006200-text-1-body-1, :BIB.FOT.006200-text-1-body-2.
+:BIB.FOT.006200-text-1-body-1 a oa:TextualBody;
+    rdf:value "…福雜貨…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006200-text-1-body-2 a oa:TextualBody;
+    rdf:value "Groceries from (Guangdong and) Fujian"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292493410009161/canvas/13292493300009161?iiifVersion=3#xywh=2114,389,69,222> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292493410009161/canvas/13292493300009161?iiifVersion=3>.
 :photograph-BIB.FOT.006201 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -6791,6 +6971,15 @@
     schema:height 1452;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006310-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293063500009161/canvas/13293076850009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006310-description-body-1.
+:BIB.FOT.006310-description-body-1 a oa:TextualBody;
+    rdf:value "Official celebration or reception at a brick pavilion with a veranda, hung with flags. Guests, some in official dress, walk along a terrace with potted plants. At the edge hangs the dragon flag, the national flag of China under the Qing dynasty."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006311 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -6812,6 +7001,75 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006311-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006311-description-body-1.
+:BIB.FOT.006311-description-body-1 a oa:TextualBody;
+    rdf:value "Row of shops along the city wall."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006311-text-1 a oa:Annotation;
+    rdfs:label "White board, middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=1090,608,56,379>;
+    oa:hasBody :BIB.FOT.006311-text-1-body-1, :BIB.FOT.006311-text-1-body-2.
+:BIB.FOT.006311-text-1-body-1 a oa:TextualBody;
+    rdf:value "一言堂 曹萬興 貨真價實 不悞主顧 包管回換"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006311-text-1-body-2 a oa:TextualBody;
+    rdf:value "Cao Wanxing. Fixed prices, genuine goods, customers are not disappointed, exchange guaranteed"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=1090,608,56,379> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>.
+:BIB.FOT.006311-text-2 a oa:Annotation;
+    rdfs:label "White board, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=914,652,46,160>;
+    oa:hasBody :BIB.FOT.006311-text-2-body-1, :BIB.FOT.006311-text-2-body-2.
+:BIB.FOT.006311-text-2-body-1 a oa:TextualBody;
+    rdf:value "一言堂 曹萬興 貨真價實 不悞主顧"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006311-text-2-body-2 a oa:TextualBody;
+    rdf:value "Cao Wanxing. Fixed prices, genuine goods, customers are not disappointed"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=914,652,46,160> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>.
+:BIB.FOT.006311-text-3 a oa:Annotation;
+    rdfs:label "White board, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=1146,558,46,204>;
+    oa:hasBody :BIB.FOT.006311-text-3-body-1, :BIB.FOT.006311-text-3-body-2.
+:BIB.FOT.006311-text-3-body-1 a oa:TextualBody;
+    rdf:value "永盛隆"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006311-text-3-body-2 a oa:TextualBody;
+    rdf:value "Yongshenglong (name of a shop)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=1146,558,46,204> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>.
+:BIB.FOT.006311-text-4 a oa:Annotation;
+    rdfs:label "Small sign behind the rickshaw"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=716,724,29,75>;
+    oa:hasBody :BIB.FOT.006311-text-4-body-1, :BIB.FOT.006311-text-4-body-2.
+:BIB.FOT.006311-text-4-body-1 a oa:TextualBody;
+    rdf:value "…竹簾老店"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006311-text-4-body-2 a oa:TextualBody;
+    rdf:value "...bamboo blinds, old established shop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=716,724,29,75> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>.
 :photograph-BIB.FOT.006312 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -6897,6 +7155,30 @@
     schema:height 1432;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006315-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/canvas/13291423990009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006315-description-body-1.
+:BIB.FOT.006315-description-body-1 a oa:TextualBody;
+    rdf:value "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the left is a brick terrace with stairs, from which the dead look back at their home for the last time. At the right the dead lie among sharp rocks and a dog or another animal waits in front. From the same series as BIB.GLAS.010628."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006315-text-1 a oa:Annotation;
+    rdfs:label "Sign on the terrace, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/canvas/13291423990009161?iiifVersion=3#xywh=1791,977,46,28>;
+    oa:hasBody :BIB.FOT.006315-text-1-body-1, :BIB.FOT.006315-text-1-body-2.
+:BIB.FOT.006315-text-1-body-1 a oa:TextualBody;
+    rdf:value "望鄉臺"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006315-text-1-body-2 a oa:TextualBody;
+    rdf:value "Terrace for looking at the home village"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/canvas/13291423990009161?iiifVersion=3#xywh=1791,977,46,28> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/canvas/13291423990009161?iiifVersion=3>.
 :photograph-BIB.FOT.006316 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -6960,6 +7242,30 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006318-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290974630009161/canvas/13290989500009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006318-description-body-1.
+:BIB.FOT.006318-description-body-1 a oa:TextualBody;
+    rdf:value "Interior of a temple, very probably the temple on BIB.GLAS.010858."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006318-text-1 a oa:Annotation;
+    rdfs:label "White board, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290974630009161/canvas/13290989500009161?iiifVersion=3#xywh=1699,413,158,109>;
+    oa:hasBody :BIB.FOT.006318-text-1-body-1, :BIB.FOT.006318-text-1-body-2.
+:BIB.FOT.006318-text-1-body-1 a oa:TextualBody;
+    rdf:value "這裏…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006318-text-1-body-2 a oa:TextualBody;
+    rdf:value "Here... (rest hidden)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290974630009161/canvas/13290989500009161?iiifVersion=3#xywh=1699,413,158,109> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290974630009161/canvas/13290989500009161?iiifVersion=3>.
 :photograph-BIB.FOT.006319 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -6981,6 +7287,15 @@
     schema:height 1434;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006319-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291383790009161/canvas/13291383720009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006319-description-body-1.
+:BIB.FOT.006319-description-body-1 a oa:TextualBody;
+    rdf:value "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. The dead are punished: one lies on a brick oven, one hangs upside down from a post, others lie on the ground or on a rock at the right. The sign on the oven is not sharp enough to read. From the same series as BIB.GLAS.010628."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006320 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -7073,6 +7388,30 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006323-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/canvas/13291247440009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006323-description-body-1.
+:BIB.FOT.006323-description-body-1 a oa:TextualBody;
+    rdf:value "City gate, very probably the east gate of Wuchang."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006323-text-1 a oa:Annotation;
+    rdfs:label "Stone above the gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/canvas/13291247440009161?iiifVersion=3#xywh=641,624,42,37>;
+    oa:hasBody :BIB.FOT.006323-text-1-body-1, :BIB.FOT.006323-text-1-body-2.
+:BIB.FOT.006323-text-1-body-1 a oa:TextualBody;
+    rdf:value "賓陽門"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006323-text-1-body-2 a oa:TextualBody;
+    rdf:value "Binyang gate"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/canvas/13291247440009161?iiifVersion=3#xywh=641,624,42,37> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/canvas/13291247440009161?iiifVersion=3>.
 :photograph-BIB.FOT.006324 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -7137,6 +7476,30 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006326-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290973190009161/canvas/13290987980009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006326-description-body-1.
+:BIB.FOT.006326-description-body-1 a oa:TextualBody;
+    rdf:value "Gate of a temple or monastery."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006326-text-1 a oa:Annotation;
+    rdfs:label "Stone above the gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290973190009161/canvas/13290987980009161?iiifVersion=3#xywh=626,582,124,55>;
+    oa:hasBody :BIB.FOT.006326-text-1-body-1, :BIB.FOT.006326-text-1-body-2.
+:BIB.FOT.006326-text-1-body-1 a oa:TextualBody;
+    rdf:value "名尊震旦"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006326-text-1-body-2 a oa:TextualBody;
+    rdf:value "A name honored throughout China"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290973190009161/canvas/13290987980009161?iiifVersion=3#xywh=626,582,124,55> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290973190009161/canvas/13290987980009161?iiifVersion=3>.
 :photograph-BIB.FOT.006327 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -7179,6 +7542,120 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006328-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006328-description-body-1.
+:BIB.FOT.006328-description-body-1 a oa:TextualBody;
+    rdf:value "Entrance of the temple of the Eastern Peak (Dongyue), the same as on BIB.GLAS.010649."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006328-text-1 a oa:Annotation;
+    rdfs:label "Board, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=1846,477,183,87>;
+    oa:hasBody :BIB.FOT.006328-text-1-body-1, :BIB.FOT.006328-text-1-body-2.
+:BIB.FOT.006328-text-1-body-1 a oa:TextualBody;
+    rdf:value "功高無量"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006328-text-1-body-2 a oa:TextualBody;
+    rdf:value "Merit high beyond measure"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=1846,477,183,87> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>.
+:BIB.FOT.006328-text-2 a oa:Annotation;
+    rdfs:label "Board, middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=2048,498,170,71>;
+    oa:hasBody :BIB.FOT.006328-text-2-body-1, :BIB.FOT.006328-text-2-body-2.
+:BIB.FOT.006328-text-2-body-1 a oa:TextualBody;
+    rdf:value "東嶽天齊行宮"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006328-text-2-body-2 a oa:TextualBody;
+    rdf:value "Temporary palace of the Eastern Peak, Equal to Heaven"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=2048,498,170,71> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>.
+:BIB.FOT.006328-text-3 a oa:Annotation;
+    rdfs:label "Board, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=2214,533,129,66>;
+    oa:hasBody :BIB.FOT.006328-text-3-body-1, :BIB.FOT.006328-text-3-body-2.
+:BIB.FOT.006328-text-3-body-1 a oa:TextualBody;
+    rdf:value "福與天齊"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006328-text-3-body-2 a oa:TextualBody;
+    rdf:value "Blessings equal to Heaven"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=2214,533,129,66> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>.
+:BIB.FOT.006328-text-4 a oa:Annotation;
+    rdfs:label "Couplet, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=2194,578,20,145>;
+    oa:hasBody :BIB.FOT.006328-text-4-body-1, :BIB.FOT.006328-text-4-body-2.
+:BIB.FOT.006328-text-4-body-1 a oa:TextualBody;
+    rdf:value "到這裏即是陰陽界"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006328-text-4-body-2 a oa:TextualBody;
+    rdf:value "Once you arrive here, it is the border of yin and yang (last character partly hidden)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=2194,578,20,145> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>.
+:BIB.FOT.006328-text-5 a oa:Annotation;
+    rdfs:label "Couplet, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=2009,559,18,158>;
+    oa:hasBody :BIB.FOT.006328-text-5-body-1, :BIB.FOT.006328-text-5-body-2.
+:BIB.FOT.006328-text-5-body-1 a oa:TextualBody;
+    rdf:value "向那個逃脫善惡…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006328-text-5-body-2 a oa:TextualBody;
+    rdf:value "To whom could you turn to escape good and evil... (end hidden, see BIB.GLAS.010649)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=2009,559,18,158> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>.
+:BIB.FOT.006328-text-6 a oa:Annotation;
+    rdfs:label "Narrow strip, right door"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=2315,624,10,84>;
+    oa:hasBody :BIB.FOT.006328-text-6-body-1, :BIB.FOT.006328-text-6-body-2.
+:BIB.FOT.006328-text-6-body-1 a oa:TextualBody;
+    rdf:value "這條路誰人不走"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006328-text-6-body-2 a oa:TextualBody;
+    rdf:value "This road, who does not walk it?"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=2315,624,10,84> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>.
+:BIB.FOT.006328-text-7 a oa:Annotation;
+    rdfs:label "Narrow strip, left door"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=1846,583,11,108>;
+    oa:hasBody :BIB.FOT.006328-text-7-body-1, :BIB.FOT.006328-text-7-body-2.
+:BIB.FOT.006328-text-7-body-1 a oa:TextualBody;
+    rdf:value "那件事…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006328-text-7-body-2 a oa:TextualBody;
+    rdf:value "That matter... (rest uncertain)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=1846,583,11,108> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>.
 :photograph-BIB.FOT.006329 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -7722,6 +8199,165 @@
     schema:height 1436;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006351-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006351-description-body-1.
+:BIB.FOT.006351-description-body-1 a oa:TextualBody;
+    rdf:value "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006351-text-1 a oa:Annotation;
+    rdfs:label "Dark board, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=1838,408,99,201>;
+    oa:hasBody :BIB.FOT.006351-text-1-body-1, :BIB.FOT.006351-text-1-body-2.
+:BIB.FOT.006351-text-1-body-1 a oa:TextualBody;
+    rdf:value "慎餘 制錢"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006351-text-1-body-2 a oa:TextualBody;
+    rdf:value "Shenyu: copper cash (money changer)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=1838,408,99,201> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>.
+:BIB.FOT.006351-text-2 a oa:Annotation;
+    rdfs:label "Hanging board"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=1998,308,72,291>;
+    oa:hasBody :BIB.FOT.006351-text-2-body-1, :BIB.FOT.006351-text-2-body-2.
+:BIB.FOT.006351-text-2-body-1 a oa:TextualBody;
+    rdf:value "裕泰糟坊"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006351-text-2-body-2 a oa:TextualBody;
+    rdf:value "Yutai distillery"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=1998,308,72,291> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>.
+:BIB.FOT.006351-text-3 a oa:Annotation;
+    rdfs:label "Hanging board, middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2121,308,100,293>;
+    oa:hasBody :BIB.FOT.006351-text-3-body-1, :BIB.FOT.006351-text-3-body-2.
+:BIB.FOT.006351-text-3-body-1 a oa:TextualBody;
+    rdf:value "裕泰齋"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006351-text-3-body-2 a oa:TextualBody;
+    rdf:value "Yutaizhai (name of a shop)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2121,308,100,293> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>.
+:BIB.FOT.006351-text-4 a oa:Annotation;
+    rdfs:label "Dark cloth, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2294,308,123,400>;
+    oa:hasBody :BIB.FOT.006351-text-4-body-1, :BIB.FOT.006351-text-4-body-2.
+:BIB.FOT.006351-text-4-body-1 a oa:TextualBody;
+    rdf:value "金腿南貨"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006351-text-4-body-2 a oa:TextualBody;
+    rdf:value "Ham and southern delicacies"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2294,308,123,400> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>.
+:BIB.FOT.006351-text-5 a oa:Annotation;
+    rdfs:label "White sign"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2214,507,83,72>;
+    oa:hasBody :BIB.FOT.006351-text-5-body-1, :BIB.FOT.006351-text-5-body-2.
+:BIB.FOT.006351-text-5-body-1 a oa:TextualBody;
+    rdf:value "八音"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006351-text-5-body-2 a oa:TextualBody;
+    rdf:value "Eight sounds (music, perhaps music boxes)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2214,507,83,72> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>.
+:BIB.FOT.006351-text-6 a oa:Annotation;
+    rdfs:label "Sign with a clock face"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2211,576,76,54>;
+    oa:hasBody :BIB.FOT.006351-text-6-body-1, :BIB.FOT.006351-text-6-body-2.
+:BIB.FOT.006351-text-6-body-1 a oa:TextualBody;
+    rdf:value "修理鐘表 巷內"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006351-text-6-body-2 a oa:TextualBody;
+    rdf:value "Clocks and watches repaired, in the alley"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2211,576,76,54> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>.
+:BIB.FOT.006351-text-7 a oa:Annotation;
+    rdfs:label "Dark sign"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2094,583,36,121>;
+    oa:hasBody :BIB.FOT.006351-text-7-body-1, :BIB.FOT.006351-text-7-body-2.
+:BIB.FOT.006351-text-7-body-1 a oa:TextualBody;
+    rdf:value "兌換赤金"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006351-text-7-body-2 a oa:TextualBody;
+    rdf:value "Pure gold exchanged"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2094,583,36,121> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>.
+:BIB.FOT.006351-text-8 a oa:Annotation;
+    rdfs:label "White sign"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2042,597,41,89>;
+    oa:hasBody :BIB.FOT.006351-text-8-body-1, :BIB.FOT.006351-text-8-body-2.
+:BIB.FOT.006351-text-8-body-1 a oa:TextualBody;
+    rdf:value "…春銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006351-text-8-body-2 a oa:TextualBody;
+    rdf:value "...chun, silversmith"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2042,597,41,89> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>.
+:BIB.FOT.006351-text-9 a oa:Annotation;
+    rdfs:label "Narrow sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2314,707,25,147>;
+    oa:hasBody :BIB.FOT.006351-text-9-body-1, :BIB.FOT.006351-text-9-body-2.
+:BIB.FOT.006351-text-9-body-1 a oa:TextualBody;
+    rdf:value "祥記白煤銀炭巴…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006351-text-9-body-2 a oa:TextualBody;
+    rdf:value "Xiangji: anthracite, charcoal..."@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2314,707,25,147> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>.
+:BIB.FOT.006351-text-10 a oa:Annotation;
+    rdfs:label "Narrow board, middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2082,682,24,128>;
+    oa:hasBody :BIB.FOT.006351-text-10-body-1, :BIB.FOT.006351-text-10-body-2.
+:BIB.FOT.006351-text-10-body-1 a oa:TextualBody;
+    rdf:value "…菜蔴油號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006351-text-10-body-2 a oa:TextualBody;
+    rdf:value "...rapeseed and sesame oil"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3#xywh=2082,682,24,128> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>.
 :photograph-BIB.FOT.006352 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -7743,6 +8379,75 @@
     schema:height 1452;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 2.
+:BIB.FOT.006352-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006352-description-body-1.
+:BIB.FOT.006352-description-body-1 a oa:TextualBody;
+    rdf:value "Shopping street with signs for medicine, hardware and southern groceries."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006352-text-1 a oa:Annotation;
+    rdfs:label "Banner across the street"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3#xywh=2056,602,290,78>;
+    oa:hasBody :BIB.FOT.006352-text-1-body-1, :BIB.FOT.006352-text-1-body-2.
+:BIB.FOT.006352-text-1-body-1 a oa:TextualBody;
+    rdf:value "開泰藥局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006352-text-1-body-2 a oa:TextualBody;
+    rdf:value "Kaitai pharmacy"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3#xywh=2056,602,290,78> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3>.
+:BIB.FOT.006352-text-2 a oa:Annotation;
+    rdfs:label "Tall board, foreground"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3#xywh=212,294,147,574>;
+    oa:hasBody :BIB.FOT.006352-text-2-body-1, :BIB.FOT.006352-text-2-body-2.
+:BIB.FOT.006352-text-2-body-1 a oa:TextualBody;
+    rdf:value "自運廣洋銅鐵螺絲鎖鉸…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006352-text-2-body-2 a oa:TextualBody;
+    rdf:value "Own import from Guangdong and overseas: copper and iron screws, locks, hinges..."@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3#xywh=212,294,147,574> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3>.
+:BIB.FOT.006352-text-3 a oa:Annotation;
+    rdfs:label "Tall dark board"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3#xywh=2440,494,46,368>;
+    oa:hasBody :BIB.FOT.006352-text-3-body-1, :BIB.FOT.006352-text-3-body-2.
+:BIB.FOT.006352-text-3-body-1 a oa:TextualBody;
+    rdf:value "浙甯 大昌號廣福雜貨發…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006352-text-3-body-2 a oa:TextualBody;
+    rdf:value "Zhejiang and Ningbo. Dachang: groceries from Guangdong and Fujian, for sale"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3#xywh=2440,494,46,368> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3>.
+:BIB.FOT.006352-text-4 a oa:Annotation;
+    rdfs:label "Small board behind the banner"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3#xywh=2345,584,37,144>;
+    oa:hasBody :BIB.FOT.006352-text-4-body-1, :BIB.FOT.006352-text-4-body-2.
+:BIB.FOT.006352-text-4-body-1 a oa:TextualBody;
+    rdf:value "蒙自貢桂"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006352-text-4-body-2 a oa:TextualBody;
+    rdf:value "Fine cinnamon from Mengzi (partly uncertain)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3#xywh=2345,584,37,144> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290914310009161/canvas/13290914250009161?iiifVersion=3>.
 :photograph-BIB.FOT.006353 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -7764,6 +8469,135 @@
     schema:height 1466;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006353-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006353-description-body-1.
+:BIB.FOT.006353-description-body-1 a oa:TextualBody;
+    rdf:value "Shopping street with signs for embroidery, silk trimmings and ceremonial goods."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006353-text-1 a oa:Annotation;
+    rdfs:label "Large board, top left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=1809,342,138,271>;
+    oa:hasBody :BIB.FOT.006353-text-1-body-1, :BIB.FOT.006353-text-1-body-2.
+:BIB.FOT.006353-text-1-body-1 a oa:TextualBody;
+    rdf:value "…蟒袍圍屏 …旗傘俱全 局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006353-text-1-body-2 a oa:TextualBody;
+    rdf:value "...dragon robes, screens, ...banners and parasols, all in stock. Workshop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=1809,342,138,271> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3>.
+:BIB.FOT.006353-text-2 a oa:Annotation;
+    rdfs:label "Next to it"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=1969,342,111,185>;
+    oa:hasBody :BIB.FOT.006353-text-2-body-1, :BIB.FOT.006353-text-2-body-2.
+:BIB.FOT.006353-text-2-body-1 a oa:TextualBody;
+    rdf:value "彩絡 發客"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006353-text-2-body-2 a oa:TextualBody;
+    rdf:value "Colored silk cords and trimmings, for sale"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=1969,342,111,185> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3>.
+:BIB.FOT.006353-text-3 a oa:Annotation;
+    rdfs:label "White pillar, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=1923,512,62,349>;
+    oa:hasBody :BIB.FOT.006353-text-3-body-1, :BIB.FOT.006353-text-3-body-2.
+:BIB.FOT.006353-text-3-body-1 a oa:TextualBody;
+    rdf:value "杭線琢帶"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006353-text-3-body-2 a oa:TextualBody;
+    rdf:value "Hangzhou thread and ribbons (partly uncertain)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=1923,512,62,349> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3>.
+:BIB.FOT.006353-text-4 a oa:Annotation;
+    rdfs:label "Behind the pillar"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=2035,463,72,170>;
+    oa:hasBody :BIB.FOT.006353-text-4-body-1, :BIB.FOT.006353-text-4-body-2.
+:BIB.FOT.006353-text-4-body-1 a oa:TextualBody;
+    rdf:value "王… 燈鬚 發客"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006353-text-4-body-2 a oa:TextualBody;
+    rdf:value "Wang...: lantern fringes, for sale"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=2035,463,72,170> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3>.
+:BIB.FOT.006353-text-5 a oa:Annotation;
+    rdfs:label "Hanging in the middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=2242,478,47,178>;
+    oa:hasBody :BIB.FOT.006353-text-5-body-1, :BIB.FOT.006353-text-5-body-2.
+:BIB.FOT.006353-text-5-body-1 a oa:TextualBody;
+    rdf:value "乾泰元繡局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006353-text-5-body-2 a oa:TextualBody;
+    rdf:value "Qiantaiyuan embroidery workshop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=2242,478,47,178> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3>.
+:BIB.FOT.006353-text-6 a oa:Annotation;
+    rdfs:label "Dark board"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=2294,542,41,168>;
+    oa:hasBody :BIB.FOT.006353-text-6-body-1, :BIB.FOT.006353-text-6-body-2.
+:BIB.FOT.006353-text-6-body-1 a oa:TextualBody;
+    rdf:value "椅靠枕頂裙子發客"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006353-text-6-body-2 a oa:TextualBody;
+    rdf:value "Chair backs, pillow ends and skirts, for sale"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=2294,542,41,168> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3>.
+:BIB.FOT.006353-text-7 a oa:Annotation;
+    rdfs:label "White sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=2322,517,66,152>;
+    oa:hasBody :BIB.FOT.006353-text-7-body-1, :BIB.FOT.006353-text-7-body-2.
+:BIB.FOT.006353-text-7-body-1 a oa:TextualBody;
+    rdf:value "胡元豐 彩絡 發客"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006353-text-7-body-2 a oa:TextualBody;
+    rdf:value "Hu Yuanfeng: colored silk cords and trimmings, for sale"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=2322,517,66,152> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3>.
+:BIB.FOT.006353-text-8 a oa:Annotation;
+    rdfs:label "Tall board, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=2392,503,48,359>;
+    oa:hasBody :BIB.FOT.006353-text-8-body-1, :BIB.FOT.006353-text-8-body-2.
+:BIB.FOT.006353-text-8-body-1 a oa:TextualBody;
+    rdf:value "鄧椿華 定做三星…人物一應俱全"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006353-text-8-body-2 a oa:TextualBody;
+    rdf:value "Deng Chunhua. Made to order: the Three Stars... figures, everything available"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3#xywh=2392,503,48,359> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3>.
 :photograph-BIB.FOT.006354 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -7785,6 +8619,120 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006354-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006354-description-body-1.
+:BIB.FOT.006354-description-body-1 a oa:TextualBody;
+    rdf:value "Shopping street with signs for seafood, preserved eggs, pipes and opium."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006354-text-1 a oa:Annotation;
+    rdfs:label "White sign, top left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=1643,288,123,98>;
+    oa:hasBody :BIB.FOT.006354-text-1-body-1, :BIB.FOT.006354-text-1-body-2.
+:BIB.FOT.006354-text-1-body-1 a oa:TextualBody;
+    rdf:value "…陽 巷…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006354-text-1-body-2 a oa:TextualBody;
+    rdf:value "(Lao San)yang, in the alley. The whole sign can be read on BIB.GLAS.010871"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=1643,288,123,98> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3>.
+:BIB.FOT.006354-text-2 a oa:Annotation;
+    rdfs:label "Banner across the street"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=2062,617,261,68>;
+    oa:hasBody :BIB.FOT.006354-text-2-body-1, :BIB.FOT.006354-text-2-body-2.
+:BIB.FOT.006354-text-2-body-1 a oa:TextualBody;
+    rdf:value "同福昌海味號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006354-text-2-body-2 a oa:TextualBody;
+    rdf:value "Tongfuchang, dried seafood"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=2062,617,261,68> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3>.
+:BIB.FOT.006354-text-3 a oa:Annotation;
+    rdfs:label "Hanging board"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=2021,449,40,159>;
+    oa:hasBody :BIB.FOT.006354-text-3-body-1, :BIB.FOT.006354-text-3-body-2.
+:BIB.FOT.006354-text-3-body-1 a oa:TextualBody;
+    rdf:value "松花彩蛋"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006354-text-3-body-2 a oa:TextualBody;
+    rdf:value "Preserved eggs with pine flower pattern"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=2021,449,40,159> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3>.
+:BIB.FOT.006354-text-4 a oa:Annotation;
+    rdfs:label "White sign with a shadow"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=1856,290,70,202>;
+    oa:hasBody :BIB.FOT.006354-text-4-body-1, :BIB.FOT.006354-text-4-body-2.
+:BIB.FOT.006354-text-4-body-1 a oa:TextualBody;
+    rdf:value "…腿"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006354-text-4-body-2 a oa:TextualBody;
+    rdf:value "...ham"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=1856,290,70,202> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3>.
+:BIB.FOT.006354-text-5 a oa:Annotation;
+    rdfs:label "Dark board, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=1714,499,67,244>;
+    oa:hasBody :BIB.FOT.006354-text-5-body-1, :BIB.FOT.006354-text-5-body-2.
+:BIB.FOT.006354-text-5-body-1 a oa:TextualBody;
+    rdf:value "同福昌魚…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006354-text-5-body-2 a oa:TextualBody;
+    rdf:value "Tongfuchang, fish..."@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=1714,499,67,244> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3>.
+:BIB.FOT.006354-text-6 a oa:Annotation;
+    rdfs:label "Dark board, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=2336,543,51,260>;
+    oa:hasBody :BIB.FOT.006354-text-6-body-1, :BIB.FOT.006354-text-6-body-2.
+:BIB.FOT.006354-text-6-body-1 a oa:TextualBody;
+    rdf:value "福昌生土號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006354-text-6-body-2 a oa:TextualBody;
+    rdf:value "Fuchang, raw opium"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=2336,543,51,260> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3>.
+:BIB.FOT.006354-text-7 a oa:Annotation;
+    rdfs:label "Small sign in the distance"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=2189,691,30,50>;
+    oa:hasBody :BIB.FOT.006354-text-7-body-1, :BIB.FOT.006354-text-7-body-2.
+:BIB.FOT.006354-text-7-body-1 a oa:TextualBody;
+    rdf:value "煙袋"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006354-text-7-body-2 a oa:TextualBody;
+    rdf:value "Tobacco pipes"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3#xywh=2189,691,30,50> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292648060009161/canvas/13292635630009161?iiifVersion=3>.
 :photograph-BIB.FOT.006355 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -8167,6 +9115,75 @@
     schema:height 1454;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006366-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006366-description-body-1.
+:BIB.FOT.006366-description-body-1 a oa:TextualBody;
+    rdf:value "Stone gate at a landing on the river."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006366-text-1 a oa:Annotation;
+    rdfs:label "Stone above the gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3#xywh=645,854,199,83>;
+    oa:hasBody :BIB.FOT.006366-text-1-body-1, :BIB.FOT.006366-text-1-body-2.
+:BIB.FOT.006366-text-1-body-1 a oa:TextualBody;
+    rdf:value "湘鄉碼頭"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006366-text-1-body-2 a oa:TextualBody;
+    rdf:value "Landing of Xiangxiang (a place in Hunan)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3#xywh=645,854,199,83> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3>.
+:BIB.FOT.006366-text-2 a oa:Annotation;
+    rdfs:label "Couplet, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3#xywh=852,814,26,290>;
+    oa:hasBody :BIB.FOT.006366-text-2-body-1, :BIB.FOT.006366-text-2-body-2.
+:BIB.FOT.006366-text-2-body-1 a oa:TextualBody;
+    rdf:value "湘水流長萬頃波濤齊滙漢"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006366-text-2-body-2 a oa:TextualBody;
+    rdf:value "The river Xiang flows far, its endless waves all join the Han"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3#xywh=852,814,26,290> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3>.
+:BIB.FOT.006366-text-3 a oa:Annotation;
+    rdfs:label "Couplet, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3#xywh=613,785,32,319>;
+    oa:hasBody :BIB.FOT.006366-text-3-body-1, :BIB.FOT.006366-text-3-body-2.
+:BIB.FOT.006366-text-3-body-1 a oa:TextualBody;
+    rdf:value "鄉關話舊一帆風雨且停橈"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006366-text-3-body-2 a oa:TextualBody;
+    rdf:value "Speaking of home and old times: after wind and rain, rest your oars a while"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3#xywh=613,785,32,319> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3>.
+:BIB.FOT.006366-text-4 a oa:Annotation;
+    rdfs:label "Side stones"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3#xywh=879,1000,75,43>;
+    oa:hasBody :BIB.FOT.006366-text-4-body-1, :BIB.FOT.006366-text-4-body-2.
+:BIB.FOT.006366-text-4-body-1 a oa:TextualBody;
+    rdf:value "枕江 襟漢"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006366-text-4-body-2 a oa:TextualBody;
+    rdf:value "Resting on the Yangtze, bordered by the Han"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3#xywh=879,1000,75,43> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3>.
 :photograph-BIB.FOT.006367 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -8555,6 +9572,30 @@
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006379-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/canvas/13291053950009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006379-description-body-1.
+:BIB.FOT.006379-description-body-1 a oa:TextualBody;
+    rdf:value "Gate of a government office."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006379-text-1 a oa:Annotation;
+    rdfs:label "Papers above the door"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/canvas/13291053950009161?iiifVersion=3#xywh=2071,388,68,104>;
+    oa:hasBody :BIB.FOT.006379-text-1-body-1, :BIB.FOT.006379-text-1-body-2.
+:BIB.FOT.006379-text-1-body-1 a oa:TextualBody;
+    rdf:value "…陽府"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006379-text-1-body-2 a oa:TextualBody;
+    rdf:value "Prefecture of ...yang, perhaps Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/canvas/13291053950009161?iiifVersion=3#xywh=2071,388,68,104> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/canvas/13291053950009161?iiifVersion=3>.
 :photograph-BIB.FOT.006380 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
