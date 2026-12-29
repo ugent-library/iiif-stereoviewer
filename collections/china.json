@@ -22,6 +22,18 @@
    "profile": "https://github.com/ugent-library/iiif-stereoviewer#closed"
   }
  ],
+ "seeAlso": [
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl",
+   "type": "Dataset",
+   "format": "text/turtle",
+   "label": {
+    "en": [
+     "Linked data"
+    ]
+   }
+  }
+ ],
  "items": [
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292545240009161/manifest?iiifVersion=3",

@@ -136,13 +136,44 @@ This makes a video in which the camera moves slowly through the depth of the ima
 
 It takes about half an hour. The music in the film file is [Imperial China Cinematic](https://www.silvermansound.com/free-music/imperial-china-cinematic) by Shane Ivers, CC BY 4.0. Download it yourself and keep the credit.
 
+## Linked data
+
+The metadata is available as Turtle in [`collections/china.ttl`](https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl):
+
+| What | How |
+|---|---|
+| Photograph and its prints | `schema:Photograph`, with a `schema:workExample` for each plate or card |
+| Number on the plate | `schema:identifier` of the plate |
+| Texts and descriptions | Web Annotations on the scan, with the Chinese text and a translation |
+| Location | `schema:contentLocation` of the photograph, with coordinates and Wikidata |
+| Orientation of the scan | `exif:orientation`: 1 is normal, 2 is mirrored |
+| Similar scenes | `dcterms:relation` |
+
+For example, the texts and where they are:
+
+```sparql
+PREFIX oa: <http://www.w3.org/ns/oa#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX : <https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#>
+
+SELECT ?region ?text WHERE {
+  ?annotation oa:hasTarget ?region ; oa:hasBody [ oa:hasPurpose :transcribing ; rdf:value ?text ] .
+}
+```
+
+After a change, run `bin/make-collection.js` and then:
+
+```
+bin/make-linked-data.js collections/china.json
+```
+
 ## Installation
 
 ```
 git clone https://github.com/ugent-library/iiif-stereoviewer.git
 ```
 
-The viewer has no dependencies. `bin/colorize.js` and `bin/make-similar.js` need Node.js 20.9 or newer and:
+The viewer has no dependencies. `bin/colorize.js`, `bin/make-similar.js` and `bin/make-linked-data.js` need Node.js 20.9 or newer and:
 
 ```
 npm install
@@ -160,4 +191,4 @@ The places on the map come with their own links, kept in `collections/china-plac
 
 ## License
 
-[MIT](LICENSE). The photographs keep the rights stated in their IIIF manifests.
+The software: [MIT](LICENSE). The metadata in `collections`: [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/) (ODbL). The photographs keep the rights stated in their IIIF manifests.

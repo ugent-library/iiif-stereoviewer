@@ -7,6 +7,7 @@
   "bin": { "colorize": "bin/colorize.js" },
   "engines": { "node": ">=20.9" },
   "dependencies": {
+    "n3": "^2.13.12",
     "onnxruntime-node": "^1.31.1",
     "sharp": "^0.35.6"
   }

@@ -1,0 +1,143 @@
+#!/usr/bin/env node
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+
+const USAGE = `Usage: make-linked-data <collection.json>
+
+Write the metadata of a collection made by make-collection as Turtle, to
+<collection>.ttl. Uses the files next to the collection that make-collection
+reads, and:
+  <collection>-library.tsv   image, catalogue number, archive number, canvas, width,
+                             height, rights and notes, all from the library
+`;
+
+const SITE = 'https://ugent-library.github.io/iiif-stereoviewer/';
+const PREFIXES = {
+  schema: 'https://schema.org/',
+  oa: 'http://www.w3.org/ns/oa#',
+  rdf: 'http://www.w3.org/1999/02/22-rdf-syntax-ns#',
+  rdfs: 'http://www.w3.org/2000/01/rdf-schema#',
+  xsd: 'http://www.w3.org/2001/XMLSchema#',
+  dcterms: 'http://purl.org/dc/terms/',
+  prov: 'http://www.w3.org/ns/prov#',
+  skos: 'http://www.w3.org/2004/02/skos/core#',
+  exif: 'http://www.w3.org/2003/12/exif/ns#',
+};
+const RIGHTS = {
+  'IN COPYRIGHT': 'http://rightsstatements.org/vocab/InC/1.0/',
+  'COPYRIGHT UNDETERMINED': 'http://rightsstatements.org/vocab/UND/1.0/',
+};
+const ODBL = 'https://opendatacommons.org/licenses/odbl/1-0/';
+const NORMAL = 1, MIRRORED = 2; // orientation as in EXIF
+
+async function main() {
+  const [collection] = process.argv.slice(2);
+  if (!collection) throw new Error(`wrong arguments\n\n${USAGE}`);
+  const { Writer, DataFactory: { namedNode, literal } } = require('n3');
+  const { dir, name } = path.parse(collection);
+  const read = suffix => fs.readFileSync(path.join(dir, name + suffix), 'utf8');
+  const rows = text => text.split('\n').filter(Boolean).map(line => line.split('\t'));
+
+  const { label, items } = JSON.parse(read('.json'));
+  const numbers = new Map(rows(read('-numbers.tsv'))), texts = JSON.parse(read('-texts.json')), places = JSON.parse(read('-places.json'));
+  const similar = JSON.parse(read('-similar.json')), twins = JSON.parse(read('-twins.json'));
+  const reversed = new Set(rows(read('-reversed.txt')).flat());
+  const library = new Map(rows(read('-library.tsv')).map(([image, ...rest]) => [image, rest]));
+
+  const file = `${SITE}${path.basename(dir)}/${name}.ttl`;
+  const writer = new Writer({ prefixes: { '': `${file}#`, ...PREFIXES } });
+  const iri = value => namedNode(value.replace(/^(\w*):(?!\/\/)/, (_, p) => (p ? PREFIXES[p] : `${file}#`)));
+  const typed = (value, type) => literal(String(value), iri(`xsd:${type}`));
+  // Values without a term are links, lists give one statement each.
+  const add = (subject, properties) => {
+    for (const [property, values] of Object.entries(properties)) {
+      for (const value of [values].flat()) if (value) writer.addQuad(iri(subject), iri(property === 'a' ? 'rdf:type' : property), typeof value === 'string' ? iri(value) : value);
+    }
+  };
+
+  add(file, {
+    a: 'schema:Dataset',
+    'schema:name': literal(`Metadata of ${label.fr[0]}`, 'en'),
+    'schema:description': literal('Descriptions, texts, places, orientation and matching prints of the stereo photographs of China by Adolphe and Philippe Spruyt. Annotations by :reader were made by a computer and not checked by an expert, and so were the places, the matching prints, the orientation and the similar scenes.', 'en'),
+    'schema:license': ODBL,
+    'schema:about': ':collection',
+    'schema:isBasedOn': `${SITE}${path.basename(dir)}/${name}.json`,
+  });
+  add(':collection', {
+    a: 'schema:Collection', 'schema:name': literal(label.fr[0], 'fr'), 'schema:creator': [':adolphe-spruyt', ':philippe-spruyt'],
+    'schema:holdingArchive': ':library', 'schema:mainEntityOfPage': SITE,
+  });
+  add(':library', { a: 'schema:Library', 'schema:name': literal('Ghent University Library', 'en'), 'schema:url': 'https://lib.ugent.be/' });
+  add(':adolphe-spruyt', { a: 'schema:Person', 'schema:name': literal('Adolphe Spruyt'), 'schema:deathDate': typed(1956, 'gYear') });
+  add(':philippe-spruyt', { a: 'schema:Person', 'schema:name': literal('Philippe Spruyt'), 'schema:deathDate': typed(1908, 'gYear') });
+  add(':reader', { a: 'prov:SoftwareAgent', 'rdfs:label': literal('Claude, an AI model by Anthropic', 'en') });
+
+  const placeOf = new Map();
+  for (const { name: title, note, point: [longitude, latitude], wikidata, links, images } of places) {
+    const place = `:place-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
+    add(place, {
+      a: 'schema:Place', 'schema:name': literal(title, 'en'), 'schema:description': note && literal(note, 'en'), 'schema:geo': `${place}-point`,
+      'schema:sameAs': wikidata && `http://www.wikidata.org/entity/${wikidata}`, 'rdfs:seeAlso': (links || []).map(l => l.url),
+    });
+    add(`${place}-point`, { a: 'schema:GeoCoordinates', 'schema:latitude': typed(latitude, 'decimal'), 'schema:longitude': typed(longitude, 'decimal') });
+    for (const image of images) placeOf.set(image, place);
+  }
+
+  // A photograph is the work, its plates and cards are the prints.
+  const printsOf = new Map(twins.flatMap(group => group.map(image => [image, group])));
+  for (const { id, label: { none: [image] } } of items) {
+    const [catalogue, archive, scan, width, height, rights, notes] = library.get(image);
+    const prints = printsOf.get(image) || [image], photograph = `:photograph-${prints[0]}`, plate = image.includes('.GLAS.'), number = numbers.get(image);
+    if (prints[0] === image) {
+      add(photograph, {
+        a: 'schema:Photograph', 'schema:creator': [':adolphe-spruyt', ':philippe-spruyt'],
+        'schema:dateCreated': literal('begin 20e eeuw', 'nl'), 'schema:isPartOf': ':collection',
+        'schema:contentLocation': [...new Set(prints.map(p => placeOf.get(p)).filter(Boolean))], 'schema:workExample': prints.map(p => `:${p}`),
+      });
+    }
+    add(`:${image}`, {
+      a: 'schema:VisualArtwork', 'schema:name': literal(image), 'schema:identifier': [literal(image), literal(archive), literal(catalogue), number && `:${image}-number`],
+      'schema:exampleOfWork': photograph, 'schema:material': literal(plate ? 'glass' : 'paper', 'en'), 'schema:artform': literal(plate ? 'stereo glass plate' : 'stereo photograph on card', 'en'),
+      'schema:sameAs': `https://lib.ugent.be/catalog/${catalogue}`, 'schema:subjectOf': id, 'schema:image': scan,
+      'skos:note': notes.split(' | ').map(n => literal(n, 'nl')), 'dcterms:relation': (similar[image] || []).filter(s => !prints.includes(s)).map(s => `:${s}`),
+    });
+    if (number) add(`:${image}-number`, { a: 'schema:PropertyValue', 'schema:propertyID': literal('number on the plate', 'en'), 'schema:value': typed(number, 'integer') });
+
+    const about = texts[image] || {};
+    // Plates are scanned in mirror image, unless known otherwise. Without number, text or other print nothing shows it.
+    const known = !plate || number || reversed.has(image) || prints.length > 1 || about.texts;
+    add(scan, {
+      a: 'schema:ImageObject', 'schema:width': typed(width, 'integer'), 'schema:height': typed(height, 'integer'), 'dcterms:rights': RIGHTS[rights],
+      'exif:orientation': known && typed(plate !== reversed.has(image) ? MIRRORED : NORMAL, 'integer'),
+    });
+
+    const annotate = (annotation, motivation, target, bodies, title) => {
+      add(annotation, {
+        a: 'oa:Annotation', 'rdfs:label': title && literal(title, 'en'), 'oa:motivatedBy': motivation, 'dcterms:creator': ':reader',
+        'oa:hasTarget': target, 'oa:hasBody': bodies.map((_, i) => `${annotation}-body-${i + 1}`),
+      });
+      bodies.forEach(([value, language, purpose], i) => add(`${annotation}-body-${i + 1}`, {
+        a: 'oa:TextualBody', 'rdf:value': literal(value, language), 'dcterms:language': literal(language), 'oa:hasPurpose': purpose,
+      }));
+    };
+    if (about.description) annotate(`:${image}-description`, 'oa:describing', scan, [[about.description, 'en', 'oa:describing']]);
+    (about.texts || []).forEach(({ place, text, meaning, region }, i) => {
+      const pixels = region && region.map((v, k) => Math.round(v / 100 * (k % 2 ? height : width)));
+      annotate(`:${image}-text-${i + 1}`, 'http://iiif.io/api/presentation/3#supplementing', pixels ? `${scan}#xywh=${pixels}` : scan,
+        [[text, /\p{Script=Han}/u.test(text) ? 'zh-Hant' : 'und', ':transcribing'], [meaning, 'en', ':translating']], place);
+      if (pixels) add(`${scan}#xywh=${pixels}`, { 'dcterms:isPartOf': scan });
+    });
+  }
+  for (const [purpose, title] of [[':transcribing', 'transcribing'], [':translating', 'translating']]) add(purpose, { a: 'oa:Motivation', 'rdfs:label': literal(title, 'en') });
+
+  const turtle = await new Promise((done, fail) => writer.end((error, result) => (error ? fail(error) : done(result))));
+  fs.writeFileSync(path.join(dir, `${name}.ttl`), turtle);
+  console.log(`${items.length} images, ${new Set(items.map(i => (printsOf.get(i.label.none[0]) || [i.label.none[0]])[0])).size} photographs`);
+}
+
+main().catch(error => {
+  console.error(`make-linked-data: ${error.message}`);
+  process.exitCode = 1;
+});
