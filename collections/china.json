@@ -11883,6 +11883,39 @@
      }
     }
    ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292868040009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292868040009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster with a bearded portrait on the telegraph pole, right to left (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "[大學]眼藥",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "University eye medicine, probably an advertisement for the Japanese eye drops sold since 1899",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292868040009161/manifest?iiifVersion=3#xywh=pct:89.01,57.57,0.88,5"
+      }
+     ]
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292868040009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -12919,7 +12952,7 @@
        },
        "summary": {
         "en": [
-         "The name is on a street sign. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
         ]
        },
        "homepage": [
@@ -13122,7 +13155,95 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Street barbers at work. In front a barber shaves the face of a customer who wears a white cloth, or cleans an eye. The stand with the hat holds the tools, beside it stands a basin for water. More barbers work behind them. Signs and pictures hang on the doors."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291814900009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291814900009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Paper sign on the doors (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…昌…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Only this character is readable, it is common in the names of shops",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291814900009161/manifest?iiifVersion=3#xywh=pct:85.76,41.6,0.69,5.01"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291814900009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291814900009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Huajing Street, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the history of the street (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.299,
+        30.597
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291037150009161/manifest?iiifVersion=3",
@@ -13623,7 +13744,120 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Street market. A person in a turban and uniform, probably a Sikh of the police of a foreign concession, stands beside a seller of chickens. Bamboo cages stand on the ground. The doors with paper signs are also on BIB.FOT.006174."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging sign at the right of the doors (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "臨泰藥局",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Lintai pharmacy. The same sign is clear on BIB.GLAS.010841",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/manifest?iiifVersion=3#xywh=pct:88.51,45.08,0.48,2.32"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Paper sign on the doors (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…昌…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Only this character is readable, it is common in the names of shops",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/manifest?iiifVersion=3#xywh=pct:82.65,47.65,0.51,3.56"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Huajing Street, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the history of the street (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.299,
+        30.597
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291525410009161/manifest?iiifVersion=3",
@@ -13760,6 +13994,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Guests, many of them with cups on the table, sit in an open teahouse. Children stand around, and painted lanterns hang from the ceiling. A narrow sign hangs on the back wall and a dark board above the street, but the writing is too dark to read."
+      ]
+     }
+    }
    ]
   },
   {
@@ -13887,6 +14135,53 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A craftsperson at work in the street, probably a mender, between two chests with a carrying pole. A child and a person with earrings watch. Behind them is a food shop."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293386980009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293386980009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Paper sign of the food shop, four columns from right to left (partly uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "生煎饅頭 十景蔴球 重酥餅餃 …油…餅",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Pan-fried buns, assorted sesame balls, flaky cakes and dumplings, a kind of cake with oil",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293386980009161/manifest?iiifVersion=3#xywh=pct:80.64,20.07,1.84,8.62"
+      }
+     ]
     }
    ]
   },
@@ -14130,6 +14425,53 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Market on open ground, probably in Hankou. In front two people sit at a small table with books, paper and writing tools, probably the stall of a letter writer or fortune teller. Behind them people sit on benches between tents and tall painted cloths."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292039350009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292039350009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White building in the background, right to left, partly behind a pole"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "大石洋[行]",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292039350009161/manifest?iiifVersion=3#xywh=pct:76.64,42.01,2,1.7"
+      }
+     ]
     }
    ]
   },
@@ -37741,6 +38083,39 @@
      }
     }
    ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster with a bearded portrait on the telegraph pole, right to left (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "[大學]眼藥",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "University eye medicine, probably an advertisement for the Japanese eye drops sold since 1899",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/manifest?iiifVersion=3#xywh=pct:62.38,54.88,1.13,6.82"
+      }
+     ]
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -53584,8 +53959,119 @@
        "307"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Street market. A person in a turban and uniform, probably a Sikh of the police of a foreign concession, stands beside a seller of chickens. Bamboo cages stand on the ground. The doors with paper signs are also on BIB.FOT.006174."
+      ]
+     }
     }
-   ]
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging sign at the right of the doors (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "臨泰藥局",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Lintai pharmacy. The same sign is clear on BIB.GLAS.010841",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/manifest?iiifVersion=3#xywh=pct:4.92,42.91,0.56,3.35"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Paper sign on the doors (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…昌…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Only this character is readable, it is common in the names of shops",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/manifest?iiifVersion=3#xywh=pct:11.52,46.45,0.48,4.89"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Huajing Street, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the history of the street (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.299,
+        30.597
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293287800009161/manifest?iiifVersion=3",
@@ -59348,7 +59834,7 @@
        },
        "summary": {
         "en": [
-         "The name is on a street sign. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
         ]
        },
        "homepage": [

@@ -74,7 +74,7 @@
     schema:longitude 114.2969.
 :place-huajing-street-hankou-wuhan a schema:Place;
     schema:name "Huajing Street, Hankou (Wuhan)"@en;
-    schema:description "The name is on a street sign. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."@en;
+    schema:description "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."@en;
     schema:geo :place-huajing-street-hankou-wuhan-point;
     rdfs:seeAlso <http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html>.
 :place-huajing-street-hankou-wuhan-point a schema:GeoCoordinates;
@@ -4199,6 +4199,21 @@
     rdf:value "The French Club of Hankou, seen over the street. According to a Chinese book the person beside the telegraph pole is a prisoner who wears a wooden collar as punishment."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.FOT.006162-text-1 a oa:Annotation;
+    rdfs:label "Poster with a bearded portrait on the telegraph pole, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292868040009161/canvas/13292867920009161?iiifVersion=3#xywh=2572,830,25,72>;
+    oa:hasBody :BIB.FOT.006162-text-1-body-1, :BIB.FOT.006162-text-1-body-2.
+:BIB.FOT.006162-text-1-body-1 a oa:TextualBody;
+    rdf:value "[大學]眼藥"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006162-text-1-body-2 a oa:TextualBody;
+    rdf:value "University eye medicine, probably an advertisement for the Japanese eye drops sold since 1899"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292868040009161/canvas/13292867920009161?iiifVersion=3#xywh=2572,830,25,72> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292868040009161/canvas/13292867920009161?iiifVersion=3>.
 :photograph-BIB.FOT.006163 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -4559,6 +4574,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-huajing-street-hankou-wuhan;
     schema:workExample :BIB.FOT.006174.
 :BIB.FOT.006174 a schema:VisualArtwork;
     schema:name "BIB.FOT.006174";
@@ -4576,6 +4592,30 @@
     schema:height 1476;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006174-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291814900009161/canvas/13291826130009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006174-description-body-1.
+:BIB.FOT.006174-description-body-1 a oa:TextualBody;
+    rdf:value "Street barbers at work. In front a barber shaves the face of a customer who wears a white cloth, or cleans an eye. The stand with the hat holds the tools, beside it stands a basin for water. More barbers work behind them. Signs and pictures hang on the doors."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006174-text-1 a oa:Annotation;
+    rdfs:label "Paper sign on the doors (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291814900009161/canvas/13291826130009161?iiifVersion=3#xywh=2494,614,20,74>;
+    oa:hasBody :BIB.FOT.006174-text-1-body-1, :BIB.FOT.006174-text-1-body-2.
+:BIB.FOT.006174-text-1-body-1 a oa:TextualBody;
+    rdf:value "…昌…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006174-text-1-body-2 a oa:TextualBody;
+    rdf:value "Only this character is readable, it is common in the names of shops"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291814900009161/canvas/13291826130009161?iiifVersion=3#xywh=2494,614,20,74> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291814900009161/canvas/13291826130009161?iiifVersion=3>.
 :photograph-BIB.FOT.006175 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -4744,6 +4784,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-huajing-street-hankou-wuhan;
     schema:workExample :BIB.FOT.006182, :BIB.GLAS.010790.
 :BIB.FOT.006182 a schema:VisualArtwork;
     schema:name "BIB.FOT.006182";
@@ -4761,6 +4802,45 @@
     schema:height 1426;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006182-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/canvas/13292656160009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006182-description-body-1.
+:BIB.FOT.006182-description-body-1 a oa:TextualBody;
+    rdf:value "Street market. A person in a turban and uniform, probably a Sikh of the police of a foreign concession, stands beside a seller of chickens. Bamboo cages stand on the ground. The doors with paper signs are also on BIB.FOT.006174."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006182-text-1 a oa:Annotation;
+    rdfs:label "Hanging sign at the right of the doors (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/canvas/13292656160009161?iiifVersion=3#xywh=2588,643,14,33>;
+    oa:hasBody :BIB.FOT.006182-text-1-body-1, :BIB.FOT.006182-text-1-body-2.
+:BIB.FOT.006182-text-1-body-1 a oa:TextualBody;
+    rdf:value "臨泰藥局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006182-text-1-body-2 a oa:TextualBody;
+    rdf:value "Lintai pharmacy. The same sign is clear on BIB.GLAS.010841"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/canvas/13292656160009161?iiifVersion=3#xywh=2588,643,14,33> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/canvas/13292656160009161?iiifVersion=3>.
+:BIB.FOT.006182-text-2 a oa:Annotation;
+    rdfs:label "Paper sign on the doors (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/canvas/13292656160009161?iiifVersion=3#xywh=2417,679,15,51>;
+    oa:hasBody :BIB.FOT.006182-text-2-body-1, :BIB.FOT.006182-text-2-body-2.
+:BIB.FOT.006182-text-2-body-1 a oa:TextualBody;
+    rdf:value "…昌…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006182-text-2-body-2 a oa:TextualBody;
+    rdf:value "Only this character is readable, it is common in the names of shops"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/canvas/13292656160009161?iiifVersion=3#xywh=2417,679,15,51> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292656250009161/canvas/13292656160009161?iiifVersion=3>.
 :photograph-BIB.FOT.006183 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -4822,6 +4902,15 @@
     schema:height 1438;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006185-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292056680009161/canvas/13292068440009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006185-description-body-1.
+:BIB.FOT.006185-description-body-1 a oa:TextualBody;
+    rdf:value "Guests, many of them with cups on the table, sit in an open teahouse. Children stand around, and painted lanterns hang from the ceiling. A narrow sign hangs on the back wall and a dark board above the street, but the writing is too dark to read."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006186 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -4863,6 +4952,30 @@
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006187-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293386980009161/canvas/13293398100009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006187-description-body-1.
+:BIB.FOT.006187-description-body-1 a oa:TextualBody;
+    rdf:value "A craftsperson at work in the street, probably a mender, between two chests with a carrying pole. A child and a person with earrings watch. Behind them is a food shop."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006187-text-1 a oa:Annotation;
+    rdfs:label "Paper sign of the food shop, four columns from right to left (partly uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293386980009161/canvas/13293398100009161?iiifVersion=3#xywh=2324,291,53,125>;
+    oa:hasBody :BIB.FOT.006187-text-1-body-1, :BIB.FOT.006187-text-1-body-2.
+:BIB.FOT.006187-text-1-body-1 a oa:TextualBody;
+    rdf:value "生煎饅頭 十景蔴球 重酥餅餃 …油…餅"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006187-text-1-body-2 a oa:TextualBody;
+    rdf:value "Pan-fried buns, assorted sesame balls, flaky cakes and dumplings, a kind of cake with oil"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293386980009161/canvas/13293398100009161?iiifVersion=3#xywh=2324,291,53,125> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293386980009161/canvas/13293398100009161?iiifVersion=3>.
 :photograph-BIB.FOT.006188 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -5003,6 +5116,30 @@
     schema:height 1454;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006194-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292039350009161/canvas/13292039290009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006194-description-body-1.
+:BIB.FOT.006194-description-body-1 a oa:TextualBody;
+    rdf:value "Market on open ground, probably in Hankou. In front two people sit at a small table with books, paper and writing tools, probably the stall of a letter writer or fortune teller. Behind them people sit on benches between tents and tall painted cloths."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006194-text-1 a oa:Annotation;
+    rdfs:label "White building in the background, right to left, partly behind a pole"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292039350009161/canvas/13292039290009161?iiifVersion=3#xywh=2236,611,58,25>;
+    oa:hasBody :BIB.FOT.006194-text-1-body-1, :BIB.FOT.006194-text-1-body-2.
+:BIB.FOT.006194-text-1-body-1 a oa:TextualBody;
+    rdf:value "大石洋[行]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006194-text-1-body-2 a oa:TextualBody;
+    rdf:value "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292039350009161/canvas/13292039290009161?iiifVersion=3#xywh=2236,611,58,25> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292039350009161/canvas/13292039290009161?iiifVersion=3>.
 :photograph-BIB.FOT.006195 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -13363,6 +13500,21 @@
     rdf:value "The French Club of Hankou, seen over the street. According to a Chinese book the person beside the telegraph pole is a prisoner who wears a wooden collar as punishment."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.GLAS.010640-text-1 a oa:Annotation;
+    rdfs:label "Poster with a bearded portrait on the telegraph pole, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/canvas/13290972910009161?iiifVersion=3#xywh=4350,1493,79,186>;
+    oa:hasBody :BIB.GLAS.010640-text-1-body-1, :BIB.GLAS.010640-text-1-body-2.
+:BIB.GLAS.010640-text-1-body-1 a oa:TextualBody;
+    rdf:value "[大學]眼藥"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010640-text-1-body-2 a oa:TextualBody;
+    rdf:value "University eye medicine, probably an advertisement for the Japanese eye drops sold since 1899"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/canvas/13290972910009161?iiifVersion=3#xywh=4350,1493,79,186> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/canvas/13290972910009161?iiifVersion=3>.
 :BIB.GLAS.010641 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010641";
     schema:identifier "BIB.GLAS.010641", "archive.ugent.be:A20E486C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794237", :BIB.GLAS.010641-number;
@@ -18333,6 +18485,45 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010790-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/canvas/13293236290009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010790-description-body-1.
+:BIB.GLAS.010790-description-body-1 a oa:TextualBody;
+    rdf:value "Street market. A person in a turban and uniform, probably a Sikh of the police of a foreign concession, stands beside a seller of chickens. Bamboo cages stand on the ground. The doors with paper signs are also on BIB.FOT.006174."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010790-text-1 a oa:Annotation;
+    rdfs:label "Hanging sign at the right of the doors (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/canvas/13293236290009161?iiifVersion=3#xywh=341,1167,39,91>;
+    oa:hasBody :BIB.GLAS.010790-text-1-body-1, :BIB.GLAS.010790-text-1-body-2.
+:BIB.GLAS.010790-text-1-body-1 a oa:TextualBody;
+    rdf:value "臨泰藥局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010790-text-1-body-2 a oa:TextualBody;
+    rdf:value "Lintai pharmacy. The same sign is clear on BIB.GLAS.010841"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/canvas/13293236290009161?iiifVersion=3#xywh=341,1167,39,91> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/canvas/13293236290009161?iiifVersion=3>.
+:BIB.GLAS.010790-text-2 a oa:Annotation;
+    rdfs:label "Paper sign on the doors (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/canvas/13293236290009161?iiifVersion=3#xywh=798,1263,33,133>;
+    oa:hasBody :BIB.GLAS.010790-text-2-body-1, :BIB.GLAS.010790-text-2-body-2.
+:BIB.GLAS.010790-text-2-body-1 a oa:TextualBody;
+    rdf:value "…昌…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010790-text-2-body-2 a oa:TextualBody;
+    rdf:value "Only this character is readable, it is common in the names of shops"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/canvas/13293236290009161?iiifVersion=3#xywh=798,1263,33,133> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236360009161/canvas/13293236290009161?iiifVersion=3>.
 :BIB.GLAS.010791 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010791";
     schema:identifier "BIB.GLAS.010791", "archive.ugent.be:BEB8B38A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794780", :BIB.GLAS.010791-number;
