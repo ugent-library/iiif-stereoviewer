@@ -6484,6 +6484,15 @@
     schema:height 1452;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006305-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291817990009161/canvas/13291817910009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006305-description-body-1.
+:BIB.FOT.006305-description-body-1 a oa:TextualBody;
+    rdf:value "Formal greeting between Chinese officials and foreigners in white uniforms, on the steps of a pavilion hung with flags. An old official with a white beard raises joined hands, an officer with a sword salutes. The official at the right wears a square badge of rank and a string of court beads. Probably the same reception as in BIB.GLAS.010890."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006306 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -6838,6 +6847,15 @@
     schema:height 1462;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006322-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291293500009161/canvas/13291293450009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006322-description-body-1.
+:BIB.FOT.006322-description-body-1 a oa:TextualBody;
+    rdf:value "Official celebration or reception at a brick pavilion with a veranda, hung with flags. A military brass band plays in front of it, guests stand on the veranda."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006323 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -18721,6 +18739,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010890-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292151120009161/canvas/13292151060009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010890-description-body-1.
+:BIB.GLAS.010890-description-body-1 a oa:TextualBody;
+    rdf:value "Official celebration or reception at a brick pavilion with a veranda, hung with flags. Officials with a badge of rank on the chest stand beside officers in Western style uniforms, a military band is at the left. The flag with the dragon is the national flag of China under the Qing dynasty: a blue dragon on yellow, used from about 1889 to 1912."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010891 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010891";
     schema:identifier "BIB.GLAS.010891", "archive.ugent.be:DAB92C18-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794880", :BIB.GLAS.010891-number;
@@ -18740,6 +18767,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010891-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292731870009161/canvas/13292731790009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010891-description-body-1.
+:BIB.GLAS.010891-description-body-1 a oa:TextualBody;
+    rdf:value "Official celebration or reception at a brick pavilion with a veranda, hung with flags. A military brass band plays in front of it, guests stand on the veranda."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010892 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010892";
     schema:identifier "BIB.GLAS.010892", "archive.ugent.be:DB00B61E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794881", :BIB.GLAS.010892-number;
@@ -18759,6 +18795,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010892-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291432880009161/canvas/13291432760009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010892-description-body-1.
+:BIB.GLAS.010892-description-body-1 a oa:TextualBody;
+    rdf:value "Official celebration or reception at a brick pavilion with a veranda, hung with flags. Guests, some in official dress, walk along a terrace with potted plants. At the edge hangs the dragon flag, the national flag of China under the Qing dynasty."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010893 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010893";
     schema:identifier "BIB.GLAS.010893", "archive.ugent.be:DB4F71A0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794882", :BIB.GLAS.010893-number;
@@ -18777,6 +18822,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010893-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293021200009161/canvas/13293007210009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010893-description-body-1.
+:BIB.GLAS.010893-description-body-1 a oa:TextualBody;
+    rdf:value "Formal greeting between Chinese officials and foreigners in white uniforms, on the steps of a pavilion hung with flags. An old official with a white beard raises joined hands, an officer with a sword salutes. The official at the right wears a square badge of rank and a string of court beads. Probably the same reception as in BIB.GLAS.010890."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010894 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010894";
     schema:identifier "BIB.GLAS.010894", "archive.ugent.be:DBC07472-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794883", :BIB.GLAS.010894-number;
