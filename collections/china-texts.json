@@ -1747,6 +1747,22 @@
    }
   ]
  },
+ "BIB.GLAS.010794": {
+  "description": "Sow with her piglets, searching for food in a harvested field. Behind them a white building with a painted advertisement, and huts of mats and straw. A man stands beside the building.",
+  "texts": [
+   {
+    "place": "Painted on the white wall, right to left",
+    "text": "升大製造馬車行",
+    "meaning": "Shengda, maker of horse carriages",
+    "region": [
+     36.5,
+     49.2,
+     3.2,
+     1.6
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010797": {
   "description": "Busy steps at the river, with shop signs on the wall.",
   "texts": [

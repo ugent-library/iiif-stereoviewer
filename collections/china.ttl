@@ -15040,6 +15040,30 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010794-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290901640009161/canvas/13290885490009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010794-description-body-1.
+:BIB.GLAS.010794-description-body-1 a oa:TextualBody;
+    rdf:value "Sow with her piglets, searching for food in a harvested field. Behind them a white building with a painted advertisement, and huts of mats and straw. A man stands beside the building."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010794-text-1 a oa:Annotation;
+    rdfs:label "Painted on the white wall, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290901640009161/canvas/13290885490009161?iiifVersion=3#xywh=2543,1323,223,43>;
+    oa:hasBody :BIB.GLAS.010794-text-1-body-1, :BIB.GLAS.010794-text-1-body-2.
+:BIB.GLAS.010794-text-1-body-1 a oa:TextualBody;
+    rdf:value "升大製造馬車行"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010794-text-1-body-2 a oa:TextualBody;
+    rdf:value "Shengda, maker of horse carriages"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290901640009161/canvas/13290885490009161?iiifVersion=3#xywh=2543,1323,223,43> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290901640009161/canvas/13290885490009161?iiifVersion=3>.
 :BIB.GLAS.010795 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010795";
     schema:identifier "BIB.GLAS.010795", "archive.ugent.be:BFB18FBE-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794784", :BIB.GLAS.010795-number;
