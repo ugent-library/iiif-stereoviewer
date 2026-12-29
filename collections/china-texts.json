@@ -478,7 +478,7 @@
   "description": "Mourners in white in front of a brick building, probably the same funeral procession as on BIB.GLAS.010665. A bent person with a white headdress and a staff, probably a son of the deceased, is supported by two others. They walk between long white ropes or cloths, probably tied to the bier."
  },
  "BIB.FOT.006133": {
-  "description": "Busy steps at the river, with shop signs on the wall.",
+  "description": "Busy steps at the river, with shop signs on a fence at the top. The same steps, seen from close by, are on BIB.FOT.006214 and BIB.FOT.006222.",
   "texts": [
    {
     "place": "White sign, left",
@@ -729,7 +729,7 @@
    {
     "place": "White building in the background, right to left, partly behind a pole",
     "text": "大石洋[行]",
-    "meaning": "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building, with the full name, is on BIB.FOT.006203",
+    "meaning": "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006203 and BIB.FOT.006215",
     "region": [
      76.64,
      42.01,
@@ -826,7 +826,7 @@
    {
     "place": "Building at the right, right to left",
     "text": "大石洋行",
-    "meaning": "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006194",
+    "meaning": "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006194 and BIB.FOT.006215",
     "region": [
      88.9,
      39.58,
@@ -937,13 +937,150 @@
  "BIB.FOT.006213": {
   "description": "Long row of porters with baskets on carrying poles, on open ground at the edge of the French concession of Hankou."
  },
+ "BIB.FOT.006214": {
+  "description": "Wide steps at a river landing, full of carriers with baskets and buckets. A fence hung with shop signs stands at the top, in front of a building in scaffolding. The same steps, seen from the river and without the scaffolding, are on BIB.GLAS.010797 and BIB.FOT.006133. BIB.FOT.006222 shows them from the side.",
+  "texts": [
+   {
+    "place": "White sign, far left",
+    "text": "浙江天寶銀樓",
+    "meaning": "Tianbao, silversmith from Zhejiang",
+    "region": [
+     61.33,
+     62.12,
+     0.87,
+     7.17
+    ]
+   },
+   {
+    "place": "White sign, left of the middle",
+    "text": "同春銀樓",
+    "meaning": "Tongchun, silversmith",
+    "region": [
+     67.32,
+     54.9,
+     0.77,
+     8.79
+    ]
+   },
+   {
+    "place": "White sign beside it, partly covered",
+    "text": "寶[慶]銀樓",
+    "meaning": "Baoqing, silversmith",
+    "region": [
+     68.04,
+     54.66,
+     0.82,
+     8.74
+    ]
+   },
+   {
+    "place": "White sign, middle",
+    "text": "蔡同泰參號",
+    "meaning": "Cai Tongtai, ginseng shop",
+    "region": [
+     69.03,
+     54.07,
+     0.82,
+     9.04
+    ]
+   },
+   {
+    "place": "Tall white sign, middle (partly uncertain)",
+    "text": "…裕寧波木器",
+    "meaning": "Ningbo furniture. The first character of the shop name is uncertain",
+    "region": [
+     70.36,
+     51.12,
+     0.6,
+     9.13
+    ]
+   },
+   {
+    "place": "Tall white sign, right of the middle",
+    "text": "劉天保…",
+    "meaning": "Liu Tianbao, name of a shop. The rest is not readable",
+    "region": [
+     76.55,
+     49.26,
+     1.16,
+     8.35
+    ]
+   },
+   {
+    "place": "White sign above the awning",
+    "text": "浙江益康",
+    "meaning": "Yikang, from Zhejiang",
+    "region": [
+     79.13,
+     52.89,
+     1.16,
+     6.38
+    ]
+   },
+   {
+    "place": "Small white sign (second character uncertain)",
+    "text": "義[盛]客棧",
+    "meaning": "Yisheng inn",
+    "region": [
+     80.72,
+     50.63,
+     0.87,
+     5.7
+    ]
+   },
+   {
+    "place": "White sign, right",
+    "text": "義合老棧",
+    "meaning": "Yihe old inn",
+    "region": [
+     87.1,
+     48.37,
+     1.21,
+     7.46
+    ]
+   },
+   {
+    "place": "White sign, right",
+    "text": "眼科",
+    "meaning": "Eye doctor",
+    "region": [
+     87.05,
+     55.84,
+     1.3,
+     5.5
+    ]
+   },
+   {
+    "place": "Tall white sign, right (small characters partly uncertain)",
+    "text": "泰記洋行 八音鐘表…洋廣貨 棉紗火柴煤油…",
+    "meaning": "Taiji, foreign goods: musical clocks and watches, goods from abroad and Canton, cotton yarn, matches, kerosene",
+    "region": [
+     88.26,
+     47.88,
+     1.45,
+     16.7
+    ]
+   },
+   {
+    "place": "Wooden board on the fence, right to left (first character not readable)",
+    "text": "…楚",
+    "meaning": "Chu, the old name of the region of Hubei",
+    "region": [
+     81.62,
+     52.01,
+     3.86,
+     4.32
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006215": {
-  "description": "A child in a padded jacket searches the hair of someone who bends over, probably for lice. Another person sleeps on the stones at the right. Behind them are a hut of mats and the house of a trading firm.",
+  "description": "A child in a padded jacket searches the hair of someone who bends over, probably for lice. Another person sleeps on the stones at the right. Behind them are a hut of mats and the house of a trading firm, on open ground probably in Hankou.",
   "texts": [
    {
     "place": "House in the back, right to left",
     "text": "大石洋行",
-    "meaning": "Dashi trading firm. 洋行 is a foreign trading firm, the name can also be read as the Japanese name Oishi",
+    "meaning": "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006194 and BIB.FOT.006203",
     "region": [
      34.7,
      42.8,
@@ -1002,6 +1139,77 @@
    }
   ]
  },
+ "BIB.FOT.006222": {
+  "description": "Crowd of carriers with poles, buckets and baskets on the wide steps of a river landing. People look out of the windows of the house at the left. Advertisements hang on the wall below, one of them with a pair of eyes. The same steps are on BIB.FOT.006214, BIB.GLAS.010797 and BIB.FOT.006133.",
+  "texts": [
+   {
+    "place": "Large white sign, right",
+    "text": "晉昌參燕號",
+    "meaning": "Jinchang, shop for ginseng and bird's nests",
+    "region": [
+     86.85,
+     18.98,
+     0.87,
+     9.79
+    ]
+   },
+   {
+    "place": "White sign beside it, partly covered",
+    "text": "寶[慶]銀樓",
+    "meaning": "Baoqing, silversmith",
+    "region": [
+     87.71,
+     18.26,
+     0.82,
+     8.64
+    ]
+   },
+   {
+    "place": "White sign, right, first character cut off",
+    "text": "[蔡]同泰參號",
+    "meaning": "Cai Tongtai, ginseng shop",
+    "region": [
+     89.02,
+     18.17,
+     0.97,
+     7.73
+    ]
+   },
+   {
+    "place": "White sign at the passage, right half",
+    "text": "同春銀樓",
+    "meaning": "Tongchun, silversmith",
+    "region": [
+     82.91,
+     26.76,
+     0.6,
+     7.2
+    ]
+   },
+   {
+    "place": "White sign at the passage, left half (first character uncertain)",
+    "text": "[厚]和銀[樓]",
+    "meaning": "Houhe, silversmith",
+    "region": [
+     82.29,
+     27.14,
+     0.65,
+     6.81
+    ]
+   },
+   {
+    "place": "Pillar of the house at the left (partly uncertain)",
+    "text": "…餅蜜餞…奇味香…",
+    "meaning": "Probably pastry, candied fruit and other delicacies",
+    "region": [
+     74.2,
+     18.17,
+     0.7,
+     9.74
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006231": {
   "description": "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably the girl on the white horse in BIB.FOT.006273, probably Nadine, the daughter of Adolphe Spruyt."
  },
@@ -1017,6 +1225,22 @@
      53.26,
      2.19,
      6.24
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006240": {
+  "description": "Brick gate over a rutted road, probably in or near Luoyang after the text above the arch. A person with a stick, children in padded clothes and a horse stand before it. Iron tools lie for sale on the ground at the right.",
+  "texts": [
+   {
+    "place": "Stone above the arch, right to left (last character partly uncertain)",
+    "text": "東都鎖鑰",
+    "meaning": "Lock and key of the Eastern Capital: the gate that guards the way to it. Eastern Capital is an old name of Luoyang",
+    "region": [
+     71.04,
+     22.41,
+     4.2,
+     4.4
     ]
    }
   ]
@@ -3788,7 +4012,7 @@
   ]
  },
  "BIB.GLAS.010797": {
-  "description": "Busy steps at the river, with shop signs on the wall.",
+  "description": "Busy steps at the river, with shop signs on a fence at the top. The same steps, seen from close by, are on BIB.FOT.006214 and BIB.FOT.006222.",
   "texts": [
    {
     "place": "White sign, left",

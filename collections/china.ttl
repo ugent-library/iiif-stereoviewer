@@ -3395,7 +3395,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006133-description-body-1.
 :BIB.FOT.006133-description-body-1 a oa:TextualBody;
-    rdf:value "Busy steps at the river, with shop signs on the wall."@en;
+    rdf:value "Busy steps at the river, with shop signs on a fence at the top. The same steps, seen from close by, are on BIB.FOT.006214 and BIB.FOT.006222."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006133-text-1 a oa:Annotation;
@@ -5136,7 +5136,7 @@
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006194-text-1-body-2 a oa:TextualBody;
-    rdf:value "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building, with the full name, is on BIB.FOT.006203"@en;
+    rdf:value "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006203 and BIB.FOT.006215"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292039350009161/canvas/13292039290009161?iiifVersion=3#xywh=2236,611,58,25> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292039350009161/canvas/13292039290009161?iiifVersion=3>.
@@ -5462,7 +5462,7 @@
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006203-text-1-body-2 a oa:TextualBody;
-    rdf:value "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006194"@en;
+    rdf:value "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006194 and BIB.FOT.006215"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/canvas/13291134910009161?iiifVersion=3#xywh=2594,570,150,48> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/canvas/13291134910009161?iiifVersion=3>.
@@ -5838,6 +5838,195 @@
     schema:height 1434;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006214-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006214-description-body-1.
+:BIB.FOT.006214-description-body-1 a oa:TextualBody;
+    rdf:value "Wide steps at a river landing, full of carriers with baskets and buckets. A fence hung with shop signs stands at the top, in front of a building in scaffolding. The same steps, seen from the river and without the scaffolding, are on BIB.GLAS.010797 and BIB.FOT.006133. BIB.FOT.006222 shows them from the side."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006214-text-1 a oa:Annotation;
+    rdfs:label "White sign, far left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=1788,891,25,103>;
+    oa:hasBody :BIB.FOT.006214-text-1-body-1, :BIB.FOT.006214-text-1-body-2.
+:BIB.FOT.006214-text-1-body-1 a oa:TextualBody;
+    rdf:value "浙江天寶銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-1-body-2 a oa:TextualBody;
+    rdf:value "Tianbao, silversmith from Zhejiang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=1788,891,25,103> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
+:BIB.FOT.006214-text-2 a oa:Annotation;
+    rdfs:label "White sign, left of the middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=1963,787,22,126>;
+    oa:hasBody :BIB.FOT.006214-text-2-body-1, :BIB.FOT.006214-text-2-body-2.
+:BIB.FOT.006214-text-2-body-1 a oa:TextualBody;
+    rdf:value "同春銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-2-body-2 a oa:TextualBody;
+    rdf:value "Tongchun, silversmith"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=1963,787,22,126> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
+:BIB.FOT.006214-text-3 a oa:Annotation;
+    rdfs:label "White sign beside it, partly covered"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=1984,784,24,125>;
+    oa:hasBody :BIB.FOT.006214-text-3-body-1, :BIB.FOT.006214-text-3-body-2.
+:BIB.FOT.006214-text-3-body-1 a oa:TextualBody;
+    rdf:value "寶[慶]銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-3-body-2 a oa:TextualBody;
+    rdf:value "Baoqing, silversmith"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=1984,784,24,125> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
+:BIB.FOT.006214-text-4 a oa:Annotation;
+    rdfs:label "White sign, middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2013,775,24,130>;
+    oa:hasBody :BIB.FOT.006214-text-4-body-1, :BIB.FOT.006214-text-4-body-2.
+:BIB.FOT.006214-text-4-body-1 a oa:TextualBody;
+    rdf:value "蔡同泰參號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-4-body-2 a oa:TextualBody;
+    rdf:value "Cai Tongtai, ginseng shop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2013,775,24,130> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
+:BIB.FOT.006214-text-5 a oa:Annotation;
+    rdfs:label "Tall white sign, middle (partly uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2052,733,17,131>;
+    oa:hasBody :BIB.FOT.006214-text-5-body-1, :BIB.FOT.006214-text-5-body-2.
+:BIB.FOT.006214-text-5-body-1 a oa:TextualBody;
+    rdf:value "…裕寧波木器"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-5-body-2 a oa:TextualBody;
+    rdf:value "Ningbo furniture. The first character of the shop name is uncertain"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2052,733,17,131> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
+:BIB.FOT.006214-text-6 a oa:Annotation;
+    rdfs:label "Tall white sign, right of the middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2232,706,34,120>;
+    oa:hasBody :BIB.FOT.006214-text-6-body-1, :BIB.FOT.006214-text-6-body-2.
+:BIB.FOT.006214-text-6-body-1 a oa:TextualBody;
+    rdf:value "劉天保…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-6-body-2 a oa:TextualBody;
+    rdf:value "Liu Tianbao, name of a shop. The rest is not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2232,706,34,120> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
+:BIB.FOT.006214-text-7 a oa:Annotation;
+    rdfs:label "White sign above the awning"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2307,758,34,91>;
+    oa:hasBody :BIB.FOT.006214-text-7-body-1, :BIB.FOT.006214-text-7-body-2.
+:BIB.FOT.006214-text-7-body-1 a oa:TextualBody;
+    rdf:value "浙江益康"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-7-body-2 a oa:TextualBody;
+    rdf:value "Yikang, from Zhejiang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2307,758,34,91> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
+:BIB.FOT.006214-text-8 a oa:Annotation;
+    rdfs:label "Small white sign (second character uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2354,726,25,82>;
+    oa:hasBody :BIB.FOT.006214-text-8-body-1, :BIB.FOT.006214-text-8-body-2.
+:BIB.FOT.006214-text-8-body-1 a oa:TextualBody;
+    rdf:value "義[盛]客棧"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-8-body-2 a oa:TextualBody;
+    rdf:value "Yisheng inn"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2354,726,25,82> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
+:BIB.FOT.006214-text-9 a oa:Annotation;
+    rdfs:label "White sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2540,694,35,107>;
+    oa:hasBody :BIB.FOT.006214-text-9-body-1, :BIB.FOT.006214-text-9-body-2.
+:BIB.FOT.006214-text-9-body-1 a oa:TextualBody;
+    rdf:value "義合老棧"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-9-body-2 a oa:TextualBody;
+    rdf:value "Yihe old inn"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2540,694,35,107> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
+:BIB.FOT.006214-text-10 a oa:Annotation;
+    rdfs:label "White sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2538,801,38,79>;
+    oa:hasBody :BIB.FOT.006214-text-10-body-1, :BIB.FOT.006214-text-10-body-2.
+:BIB.FOT.006214-text-10-body-1 a oa:TextualBody;
+    rdf:value "眼科"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-10-body-2 a oa:TextualBody;
+    rdf:value "Eye doctor"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2538,801,38,79> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
+:BIB.FOT.006214-text-11 a oa:Annotation;
+    rdfs:label "Tall white sign, right (small characters partly uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2574,687,42,239>;
+    oa:hasBody :BIB.FOT.006214-text-11-body-1, :BIB.FOT.006214-text-11-body-2.
+:BIB.FOT.006214-text-11-body-1 a oa:TextualBody;
+    rdf:value "泰記洋行 八音鐘表…洋廣貨 棉紗火柴煤油…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-11-body-2 a oa:TextualBody;
+    rdf:value "Taiji, foreign goods: musical clocks and watches, goods from abroad and Canton, cotton yarn, matches, kerosene"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2574,687,42,239> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
+:BIB.FOT.006214-text-12 a oa:Annotation;
+    rdfs:label "Wooden board on the fence, right to left (first character not readable)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2380,746,113,62>;
+    oa:hasBody :BIB.FOT.006214-text-12-body-1, :BIB.FOT.006214-text-12-body-2.
+:BIB.FOT.006214-text-12-body-1 a oa:TextualBody;
+    rdf:value "…楚"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006214-text-12-body-2 a oa:TextualBody;
+    rdf:value "Chu, the old name of the region of Hubei"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2380,746,113,62> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
 :photograph-BIB.FOT.006215 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -5864,7 +6053,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292991990009161/canvas/13293007850009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006215-description-body-1.
 :BIB.FOT.006215-description-body-1 a oa:TextualBody;
-    rdf:value "A child in a padded jacket searches the hair of someone who bends over, probably for lice. Another person sleeps on the stones at the right. Behind them are a hut of mats and the house of a trading firm."@en;
+    rdf:value "A child in a padded jacket searches the hair of someone who bends over, probably for lice. Another person sleeps on the stones at the right. Behind them are a hut of mats and the house of a trading firm, on open ground probably in Hankou."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006215-text-1 a oa:Annotation;
@@ -5878,7 +6067,7 @@
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006215-text-1-body-2 a oa:TextualBody;
-    rdf:value "Dashi trading firm. 洋行 is a foreign trading firm, the name can also be read as the Japanese name Oishi"@en;
+    rdf:value "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006194 and BIB.FOT.006203"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292991990009161/canvas/13293007850009161?iiifVersion=3#xywh=1003,620,82,25> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292991990009161/canvas/13293007850009161?iiifVersion=3>.
@@ -6096,6 +6285,105 @@
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006222-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006222-description-body-1.
+:BIB.FOT.006222-description-body-1 a oa:TextualBody;
+    rdf:value "Crowd of carriers with poles, buckets and baskets on the wide steps of a river landing. People look out of the windows of the house at the left. Advertisements hang on the wall below, one of them with a pair of eyes. The same steps are on BIB.FOT.006214, BIB.GLAS.010797 and BIB.FOT.006133."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006222-text-1 a oa:Annotation;
+    rdfs:label "Large white sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2505,275,25,142>;
+    oa:hasBody :BIB.FOT.006222-text-1-body-1, :BIB.FOT.006222-text-1-body-2.
+:BIB.FOT.006222-text-1-body-1 a oa:TextualBody;
+    rdf:value "晉昌參燕號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006222-text-1-body-2 a oa:TextualBody;
+    rdf:value "Jinchang, shop for ginseng and bird's nests"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2505,275,25,142> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3>.
+:BIB.FOT.006222-text-2 a oa:Annotation;
+    rdfs:label "White sign beside it, partly covered"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2530,265,24,125>;
+    oa:hasBody :BIB.FOT.006222-text-2-body-1, :BIB.FOT.006222-text-2-body-2.
+:BIB.FOT.006222-text-2-body-1 a oa:TextualBody;
+    rdf:value "寶[慶]銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006222-text-2-body-2 a oa:TextualBody;
+    rdf:value "Baoqing, silversmith"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2530,265,24,125> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3>.
+:BIB.FOT.006222-text-3 a oa:Annotation;
+    rdfs:label "White sign, right, first character cut off"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2567,263,28,112>;
+    oa:hasBody :BIB.FOT.006222-text-3-body-1, :BIB.FOT.006222-text-3-body-2.
+:BIB.FOT.006222-text-3-body-1 a oa:TextualBody;
+    rdf:value "[蔡]同泰參號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006222-text-3-body-2 a oa:TextualBody;
+    rdf:value "Cai Tongtai, ginseng shop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2567,263,28,112> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3>.
+:BIB.FOT.006222-text-4 a oa:Annotation;
+    rdfs:label "White sign at the passage, right half"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2391,388,17,104>;
+    oa:hasBody :BIB.FOT.006222-text-4-body-1, :BIB.FOT.006222-text-4-body-2.
+:BIB.FOT.006222-text-4-body-1 a oa:TextualBody;
+    rdf:value "同春銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006222-text-4-body-2 a oa:TextualBody;
+    rdf:value "Tongchun, silversmith"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2391,388,17,104> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3>.
+:BIB.FOT.006222-text-5 a oa:Annotation;
+    rdfs:label "White sign at the passage, left half (first character uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2373,394,19,99>;
+    oa:hasBody :BIB.FOT.006222-text-5-body-1, :BIB.FOT.006222-text-5-body-2.
+:BIB.FOT.006222-text-5-body-1 a oa:TextualBody;
+    rdf:value "[厚]和銀[樓]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006222-text-5-body-2 a oa:TextualBody;
+    rdf:value "Houhe, silversmith"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2373,394,19,99> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3>.
+:BIB.FOT.006222-text-6 a oa:Annotation;
+    rdfs:label "Pillar of the house at the left (partly uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2140,263,20,141>;
+    oa:hasBody :BIB.FOT.006222-text-6-body-1, :BIB.FOT.006222-text-6-body-2.
+:BIB.FOT.006222-text-6-body-1 a oa:TextualBody;
+    rdf:value "…餅蜜餞…奇味香…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006222-text-6-body-2 a oa:TextualBody;
+    rdf:value "Probably pastry, candied fruit and other delicacies"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3#xywh=2140,263,20,141> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/canvas/13292682800009161?iiifVersion=3>.
 :photograph-BIB.FOT.006223 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -6504,6 +6792,30 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006240-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324280009161/canvas/13293333690009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006240-description-body-1.
+:BIB.FOT.006240-description-body-1 a oa:TextualBody;
+    rdf:value "Brick gate over a rutted road, probably in or near Luoyang after the text above the arch. A person with a stick, children in padded clothes and a horse stand before it. Iron tools lie for sale on the ground at the right."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006240-text-1 a oa:Annotation;
+    rdfs:label "Stone above the arch, right to left (last character partly uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324280009161/canvas/13293333690009161?iiifVersion=3#xywh=2076,324,123,64>;
+    oa:hasBody :BIB.FOT.006240-text-1-body-1, :BIB.FOT.006240-text-1-body-2.
+:BIB.FOT.006240-text-1-body-1 a oa:TextualBody;
+    rdf:value "東都鎖鑰"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006240-text-1-body-2 a oa:TextualBody;
+    rdf:value "Lock and key of the Eastern Capital: the gate that guards the way to it. Eastern Capital is an old name of Luoyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324280009161/canvas/13293333690009161?iiifVersion=3#xywh=2076,324,123,64> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324280009161/canvas/13293333690009161?iiifVersion=3>.
 :photograph-BIB.FOT.006241 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -18693,7 +19005,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291151090009161/canvas/13291151060009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010797-description-body-1.
 :BIB.GLAS.010797-description-body-1 a oa:TextualBody;
-    rdf:value "Busy steps at the river, with shop signs on the wall."@en;
+    rdf:value "Busy steps at the river, with shop signs on a fence at the top. The same steps, seen from close by, are on BIB.FOT.006214 and BIB.FOT.006222."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010797-text-1 a oa:Annotation;

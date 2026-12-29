@@ -8956,7 +8956,7 @@
      },
      "value": {
       "en": [
-       "Busy steps at the river, with shop signs on the wall."
+       "Busy steps at the river, with shop signs on a fence at the top. The same steps, seen from close by, are on BIB.FOT.006214 and BIB.FOT.006222."
       ]
      }
     }
@@ -14465,7 +14465,7 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building, with the full name, is on BIB.FOT.006203",
+         "value": "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006203 and BIB.FOT.006215",
          "language": "en"
         }
        ],
@@ -15309,7 +15309,7 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006194",
+         "value": "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006194 and BIB.FOT.006215",
          "language": "en"
         }
        ],
@@ -16137,6 +16137,328 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Wide steps at a river landing, full of carriers with baskets and buckets. A fence hung with shop signs stands at the top, in front of a building in scaffolding. The same steps, seen from the river and without the scaffolding, are on BIB.GLAS.010797 and BIB.FOT.006133. BIB.FOT.006222 shows them from the side."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign, far left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "浙江天寶銀樓",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Tianbao, silversmith from Zhejiang",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:61.33,62.12,0.87,7.17"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign, left of the middle"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "同春銀樓",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Tongchun, silversmith",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:67.32,54.9,0.77,8.79"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign beside it, partly covered"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "寶[慶]銀樓",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Baoqing, silversmith",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:68.04,54.66,0.82,8.74"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign, middle"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "蔡同泰參號",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Cai Tongtai, ginseng shop",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:69.03,54.07,0.82,9.04"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Tall white sign, middle (partly uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…裕寧波木器",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Ningbo furniture. The first character of the shop name is uncertain",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:70.36,51.12,0.6,9.13"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-6",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Tall white sign, right of the middle"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "劉天保…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Liu Tianbao, name of a shop. The rest is not readable",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:76.55,49.26,1.16,8.35"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-7",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign above the awning"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "浙江益康",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Yikang, from Zhejiang",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:79.13,52.89,1.16,6.38"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-8",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Small white sign (second character uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "義[盛]客棧",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Yisheng inn",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:80.72,50.63,0.87,5.7"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-9",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "義合老棧",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Yihe old inn",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:87.1,48.37,1.21,7.46"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-10",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "眼科",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Eye doctor",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:87.05,55.84,1.3,5.5"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-11",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Tall white sign, right (small characters partly uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "泰記洋行 八音鐘表…洋廣貨 棉紗火柴煤油…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Taiji, foreign goods: musical clocks and watches, goods from abroad and Canton, cotton yarn, matches, kerosene",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:88.26,47.88,1.45,16.7"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#text-12",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Wooden board on the fence, right to left (first character not readable)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…楚",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Chu, the old name of the region of Hubei",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#xywh=pct:81.62,52.01,3.86,4.32"
+      }
+     ]
+    }
    ]
   },
   {
@@ -16176,7 +16498,7 @@
      },
      "value": {
       "en": [
-       "A child in a padded jacket searches the hair of someone who bends over, probably for lice. Another person sleeps on the stones at the right. Behind them are a hut of mats and the house of a trading firm."
+       "A child in a padded jacket searches the hair of someone who bends over, probably for lice. Another person sleeps on the stones at the right. Behind them are a hut of mats and the house of a trading firm, on open ground probably in Hankou."
       ]
      }
     }
@@ -16205,7 +16527,7 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Dashi trading firm. 洋行 is a foreign trading firm, the name can also be read as the Japanese name Oishi",
+         "value": "Oishi & Co., a trading house. A Japanese firm with this name had a shop in the Japanese concession of Hankou before 1937. The same building is on BIB.FOT.006194 and BIB.FOT.006203",
          "language": "en"
         }
        ],
@@ -16768,6 +17090,178 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowd of carriers with poles, buckets and baskets on the wide steps of a river landing. People look out of the windows of the house at the left. Advertisements hang on the wall below, one of them with a pair of eyes. The same steps are on BIB.FOT.006214, BIB.GLAS.010797 and BIB.FOT.006133."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Large white sign, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "晉昌參燕號",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Jinchang, shop for ginseng and bird's nests",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#xywh=pct:86.85,18.98,0.87,9.79"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign beside it, partly covered"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "寶[慶]銀樓",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Baoqing, silversmith",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#xywh=pct:87.71,18.26,0.82,8.64"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign, right, first character cut off"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "[蔡]同泰參號",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Cai Tongtai, ginseng shop",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#xywh=pct:89.02,18.17,0.97,7.73"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign at the passage, right half"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "同春銀樓",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Tongchun, silversmith",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#xywh=pct:82.91,26.76,0.6,7.2"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign at the passage, left half (first character uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "[厚]和銀[樓]",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Houhe, silversmith",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#xywh=pct:82.29,27.14,0.65,6.81"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#text-6",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Pillar of the house at the left (partly uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…餅蜜餞…奇味香…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Probably pastry, candied fruit and other delicacies",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#xywh=pct:74.2,18.17,0.7,9.74"
+      }
+     ]
     }
    ]
   },
@@ -17973,6 +18467,53 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Brick gate over a rutted road, probably in or near Luoyang after the text above the arch. A person with a stick, children in padded clothes and a horse stand before it. Iron tools lie for sale on the ground at the right."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324280009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324280009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Stone above the arch, right to left (last character partly uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "東都鎖鑰",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Lock and key of the Eastern Capital: the gate that guards the way to it. Eastern Capital is an old name of Luoyang",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324280009161/manifest?iiifVersion=3#xywh=pct:71.04,22.41,4.2,4.4"
+      }
+     ]
     }
    ]
   },
@@ -54605,7 +55146,7 @@
      },
      "value": {
       "en": [
-       "Busy steps at the river, with shop signs on the wall."
+       "Busy steps at the river, with shop signs on a fence at the top. The same steps, seen from close by, are on BIB.FOT.006214 and BIB.FOT.006222."
       ]
      }
     }
