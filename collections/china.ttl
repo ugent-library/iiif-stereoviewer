@@ -1599,6 +1599,15 @@
     schema:height 1430;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006072-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292945850009161/canvas/13292960410009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006072-description-body-1.
+:BIB.FOT.006072-description-body-1 a oa:TextualBody;
+    rdf:value "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006073 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1704,6 +1713,15 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006077-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291438470009161/canvas/13291451480009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006077-description-body-1.
+:BIB.FOT.006077-description-body-1 a oa:TextualBody;
+    rdf:value "Theatre in the open air, the same stage as in BIB.FOT.006078. An actor in a long robe stands in front, other actors and helpers sit and stand around. Spectators watch from the ground and from a raised stand at the right; some turn to the camera. The writing on the boards and the cloth on the two front poles is not readable."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006078 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1725,6 +1743,15 @@
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006078-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291350190009161/canvas/13291350150009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006078-description-body-1.
+:BIB.FOT.006078-description-body-1 a oa:TextualBody;
+    rdf:value "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006079 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -15317,6 +15344,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010714-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402910009161/canvas/13292418900009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010714-description-body-1.
+:BIB.GLAS.010714-description-body-1 a oa:TextualBody;
+    rdf:value "Theatre in the open air, the same stage as in BIB.FOT.006078. An actor in a long robe stands in front, other actors and helpers sit and stand around. Spectators watch from the ground and from a raised stand at the right; some turn to the camera. The writing on the boards and the cloth on the two front poles is not readable."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010715 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -15385,6 +15421,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010718-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534240009161/canvas/13291534180009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010718-description-body-1.
+:BIB.GLAS.010718-description-body-1 a oa:TextualBody;
+    rdf:value "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010719 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010719";
     schema:identifier "BIB.GLAS.010719", "archive.ugent.be:B0560F04-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794315";
@@ -15401,6 +15446,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010719-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544820009161/canvas/13292544730009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010719-description-body-1.
+:BIB.GLAS.010719-description-body-1 a oa:TextualBody;
+    rdf:value "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010720 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010720";
     schema:identifier "BIB.GLAS.010720", "archive.ugent.be:B1597A80-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794316";
@@ -17062,6 +17116,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010775-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291092990009161/canvas/13291092920009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010775-description-body-1.
+:BIB.GLAS.010775-description-body-1 a oa:TextualBody;
+    rdf:value "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010776 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010776";
     schema:identifier "BIB.GLAS.010776", "archive.ugent.be:BC8A7242-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794372";
@@ -17078,6 +17141,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010776-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291268070009161/canvas/13291268060009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010776-description-body-1.
+:BIB.GLAS.010776-description-body-1 a oa:TextualBody;
+    rdf:value "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010777 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010777";
     schema:identifier "BIB.GLAS.010777", "archive.ugent.be:BD8A4578-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794373";

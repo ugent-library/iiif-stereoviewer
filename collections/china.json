@@ -4049,6 +4049,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."
+      ]
+     }
+    }
    ]
   },
   {
@@ -4434,6 +4448,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Theatre in the open air, the same stage as in BIB.FOT.006078. An actor in a long robe stands in front, other actors and helpers sit and stand around. Spectators watch from the ground and from a raised stand at the right; some turn to the camera. The writing on the boards and the cloth on the two front poles is not readable."
+      ]
+     }
+    }
    ]
   },
   {
@@ -4522,6 +4550,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."
+      ]
+     }
     }
    ]
   },
@@ -43180,6 +43222,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Theatre in the open air, the same stage as in BIB.FOT.006078. An actor in a long robe stands in front, other actors and helpers sit and stand around. Spectators watch from the ground and from a raised stand at the right; some turn to the camera. The writing on the boards and the cloth on the two front poles is not readable."
+      ]
+     }
+    }
    ]
   },
   {
@@ -43530,6 +43586,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."
+      ]
+     }
+    }
    ]
   },
   {
@@ -43625,6 +43695,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."
+      ]
+     }
     }
    ]
   },
@@ -48761,6 +48845,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."
+      ]
+     }
+    }
    ]
   },
   {
@@ -48856,6 +48954,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."
+      ]
+     }
     }
    ]
   },

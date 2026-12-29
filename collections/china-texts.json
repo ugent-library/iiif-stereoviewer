@@ -297,6 +297,15 @@
    }
   ]
  },
+ "BIB.FOT.006072": {
+  "description": "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."
+ },
+ "BIB.FOT.006077": {
+  "description": "Theatre in the open air, the same stage as in BIB.FOT.006078. An actor in a long robe stands in front, other actors and helpers sit and stand around. Spectators watch from the ground and from a raised stand at the right; some turn to the camera. The writing on the boards and the cloth on the two front poles is not readable."
+ },
+ "BIB.FOT.006078": {
+  "description": "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."
+ },
  "BIB.FOT.006107": {
   "description": "Two bearers carry a closed sedan chair along a wide road with a white fence. A person in a long dark robe walks beside it, a rickshaw follows. Behind them stands a warning sign in two languages.",
   "texts": [
@@ -2760,6 +2769,15 @@
    }
   ]
  },
+ "BIB.GLAS.010714": {
+  "description": "Theatre in the open air, the same stage as in BIB.FOT.006078. An actor in a long robe stands in front, other actors and helpers sit and stand around. Spectators watch from the ground and from a raised stand at the right; some turn to the camera. The writing on the boards and the cloth on the two front poles is not readable."
+ },
+ "BIB.GLAS.010718": {
+  "description": "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."
+ },
+ "BIB.GLAS.010719": {
+  "description": "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."
+ },
  "BIB.GLAS.010721": {
   "description": "Wooden gate at a landing on the river.",
   "texts": [
@@ -3280,6 +3298,12 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010775": {
+  "description": "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."
+ },
+ "BIB.GLAS.010776": {
+  "description": "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."
  },
  "BIB.GLAS.010785": {
   "description": "Fruit seller at a brick building.",
