@@ -548,7 +548,7 @@ function showSource(info) {
   $('name').textContent = info ? (info.name || plain(info.title)) + (number ? ` (no.\u00a0${number.values[0].text})` : '') : '';
   showTexts(info);
   showPlace(info && info.place);
-  showSimilar(info && info.similar);
+  showSimilar(info);
   $('name').hidden = !$('name').textContent;
   if (!info) return;
   const add = (parent, tag, content) => {
@@ -584,7 +584,7 @@ async function loadManifest(ref, page = 1) {
     const image = await download(info.image, ticket);
     info.color = await color;
     const item = await findItem(response.url);
-    if (item) Object.assign(info, { name: item.label, metadata: item.metadata, place: item.place, similar: item.similar });
+    if (item) Object.assign(info, { name: item.label, metadata: item.metadata, place: item.place, twins: item.twins, similar: item.similar });
     if (image && ticket === latest) await load(image, info, ticket);
   } catch (error) {
     if (ticket !== latest) return;
@@ -630,10 +630,19 @@ function showItem(item) {
   return li;
 }
 
-function showSimilar(ids) {
-  const items = (ids || []).map(id => collection.items.find(i => i.id === id)).filter(Boolean);
+function showTwin(item) {
+  const li = showItem(item), number = item.metadata.find(m => m.label === PLATE_NUMBER);
+  const small = document.createElement('small');
+  small.textContent = 'Same photograph' + (number ? `, no.\u00a0${number.values[0].text}` : '');
+  li.firstChild.append(small);
+  return li;
+}
+
+function showSimilar(info) {
+  const find = ids => (ids || []).map(id => collection.items.find(i => i.id === id)).filter(Boolean);
+  const twins = find(info && info.twins), items = [...twins, ...find(info && info.similar)];
   $('similar').hidden = $('alike').hidden = $('compare').hidden = !items.length;
-  for (const box of [$('similar'), $('alike')]) box.lastElementChild.replaceChildren(...items.map(showItem));
+  for (const box of [$('similar'), $('alike')]) box.lastElementChild.replaceChildren(...items.map(i => twins.includes(i) ? showTwin(i) : showItem(i)));
   $('alike').scrollTop = 0;
   showPanel();
 }

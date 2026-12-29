@@ -12,13 +12,14 @@ made from the images in <directory> and stored in a directory next to the
 collection. Color layers written by make-colors are linked as well. The collection
 links to the manifests for the images themselves.
 
-Four optional files next to the collection add to the images:
+Five optional files next to the collection add to the images:
   <collection>-numbers.tsv   image, number written on the plate, remark
   <collection>-texts.json    descriptions and texts that can be read in the image,
                              region is [left, top, width, height] in percent of the scan
   <collection>-places.json   places with their images and reference links,
                              point is [longitude, latitude]
   <collection>-similar.json  similar scenes per image, written by make-similar
+  <collection>-twins.json    lists of images that are prints of the same photograph
 `;
 
 const KINDS = { GLAS: 'Glass plate', FOT: 'Photo on card' };
@@ -91,6 +92,7 @@ async function main() {
   const places = new Map(readOptional(beside('-places.json'), JSON.parse, []).flatMap(p => p.images.map(image => [image, p])));
 
   const similar = readOptional(beside('-similar.json'), JSON.parse, {});
+  const twins = new Map(readOptional(beside('-twins.json'), JSON.parse, []).flatMap(group => group.map(name => [name, group.filter(n => n !== name)])));
 
   const lines = fs.readFileSync(path.join(directory, 'list.tsv'), 'utf8').split('\n').filter(Boolean).map(line => line.split('\t'));
   const ids = new Map(lines.map(([file, id]) => [path.parse(file).name, id]));
@@ -108,10 +110,11 @@ async function main() {
     if (fs.existsSync(path.join(path.dirname(output), color))) {
       item.seeAlso = [{ id: color, type: 'Image', format: 'image/jpeg', profile: 'https://github.com/ugent-library/iiif-stereoviewer#color-layer' }];
     }
-    const alike = (similar[label] || []).filter(name => ids.has(name));
-    if (alike.length) {
-      item.seeAlso = [...item.seeAlso || [], ...alike.map(name => ({
-        id: ids.get(name), type: 'Manifest', label: { none: [name] }, profile: 'https://github.com/ugent-library/iiif-stereoviewer#similar',
+    const same = twins.get(label) || [], alike = (similar[label] || []).filter(name => !same.includes(name));
+    const links = [...same.map(name => [name, 'twin']), ...alike.map(name => [name, 'similar'])].filter(([name]) => ids.has(name));
+    if (links.length) {
+      item.seeAlso = [...item.seeAlso || [], ...links.map(([name, profile]) => ({
+        id: ids.get(name), type: 'Manifest', label: { none: [name] }, profile: `https://github.com/ugent-library/iiif-stereoviewer#${profile}`,
       }))];
     }
     const metadata = makeMetadata(numbers.get(label), texts[label]);
