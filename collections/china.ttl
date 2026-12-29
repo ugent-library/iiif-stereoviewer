@@ -7923,6 +7923,30 @@
     schema:height 1458;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006282-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275570009161/canvas/13292286320009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006282-description-body-1.
+:BIB.FOT.006282-description-body-1 a oa:TextualBody;
+    rdf:value "Temple altar with two seated gods with fierce painted faces, under an arch of clouds. Two smaller figures sit at their feet and attendants stand at both sides. The wall behind them is cracked. The temple and the gods are not identified."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006282-text-1 a oa:Annotation;
+    rdfs:label "Paper on the altar table, right to left (first character not readable, second uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275570009161/canvas/13292286320009161?iiifVersion=3#xywh=2100,999,104,35>;
+    oa:hasBody :BIB.FOT.006282-text-1-body-1, :BIB.FOT.006282-text-1-body-2.
+:BIB.FOT.006282-text-1-body-1 a oa:TextualBody;
+    rdf:value "…[和]造化"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006282-text-1-body-2 a oa:TextualBody;
+    rdf:value "Zaohua is creation, or the power of nature that makes and changes all things. The second character probably means harmony"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275570009161/canvas/13292286320009161?iiifVersion=3#xywh=2100,999,104,35> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275570009161/canvas/13292286320009161?iiifVersion=3>.
 :photograph-BIB.FOT.006283 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -8046,6 +8070,15 @@
     schema:height 1462;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006288-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290934260009161/canvas/13290934200009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006288-description-body-1.
+:BIB.FOT.006288-description-body-1 a oa:TextualBody;
+    rdf:value "Temple statues: an official with a tablet, a winged figure with fangs and claws whose right hand is broken off, and a guardian in armor. A European with a beard, a cap and a cigarette sits in front, with a stick and a small book or paper. BIB.FOT.006289 was probably taken in the same temple, with a person in other clothes in front."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006289 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -8067,6 +8100,15 @@
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006289-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/canvas/13291095880009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006289-description-body-1.
+:BIB.FOT.006289-description-body-1 a oa:TextualBody;
+    rdf:value "Temple statues: a winged figure with claws, a guardian in armor with a raised fist, an official with a tablet and an attendant behind an altar. A European with a beard, a cap and gloves sits in front. BIB.FOT.006288 was probably taken in the same temple, with a person in other clothes in front."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006290 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -8746,6 +8788,60 @@
     schema:height 1438;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006316-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/canvas/13291011410009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006316-description-body-1.
+:BIB.FOT.006316-description-body-1 a oa:TextualBody;
+    rdf:value "Altar of the laughing Buddha Maitreya, a shining statue with a bare belly behind open curtains. Incense burners, bowls and candle stands are on the tables. The photograph was taken in 1905 or later: a paper strip on the curtain has the date. The temple is not identified."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006316-text-1 a oa:Annotation;
+    rdfs:label "Board at the right, first line of the couplet"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/canvas/13291011410009161?iiifVersion=3#xywh=2425,321,46,498>;
+    oa:hasBody :BIB.FOT.006316-text-1-body-1, :BIB.FOT.006316-text-1-body-2.
+:BIB.FOT.006316-text-1-body-1 a oa:TextualBody;
+    rdf:value "長笑豈無因因爾所行皆可笑"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006316-text-1-body-2 a oa:TextualBody;
+    rdf:value "Could he always laugh without a reason? The reason is that all you do is laughable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/canvas/13291011410009161?iiifVersion=3#xywh=2425,321,46,498> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/canvas/13291011410009161?iiifVersion=3>.
+:BIB.FOT.006316-text-2 a oa:Annotation;
+    rdfs:label "Board at the left, second line of the couplet"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/canvas/13291011410009161?iiifVersion=3#xywh=1900,333,44,493>;
+    oa:hasBody :BIB.FOT.006316-text-2-body-1, :BIB.FOT.006316-text-2-body-2.
+:BIB.FOT.006316-text-2-body-1 a oa:TextualBody;
+    rdf:value "能容須大度度人直往且從容"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006316-text-2-body-2 a oa:TextualBody;
+    rdf:value "To bear all things takes a great heart. He leads people across, straight on and yet at ease"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/canvas/13291011410009161?iiifVersion=3#xywh=1900,333,44,493> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/canvas/13291011410009161?iiifVersion=3>.
+:BIB.FOT.006316-text-3 a oa:Annotation;
+    rdfs:label "Paper strip on the right curtain, partly in a fold"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/canvas/13291011410009161?iiifVersion=3#xywh=2349,316,38,251>;
+    oa:hasBody :BIB.FOT.006316-text-3-body-1, :BIB.FOT.006316-text-3-body-2.
+:BIB.FOT.006316-text-3-body-1 a oa:TextualBody;
+    rdf:value "光緒三拾一年歲乙巳…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006316-text-3-body-2 a oa:TextualBody;
+    rdf:value "31st year of the Guangxu emperor, the year yisi: 1905"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/canvas/13291011410009161?iiifVersion=3#xywh=2349,316,38,251> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/canvas/13291011410009161?iiifVersion=3>.
 :photograph-BIB.FOT.006317 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;

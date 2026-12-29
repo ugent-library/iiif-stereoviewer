@@ -21967,6 +21967,53 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Temple altar with two seated gods with fierce painted faces, under an arch of clouds. Two smaller figures sit at their feet and attendants stand at both sides. The wall behind them is cracked. The temple and the gods are not identified."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275570009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275570009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Paper on the altar table, right to left (first character not readable, second uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…[和]造化",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Zaohua is creation, or the power of nature that makes and changes all things. The second character probably means harmony",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275570009161/manifest?iiifVersion=3#xywh=pct:72.1,68.55,3.57,2.41"
+      }
+     ]
+    }
    ]
   },
   {
@@ -22241,6 +22288,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Temple statues: an official with a tablet, a winged figure with fangs and claws whose right hand is broken off, and a guardian in armor. A European with a beard, a cap and a cigarette sits in front, with a stick and a small book or paper. BIB.FOT.006289 was probably taken in the same temple, with a person in other clothes in front."
+      ]
+     }
+    }
    ]
   },
   {
@@ -22319,6 +22380,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Temple statues: a winged figure with claws, a guardian in armor with a raised fist, an official with a tablet and an attendant behind an altar. A European with a beard, a cap and gloves sits in front. BIB.FOT.006288 was probably taken in the same temple, with a person in other clothes in front."
+      ]
+     }
     }
    ]
   },
@@ -24216,6 +24291,103 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Altar of the laughing Buddha Maitreya, a shining statue with a bare belly behind open curtains. Incense burners, bowls and candle stands are on the tables. The photograph was taken in 1905 or later: a paper strip on the curtain has the date. The temple is not identified."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board at the right, first line of the couplet"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "長笑豈無因因爾所行皆可笑",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Could he always laugh without a reason? The reason is that all you do is laughable",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/manifest?iiifVersion=3#xywh=pct:83.98,22.35,1.59,34.6"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board at the left, second line of the couplet"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "能容須大度度人直往且從容",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "To bear all things takes a great heart. He leads people across, straight on and yet at ease",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/manifest?iiifVersion=3#xywh=pct:65.78,23.13,1.54,34.31"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Paper strip on the right curtain, partly in a fold"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "光緒三拾一年歲乙巳…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "31st year of the Guangxu emperor, the year yisi: 1905",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/manifest?iiifVersion=3#xywh=pct:81.35,21.96,1.33,17.45"
+      }
+     ]
     }
    ]
   },
