@@ -557,6 +557,7 @@ function showSource(info) {
     return parent.appendChild(e);
   };
   const link = (parent, content, href) => Object.assign(add(parent, 'a', content), { href, target: '_blank', rel: 'noopener' });
+  if (info.name) add(box, 'strong', $('name').textContent).after(' ');
   link(box, plain(info.title) || 'Source', info.link);
   const [first, ...rest] = plain(info.rights).split(/\r?\n/);
   if (!first && !info.license) return;
