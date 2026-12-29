@@ -15,18 +15,19 @@ const HINTS = {
 const DEFAULT_SPEED = { wiggle: 3, smooth: 0.7 };
 
 const state = {
-  card: null, rects: null, detected: true, mode: 'smooth', view: 'smooth', color: false, layer: null, reading: false, mapped: true, place: null, region: null, spot: null, swap: false, mirror: false,
+  card: null, rects: null, detected: true, mode: 'smooth', view: 'smooth', color: false, layer: null, panel: null, mapped: true, place: null, region: null, spot: null, swap: false, mirror: false,
   speed: { ...DEFAULT_SPEED }, w: 0, h: 0, near: 0, far: 0, look: 0, target: 0, dirty: false,
 };
 
 // --- Settings ---
 
 const STORE = 'iiif-stereoviewer';
+const PANELS = { texts: 'read', alike: 'compare' }; // side panels of the full screen, with their buttons
 const SLIDERS = ['depth', 'focus', 'size'];
 
 // Storage may be blocked, the settings then last as long as the page.
 function saveSettings() {
-  const settings = { view: state.view, color: state.color, reading: state.reading, mapped: state.mapped, speed: state.speed };
+  const settings = { view: state.view, color: state.color, panel: state.panel, mapped: state.mapped, speed: state.speed };
   for (const id of SLIDERS) settings[id] = $(id).value;
   try { localStorage.setItem(STORE, JSON.stringify(settings)); } catch (error) { /* not remembered */ }
 }
@@ -37,7 +38,7 @@ function restoreSettings() {
   if (!settings) return;
   if (HINTS[settings.view] && settings.view !== 'crop') state.view = settings.view;
   state.color = settings.color === true;
-  state.reading = settings.reading === true;
+  if (PANELS[settings.panel]) state.panel = settings.panel;
   state.mapped = settings.mapped !== false;
   for (const mode in DEFAULT_SPEED) {
     const speed = settings.speed && Number(settings.speed[mode]);
@@ -453,7 +454,7 @@ function showTexts(info) {
   const texts = (info && info.metadata || []).filter(m => m.label !== PLATE_NUMBER);
   state.region = state.spot = null;
   for (const box of [$('texts'), $('about').lastElementChild]) {
-    box.className = 'texts';
+    box.classList.add('texts');
     box.scrollTop = 0;
     box.replaceChildren(...texts.map(({ label, values, region }) => {
       const p = document.createElement(region ? 'button' : 'p'), small = document.createElement('small');
@@ -474,7 +475,7 @@ function showTexts(info) {
     box.append(warning);
   }
   $('read').hidden = $('texts').hidden = $('about').hidden = !texts.length;
-  showReading();
+  showPanel();
 }
 
 const SVG = 'http://www.w3.org/2000/svg';
@@ -522,7 +523,7 @@ function placeMap(width, height) {
   const stage = $('stage'), full = document.fullscreenElement === stage, wanted = wantsMap();
   const pad = getComputedStyle(stage), [left, right, top, bottom] = ['Left', 'Right', 'Top', 'Bottom'].map(side => parseFloat(pad[`padding${side}`]));
   const beside = stage.clientWidth >= WIDE && left + (stage.clientWidth - left - right - width) / 2 >= MAP_SPACE;
-  const under = full && !state.reading && stage.clientHeight > stage.clientWidth
+  const under = full && !stage.classList.contains('reading') && stage.clientHeight > stage.clientWidth
     && bottom + (stage.clientHeight - top - bottom - height) / 2 >= 230;
   $('map').hidden = !wanted || !(beside || under);
   $('map').classList.toggle('under', !beside);
@@ -530,9 +531,13 @@ function placeMap(width, height) {
   $('texts').firstElementChild.hidden = !wanted || beside;
 }
 
-function showReading() {
-  $('read').setAttribute('aria-pressed', state.reading);
-  $('stage').classList.toggle('reading', state.reading && !$('texts').hidden);
+// One side panel at a time. The choice stays when an image has nothing to show in it.
+function showPanel() {
+  for (const [panel, button] of Object.entries(PANELS)) {
+    $(button).setAttribute('aria-pressed', state.panel === panel);
+    $(panel).classList.toggle('open', state.panel === panel);
+  }
+  $('stage').classList.toggle('reading', !!state.panel && !$(state.panel).hidden);
 }
 
 function showSource(info) {
@@ -626,8 +631,10 @@ function showItem(item) {
 
 function showSimilar(ids) {
   const items = (ids || []).map(id => collection.items.find(i => i.id === id)).filter(Boolean);
-  $('similar').hidden = !items.length;
-  $('similar').lastElementChild.replaceChildren(...items.map(showItem));
+  $('similar').hidden = $('alike').hidden = $('compare').hidden = !items.length;
+  for (const box of [$('similar'), $('alike')]) box.lastElementChild.replaceChildren(...items.map(showItem));
+  $('alike').scrollTop = 0;
+  showPanel();
 }
 
 function manifestLink(ref) {
@@ -676,7 +683,7 @@ async function loadCollection(url) {
   }
 }
 
-for (const box of [$('items'), $('similar')]) box.addEventListener('click', e => {
+for (const box of [$('items'), $('similar'), $('alike')]) box.addEventListener('click', e => {
   const a = e.target.closest('a');
   if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault();
@@ -888,9 +895,9 @@ $('color').addEventListener('click', () => {
   showColor();
   saveSettings();
 });
-$('read').addEventListener('click', () => {
-  state.reading = !state.reading;
-  showReading();
+for (const [panel, button] of Object.entries(PANELS)) $(button).addEventListener('click', () => {
+  state.panel = state.panel === panel ? null : panel;
+  showPanel();
   layout();
   saveSettings();
 });
