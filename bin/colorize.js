@@ -219,18 +219,22 @@ async function openModel(ort) {
   return ort.InferenceSession.create(await fetchModel(MODEL), { logSeverityLevel: 3 });
 }
 
-// Returns the frames of the two photos and their predicted colors.
-async function colorize(sharp, ort, session, card, { detail = false, tints = [] } = {}) {
+async function frames(sharp, card) {
   const { width, height } = card.info;
   const w = Math.min(700, width);
   const whole = await gray(sharp, card, { x: 0, y: 0, w: width, h: height }, w, Math.round(w * height / width));
   const found = Stereo.findPhotos(whole);
   if (!found.detected) console.error('No separate photos found, using the left and right half.');
   const up = width / w;
-  const rects = [found.left, found.right].map(r => {
+  return [found.left, found.right].map(r => {
     const x = Math.floor(r.x * up), y = Math.floor(r.y * up);
     return { x, y, w: Math.min(width - x, Math.round(r.w * up)), h: Math.min(height - y, Math.round(r.h * up)) };
   });
+}
+
+// Returns the frames of the two photos and their predicted colors.
+async function colorize(sharp, ort, session, card, { detail = false, tints = [] } = {}) {
+  const rects = await frames(sharp, card);
 
   const guess = async look => {
     const colors = [];
@@ -292,7 +296,7 @@ async function main() {
   console.log(output);
 }
 
-module.exports = { readCard, openModel, colorize, paint };
+module.exports = { SIZE, readCard, openModel, colorize, frames, gray, lightness, paint, sample };
 
 if (require.main === module) main().catch(error => {
   console.error(`colorize: ${error.message}`);

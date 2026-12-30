@@ -113,6 +113,13 @@ bin/make-colors.js images/china collections/china.json
 bin/make-collection.js images/china collections/china.json
 ```
 
+Existing layers are skipped. A print can also get the colors of the glass plate of the same photograph, which is often sharper:
+
+```
+rm collections/china-color/BIB.FOT.006362.jpg
+bin/make-colors.js --from BIB.GLAS.010733 images/china collections/china.json BIB.FOT.006362
+```
+
 ## Coloring a card
 
 ```
