@@ -139,6 +139,13 @@
 :place-qingchuan-pavilion-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5587;
     schema:longitude 114.2798.
+:place-views-from-tortoise-hill-hanyang-wuhan a schema:Place;
+    schema:name "Views from Tortoise Hill, Hanyang (Wuhan)"@en;
+    schema:description "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."@en;
+    schema:geo :place-views-from-tortoise-hill-hanyang-wuhan-point.
+:place-views-from-tortoise-hill-hanyang-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5541;
+    schema:longitude 114.2783.
 :place-wuying-pagoda-wuchang-wuhan a schema:Place;
     schema:name "Wuying pagoda, Wuchang (Wuhan)"@en;
     schema:description "Stone pagoda of 1270, on its first site at the foot of Hongshan hill. Moved in 1963."@en;
@@ -3880,6 +3887,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-views-from-tortoise-hill-hanyang-wuhan;
     schema:workExample :BIB.FOT.006149, :BIB.GLAS.010604.
 :BIB.FOT.006149 a schema:VisualArtwork;
     schema:name "BIB.FOT.006149";
@@ -3975,6 +3983,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-views-from-tortoise-hill-hanyang-wuhan;
     schema:workExample :BIB.FOT.006153, :BIB.GLAS.010602.
 :BIB.FOT.006153 a schema:VisualArtwork;
     schema:name "BIB.FOT.006153";
@@ -13623,6 +13632,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-views-from-tortoise-hill-hanyang-wuhan;
     schema:workExample :BIB.GLAS.010600.
 :BIB.GLAS.010600 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010600";

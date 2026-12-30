@@ -10709,7 +10709,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023430009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023430009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Views from Tortoise Hill, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        588,
+        1174
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2783,
+        30.5541
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292054620009161/manifest?iiifVersion=3",
@@ -11081,7 +11116,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292036770009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292036770009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Views from Tortoise Hill, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        588,
+        1174
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2783,
+        30.5541
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291435540009161/manifest?iiifVersion=3",
@@ -37054,7 +37124,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292343270009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292343270009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Views from Tortoise Hill, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        588,
+        1174
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2783,
+        30.5541
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291809700009161/manifest?iiifVersion=3",
@@ -37150,7 +37255,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291953160009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291953160009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Views from Tortoise Hill, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        588,
+        1174
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2783,
+        30.5541
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293434380009161/manifest?iiifVersion=3",
@@ -37394,7 +37534,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291272690009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291272690009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Views from Tortoise Hill, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        588,
+        1174
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2783,
+        30.5541
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293077800009161/manifest?iiifVersion=3",

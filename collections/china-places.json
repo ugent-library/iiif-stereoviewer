@@ -329,6 +329,28 @@
   ]
  },
  {
+  "name": "Views from Tortoise Hill, Hanyang (Wuhan)",
+  "note": "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion.",
+  "point": [
+   114.2783,
+   30.5541
+  ],
+  "area": "Hanyang",
+  "map": [
+   588,
+   1174
+  ],
+  "within": 400,
+  "images": [
+   "BIB.GLAS.010600",
+   "BIB.GLAS.010602",
+   "BIB.FOT.006153",
+   "BIB.GLAS.010604",
+   "BIB.FOT.006149"
+  ],
+  "links": []
+ },
+ {
   "name": "Wuying pagoda, Wuchang (Wuhan)",
   "wikidata": "Q15938261",
   "note": "Stone pagoda of 1270, on its first site at the foot of Hongshan hill. Moved in 1963.",
