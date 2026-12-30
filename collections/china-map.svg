@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="30 38 1532 1946" data-meter="0.174">
-<title>Hankou, Hanyang and Wuchang in 1915</title>
+<title>Hankou, Hanyang and Wuchang</title>
 <desc>Drawn after the map of Hankow in An Official Guide to Eastern Asia, volume IV, Imperial Japanese Government Railways, Tokyo, 1915 (public domain).</desc>
 <style>
 svg { background: #1b1714; }
@@ -17,6 +17,7 @@ text { fill: #b3a38d; font: 27px system-ui, sans-serif; }
 .town { fill: #efe4d2; font-size: 38px; font-weight: 600; text-anchor: middle; }
 .water { font-style: italic; font-size: 32px; text-anchor: middle; }
 .sight { font-size: 20px; text-anchor: middle; }
+a text { fill: #d9a45b; text-decoration: underline; }
 .main { fill: #efe4d2; font-size: 46px; font-weight: 600; }
 </style>
 <path class="frame" d="M30 38H1562V1984H30Z"/>
@@ -37,13 +38,12 @@ text { fill: #b3a38d; font: 27px system-ui, sans-serif; }
 <path class="rail" d="M30 699L70 701L150 703.5L220 703.5L270 700L345 689L400 675L495 640L570 605L640 570L673 547L723 513L773 475L807 447L857 400L917 347L950 298L1000 227L1055 152L1107 80L1143 38M917 347L933 340L950 342L973 355L1013 385M1107 82L1105 113L1110 143L1127 185M362 1040L392 1052L413 1078L470 1089L527 1098L613 1113L647 1127"/>
 <g class="legend">
 <text class="main" x="66" y="120">Hankou, Hanyang and</text>
-<text class="main" x="66" y="176">Wuchang in 1915</text>
+<text class="main" x="66" y="176">Wuchang</text>
 <text x="66" y="232">Today the city of Wuhan</text>
 <path class="scale" d="M66 292V304H247V292M156.5 304V298"/>
 <text x="66" y="338">0</text>
 <text x="247" y="338" text-anchor="middle">1 km</text>
-<text x="66" y="412">Drawn after An Official Guide</text>
-<text x="66" y="446">to Eastern Asia, Tokyo, 1915</text>
+<a href="https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg"><text x="66" y="412">Based on a map from 1915</text></a>
 </g>
 <text class="town" x="330" y="840">Hankou</text>
 <text class="town" x="385" y="1400">Hanyang</text>

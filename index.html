@@ -106,6 +106,7 @@
   #chart .sight { font-size: calc(12px * var(--scale)); stroke-width: calc(4px * var(--scale)); text-anchor: middle; }
   #chart .legend text { stroke: none; font-size: 27px; }
   #chart .legend .main { fill: var(--ink); font-size: 46px; font-weight: 600; }
+  #chart a text { fill: var(--accent); text-decoration: underline; pointer-events: auto; }
   #chart .around { fill: var(--accent); opacity: .13; pointer-events: none; }
   #chart .dot { cursor: pointer; }
   #chart .dot circle { fill: var(--accent); stroke: var(--bg); stroke-width: 2; }
@@ -214,6 +215,7 @@
   #glasses { min-height: 44px; padding: 0 8px; border: 1px solid #54483d; border-radius: 8px; background: #372f28; color: var(--ink); font: inherit; }
   label.slider input { width: 110px; min-height: 32px; accent-color: var(--accent); }
   #hint { margin: 0 auto 8px; max-width: 42rem; text-align: center; color: var(--dim); font-size: .875rem; }
+  #hint a { color: var(--accent); }
   #hint:empty { margin: 0; }
   @media (max-width: 600px) {
     #modes { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; }

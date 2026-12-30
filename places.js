@@ -15,9 +15,13 @@
     return e;
   }
 
-  // Drawings may come from elsewhere: only shapes and texts are taken over, no scripts or links.
+  // Drawings may come from elsewhere: only shapes, texts and links to https are taken over, no scripts.
   function copy(from, to) {
     for (const e of from.children) {
+      if (e.localName === 'a' && /^https:\/\//.test(e.getAttribute('href'))) {
+        copy(e, draw(to, 'a', { href: e.getAttribute('href'), target: '_blank', rel: 'noopener' }));
+        continue;
+      }
       if (!SHAPES.includes(e.localName)) continue;
       const shape = draw(to, e.localName, {}, e.localName === 'text' ? e.textContent : '');
       for (const name of ATTRIBUTES) if (e.hasAttribute(name)) shape.setAttribute(name, e.getAttribute(name));
@@ -217,7 +221,7 @@
 
     const held = new Map();
     svg.addEventListener('pointerdown', e => {
-      if (e.target.closest('.dot')) return;
+      if (e.target.closest('.dot, a')) return;
       goal = null;
       flight++;
       svg.classList.remove('moving');

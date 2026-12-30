@@ -921,7 +921,13 @@ async function showMap(name = null) {
   if (ticket !== latest) return;
   const place = places.find(p => p.name === name) || null;
   showSpot(place);
-  if (townMap) townMap.choose(place);
+  if (!townMap) return;
+  townMap.choose(place);
+  const source = $('chart').querySelector('.legend a');
+  if (!source) return;
+  const link = Object.assign(document.createElement('a'), { textContent: source.textContent, href: source.getAttribute('href'), target: '_blank', rel: 'noopener' });
+  hint('Choose a place on the map or in the list. The numbers count the images. ');
+  $('hint').append(link, '.');
 }
 
 function hideMap() {

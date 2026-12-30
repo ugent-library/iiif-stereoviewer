@@ -103,13 +103,13 @@ A collection with a map opens with it. Each dot is a place, with the number of i
 http://localhost:8000/?place=Dazhimen station, Hankou (Wuhan)
 ```
 
-The map of Souvenirs de Chine is `collections/china-map.svg`, drawn after a map of 1915. The positions are in `collections/china-places.json`:
+The map of Souvenirs de Chine is `collections/china-map.svg`, based on a [map from 1915](https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg). The positions are in `collections/china-places.json`:
 
 - `map`: position on the drawing, `[x, y]`
 - `within`: how many meters the place may be off, if the position is an estimate
 - `area`: heading in the list. Places without `map` are listed, but not drawn
 
-The viewer takes only shapes and texts from the drawing. It styles them by class: `bank`, `depth`, `street`, `road`, `wall`, `rail`, `ties`, `hill`, `house`, `frame`, `town`, `water`, `sight` and `legend`. A `sight` is a name without images, shown when there is room. `data-meter` is the length of a meter on the drawing. Run `bin/make-collection.js` after a change of the positions.
+The viewer takes only shapes, texts and `https` links from the drawing. It styles them by class: `bank`, `depth`, `street`, `road`, `wall`, `rail`, `ties`, `hill`, `house`, `frame`, `town`, `water`, `sight` and `legend`. A `sight` is a name without images, shown when there is room. `data-meter` is the length of a meter on the drawing. Run `bin/make-collection.js` after a change of the positions.
 
 ## Similar scenes
 
