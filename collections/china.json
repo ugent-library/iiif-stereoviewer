@@ -39999,8 +39999,67 @@
        "271"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Blast furnace plant of the Hanyang Iron and Steel Works, with four hot blast stoves behind a bridge for the ore. At the left the hall of the steel works, partly an open frame. A man with a bowler hat and a watch chain stands in front, among heaps of broken stone."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292970360009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292970360009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hanyang Iron and Steel Works, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        490,
+        1080
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "Recognized on photographs of 1906 and May 1907 in the journal Stahl und Eisen. The article is by a former chief engineer of the works. It says that engineers and foremen of a large Belgian company had put the works into operation in the 1890s."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://delibra.bg.polsl.pl//Content/14268/no1.pdf",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Stahl und Eisen, 1 January 1908, pages 1-3 (German)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2726,
+        30.5591
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292899910009161/manifest?iiifVersion=3",

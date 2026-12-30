@@ -351,6 +351,29 @@
   "links": []
  },
  {
+  "name": "Hanyang Iron and Steel Works, Hanyang (Wuhan)",
+  "note": "Recognized on photographs of 1906 and May 1907 in the journal Stahl und Eisen. The article is by a former chief engineer of the works. It says that engineers and foremen of a large Belgian company had put the works into operation in the 1890s.",
+  "point": [
+   114.2726,
+   30.5591
+  ],
+  "area": "Hanyang",
+  "map": [
+   490,
+   1080
+  ],
+  "within": 400,
+  "images": [
+   "BIB.GLAS.010627"
+  ],
+  "links": [
+   {
+    "label": "Stahl und Eisen, 1 January 1908, pages 1-3 (German)",
+    "url": "https://delibra.bg.polsl.pl//Content/14268/no1.pdf"
+   }
+  ]
+ },
+ {
   "name": "Wuying pagoda, Wuchang (Wuhan)",
   "wikidata": "Q15938261",
   "note": "Stone pagoda of 1270, on its first site at the foot of Hongshan hill. Moved in 1963.",

@@ -146,6 +146,14 @@
 :place-views-from-tortoise-hill-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5541;
     schema:longitude 114.2783.
+:place-hanyang-iron-and-steel-works-hanyang-wuhan a schema:Place;
+    schema:name "Hanyang Iron and Steel Works, Hanyang (Wuhan)"@en;
+    schema:description "Recognized on photographs of 1906 and May 1907 in the journal Stahl und Eisen. The article is by a former chief engineer of the works. It says that engineers and foremen of a large Belgian company had put the works into operation in the 1890s."@en;
+    schema:geo :place-hanyang-iron-and-steel-works-hanyang-wuhan-point;
+    rdfs:seeAlso <https://delibra.bg.polsl.pl//Content/14268/no1.pdf>.
+:place-hanyang-iron-and-steel-works-hanyang-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5591;
+    schema:longitude 114.2726.
 :place-wuying-pagoda-wuchang-wuhan a schema:Place;
     schema:name "Wuying pagoda, Wuchang (Wuhan)"@en;
     schema:description "Stone pagoda of 1270, on its first site at the foot of Hongshan hill. Moved in 1963."@en;
@@ -14365,6 +14373,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-hanyang-iron-and-steel-works-hanyang-wuhan;
     schema:workExample :BIB.GLAS.010627.
 :BIB.GLAS.010627 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010627";
@@ -14385,6 +14394,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010627-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292970360009161/canvas/13292954430009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010627-description-body-1.
+:BIB.GLAS.010627-description-body-1 a oa:TextualBody;
+    rdf:value "Blast furnace plant of the Hanyang Iron and Steel Works, with four hot blast stoves behind a bridge for the ore. At the left the hall of the steel works, partly an open frame. A man with a bowler hat and a watch chain stands in front, among heaps of broken stone."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010628 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
