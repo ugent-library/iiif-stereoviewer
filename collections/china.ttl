@@ -323,8 +323,29 @@
     schema:description "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."@en;
     schema:geo :place-river-bank-below-the-bund-hankou-wuhan-point.
 :place-river-bank-below-the-bund-hankou-wuhan-point a schema:GeoCoordinates;
-    schema:latitude 30.583;
-    schema:longitude 114.2941.
+    schema:latitude 30.5839;
+    schema:longitude 114.294.
+:place-river-bank-british-concession-hankou-wuhan a schema:Place;
+    schema:name "River bank, British concession, Hankou (Wuhan)"@en;
+    schema:description "Looks north. The house with the shutters is the second house of BIB.GLAS.010696: a side with shuttered windows, one arch at the corner and a row of arches along the river."@en;
+    schema:geo :place-river-bank-british-concession-hankou-wuhan-point.
+:place-river-bank-british-concession-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5802;
+    schema:longitude 114.2927.
+:place-river-bank-near-the-yokohama-specie-bank-hankou-wuhan a schema:Place;
+    schema:name "River bank near the Yokohama Specie Bank, Hankou (Wuhan)"@en;
+    schema:description "Probably here: the house with the columns looks like the tall house to the north of the bank on BIB.GLAS.010606."@en;
+    schema:geo :place-river-bank-near-the-yokohama-specie-bank-hankou-wuhan-point.
+:place-river-bank-near-the-yokohama-specie-bank-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5825;
+    schema:longitude 114.2934.
+:place-river-bank-looking-south-hankou-wuhan a schema:Place;
+    schema:name "River bank, looking south, Hankou (Wuhan)"@en;
+    schema:description "The row of houses of BIB.GLAS.010606 from the other side: the house with seven arches in front, the pointed gables of the Yokohama Specie Bank far away."@en;
+    schema:geo :place-river-bank-looking-south-hankou-wuhan-point.
+:place-river-bank-looking-south-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5855;
+    schema:longitude 114.2947.
 :place-old-custom-house-hankou-wuhan a schema:Place;
     schema:name "Old Custom House, Hankou (Wuhan)"@en;
     schema:description "Very probably this building, recognized on a photograph of November 1911, beside the Imperial Post Office. The map of 1915 prints the post office here, but the Custom House about 300 m to the south."@en;
@@ -454,7 +475,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
+    schema:contentLocation :place-river-bank-near-the-yokohama-specie-bank-hankou-wuhan;
     schema:workExample :BIB.FOT.006030, :BIB.GLAS.010799.
 :BIB.FOT.006030 a schema:VisualArtwork;
     schema:name "BIB.FOT.006030";
@@ -581,7 +602,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
+    schema:contentLocation :place-river-bank-british-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006036, :BIB.GLAS.010803.
 :BIB.FOT.006036 a schema:VisualArtwork;
     schema:name "BIB.FOT.006036";
@@ -603,7 +624,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
+    schema:contentLocation :place-river-bank-british-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006037, :BIB.GLAS.010798.
 :BIB.FOT.006037 a schema:VisualArtwork;
     schema:name "BIB.FOT.006037";
@@ -688,7 +709,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
+    schema:contentLocation :place-river-bank-looking-south-hankou-wuhan;
     schema:workExample :BIB.FOT.006041, :BIB.GLAS.010819.
 :BIB.FOT.006041 a schema:VisualArtwork;
     schema:name "BIB.FOT.006041";

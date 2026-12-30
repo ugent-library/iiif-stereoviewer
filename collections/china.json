@@ -165,26 +165,26 @@
       "properties": {
        "label": {
         "en": [
-         "River bank below the Bund, Hankou (Wuhan)"
+         "River bank near the Yokohama Specie Bank, Hankou (Wuhan)"
         ]
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        867,
+        662
        ],
-       "within": 600,
+       "within": 250,
        "summary": {
         "en": [
-         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+         "Probably here: the house with the columns looks like the tall house to the north of the bank on BIB.GLAS.010606."
         ]
        }
       },
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.2934,
+        30.5825
        ]
       }
      }
@@ -352,8 +352,8 @@
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        878,
+        637
        ],
        "within": 600,
        "summary": {
@@ -365,8 +365,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.294,
+        30.5839
        ]
       }
      }
@@ -485,8 +485,8 @@
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        878,
+        637
        ],
        "within": 600,
        "summary": {
@@ -498,8 +498,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.294,
+        30.5839
        ]
       }
      }
@@ -564,26 +564,26 @@
       "properties": {
        "label": {
         "en": [
-         "River bank below the Bund, Hankou (Wuhan)"
+         "River bank, British concession, Hankou (Wuhan)"
         ]
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        853,
+        704
        ],
-       "within": 600,
+       "within": 150,
        "summary": {
         "en": [
-         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+         "Looks north. The house with the shutters is the second house of BIB.GLAS.010696: a side with shuttered windows, one arch at the corner and a row of arches along the river."
         ]
        }
       },
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.2927,
+        30.5802
        ]
       }
      }
@@ -648,26 +648,26 @@
       "properties": {
        "label": {
         "en": [
-         "River bank below the Bund, Hankou (Wuhan)"
+         "River bank, British concession, Hankou (Wuhan)"
         ]
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        853,
+        704
        ],
-       "within": 600,
+       "within": 150,
        "summary": {
         "en": [
-         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+         "Looks north. The house with the shutters is the second house of BIB.GLAS.010696: a side with shuttered windows, one arch at the corner and a row of arches along the river."
         ]
        }
       },
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.2927,
+        30.5802
        ]
       }
      }
@@ -727,8 +727,8 @@
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        878,
+        637
        ],
        "within": 600,
        "summary": {
@@ -740,8 +740,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.294,
+        30.5839
        ]
       }
      }
@@ -870,8 +870,8 @@
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        878,
+        637
        ],
        "within": 600,
        "summary": {
@@ -883,8 +883,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.294,
+        30.5839
        ]
       }
      }
@@ -959,26 +959,26 @@
       "properties": {
        "label": {
         "en": [
-         "River bank below the Bund, Hankou (Wuhan)"
+         "River bank, looking south, Hankou (Wuhan)"
         ]
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        892,
+        608
        ],
-       "within": 600,
+       "within": 250,
        "summary": {
         "en": [
-         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+         "The row of houses of BIB.GLAS.010606 from the other side: the house with seven arches in front, the pointed gables of the Yokohama Specie Bank far away."
         ]
        }
       },
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.2947,
+        30.5855
        ]
       }
      }
@@ -1058,8 +1058,8 @@
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        878,
+        637
        ],
        "within": 600,
        "summary": {
@@ -1071,8 +1071,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.294,
+        30.5839
        ]
       }
      }
@@ -60259,26 +60259,26 @@
       "properties": {
        "label": {
         "en": [
-         "River bank below the Bund, Hankou (Wuhan)"
+         "River bank, British concession, Hankou (Wuhan)"
         ]
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        853,
+        704
        ],
-       "within": 600,
+       "within": 150,
        "summary": {
         "en": [
-         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+         "Looks north. The house with the shutters is the second house of BIB.GLAS.010696: a side with shuttered windows, one arch at the corner and a row of arches along the river."
         ]
        }
       },
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.2927,
+        30.5802
        ]
       }
      }
@@ -60347,26 +60347,26 @@
       "properties": {
        "label": {
         "en": [
-         "River bank below the Bund, Hankou (Wuhan)"
+         "River bank near the Yokohama Specie Bank, Hankou (Wuhan)"
         ]
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        867,
+        662
        ],
-       "within": 600,
+       "within": 250,
        "summary": {
         "en": [
-         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+         "Probably here: the house with the columns looks like the tall house to the north of the bank on BIB.GLAS.010606."
         ]
        }
       },
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.2934,
+        30.5825
        ]
       }
      }
@@ -60948,8 +60948,8 @@
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        878,
+        637
        ],
        "within": 600,
        "summary": {
@@ -60961,8 +60961,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.294,
+        30.5839
        ]
       }
      }
@@ -61041,26 +61041,26 @@
       "properties": {
        "label": {
         "en": [
-         "River bank below the Bund, Hankou (Wuhan)"
+         "River bank, British concession, Hankou (Wuhan)"
         ]
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        853,
+        704
        ],
-       "within": 600,
+       "within": 150,
        "summary": {
         "en": [
-         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+         "Looks north. The house with the shutters is the second house of BIB.GLAS.010696: a side with shuttered windows, one arch at the corner and a row of arches along the river."
         ]
        }
       },
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.2927,
+        30.5802
        ]
       }
      }
@@ -61841,8 +61841,8 @@
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        878,
+        637
        ],
        "within": 600,
        "summary": {
@@ -61854,8 +61854,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.294,
+        30.5839
        ]
       }
      }
@@ -62394,26 +62394,26 @@
       "properties": {
        "label": {
         "en": [
-         "River bank below the Bund, Hankou (Wuhan)"
+         "River bank, looking south, Hankou (Wuhan)"
         ]
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        892,
+        608
        ],
-       "within": 600,
+       "within": 250,
        "summary": {
         "en": [
-         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+         "The row of houses of BIB.GLAS.010606 from the other side: the house with seven arches in front, the pointed gables of the Yokohama Specie Bank far away."
         ]
        }
       },
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.2947,
+        30.5855
        ]
       }
      }
@@ -62527,8 +62527,8 @@
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        878,
+        637
        ],
        "within": 600,
        "summary": {
@@ -62540,8 +62540,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.294,
+        30.5839
        ]
       }
      }
@@ -69364,8 +69364,8 @@
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        878,
+        637
        ],
        "within": 600,
        "summary": {
@@ -69377,8 +69377,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.294,
+        30.5839
        ]
       }
      }
@@ -69764,8 +69764,8 @@
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        878,
+        637
        ],
        "within": 600,
        "summary": {
@@ -69777,8 +69777,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.294,
+        30.5839
        ]
       }
      }
@@ -69852,8 +69852,8 @@
        },
        "area": "Hankou",
        "map": [
-        880,
-        652
+        878,
+        637
        ],
        "within": 600,
        "summary": {
@@ -69865,8 +69865,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.2941,
-        30.583
+        114.294,
+        30.5839
        ]
       }
      }

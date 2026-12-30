@@ -937,27 +937,19 @@
   "name": "River bank below the Bund, Hankou (Wuhan)",
   "note": "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known.",
   "point": [
-   114.2941,
-   30.583
+   114.294,
+   30.5839
   ],
   "area": "Hankou",
   "map": [
-   880,
-   652
+   878,
+   637
   ],
   "within": 600,
   "images": [
-   "BIB.GLAS.010798",
-   "BIB.FOT.006037",
-   "BIB.GLAS.010799",
-   "BIB.FOT.006030",
    "BIB.GLAS.010802",
    "BIB.FOT.006042",
-   "BIB.GLAS.010803",
-   "BIB.FOT.006036",
    "BIB.GLAS.010813",
-   "BIB.GLAS.010819",
-   "BIB.FOT.006041",
    "BIB.GLAS.010820",
    "BIB.FOT.006040",
    "BIB.GLAS.010880",
@@ -966,6 +958,65 @@
    "BIB.FOT.006038",
    "BIB.GLAS.010875",
    "BIB.FOT.006035"
+  ],
+  "links": []
+ },
+ {
+  "name": "River bank, British concession, Hankou (Wuhan)",
+  "note": "Looks north. The house with the shutters is the second house of BIB.GLAS.010696: a side with shuttered windows, one arch at the corner and a row of arches along the river.",
+  "point": [
+   114.2927,
+   30.5802
+  ],
+  "area": "Hankou",
+  "map": [
+   853,
+   704
+  ],
+  "within": 150,
+  "images": [
+   "BIB.GLAS.010798",
+   "BIB.FOT.006037",
+   "BIB.GLAS.010803",
+   "BIB.FOT.006036"
+  ],
+  "links": []
+ },
+ {
+  "name": "River bank near the Yokohama Specie Bank, Hankou (Wuhan)",
+  "note": "Probably here: the house with the columns looks like the tall house to the north of the bank on BIB.GLAS.010606.",
+  "point": [
+   114.2934,
+   30.5825
+  ],
+  "area": "Hankou",
+  "map": [
+   867,
+   662
+  ],
+  "within": 250,
+  "images": [
+   "BIB.GLAS.010799",
+   "BIB.FOT.006030"
+  ],
+  "links": []
+ },
+ {
+  "name": "River bank, looking south, Hankou (Wuhan)",
+  "note": "The row of houses of BIB.GLAS.010606 from the other side: the house with seven arches in front, the pointed gables of the Yokohama Specie Bank far away.",
+  "point": [
+   114.2947,
+   30.5855
+  ],
+  "area": "Hankou",
+  "map": [
+   892,
+   608
+  ],
+  "within": 250,
+  "images": [
+   "BIB.GLAS.010819",
+   "BIB.FOT.006041"
   ],
   "links": []
  },
