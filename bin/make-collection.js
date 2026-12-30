@@ -97,7 +97,13 @@ async function main() {
 
   const reversed = new Set(readOptional(beside('-reversed.txt'), s => s.split('\n').filter(Boolean), []));
   const similar = readOptional(beside('-similar.json'), JSON.parse, {});
-  const groups = suffix => new Map(readOptional(beside(suffix), JSON.parse, []).flatMap(group => group.map(name => [name, group.filter(n => n !== name)])));
+  const groups = suffix => {
+    const others = new Map();
+    for (const group of readOptional(beside(suffix), JSON.parse, [])) {
+      for (const name of group) others.set(name, [...others.get(name) || [], ...group.filter(n => n !== name)]);
+    }
+    return others;
+  };
   const twins = groups('-twins.json'), related = groups('-related.json');
 
   const lines = fs.readFileSync(path.join(directory, 'list.tsv'), 'utf8').split('\n').filter(Boolean).map(line => line.split('\t'));
