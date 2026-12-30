@@ -31879,7 +31879,62 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Visitors lean over the railing of a garden pavilion, seen from behind, with a tea bowl on the table, probably at the Guqin Terrace in Hanyang. Probably the pavilion on BIB.FOT.006385."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292901320009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292901320009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guqin Terrace, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guqin Terrace on Wikipedia, with old pictures (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2583,
+        30.5567
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293062720009161/manifest?iiifVersion=3",
@@ -32082,7 +32137,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Garden pavilion with upturned roof corners and a railing of curved bars, probably at the Guqin Terrace in Hanyang. People sit inside."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292762330009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292762330009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guqin Terrace, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guqin Terrace on Wikipedia, with old pictures (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2583,
+        30.5567
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293021490009161/manifest?iiifVersion=3",
@@ -32111,7 +32221,62 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Group of visitors in a garden with rocks and palms, probably at the Guqin Terrace in Hanyang. Behind the trees at the left the roof of a two-storey hall, probably the one on BIB.FOT.006384."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293021490009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293021490009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guqin Terrace, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guqin Terrace on Wikipedia, with old pictures (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2583,
+        30.5567
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291467080009161/manifest?iiifVersion=3",
@@ -32244,7 +32409,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two women and a child on the stone steps along a white wall with lattice and shuttered windows, probably at the Guqin Terrace in Hanyang. One of the women hides her face from the photographer behind a fan."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292836280009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292836280009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guqin Terrace, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guqin Terrace on Wikipedia, with old pictures (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2583,
+        30.5567
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290734210009161/manifest?iiifVersion=3",
@@ -34464,8 +34684,61 @@
        "230"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Garden pavilion with upturned roof corners and a railing of curved bars, probably at the Guqin Terrace in Hanyang. People sit inside."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292182870009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292182870009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guqin Terrace, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guqin Terrace on Wikipedia, with old pictures (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2583,
+        30.5567
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290945670009161/manifest?iiifVersion=3",
@@ -41306,8 +41579,61 @@
        "299"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two women and a child on the stone steps along a white wall with lattice and shuttered windows, probably at the Guqin Terrace in Hanyang. One of the women hides her face from the photographer behind a fan."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293344760009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293344760009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guqin Terrace, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guqin Terrace on Wikipedia, with old pictures (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2583,
+        30.5567
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292524170009161/manifest?iiifVersion=3",

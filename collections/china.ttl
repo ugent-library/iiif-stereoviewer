@@ -11880,6 +11880,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006383.
 :BIB.FOT.006383 a schema:VisualArtwork;
     schema:name "BIB.FOT.006383";
@@ -11896,6 +11897,15 @@
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006383-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292901320009161/canvas/13292901220009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006383-description-body-1.
+:BIB.FOT.006383-description-body-1 a oa:TextualBody;
+    rdf:value "Visitors lean over the railing of a garden pavilion, seen from behind, with a tea bowl on the table, probably at the Guqin Terrace in Hanyang. Probably the pavilion on BIB.FOT.006385."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006384 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -11931,6 +11941,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006385, :BIB.GLAS.010586.
 :BIB.FOT.006385 a schema:VisualArtwork;
     schema:name "BIB.FOT.006385";
@@ -11948,10 +11959,20 @@
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006385-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292762330009161/canvas/13292762220009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006385-description-body-1.
+:BIB.FOT.006385-description-body-1 a oa:TextualBody;
+    rdf:value "Garden pavilion with upturned roof corners and a railing of curved bars, probably at the Guqin Terrace in Hanyang. People sit inside."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006386 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006386.
 :BIB.FOT.006386 a schema:VisualArtwork;
     schema:name "BIB.FOT.006386";
@@ -11968,6 +11989,15 @@
     schema:height 1454;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006386-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293021490009161/canvas/13293021430009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006386-description-body-1.
+:BIB.FOT.006386-description-body-1 a oa:TextualBody;
+    rdf:value "Group of visitors in a garden with rocks and palms, probably at the Guqin Terrace in Hanyang. Behind the trees at the left the roof of a two-storey hall, probably the one on BIB.FOT.006384."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006387 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -12002,6 +12032,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006388, :BIB.GLAS.010651.
 :BIB.FOT.006388 a schema:VisualArtwork;
     schema:name "BIB.FOT.006388";
@@ -12018,6 +12049,15 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006388-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292836280009161/canvas/13292851800009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006388-description-body-1.
+:BIB.FOT.006388-description-body-1 a oa:TextualBody;
+    rdf:value "Two women and a child on the stone steps along a white wall with lattice and shuttered windows, probably at the Guqin Terrace in Hanyang. One of the women hides her face from the photographer behind a fan."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006389 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -12956,6 +12996,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010586-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292182870009161/canvas/13292172470009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010586-description-body-1.
+:BIB.GLAS.010586-description-body-1 a oa:TextualBody;
+    rdf:value "Garden pavilion with upturned roof corners and a railing of curved bars, probably at the Guqin Terrace in Hanyang. People sit inside."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010587 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -14882,6 +14931,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010651-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293344760009161/canvas/13293355560009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010651-description-body-1.
+:BIB.GLAS.010651-description-body-1 a oa:TextualBody;
+    rdf:value "Two women and a child on the stone steps along a white wall with lattice and shuttered windows, probably at the Guqin Terrace in Hanyang. One of the women hides her face from the photographer behind a fan."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010652 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010652";
     schema:identifier "BIB.GLAS.010652", "archive.ugent.be:A43C5458-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794248", :BIB.GLAS.010652-number;

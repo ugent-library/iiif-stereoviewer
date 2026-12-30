@@ -2631,11 +2631,23 @@
    }
   ]
  },
+ "BIB.FOT.006383": {
+  "description": "Visitors lean over the railing of a garden pavilion, seen from behind, with a tea bowl on the table, probably at the Guqin Terrace in Hanyang. Probably the pavilion on BIB.FOT.006385."
+ },
  "BIB.FOT.006384": {
   "description": "Two-storey hall with an open gallery in a garden with rocks, probably at the Guqin Terrace in Hanyang. Probably the hall behind the lake on BIB.GLAS.010728."
  },
+ "BIB.FOT.006385": {
+  "description": "Garden pavilion with upturned roof corners and a railing of curved bars, probably at the Guqin Terrace in Hanyang. People sit inside."
+ },
+ "BIB.FOT.006386": {
+  "description": "Group of visitors in a garden with rocks and palms, probably at the Guqin Terrace in Hanyang. Behind the trees at the left the roof of a two-storey hall, probably the one on BIB.FOT.006384."
+ },
  "BIB.FOT.006387": {
   "description": "White buildings and a hall with upturned roofs behind a lake full of withered lotus, probably the Guqin Terrace at Moon Lake in Hanyang. The hall is probably the one on BIB.FOT.006384."
+ },
+ "BIB.FOT.006388": {
+  "description": "Two women and a child on the stone steps along a white wall with lattice and shuttered windows, probably at the Guqin Terrace in Hanyang. One of the women hides her face from the photographer behind a fan."
  },
  "BIB.FOT.006419": {
   "description": "An adult and three small children in the doorway of a wooden house, one child with a bowl. Laundry hangs on the wall, two large tubs stand in front and a dog or cat sleeps at the left. Strips of paper with verses are pasted beside the door and the windows. The shadow at the bottom may be the photographer.",
@@ -2696,6 +2708,9 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010586": {
+  "description": "Garden pavilion with upturned roof corners and a railing of curved bars, probably at the Guqin Terrace in Hanyang. People sit inside."
  },
  "BIB.GLAS.010593": {
   "description": "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A street lamp stands beside it."
@@ -3009,6 +3024,9 @@
  },
  "BIB.GLAS.010650": {
   "description": "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A child leads a person with a stick and a stringed instrument, probably a blind musician."
+ },
+ "BIB.GLAS.010651": {
+  "description": "Two women and a child on the stone steps along a white wall with lattice and shuttered windows, probably at the Guqin Terrace in Hanyang. One of the women hides her face from the photographer behind a fan."
  },
  "BIB.GLAS.010653": {
   "description": "Shopping street with signs for embroidery, silk trimmings and ceremonial goods.",
