@@ -620,6 +620,12 @@ function openBrowser(open) {
   $('browse').hidden = !collection;
 }
 
+function showCurrent() {
+  const current = $('items').querySelector('[aria-current]');
+  if (current) current.scrollIntoView({ block: 'center' });
+  else $('items').scrollTop = 0;
+}
+
 function markCurrent(ref) {
   const url = Iiif.manifestUrl(ref.trim());
   for (const a of $('items').querySelectorAll('a')) {
@@ -741,11 +747,8 @@ async function loadCollection(url) {
   listItems();
   const current = new URLSearchParams(location.search).get('manifest');
   openBrowser(!isNarrow() || !location.search);
-  if (current) {
-    markCurrent(current);
-    const a = $('items').querySelector('[aria-current]');
-    if (a) a.scrollIntoView({ block: 'center' });
-  }
+  if (current) markCurrent(current);
+  showCurrent();
 }
 
 for (const box of [$('items'), $('alike')]) box.addEventListener('click', e => {
@@ -797,11 +800,12 @@ $('kind').addEventListener('change', filterItems);
 $('order').addEventListener('change', () => {
   saveSettings();
   listItems();
-  const current = $('items').querySelector('[aria-current]');
-  if (current) current.scrollIntoView({ block: 'center' });
-  else $('items').scrollTop = 0;
+  showCurrent();
 });
-$('browse').addEventListener('click', () => openBrowser(true));
+$('browse').addEventListener('click', () => {
+  openBrowser(true);
+  showCurrent();
+});
 $('close').addEventListener('click', () => openBrowser(false));
 addEventListener('popstate', () => {
   const query = new URLSearchParams(location.search);
