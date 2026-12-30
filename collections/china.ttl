@@ -25057,6 +25057,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010002-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290981100009161/canvas/13290966480009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010002-note-body-1, :BIB.GLAS.010002-note-body-2.
+:BIB.GLAS.010002-note-body-1 a oa:TextualBody;
+    rdf:value "489. Chih Koun San - Petite chapelle sur la route"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010002-note-body-2 a oa:TextualBody;
+    rdf:value "Chih Koun San. Small chapel along the road"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010003 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010003";
     schema:identifier "BIB.GLAS.010003", "archive.ugent.be:19143FA8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793599";
@@ -25071,6 +25085,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010003-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292955360009161/canvas/13292971250009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010003-note-body-1, :BIB.GLAS.010003-note-body-2.
+:BIB.GLAS.010003-note-body-1 a oa:TextualBody;
+    rdf:value "30. Ligne de Pékin-Hankow - Pont du fleuve Jaune pris d'aval"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010003-note-body-2 a oa:TextualBody;
+    rdf:value "Beijing-Hankou railway. Bridge over the Yellow River, taken from downstream"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010004 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010004";
     schema:identifier "BIB.GLAS.010004", "archive.ugent.be:19D4F0CC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793600";
@@ -25085,6 +25113,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010004-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292588620009161/canvas/13292588570009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010004-note-body-1, :BIB.GLAS.010004-note-body-2.
+:BIB.GLAS.010004-note-body-1 a oa:TextualBody;
+    rdf:value "Vue de Kuling"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010004-note-body-2 a oa:TextualBody;
+    rdf:value "View of Kuling"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010034 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010034";
     schema:identifier "BIB.GLAS.010034", "archive.ugent.be:3D88D7FE-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793630";
@@ -25099,6 +25141,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010034-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402970009161/canvas/13291402940009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010034-note-body-1, :BIB.GLAS.010034-note-body-2.
+:BIB.GLAS.010034-note-body-1 a oa:TextualBody;
+    rdf:value "378. Wuchang. Fête au temple de l'Enfer"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010034-note-body-2 a oa:TextualBody;
+    rdf:value "Wuchang. Festival at the Temple of Hell"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010035 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010035";
     schema:identifier "BIB.GLAS.010035", "archive.ugent.be:3EBD86F6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793631";
@@ -25113,6 +25169,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010035-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292429580009161/canvas/13292429490009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010035-note-body-1, :BIB.GLAS.010035-note-body-2.
+:BIB.GLAS.010035-note-body-1 a oa:TextualBody;
+    rdf:value "Enceinte du temple de l'enfer - Wuchang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010035-note-body-2 a oa:TextualBody;
+    rdf:value "Walls of the Temple of Hell, Wuchang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010036 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010036";
     schema:identifier "BIB.GLAS.010036", "archive.ugent.be:3DBF0E78-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793632";
@@ -25127,6 +25197,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010036-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291612980009161/canvas/13291612880009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010036-note-body-1, :BIB.GLAS.010036-note-body-2.
+:BIB.GLAS.010036-note-body-1 a oa:TextualBody;
+    rdf:value "Panorama du Yangtsé et de Wuchang vu de la montagne de la tortue - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010036-note-body-2 a oa:TextualBody;
+    rdf:value "Panorama of the Yangtze and Wuchang, seen from Tortoise Hill, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010037 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010037";
     schema:identifier "BIB.GLAS.010037", "archive.ugent.be:3E0FC228-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793633";
@@ -25141,6 +25225,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010037-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293061310009161/canvas/13293047340009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010037-note-body-1, :BIB.GLAS.010037-note-body-2.
+:BIB.GLAS.010037-note-body-1 a oa:TextualBody;
+    rdf:value "Ameublement chinois chez un européen - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010037-note-body-2 a oa:TextualBody;
+    rdf:value "Chinese furniture in the home of a European, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010038 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010038";
     schema:identifier "BIB.GLAS.010038", "archive.ugent.be:3EEF1DC4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793634";
@@ -25155,6 +25253,20 @@
     schema:width 6989;
     schema:height 2746;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010038-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293156130009161/canvas/13293156090009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010038-note-body-1, :BIB.GLAS.010038-note-body-2.
+:BIB.GLAS.010038-note-body-1 a oa:TextualBody;
+    rdf:value "Environs de Li Kia Tsai"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010038-note-body-2 a oa:TextualBody;
+    rdf:value "Surroundings of Li Kia Tsai"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010039 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010039";
     schema:identifier "BIB.GLAS.010039", "archive.ugent.be:3F2A2C70-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793635";
@@ -25169,6 +25281,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010039-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293010830009161/canvas/13293010730009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010039-note-body-1, :BIB.GLAS.010039-note-body-2.
+:BIB.GLAS.010039-note-body-1 a oa:TextualBody;
+    rdf:value "Scène de l'enfer chinois"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010039-note-body-2 a oa:TextualBody;
+    rdf:value "Scene of the Chinese hell"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010040 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010040";
     schema:identifier "BIB.GLAS.010040", "archive.ugent.be:3E46D358-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793636";
@@ -25183,6 +25309,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010040-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291463450009161/canvas/13291480140009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010040-note-body-1, :BIB.GLAS.010040-note-body-2.
+:BIB.GLAS.010040-note-body-1 a oa:TextualBody;
+    rdf:value "Scène de l'enfer chinois"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010040-note-body-2 a oa:TextualBody;
+    rdf:value "Scene of the Chinese hell"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010041 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010041";
     schema:identifier "BIB.GLAS.010041", "archive.ugent.be:3F5F9BA8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793637";
@@ -25197,6 +25337,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010041-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291610980009161/canvas/13291599030009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010041-note-body-1, :BIB.GLAS.010041-note-body-2.
+:BIB.GLAS.010041-note-body-1 a oa:TextualBody;
+    rdf:value "Etang des tortues dans le temple des 500 dieux - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010041-note-body-2 a oa:TextualBody;
+    rdf:value "Pond of the tortoises in the Temple of the 500 Gods, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010042 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010042";
     schema:identifier "BIB.GLAS.010042", "archive.ugent.be:3E86DC64-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793638";
@@ -25211,6 +25365,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010042-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292282890009161/canvas/13292272340009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010042-note-body-1, :BIB.GLAS.010042-note-body-2.
+:BIB.GLAS.010042-note-body-1 a oa:TextualBody;
+    rdf:value "Pagode sur la rive du fleuve à Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010042-note-body-2 a oa:TextualBody;
+    rdf:value "Pagoda on the river bank in Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010043 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010043";
     schema:identifier "BIB.GLAS.010043", "archive.ugent.be:3F93C72A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793639";
@@ -25225,6 +25393,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010043-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292952630009161/canvas/13292952540009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010043-note-body-1, :BIB.GLAS.010043-note-body-2.
+:BIB.GLAS.010043-note-body-1 a oa:TextualBody;
+    rdf:value "Sur la route de la maison de thé à Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010043-note-body-2 a oa:TextualBody;
+    rdf:value "On the road to the tea house in Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010044 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010044";
     schema:identifier "BIB.GLAS.010044", "archive.ugent.be:40AFC37A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793640";
@@ -25239,6 +25421,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010044-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032380009161/canvas/13292044150009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010044-note-body-1, :BIB.GLAS.010044-note-body-2.
+:BIB.GLAS.010044-note-body-1 a oa:TextualBody;
+    rdf:value "Le coude du Han en face des aciéries - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010044-note-body-2 a oa:TextualBody;
+    rdf:value "The bend of the Han opposite the steelworks, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010045 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010045";
     schema:identifier "BIB.GLAS.010045", "archive.ugent.be:3FF0182C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793641";
@@ -25253,6 +25449,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010045-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293061600009161/canvas/13293047730009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010045-note-body-1, :BIB.GLAS.010045-note-body-2.
+:BIB.GLAS.010045-note-body-1 a oa:TextualBody;
+    rdf:value "Monument de veuve et vue sur le Yangtzé - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010045-note-body-2 a oa:TextualBody;
+    rdf:value "Monument to a widow and view of the Yangtze, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010046 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010046";
     schema:identifier "BIB.GLAS.010046", "archive.ugent.be:40E269BA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793642";
@@ -25267,6 +25477,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010046-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292708920009161/canvas/13292696990009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010046-note-body-1, :BIB.GLAS.010046-note-body-2.
+:BIB.GLAS.010046-note-body-1 a oa:TextualBody;
+    rdf:value "Maison de thé sur le lac des lotus à Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010046-note-body-2 a oa:TextualBody;
+    rdf:value "Tea house on the Lotus Lake in Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010047 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010047";
     schema:identifier "BIB.GLAS.010047", "archive.ugent.be:401E9468-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793643";
@@ -25281,6 +25505,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010047-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291831010009161/canvas/13291819910009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010047-note-body-1, :BIB.GLAS.010047-note-body-2.
+:BIB.GLAS.010047-note-body-1 a oa:TextualBody;
+    rdf:value "Bonze dans un temple à Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010047-note-body-2 a oa:TextualBody;
+    rdf:value "Monk in a temple in Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010048 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010048";
     schema:identifier "BIB.GLAS.010048", "archive.ugent.be:3FC2D754-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793644";
@@ -25295,6 +25533,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010048-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292470290009161/canvas/13292455910009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010048-note-body-1, :BIB.GLAS.010048-note-body-2.
+:BIB.GLAS.010048-note-body-1 a oa:TextualBody;
+    rdf:value "Amateurs d'oiseaux chanteurs. Vue prise sur la montagne de la tortue - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010048-note-body-2 a oa:TextualBody;
+    rdf:value "Lovers of songbirds. View taken on Tortoise Hill, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010049 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010049";
     schema:identifier "BIB.GLAS.010049", "archive.ugent.be:404DA078-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793645";
@@ -25309,6 +25561,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010049-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293296050009161/canvas/13293285840009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010049-note-body-1, :BIB.GLAS.010049-note-body-2.
+:BIB.GLAS.010049-note-body-1 a oa:TextualBody;
+    rdf:value "Pagode sur la route du temple des 500 dieux - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010049-note-body-2 a oa:TextualBody;
+    rdf:value "Pagoda on the road to the Temple of the 500 Gods, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010050 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010050";
     schema:identifier "BIB.GLAS.010050", "archive.ugent.be:411391DE-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793646";
@@ -25323,6 +25589,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010050-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292746410009161/canvas/13292746390009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010050-note-body-1, :BIB.GLAS.010050-note-body-2.
+:BIB.GLAS.010050-note-body-1 a oa:TextualBody;
+    rdf:value "537. Wuchang - Pagode de Houng San"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010050-note-body-2 a oa:TextualBody;
+    rdf:value "Wuchang. Pagoda of Hongshan"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010051 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010051";
     schema:identifier "BIB.GLAS.010051", "archive.ugent.be:407D7564-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793647";
@@ -25337,6 +25617,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010051-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291008980009161/canvas/13291008900009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010051-note-body-1, :BIB.GLAS.010051-note-body-2.
+:BIB.GLAS.010051-note-body-1 a oa:TextualBody;
+    rdf:value "Monuments de veuves sur la route de la pagode - Wuchang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010051-note-body-2 a oa:TextualBody;
+    rdf:value "Monuments to widows on the road to the pagoda, Wuchang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010052 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010052";
     schema:identifier "BIB.GLAS.010052", "archive.ugent.be:4142533E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793648";
@@ -25351,6 +25645,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010052-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290953580009161/canvas/13290953490009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010052-note-body-1, :BIB.GLAS.010052-note-body-2.
+:BIB.GLAS.010052-note-body-1 a oa:TextualBody;
+    rdf:value "Rue de Wuchang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010052-note-body-2 a oa:TextualBody;
+    rdf:value "Street in Wuchang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010055 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010055";
     schema:identifier "BIB.GLAS.010055", "archive.ugent.be:41A8CF60-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793651";
@@ -25365,6 +25673,20 @@
     schema:width 6751;
     schema:height 2693;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010055-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292966840009161/canvas/13292980440009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010055-note-body-1, :BIB.GLAS.010055-note-body-2.
+:BIB.GLAS.010055-note-body-1 a oa:TextualBody;
+    rdf:value "Transports en brouette chinoise"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010055-note-body-2 a oa:TextualBody;
+    rdf:value "Transport by Chinese wheelbarrow"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010057 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010057";
     schema:identifier "BIB.GLAS.010057", "archive.ugent.be:41D84E7A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793653";
@@ -25379,6 +25701,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010057-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292421620009161/canvas/13292405760009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010057-note-body-1, :BIB.GLAS.010057-note-body-2.
+:BIB.GLAS.010057-note-body-1 a oa:TextualBody;
+    rdf:value "Vue du Han - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010057-note-body-2 a oa:TextualBody;
+    rdf:value "View of the Han, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010059 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010059";
     schema:identifier "BIB.GLAS.010059", "archive.ugent.be:424596B0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793655";
@@ -25393,6 +25729,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010059-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293076060009161/canvas/13293075980009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010059-note-body-1, :BIB.GLAS.010059-note-body-2.
+:BIB.GLAS.010059-note-body-1 a oa:TextualBody;
+    rdf:value "Pêcheurs sur les terrains inondés - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010059-note-body-2 a oa:TextualBody;
+    rdf:value "Fishermen on the flooded land, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010060 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010060";
     schema:identifier "BIB.GLAS.010060", "archive.ugent.be:42D81C60-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793656";
@@ -25407,6 +25757,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010060-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291992530009161/canvas/13292003980009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010060-note-body-1, :BIB.GLAS.010060-note-body-2.
+:BIB.GLAS.010060-note-body-1 a oa:TextualBody;
+    rdf:value "Cortège nuptial à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010060-note-body-2 a oa:TextualBody;
+    rdf:value "Wedding procession in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010061 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010061";
     schema:identifier "BIB.GLAS.010061", "archive.ugent.be:436BC8AC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793657";
@@ -25421,6 +25785,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010061-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292910230009161/canvas/13292910120009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010061-note-body-1, :BIB.GLAS.010061-note-body-2.
+:BIB.GLAS.010061-note-body-1 a oa:TextualBody;
+    rdf:value "Récolte de choux - environs de Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010061-note-body-2 a oa:TextualBody;
+    rdf:value "Cabbage harvest, surroundings of Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010062 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010062";
     schema:identifier "BIB.GLAS.010062", "archive.ugent.be:439B2E26-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793658";
@@ -25435,6 +25813,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010062-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292553030009161/canvas/13292566950009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010062-note-body-1, :BIB.GLAS.010062-note-body-2.
+:BIB.GLAS.010062-note-body-1 a oa:TextualBody;
+    rdf:value "Magasin de comestibles - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010062-note-body-2 a oa:TextualBody;
+    rdf:value "Food shop, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010063 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010063";
     schema:identifier "BIB.GLAS.010063", "archive.ugent.be:44983BB6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793659";
@@ -25449,6 +25841,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010063-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293325470009161/canvas/13293335070009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010063-note-body-1, :BIB.GLAS.010063-note-body-2.
+:BIB.GLAS.010063-note-body-1 a oa:TextualBody;
+    rdf:value "512. Hankow - Fabricant de figurines en pâte"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010063-note-body-2 a oa:TextualBody;
+    rdf:value "Hankou. Maker of dough figurines"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010064 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010064";
     schema:identifier "BIB.GLAS.010064", "archive.ugent.be:43D3CA7E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793660";
@@ -25463,6 +25869,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010064-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290992670009161/canvas/13290992640009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010064-note-body-1, :BIB.GLAS.010064-note-body-2.
+:BIB.GLAS.010064-note-body-1 a oa:TextualBody;
+    rdf:value "523. Hanyang - Blanchisseuses sur une passerelle"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010064-note-body-2 a oa:TextualBody;
+    rdf:value "Hanyang. Washerwomen on a footbridge"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010081 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010081";
     schema:identifier "BIB.GLAS.010081", "archive.ugent.be:46BA02D0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793677";
@@ -25477,6 +25897,20 @@
     schema:width 6759;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010081-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291646630009161/canvas/13291634810009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010081-note-body-1, :BIB.GLAS.010081-note-body-2.
+:BIB.GLAS.010081-note-body-1 a oa:TextualBody;
+    rdf:value "Une porte de Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010081-note-body-2 a oa:TextualBody;
+    rdf:value "A gate of Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010082 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010082";
     schema:identifier "BIB.GLAS.010082", "archive.ugent.be:4813D098-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793678";
@@ -25491,6 +25925,20 @@
     schema:width 6778;
     schema:height 2746;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010082-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635060009161/canvas/13291646750009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010082-note-body-1, :BIB.GLAS.010082-note-body-2.
+:BIB.GLAS.010082-note-body-1 a oa:TextualBody;
+    rdf:value "Entrée de la grande maison de thé - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010082-note-body-2 a oa:TextualBody;
+    rdf:value "Entrance of the large tea house, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010084 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010084";
     schema:identifier "BIB.GLAS.010084", "archive.ugent.be:46E509F8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793680";
@@ -25505,6 +25953,20 @@
     schema:width 6778;
     schema:height 2746;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010084-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291769210009161/canvas/13291758510009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010084-note-body-1, :BIB.GLAS.010084-note-body-2.
+:BIB.GLAS.010084-note-body-1 a oa:TextualBody;
+    rdf:value "542. Hankow - un escalier du Han"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010084-note-body-2 a oa:TextualBody;
+    rdf:value "Hankou. Stairs to the Han"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010085 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010085";
     schema:identifier "BIB.GLAS.010085", "archive.ugent.be:4710E690-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793681";
@@ -25519,6 +25981,20 @@
     schema:width 6778;
     schema:height 2746;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010085-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292226320009161/canvas/13292215390009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010085-note-body-1, :BIB.GLAS.010085-note-body-2.
+:BIB.GLAS.010085-note-body-1 a oa:TextualBody;
+    rdf:value "Jonques dans le Han"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010085-note-body-2 a oa:TextualBody;
+    rdf:value "Junks on the Han"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010086 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010086";
     schema:identifier "BIB.GLAS.010086", "archive.ugent.be:46842C46-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793682";
@@ -25533,6 +26009,20 @@
     schema:width 6778;
     schema:height 2746;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010086-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290834090009161/canvas/13290834080009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010086-note-body-1, :BIB.GLAS.010086-note-body-2.
+:BIB.GLAS.010086-note-body-1 a oa:TextualBody;
+    rdf:value "Porte de Tsé Tsia Tsai à Hankow sur le Han"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010086-note-body-2 a oa:TextualBody;
+    rdf:value "Gate of Tsé Tsia Tsai in Hankou, on the Han"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010087 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010087";
     schema:identifier "BIB.GLAS.010087", "archive.ugent.be:474390A4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793683";
@@ -25547,6 +26037,20 @@
     schema:width 6778;
     schema:height 2746;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010087-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291021420009161/canvas/13291021380009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010087-note-body-1, :BIB.GLAS.010087-note-body-2.
+:BIB.GLAS.010087-note-body-1 a oa:TextualBody;
+    rdf:value "Groupe d'enfants chinois"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010087-note-body-2 a oa:TextualBody;
+    rdf:value "Group of Chinese children"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010088 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010088";
     schema:identifier "BIB.GLAS.010088", "archive.ugent.be:48454484-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793684";
@@ -25561,6 +26065,20 @@
     schema:width 6739;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010088-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291968850009161/canvas/13291968790009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010088-note-body-1, :BIB.GLAS.010088-note-body-2.
+:BIB.GLAS.010088-note-body-1 a oa:TextualBody;
+    rdf:value "Vieux bonze, portier d'un temple"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010088-note-body-2 a oa:TextualBody;
+    rdf:value "Old monk, gatekeeper of a temple"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010089 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010089";
     schema:identifier "BIB.GLAS.010089", "archive.ugent.be:49820BF2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793685";
@@ -25575,6 +26093,20 @@
     schema:width 6778;
     schema:height 2667;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010089-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291379980009161/canvas/13291391820009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010089-note-body-1, :BIB.GLAS.010089-note-body-2.
+:BIB.GLAS.010089-note-body-1 a oa:TextualBody;
+    rdf:value "Abri de mendiant"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010089-note-body-2 a oa:TextualBody;
+    rdf:value "Shelter of a beggar"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010090 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010090";
     schema:identifier "BIB.GLAS.010090", "archive.ugent.be:49B3A572-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793686";
@@ -25589,6 +26121,20 @@
     schema:width 6739;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010090-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267790009161/canvas/13291267780009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010090-note-body-1, :BIB.GLAS.010090-note-body-2.
+:BIB.GLAS.010090-note-body-1 a oa:TextualBody;
+    rdf:value "Enterrement chinois"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010090-note-body-2 a oa:TextualBody;
+    rdf:value "Chinese funeral"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010091 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010091";
     schema:identifier "BIB.GLAS.010091", "archive.ugent.be:48851500-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793687";
@@ -25603,6 +26149,20 @@
     schema:width 6779;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010091-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292484700009161/canvas/13292500730009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010091-note-body-1, :BIB.GLAS.010091-note-body-2.
+:BIB.GLAS.010091-note-body-1 a oa:TextualBody;
+    rdf:value "Marchand de canne à sucre - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010091-note-body-2 a oa:TextualBody;
+    rdf:value "Sugar cane seller, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010092 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010092";
     schema:identifier "BIB.GLAS.010092", "archive.ugent.be:48B85B5E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793688";
@@ -25617,6 +26177,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010092-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293265500009161/canvas/13293275430009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010092-note-body-1, :BIB.GLAS.010092-note-body-2.
+:BIB.GLAS.010092-note-body-1 a oa:TextualBody;
+    rdf:value "Un prêtre chinois - environs de Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010092-note-body-2 a oa:TextualBody;
+    rdf:value "A Chinese priest, surroundings of Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010093 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010093";
     schema:identifier "BIB.GLAS.010093", "archive.ugent.be:49539808-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793689";
@@ -25631,6 +26205,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010093-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292139360009161/canvas/13292139250009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010093-note-body-1, :BIB.GLAS.010093-note-body-2.
+:BIB.GLAS.010093-note-body-1 a oa:TextualBody;
+    rdf:value "Sur la muraille de la ville chinoise de Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010093-note-body-2 a oa:TextualBody;
+    rdf:value "On the wall of the Chinese city of Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010094 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010094";
     schema:identifier "BIB.GLAS.010094", "archive.ugent.be:48ED276C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793690";
@@ -25645,6 +26233,20 @@
     schema:width 6751;
     schema:height 2693;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010094-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292953260009161/canvas/13292969000009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010094-note-body-1, :BIB.GLAS.010094-note-body-2.
+:BIB.GLAS.010094-note-body-1 a oa:TextualBody;
+    rdf:value "Noria chinoise mise en mouvement par une vache"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010094-note-body-2 a oa:TextualBody;
+    rdf:value "Chinese waterwheel driven by a cow"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010095 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010095";
     schema:identifier "BIB.GLAS.010095", "archive.ugent.be:49245C14-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793691";
@@ -25659,6 +26261,20 @@
     schema:width 6719;
     schema:height 2667;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010095-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292691680009161/canvas/13292691630009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010095-note-body-1, :BIB.GLAS.010095-note-body-2.
+:BIB.GLAS.010095-note-body-1 a oa:TextualBody;
+    rdf:value "Campement de soldats chinois - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010095-note-body-2 a oa:TextualBody;
+    rdf:value "Camp of Chinese soldiers, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010096 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010096";
     schema:identifier "BIB.GLAS.010096", "archive.ugent.be:49E31C12-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793692";
@@ -25673,6 +26289,20 @@
     schema:width 6733;
     schema:height 2654;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010096-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292780920009161/canvas/13292763480009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010096-note-body-1, :BIB.GLAS.010096-note-body-2.
+:BIB.GLAS.010096-note-body-1 a oa:TextualBody;
+    rdf:value "Autel de Confucius"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010096-note-body-2 a oa:TextualBody;
+    rdf:value "Altar of Confucius"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010098 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010098";
     schema:identifier "BIB.GLAS.010098", "archive.ugent.be:4B8A754C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793694";
@@ -25687,6 +26317,20 @@
     schema:width 6732;
     schema:height 2700;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010098-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290886820009161/canvas/13290872820009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010098-note-body-1, :BIB.GLAS.010098-note-body-2.
+:BIB.GLAS.010098-note-body-1 a oa:TextualBody;
+    rdf:value "Cour d'entrée du temple de Confucius à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010098-note-body-2 a oa:TextualBody;
+    rdf:value "Entrance court of the temple of Confucius in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010099 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010099";
     schema:identifier "BIB.GLAS.010099", "archive.ugent.be:4A6BBE6E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793695";
@@ -25701,6 +26345,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010099-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291098260009161/canvas/13291098180009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010099-note-body-1, :BIB.GLAS.010099-note-body-2.
+:BIB.GLAS.010099-note-body-1 a oa:TextualBody;
+    rdf:value "Temple de Confucius - Médaillon en céramique"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010099-note-body-2 a oa:TextualBody;
+    rdf:value "Temple of Confucius. Ceramic medallion"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010100 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010100";
     schema:identifier "BIB.GLAS.010100", "archive.ugent.be:4AFB877E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793696";
@@ -25715,6 +26373,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010100-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292523650009161/canvas/13292523570009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010100-note-body-1, :BIB.GLAS.010100-note-body-2.
+:BIB.GLAS.010100-note-body-1 a oa:TextualBody;
+    rdf:value "Temple de Confucius - tour du dieu des lettrés"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010100-note-body-2 a oa:TextualBody;
+    rdf:value "Temple of Confucius. Tower of the god of scholars"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010101 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010101";
     schema:identifier "BIB.GLAS.010101", "archive.ugent.be:4A12077A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793697";
@@ -25729,6 +26401,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010101-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291847090009161/canvas/13291834560009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010101-note-body-1, :BIB.GLAS.010101-note-body-2.
+:BIB.GLAS.010101-note-body-1 a oa:TextualBody;
+    rdf:value "Dans le temple de Confucius"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010101-note-body-2 a oa:TextualBody;
+    rdf:value "In the temple of Confucius"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010104 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010104";
     schema:identifier "BIB.GLAS.010104", "archive.ugent.be:4B5CCE8A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793700";
@@ -25743,6 +26429,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010104-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292678460009161/canvas/13292678400009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010104-note-body-1, :BIB.GLAS.010104-note-body-2.
+:BIB.GLAS.010104-note-body-1 a oa:TextualBody;
+    rdf:value "Une \"Lorcha\" dans le fleuve bleu - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010104-note-body-2 a oa:TextualBody;
+    rdf:value "A \"lorcha\" on the Yangtze, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010106 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010106";
     schema:identifier "BIB.GLAS.010106", "archive.ugent.be:4CD6F902-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793702";
@@ -25757,6 +26457,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010106-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292713900009161/canvas/13292713880009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010106-note-body-1, :BIB.GLAS.010106-note-body-2.
+:BIB.GLAS.010106-note-body-1 a oa:TextualBody;
+    rdf:value "Scène de l'enfer chinois"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010106-note-body-2 a oa:TextualBody;
+    rdf:value "Scene of the Chinese hell"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010107 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010107";
     schema:identifier "BIB.GLAS.010107", "archive.ugent.be:4C4E10CE-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793703";
@@ -25771,6 +26485,20 @@
     schema:width 6733;
     schema:height 2806;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010107-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292879230009161/canvas/13292865090009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010107-note-body-1, :BIB.GLAS.010107-note-body-2.
+:BIB.GLAS.010107-note-body-1 a oa:TextualBody;
+    rdf:value "Théatre dans le temple de Confucius"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010107-note-body-2 a oa:TextualBody;
+    rdf:value "Theater in the temple of Confucius"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010109 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010109";
     schema:identifier "BIB.GLAS.010109", "archive.ugent.be:4BEA5B88-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793705";
@@ -25785,6 +26513,20 @@
     schema:width 6732;
     schema:height 2667;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010109-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293362920009161/canvas/13293372500009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010109-note-body-1, :BIB.GLAS.010109-note-body-2.
+:BIB.GLAS.010109-note-body-1 a oa:TextualBody;
+    rdf:value "Dans le jardin de la maison de thé - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010109-note-body-2 a oa:TextualBody;
+    rdf:value "In the garden of the tea house, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010110 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010110";
     schema:identifier "BIB.GLAS.010110", "archive.ugent.be:4C813D3C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793706";
@@ -25799,6 +26541,20 @@
     schema:width 6733;
     schema:height 2681;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010110-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292054510009161/canvas/13292066400009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010110-note-body-1, :BIB.GLAS.010110-note-body-2.
+:BIB.GLAS.010110-note-body-1 a oa:TextualBody;
+    rdf:value "Scène de l'enfer chinois"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010110-note-body-2 a oa:TextualBody;
+    rdf:value "Scene of the Chinese hell"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010115 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010115";
     schema:identifier "BIB.GLAS.010115", "archive.ugent.be:1B42F7E2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793711";
@@ -25813,6 +26569,20 @@
     schema:width 7015;
     schema:height 2746;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010115-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292755450009161/canvas/13292755350009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010115-note-body-1, :BIB.GLAS.010115-note-body-2.
+:BIB.GLAS.010115-note-body-1 a oa:TextualBody;
+    rdf:value "411. Wuchang - L'orchestre du Vice-Roi"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010115-note-body-2 a oa:TextualBody;
+    rdf:value "Wuchang. The orchestra of the viceroy"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010116 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010116";
     schema:identifier "BIB.GLAS.010116", "archive.ugent.be:1AD7CF80-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793712";
@@ -25841,6 +26611,20 @@
     schema:width 7028;
     schema:height 2792;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010117-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292504730009161/canvas/13292520600009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010117-note-body-1, :BIB.GLAS.010117-note-body-2.
+:BIB.GLAS.010117-note-body-1 a oa:TextualBody;
+    rdf:value "412. Wuchang - Le Vice-roi se rendant au lunch"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010117-note-body-2 a oa:TextualBody;
+    rdf:value "Wuchang. The viceroy on his way to the lunch"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010118 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010118";
     schema:identifier "BIB.GLAS.010118", "archive.ugent.be:1BBAB64C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793714";
@@ -25855,6 +26639,20 @@
     schema:width 7028;
     schema:height 2792;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010118-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293401790009161/canvas/13293401760009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010118-note-body-1, :BIB.GLAS.010118-note-body-2.
+:BIB.GLAS.010118-note-body-1 a oa:TextualBody;
+    rdf:value "Train direct de Péking en gare à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010118-note-body-2 a oa:TextualBody;
+    rdf:value "Direct train from Beijing in the station in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010119 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010119";
     schema:identifier "BIB.GLAS.010119", "archive.ugent.be:1C4A7282-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793715";
@@ -25869,6 +26667,20 @@
     schema:width 7028;
     schema:height 2792;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010119-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292338020009161/canvas/13292312460009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010119-note-body-1, :BIB.GLAS.010119-note-body-2.
+:BIB.GLAS.010119-note-body-1 a oa:TextualBody;
+    rdf:value "413. Wuchang - Le Vice-Roi saluant ses invités"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010119-note-body-2 a oa:TextualBody;
+    rdf:value "Wuchang. The viceroy greeting his guests"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010123 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010123";
     schema:identifier "BIB.GLAS.010123", "archive.ugent.be:1AA4C2A2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793719";
@@ -25883,6 +26695,20 @@
     schema:width 7028;
     schema:height 2792;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010123-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292790160009161/canvas/13292790110009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010123-note-body-1, :BIB.GLAS.010123-note-body-2.
+:BIB.GLAS.010123-note-body-1 a oa:TextualBody;
+    rdf:value "La saison des chrysantèmes - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010123-note-body-2 a oa:TextualBody;
+    rdf:value "The season of the chrysanthemums, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010124 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010124";
     schema:identifier "BIB.GLAS.010124", "archive.ugent.be:4F07D8B8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793720";
@@ -25897,6 +26723,20 @@
     schema:width 7028;
     schema:height 2792;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010124-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291993400009161/canvas/13292004900009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010124-note-body-1, :BIB.GLAS.010124-note-body-2.
+:BIB.GLAS.010124-note-body-1 a oa:TextualBody;
+    rdf:value "Spectateurs d'un incendie à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010124-note-body-2 a oa:TextualBody;
+    rdf:value "Spectators of a fire in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010125 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010125";
     schema:identifier "BIB.GLAS.010125", "archive.ugent.be:4E70A826-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793721";
@@ -25911,6 +26751,20 @@
     schema:width 7028;
     schema:height 2792;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010125-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292891760009161/canvas/13292875360009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010125-note-body-1, :BIB.GLAS.010125-note-body-2.
+:BIB.GLAS.010125-note-body-1 a oa:TextualBody;
+    rdf:value "Un incendie à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010125-note-body-2 a oa:TextualBody;
+    rdf:value "A fire in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010127 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010127";
     schema:identifier "BIB.GLAS.010127", "archive.ugent.be:4E067ECE-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793723";
@@ -25925,6 +26779,20 @@
     schema:width 7028;
     schema:height 2792;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010127-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290959870009161/canvas/13290945610009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010127-note-body-1, :BIB.GLAS.010127-note-body-2.
+:BIB.GLAS.010127-note-body-1 a oa:TextualBody;
+    rdf:value "Un incendie à Hankow. Pompiers chinois"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010127-note-body-2 a oa:TextualBody;
+    rdf:value "A fire in Hankou. Chinese firefighters"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010128 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010128";
     schema:identifier "BIB.GLAS.010128", "archive.ugent.be:4EA1FB9C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793724";
@@ -25939,6 +26807,20 @@
     schema:width 7028;
     schema:height 2792;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010128-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292205400009161/canvas/13292194770009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010128-note-body-1, :BIB.GLAS.010128-note-body-2.
+:BIB.GLAS.010128-note-body-1 a oa:TextualBody;
+    rdf:value "Un incendie à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010128-note-body-2 a oa:TextualBody;
+    rdf:value "A fire in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010129 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010129";
     schema:identifier "BIB.GLAS.010129", "archive.ugent.be:4ED29040-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793725";
@@ -25953,6 +26835,20 @@
     schema:width 7028;
     schema:height 2792;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010129-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292814810009161/canvas/13292828460009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010129-note-body-1, :BIB.GLAS.010129-note-body-2.
+:BIB.GLAS.010129-note-body-1 a oa:TextualBody;
+    rdf:value "Spectateurs d'un incendie - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010129-note-body-2 a oa:TextualBody;
+    rdf:value "Spectators of a fire, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010130 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010130";
     schema:identifier "BIB.GLAS.010130", "archive.ugent.be:4D9B6094-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793726";
@@ -25967,6 +26863,20 @@
     schema:width 7029;
     schema:height 2812;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010130-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291628030009161/canvas/13291616020009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010130-note-body-1, :BIB.GLAS.010130-note-body-2.
+:BIB.GLAS.010130-note-body-1 a oa:TextualBody;
+    rdf:value "Musiciens aveugles sur la route du temple des 500 dieux - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010130-note-body-2 a oa:TextualBody;
+    rdf:value "Blind musicians on the road to the Temple of the 500 Gods, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010131 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010131";
     schema:identifier "BIB.GLAS.010131", "archive.ugent.be:4DCF5E58-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793727";
@@ -25981,6 +26891,20 @@
     schema:width 7041;
     schema:height 2772;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010131-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292253160009161/canvas/13292263740009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010131-note-body-1, :BIB.GLAS.010131-note-body-2.
+:BIB.GLAS.010131-note-body-1 a oa:TextualBody;
+    rdf:value "398. Sur le rail - En draisine"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010131-note-body-2 a oa:TextualBody;
+    rdf:value "On the rails. By handcar"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010133 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010133";
     schema:identifier "BIB.GLAS.010133", "archive.ugent.be:1D6D00E4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793729";
@@ -25995,6 +26919,20 @@
     schema:width 7041;
     schema:height 2772;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010133-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291796150009161/canvas/13291796000009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010133-note-body-1, :BIB.GLAS.010133-note-body-2.
+:BIB.GLAS.010133-note-body-1 a oa:TextualBody;
+    rdf:value "Une noce traversant le Han"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010133-note-body-2 a oa:TextualBody;
+    rdf:value "A wedding party crossing the Han"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010134 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010134";
     schema:identifier "BIB.GLAS.010134", "archive.ugent.be:1D9A45E0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793730";
@@ -26009,6 +26947,20 @@
     schema:width 7041;
     schema:height 2772;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010134-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293196390009161/canvas/13293186010009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010134-note-body-1, :BIB.GLAS.010134-note-body-2.
+:BIB.GLAS.010134-note-body-1 a oa:TextualBody;
+    rdf:value "Pêcheur en catamaran"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010134-note-body-2 a oa:TextualBody;
+    rdf:value "Fisherman on a catamaran"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010135 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010135";
     schema:identifier "BIB.GLAS.010135", "archive.ugent.be:1CD5F55A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793731";
@@ -26023,6 +26975,20 @@
     schema:width 6771;
     schema:height 2759;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010135-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291494700009161/canvas/13291494690009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010135-note-body-1, :BIB.GLAS.010135-note-body-2.
+:BIB.GLAS.010135-note-body-1 a oa:TextualBody;
+    rdf:value "Coolies terrassiers prenant de la terre au bord du fleuve"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010135-note-body-2 a oa:TextualBody;
+    rdf:value "Laborers taking earth from the river bank"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010136 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010136";
     schema:identifier "BIB.GLAS.010136", "archive.ugent.be:1D04A210-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793732";
@@ -26037,6 +27003,20 @@
     schema:width 6766;
     schema:height 2753;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010136-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292001340009161/canvas/13291982660009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010136-note-body-1, :BIB.GLAS.010136-note-body-2.
+:BIB.GLAS.010136-note-body-1 a oa:TextualBody;
+    rdf:value "Coolies porteurs de terre - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010136-note-body-2 a oa:TextualBody;
+    rdf:value "Laborers carrying earth, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010137 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010137";
     schema:identifier "BIB.GLAS.010137", "archive.ugent.be:1DCAB6EE-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793733";
@@ -26051,6 +27031,20 @@
     schema:width 6812;
     schema:height 2773;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010137-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292173550009161/canvas/13292173490009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010137-note-body-1, :BIB.GLAS.010137-note-body-2.
+:BIB.GLAS.010137-note-body-1 a oa:TextualBody;
+    rdf:value "Marchand de fruits aux abords d'un théâtre"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010137-note-body-2 a oa:TextualBody;
+    rdf:value "Fruit seller near a theater"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010138 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010138";
     schema:identifier "BIB.GLAS.010138", "archive.ugent.be:1C7D1B88-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793734";
@@ -26065,6 +27059,20 @@
     schema:width 6779;
     schema:height 2727;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010138-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292234560009161/canvas/13292244910009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010138-note-body-1, :BIB.GLAS.010138-note-body-2.
+:BIB.GLAS.010138-note-body-1 a oa:TextualBody;
+    rdf:value "388. Hankow - Revue de la police, Concession anglaise"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010138-note-body-2 a oa:TextualBody;
+    rdf:value "Hankou. Review of the police, British concession"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010139 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010139";
     schema:identifier "BIB.GLAS.010139", "archive.ugent.be:1D38F48E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793735";
@@ -26079,6 +27087,20 @@
     schema:width 6818;
     schema:height 2753;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010139-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292836930009161/canvas/13292822070009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010139-note-body-1, :BIB.GLAS.010139-note-body-2.
+:BIB.GLAS.010139-note-body-1 a oa:TextualBody;
+    rdf:value "Immeuble de la banque japonaise à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010139-note-body-2 a oa:TextualBody;
+    rdf:value "Building of the Japanese bank in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010140 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010140";
     schema:identifier "BIB.GLAS.010140", "archive.ugent.be:1CA8DB92-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793736";
@@ -26093,6 +27115,20 @@
     schema:width 6771;
     schema:height 2726;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010140-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292458370009161/canvas/13292458320009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010140-note-body-1, :BIB.GLAS.010140-note-body-2.
+:BIB.GLAS.010140-note-body-1 a oa:TextualBody;
+    rdf:value "Gare du chemin de fer de Péking - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010140-note-body-2 a oa:TextualBody;
+    rdf:value "Station of the Beijing railway, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010141 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010141";
     schema:identifier "BIB.GLAS.010141", "archive.ugent.be:1DFE9720-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793737";
@@ -26107,6 +27143,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010141-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291290390009161/canvas/13291290380009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010141-note-body-1, :BIB.GLAS.010141-note-body-2.
+:BIB.GLAS.010141-note-body-1 a oa:TextualBody;
+    rdf:value "Maison \"Panoff\" sur le bund Russe - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010141-note-body-2 a oa:TextualBody;
+    rdf:value "\"Panoff\" house on the Russian Bund, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010142 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010142";
     schema:identifier "BIB.GLAS.010142", "archive.ugent.be:4F964A26-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793738";
@@ -26121,6 +27171,20 @@
     schema:width 6766;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010142-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290732010009161/canvas/13290725830009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010142-note-body-1, :BIB.GLAS.010142-note-body-2.
+:BIB.GLAS.010142-note-body-1 a oa:TextualBody;
+    rdf:value "Sur le bund Allemand à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010142-note-body-2 a oa:TextualBody;
+    rdf:value "On the German Bund in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010143 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010143";
     schema:identifier "BIB.GLAS.010143", "archive.ugent.be:4FCC2CE0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793739";
@@ -26135,6 +27199,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010143-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293338430009161/canvas/13293328530009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010143-note-body-1, :BIB.GLAS.010143-note-body-2.
+:BIB.GLAS.010143-note-body-1 a oa:TextualBody;
+    rdf:value "Vue du \"Bund\" anglais - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010143-note-body-2 a oa:TextualBody;
+    rdf:value "View of the British Bund, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010145 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010145";
     schema:identifier "BIB.GLAS.010145", "archive.ugent.be:50E18AA8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793741";
@@ -26149,6 +27227,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010145-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292224750009161/canvas/13292213850009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010145-note-body-1, :BIB.GLAS.010145-note-body-2.
+:BIB.GLAS.010145-note-body-1 a oa:TextualBody;
+    rdf:value "Tribune du champ de courses"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010145-note-body-2 a oa:TextualBody;
+    rdf:value "Grandstand of the race course"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010147 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010147";
     schema:identifier "BIB.GLAS.010147", "archive.ugent.be:5030DB0E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793743";
@@ -26163,6 +27255,20 @@
     schema:width 6733;
     schema:height 2628;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010147-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293372130009161/canvas/13293372010009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010147-note-body-1, :BIB.GLAS.010147-note-body-2.
+:BIB.GLAS.010147-note-body-1 a oa:TextualBody;
+    rdf:value "Indiens Sicks assistant aux courses à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010147-note-body-2 a oa:TextualBody;
+    rdf:value "Indian Sikhs attending the races in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010148 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010148";
     schema:identifier "BIB.GLAS.010148", "archive.ugent.be:50613B0A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793744";
@@ -26177,6 +27283,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010148-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293386700009161/canvas/13293386620009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010148-note-body-1, :BIB.GLAS.010148-note-body-2.
+:BIB.GLAS.010148-note-body-1 a oa:TextualBody;
+    rdf:value "Japonaises assistant aux courses - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010148-note-body-2 a oa:TextualBody;
+    rdf:value "Japanese women attending the races, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010149 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010149";
     schema:identifier "BIB.GLAS.010149", "archive.ugent.be:4F67140E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793745";
@@ -26191,6 +27311,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010149-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291375850009161/canvas/13291375760009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010149-note-body-1, :BIB.GLAS.010149-note-body-2.
+:BIB.GLAS.010149-note-body-1 a oa:TextualBody;
+    rdf:value "Pêcheurs à la ligne - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010149-note-body-2 a oa:TextualBody;
+    rdf:value "Anglers, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010152 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010152";
     schema:identifier "BIB.GLAS.010152", "archive.ugent.be:5152477A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793748";
@@ -26205,6 +27339,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010152-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292831680009161/canvas/13292818220009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010152-note-body-1, :BIB.GLAS.010152-note-body-2.
+:BIB.GLAS.010152-note-body-1 a oa:TextualBody;
+    rdf:value "Artillerie [chin]oise - [H]ankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010152-note-body-2 a oa:TextualBody;
+    rdf:value "Chinese artillery, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010153 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010153";
     schema:identifier "BIB.GLAS.010153", "archive.ugent.be:523F8256-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793749";
@@ -26219,6 +27367,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010153-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292052770009161/canvas/13292052650009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010153-note-body-1, :BIB.GLAS.010153-note-body-2.
+:BIB.GLAS.010153-note-body-1 a oa:TextualBody;
+    rdf:value "Cycliste militaire chinois (Hankow)"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010153-note-body-2 a oa:TextualBody;
+    rdf:value "Chinese military cyclist (Hankou)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010154 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010154";
     schema:identifier "BIB.GLAS.010154", "archive.ugent.be:51AD4EA4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793750";
@@ -26233,6 +27395,20 @@
     schema:width 6733;
     schema:height 2681;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010154-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292999330009161/canvas/13292985800009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010154-note-body-1, :BIB.GLAS.010154-note-body-2.
+:BIB.GLAS.010154-note-body-1 a oa:TextualBody;
+    rdf:value "Campement de soldats chinois - filtre à eau"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010154-note-body-2 a oa:TextualBody;
+    rdf:value "Camp of Chinese soldiers. Water filter"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010155 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010155";
     schema:identifier "BIB.GLAS.010155", "archive.ugent.be:5279F99A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793751";
@@ -26247,6 +27423,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010155-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292142630009161/canvas/13292142550009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010155-note-body-1, :BIB.GLAS.010155-note-body-2.
+:BIB.GLAS.010155-note-body-1 a oa:TextualBody;
+    rdf:value "Attelage chinois à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010155-note-body-2 a oa:TextualBody;
+    rdf:value "Chinese team of draft animals in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010156 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010156";
     schema:identifier "BIB.GLAS.010156", "archive.ugent.be:51E1C15C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793752";
@@ -26261,6 +27451,20 @@
     schema:width 6772;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010156-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292288480009161/canvas/13292277210009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010156-note-body-1, :BIB.GLAS.010156-note-body-2.
+:BIB.GLAS.010156-note-body-1 a oa:TextualBody;
+    rdf:value "Laboureur chinois conduisant un buffle"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010156-note-body-2 a oa:TextualBody;
+    rdf:value "Chinese plowman leading a buffalo"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010159 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010159";
     schema:identifier "BIB.GLAS.010159", "archive.ugent.be:520F575C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793755";
@@ -26275,6 +27479,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010159-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292258200009161/canvas/13292268350009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010159-note-body-1, :BIB.GLAS.010159-note-body-2.
+:BIB.GLAS.010159-note-body-1 a oa:TextualBody;
+    rdf:value "Chaise à porteurs"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010159-note-body-2 a oa:TextualBody;
+    rdf:value "Sedan chair"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010160 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010160";
     schema:identifier "BIB.GLAS.010160", "archive.ugent.be:541CC5B6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793756";
@@ -26289,6 +27507,20 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010160-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292197820009161/canvas/13292208440009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010160-note-body-1, :BIB.GLAS.010160-note-body-2.
+:BIB.GLAS.010160-note-body-1 a oa:TextualBody;
+    rdf:value "Un buffle et son gardien"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010160-note-body-2 a oa:TextualBody;
+    rdf:value "A buffalo and its keeper"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010235 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010235";
     schema:identifier "BIB.GLAS.010235", "archive.ugent.be:5A59543A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793831";
@@ -26303,6 +27535,20 @@
     schema:width 6878;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010235-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291670310009161/canvas/13291670220009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010235-note-body-1, :BIB.GLAS.010235-note-body-2.
+:BIB.GLAS.010235-note-body-1 a oa:TextualBody;
+    rdf:value "Pagode en papier pour bruler en offerande aux ancêtres sur les tombes"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010235-note-body-2 a oa:TextualBody;
+    rdf:value "Paper pagoda, to be burned on the graves as an offering to the ancestors"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010236 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010236";
     schema:identifier "BIB.GLAS.010236", "archive.ugent.be:5B5F4EC0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793832";
@@ -26317,6 +27563,20 @@
     schema:width 6878;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010236-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291098530009161/canvas/13291098470009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010236-note-body-1, :BIB.GLAS.010236-note-body-2.
+:BIB.GLAS.010236-note-body-1 a oa:TextualBody;
+    rdf:value "Partie inondée de Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010236-note-body-2 a oa:TextualBody;
+    rdf:value "Flooded part of Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010237 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010237";
     schema:identifier "BIB.GLAS.010237", "archive.ugent.be:5A8B521E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793833";
@@ -26331,6 +27591,20 @@
     schema:width 6878;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010237-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291559240009161/canvas/13291559190009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010237-note-body-1, :BIB.GLAS.010237-note-body-2.
+:BIB.GLAS.010237-note-body-1 a oa:TextualBody;
+    rdf:value "Tombeaux des Soung - Figure de guerrier"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010237-note-body-2 a oa:TextualBody;
+    rdf:value "Tombs of the Song. Figure of a warrior"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010238 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010238";
     schema:identifier "BIB.GLAS.010238", "archive.ugent.be:5B1E7A26-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793834";
@@ -26345,6 +27619,20 @@
     schema:width 6739;
     schema:height 2687;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010238-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291053200009161/canvas/13291053130009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010238-note-body-1, :BIB.GLAS.010238-note-body-2.
+:BIB.GLAS.010238-note-body-1 a oa:TextualBody;
+    rdf:value "Tombeaux des Soung - l'éléphant"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010238-note-body-2 a oa:TextualBody;
+    rdf:value "Tombs of the Song. The elephant"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010239 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010239";
     schema:identifier "BIB.GLAS.010239", "archive.ugent.be:5ABE368E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793835";
@@ -26359,6 +27647,20 @@
     schema:width 6778;
     schema:height 2713;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010239-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291880760009161/canvas/13291862930009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010239-note-body-1, :BIB.GLAS.010239-note-body-2.
+:BIB.GLAS.010239-note-body-1 a oa:TextualBody;
+    rdf:value "Tombeaux des Soung - figures géantes"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010239-note-body-2 a oa:TextualBody;
+    rdf:value "Tombs of the Song. Giant figures"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010240 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010240";
     schema:identifier "BIB.GLAS.010240", "archive.ugent.be:5B9AE08E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793836";
@@ -26373,6 +27675,20 @@
     schema:width 6778;
     schema:height 2713;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010240-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291262850009161/canvas/13291262800009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010240-note-body-1, :BIB.GLAS.010240-note-body-2.
+:BIB.GLAS.010240-note-body-1 a oa:TextualBody;
+    rdf:value "Tombeaux des Soung - Figures géantes"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010240-note-body-2 a oa:TextualBody;
+    rdf:value "Tombs of the Song. Giant figures"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010241 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010241";
     schema:identifier "BIB.GLAS.010241", "archive.ugent.be:259C08AA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793837";
@@ -26387,6 +27703,20 @@
     schema:width 6778;
     schema:height 2713;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010241-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292561050009161/canvas/13292545000009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010241-note-body-1, :BIB.GLAS.010241-note-body-2.
+:BIB.GLAS.010241-note-body-1 a oa:TextualBody;
+    rdf:value "Tombeaux des Soung - le Bélier"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010241-note-body-2 a oa:TextualBody;
+    rdf:value "Tombs of the Song. The ram"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010243 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010243";
     schema:identifier "BIB.GLAS.010243", "archive.ugent.be:270A5BD8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793839";
@@ -26401,6 +27731,20 @@
     schema:width 6778;
     schema:height 2713;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010243-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291784620009161/canvas/13291784560009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010243-note-body-1, :BIB.GLAS.010243-note-body-2.
+:BIB.GLAS.010243-note-body-1 a oa:TextualBody;
+    rdf:value "Transport du charbon dans la région de Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010243-note-body-2 a oa:TextualBody;
+    rdf:value "Transport of coal in the region of Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010244 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010244";
     schema:identifier "BIB.GLAS.010244", "archive.ugent.be:25CD2BD8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793840";
@@ -26415,6 +27759,20 @@
     schema:width 6719;
     schema:height 2667;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010244-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291774740009161/canvas/13291774690009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010244-note-body-1, :BIB.GLAS.010244-note-body-2.
+:BIB.GLAS.010244-note-body-1 a oa:TextualBody;
+    rdf:value "Moyens de transport près de Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010244-note-body-2 a oa:TextualBody;
+    rdf:value "Means of transport near Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010245 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010245";
     schema:identifier "BIB.GLAS.010245", "archive.ugent.be:260305FA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793841";
@@ -26429,6 +27787,20 @@
     schema:width 6687;
     schema:height 2687;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010245-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293057580009161/canvas/13293043670009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010245-note-body-1, :BIB.GLAS.010245-note-body-2.
+:BIB.GLAS.010245-note-body-1 a oa:TextualBody;
+    rdf:value "Transport de marchandises dans le Honan"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010245-note-body-2 a oa:TextualBody;
+    rdf:value "Transport of goods in Henan"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010246 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010246";
     schema:identifier "BIB.GLAS.010246", "archive.ugent.be:266D8330-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793842";
@@ -26443,6 +27815,20 @@
     schema:width 6778;
     schema:height 2713;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010246-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291112390009161/canvas/13291124420009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010246-note-body-1, :BIB.GLAS.010246-note-body-2.
+:BIB.GLAS.010246-note-body-1 a oa:TextualBody;
+    rdf:value "Habitation de troglodytes dans le loës près de Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010246-note-body-2 a oa:TextualBody;
+    rdf:value "Cave dwelling in the loess near Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010248 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010248";
     schema:identifier "BIB.GLAS.010248", "archive.ugent.be:269F79B2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793844";
@@ -26457,6 +27843,20 @@
     schema:width 6871;
     schema:height 2733;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010248-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292488680009161/canvas/13292474820009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010248-note-body-1, :BIB.GLAS.010248-note-body-2.
+:BIB.GLAS.010248-note-body-1 a oa:TextualBody;
+    rdf:value "Dans les terrains de Loës près de Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010248-note-body-2 a oa:TextualBody;
+    rdf:value "In the loess lands near Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010249 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010249";
     schema:identifier "BIB.GLAS.010249", "archive.ugent.be:26D477AC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793845";
@@ -26471,6 +27871,20 @@
     schema:width 6863;
     schema:height 2739;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010249-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290948260009161/canvas/13290961770009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010249-note-body-1, :BIB.GLAS.010249-note-body-2.
+:BIB.GLAS.010249-note-body-1 a oa:TextualBody;
+    rdf:value "Habitations creusées dans le Loës - Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010249-note-body-2 a oa:TextualBody;
+    rdf:value "Dwellings dug into the loess, Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010250 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010250";
     schema:identifier "BIB.GLAS.010250", "archive.ugent.be:5CE9F2CC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793846";
@@ -26499,6 +27913,20 @@
     schema:width 6779;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010251-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292375660009161/canvas/13292375600009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010251-note-body-1, :BIB.GLAS.010251-note-body-2.
+:BIB.GLAS.010251-note-body-1 a oa:TextualBody;
+    rdf:value "Sur les bords du Lo-Ho près de Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010251-note-body-2 a oa:TextualBody;
+    rdf:value "On the banks of the Luo River near Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010253 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010253";
     schema:identifier "BIB.GLAS.010253", "archive.ugent.be:5BCC8800-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793849";
@@ -26513,6 +27941,20 @@
     schema:width 6825;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010253-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293366340009161/canvas/13293376240009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010253-note-body-1, :BIB.GLAS.010253-note-body-2.
+:BIB.GLAS.010253-note-body-1 a oa:TextualBody;
+    rdf:value "Cortège nuptial près de Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010253-note-body-2 a oa:TextualBody;
+    rdf:value "Wedding procession near Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010256 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010256";
     schema:identifier "BIB.GLAS.010256", "archive.ugent.be:5C8931F8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793852";
@@ -26527,6 +27969,20 @@
     schema:width 6864;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010256-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291403140009161/canvas/13291403090009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010256-note-body-1, :BIB.GLAS.010256-note-body-2.
+:BIB.GLAS.010256-note-body-1 a oa:TextualBody;
+    rdf:value "Arc monumental dans la ville de Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010256-note-body-2 a oa:TextualBody;
+    rdf:value "Monumental arch in the city of Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010257 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010257";
     schema:identifier "BIB.GLAS.010257", "archive.ugent.be:5CB8DC5A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793853";
@@ -26541,6 +27997,20 @@
     schema:width 6825;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010257-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291653170009161/canvas/13291664800009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010257-note-body-1, :BIB.GLAS.010257-note-body-2.
+:BIB.GLAS.010257-note-body-1 a oa:TextualBody;
+    rdf:value "Entrée du yamen du sous préfet à Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010257-note-body-2 a oa:TextualBody;
+    rdf:value "Entrance of the yamen of the subprefect in Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010260 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010260";
     schema:identifier "BIB.GLAS.010260", "archive.ugent.be:28964C0A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793856";
@@ -26555,6 +28025,20 @@
     schema:width 6944;
     schema:height 2714;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010260-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292013700009161/canvas/13292024890009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010260-note-body-1, :BIB.GLAS.010260-note-body-2.
+:BIB.GLAS.010260-note-body-1 a oa:TextualBody;
+    rdf:value "Attelage bizarre - Tsen cheou"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010260-note-body-2 a oa:TextualBody;
+    rdf:value "Strange team of draft animals, Tsen cheou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010261 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010261";
     schema:identifier "BIB.GLAS.010261", "archive.ugent.be:279D5DE8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793857";
@@ -26569,6 +28053,20 @@
     schema:width 6883;
     schema:height 2759;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010261-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293077570009161/canvas/13293077480009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010261-note-body-1, :BIB.GLAS.010261-note-body-2.
+:BIB.GLAS.010261-note-body-1 a oa:TextualBody;
+    rdf:value "Rue principale de Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010261-note-body-2 a oa:TextualBody;
+    rdf:value "Main street of Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010262 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010262";
     schema:identifier "BIB.GLAS.010262", "archive.ugent.be:28C7B150-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793858";
@@ -26583,6 +28081,20 @@
     schema:width 6851;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010262-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291909600009161/canvas/13291909510009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010262-note-body-1, :BIB.GLAS.010262-note-body-2.
+:BIB.GLAS.010262-note-body-1 a oa:TextualBody;
+    rdf:value "Monument devant le temple de Soung - Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010262-note-body-2 a oa:TextualBody;
+    rdf:value "Monument in front of the temple of Soung, Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010263 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010263";
     schema:identifier "BIB.GLAS.010263", "archive.ugent.be:28F72FFC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793859";
@@ -26597,6 +28109,20 @@
     schema:width 6870;
     schema:height 2746;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010263-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292420990009161/canvas/13292420940009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010263-note-body-1, :BIB.GLAS.010263-note-body-2.
+:BIB.GLAS.010263-note-body-1 a oa:TextualBody;
+    rdf:value "Entrée d'un temple à Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010263-note-body-2 a oa:TextualBody;
+    rdf:value "Entrance of a temple in Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010267 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010267";
     schema:identifier "BIB.GLAS.010267", "archive.ugent.be:28650C62-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793863";
@@ -26611,6 +28137,20 @@
     schema:width 6700;
     schema:height 2641;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010267-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291064650009161/canvas/13291064530009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010267-note-body-1, :BIB.GLAS.010267-note-body-2.
+:BIB.GLAS.010267-note-body-1 a oa:TextualBody;
+    rdf:value "Environs de Hankow - Marché d'un village"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010267-note-body-2 a oa:TextualBody;
+    rdf:value "Surroundings of Hankou. Village market"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010268 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010268";
     schema:identifier "BIB.GLAS.010268", "archive.ugent.be:5DCD8EEC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793864";
@@ -26625,6 +28165,20 @@
     schema:width 6687;
     schema:height 2654;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010268-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290972400009161/canvas/13290987390009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010268-note-body-1, :BIB.GLAS.010268-note-body-2.
+:BIB.GLAS.010268-note-body-1 a oa:TextualBody;
+    rdf:value "Diseur de bonne aventure - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010268-note-body-2 a oa:TextualBody;
+    rdf:value "Fortune teller, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010269 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010269";
     schema:identifier "BIB.GLAS.010269", "archive.ugent.be:5E36E496-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793865";
@@ -26639,6 +28193,20 @@
     schema:width 6700;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010269-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293054970009161/canvas/13293071090009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010269-note-body-1, :BIB.GLAS.010269-note-body-2.
+:BIB.GLAS.010269-note-body-1 a oa:TextualBody;
+    rdf:value "Forgeron chinois - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010269-note-body-2 a oa:TextualBody;
+    rdf:value "Chinese blacksmith, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010270 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010270";
     schema:identifier "BIB.GLAS.010270", "archive.ugent.be:5E6119D2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793866";
@@ -26653,6 +28221,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010270-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292311550009161/canvas/13292301020009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010270-note-body-1, :BIB.GLAS.010270-note-body-2.
+:BIB.GLAS.010270-note-body-1 a oa:TextualBody;
+    rdf:value "Boutique et charcutier - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010270-note-body-2 a oa:TextualBody;
+    rdf:value "Shop and pork butcher, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010271 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010271";
     schema:identifier "BIB.GLAS.010271", "archive.ugent.be:5E8A51E4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793867";
@@ -26667,6 +28249,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010271-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291868390009161/canvas/13291868300009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010271-note-body-1, :BIB.GLAS.010271-note-body-2.
+:BIB.GLAS.010271-note-body-1 a oa:TextualBody;
+    rdf:value "Cordonnier ambulant - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010271-note-body-2 a oa:TextualBody;
+    rdf:value "Traveling shoemaker, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010272 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010272";
     schema:identifier "BIB.GLAS.010272", "archive.ugent.be:5E078E44-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793868";
@@ -26681,6 +28277,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010272-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292113480009161/canvas/13292113430009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010272-note-body-1, :BIB.GLAS.010272-note-body-2.
+:BIB.GLAS.010272-note-body-1 a oa:TextualBody;
+    rdf:value "Marchand de talons de souliers de femmes - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010272-note-body-2 a oa:TextualBody;
+    rdf:value "Seller of heels for women's shoes, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010273 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010273";
     schema:identifier "BIB.GLAS.010273", "archive.ugent.be:5D74BCA4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793869";
@@ -26709,6 +28319,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010274-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292767860009161/canvas/13292755810009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010274-note-body-1, :BIB.GLAS.010274-note-body-2.
+:BIB.GLAS.010274-note-body-1 a oa:TextualBody;
+    rdf:value "Marché dans la concession allemande"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010274-note-body-2 a oa:TextualBody;
+    rdf:value "Market in the German concession"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010275 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010275";
     schema:identifier "BIB.GLAS.010275", "archive.ugent.be:5ECA3AFC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793871";
@@ -26723,6 +28347,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010275-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291270060009161/canvas/13291270050009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010275-note-body-1, :BIB.GLAS.010275-note-body-2.
+:BIB.GLAS.010275-note-body-1 a oa:TextualBody;
+    rdf:value "Marché dans la concession allemande"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010275-note-body-2 a oa:TextualBody;
+    rdf:value "Market in the German concession"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010276 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010276";
     schema:identifier "BIB.GLAS.010276", "archive.ugent.be:5F0EE12A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793872";
@@ -26737,6 +28375,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010276-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291933530009161/canvas/13291945840009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010276-note-body-1, :BIB.GLAS.010276-note-body-2.
+:BIB.GLAS.010276-note-body-1 a oa:TextualBody;
+    rdf:value "Porte du faubourg de Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010276-note-body-2 a oa:TextualBody;
+    rdf:value "Gate of the suburb of Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010277 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010277";
     schema:identifier "BIB.GLAS.010277", "archive.ugent.be:2953C550-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793873";
@@ -26751,6 +28403,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010277-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292225310009161/canvas/13292225280009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010277-note-body-1, :BIB.GLAS.010277-note-body-2.
+:BIB.GLAS.010277-note-body-1 a oa:TextualBody;
+    rdf:value "515. Wuchang - Un bateleur"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010277-note-body-2 a oa:TextualBody;
+    rdf:value "Wuchang. A street performer"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010278 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010278";
     schema:identifier "BIB.GLAS.010278", "archive.ugent.be:2986EFD4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793874";
@@ -26765,6 +28431,20 @@
     schema:width 6720;
     schema:height 2681;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010278-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291448380009161/canvas/13291448290009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010278-note-body-1, :BIB.GLAS.010278-note-body-2.
+:BIB.GLAS.010278-note-body-1 a oa:TextualBody;
+    rdf:value "Supplice de la suspension - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010278-note-body-2 a oa:TextualBody;
+    rdf:value "Punishment by suspension, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010279 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010279";
     schema:identifier "BIB.GLAS.010279", "archive.ugent.be:29B9DDAE-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793875";
@@ -26779,6 +28459,20 @@
     schema:width 6667;
     schema:height 2687;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010279-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292488720009161/canvas/13292474850009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010279-note-body-1, :BIB.GLAS.010279-note-body-2.
+:BIB.GLAS.010279-note-body-1 a oa:TextualBody;
+    rdf:value "Génie gardien de la porte au temple de Sang Wang - Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010279-note-body-2 a oa:TextualBody;
+    rdf:value "Guardian spirit of the gate at the temple of Sang Wang, Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010282 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010282";
     schema:identifier "BIB.GLAS.010282", "archive.ugent.be:2A2F323E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793878";
@@ -26793,6 +28487,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010282-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291613710009161/canvas/13291625480009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010282-note-body-1, :BIB.GLAS.010282-note-body-2.
+:BIB.GLAS.010282-note-body-1 a oa:TextualBody;
+    rdf:value "Coolies porteurs de terre - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010282-note-body-2 a oa:TextualBody;
+    rdf:value "Laborers carrying earth, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010283 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010283";
     schema:identifier "BIB.GLAS.010283", "archive.ugent.be:2A5C1E0C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793879";
@@ -26807,6 +28515,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010283-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292744790009161/canvas/13292732600009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010283-note-body-1, :BIB.GLAS.010283-note-body-2.
+:BIB.GLAS.010283-note-body-1 a oa:TextualBody;
+    rdf:value "Tribunes des femmes près d'un théâtre"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010283-note-body-2 a oa:TextualBody;
+    rdf:value "Stands for the women near a theater"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010284 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010284";
     schema:identifier "BIB.GLAS.010284", "archive.ugent.be:2A8C71F6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793880";
@@ -26821,6 +28543,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010284-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292087510009161/canvas/13292075540009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010284-note-body-1, :BIB.GLAS.010284-note-body-2.
+:BIB.GLAS.010284-note-body-1 a oa:TextualBody;
+    rdf:value "Foule aux abords d'un théatre"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010284-note-body-2 a oa:TextualBody;
+    rdf:value "Crowd near a theater"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010285 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010285";
     schema:identifier "BIB.GLAS.010285", "archive.ugent.be:2922330A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793881";
@@ -26835,6 +28571,20 @@
     schema:width 6720;
     schema:height 2641;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010285-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291873010009161/canvas/13291872960009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010285-note-body-1, :BIB.GLAS.010285-note-body-2.
+:BIB.GLAS.010285-note-body-1 a oa:TextualBody;
+    rdf:value "Dans le faubourg de Kung"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010285-note-body-2 a oa:TextualBody;
+    rdf:value "In the suburb of Kung"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010288 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010288";
     schema:identifier "BIB.GLAS.010288", "archive.ugent.be:2B708ADA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793884";
@@ -26849,6 +28599,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010288-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291159890009161/canvas/13291159820009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010288-note-body-1, :BIB.GLAS.010288-note-body-2.
+:BIB.GLAS.010288-note-body-1 a oa:TextualBody;
+    rdf:value "Coolie cherchant ses parasites - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010288-note-body-2 a oa:TextualBody;
+    rdf:value "Laborer looking for his parasites, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010289 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010289";
     schema:identifier "BIB.GLAS.010289", "archive.ugent.be:2AF46298-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793885";
@@ -26863,6 +28627,20 @@
     schema:width 6720;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010289-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293046150009161/canvas/13293059820009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010289-note-body-1, :BIB.GLAS.010289-note-body-2.
+:BIB.GLAS.010289-note-body-1 a oa:TextualBody;
+    rdf:value "Loueur de pipes - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010289-note-body-2 a oa:TextualBody;
+    rdf:value "Man who rents out pipes, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010290 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010290";
     schema:identifier "BIB.GLAS.010290", "archive.ugent.be:2BB07F82-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793886";
@@ -26877,6 +28655,20 @@
     schema:width 6732;
     schema:height 2700;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010290-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292314810009161/canvas/13292314690009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010290-note-body-1, :BIB.GLAS.010290-note-body-2.
+:BIB.GLAS.010290-note-body-1 a oa:TextualBody;
+    rdf:value "Barbiers en plein vent - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010290-note-body-2 a oa:TextualBody;
+    rdf:value "Open-air barbers, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010291 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010291";
     schema:identifier "BIB.GLAS.010291", "archive.ugent.be:2CB540DE-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793887";
@@ -26891,6 +28683,20 @@
     schema:width 6733;
     schema:height 2694;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010291-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291549730009161/canvas/13291536870009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010291-note-body-1, :BIB.GLAS.010291-note-body-2.
+:BIB.GLAS.010291-note-body-1 a oa:TextualBody;
+    rdf:value "Théatre en plein vent - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010291-note-body-2 a oa:TextualBody;
+    rdf:value "Open-air theater, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010292 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010292";
     schema:identifier "BIB.GLAS.010292", "archive.ugent.be:2BED9200-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793888";
@@ -26905,6 +28711,20 @@
     schema:width 6733;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010292-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292796950009161/canvas/13292796850009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010292-note-body-1, :BIB.GLAS.010292-note-body-2.
+:BIB.GLAS.010292-note-body-1 a oa:TextualBody;
+    rdf:value "Tresseurs de cables en bambou - Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010292-note-body-2 a oa:TextualBody;
+    rdf:value "Braiders of bamboo cables, Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010293 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010293";
     schema:identifier "BIB.GLAS.010293", "archive.ugent.be:2C1DB642-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793889";
@@ -26919,6 +28739,20 @@
     schema:width 6733;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010293-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291134610009161/canvas/13291146420009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010293-note-body-1, :BIB.GLAS.010293-note-body-2.
+:BIB.GLAS.010293-note-body-1 a oa:TextualBody;
+    rdf:value "Porteurs d'eau à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010293-note-body-2 a oa:TextualBody;
+    rdf:value "Water carriers in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010294 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010294";
     schema:identifier "BIB.GLAS.010294", "archive.ugent.be:2B3A9E5C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793890";
@@ -26933,6 +28767,20 @@
     schema:width 6733;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010294-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292312120009161/canvas/13292337470009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010294-note-body-1, :BIB.GLAS.010294-note-body-2.
+:BIB.GLAS.010294-note-body-1 a oa:TextualBody;
+    rdf:value "Vieilles femmes chinoises"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010294-note-body-2 a oa:TextualBody;
+    rdf:value "Old Chinese women"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010295 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010295";
     schema:identifier "BIB.GLAS.010295", "archive.ugent.be:2DDF7F1A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793891";
@@ -26947,6 +28795,20 @@
     schema:width 6733;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010295-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293050300009161/canvas/13293050260009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010295-note-body-1, :BIB.GLAS.010295-note-body-2.
+:BIB.GLAS.010295-note-body-1 a oa:TextualBody;
+    rdf:value "Mendiantes portant leurs enfants - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010295-note-body-2 a oa:TextualBody;
+    rdf:value "Beggar women carrying their children, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010296 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010296";
     schema:identifier "BIB.GLAS.010296", "archive.ugent.be:2D1A44FC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793892";
@@ -26961,6 +28823,20 @@
     schema:width 6733;
     schema:height 2707;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010296-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292048490009161/canvas/13292048420009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010296-note-body-1, :BIB.GLAS.010296-note-body-2.
+:BIB.GLAS.010296-note-body-1 a oa:TextualBody;
+    rdf:value "Groupe de coolies au repos - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010296-note-body-2 a oa:TextualBody;
+    rdf:value "Group of laborers at rest, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
 :BIB.GLAS.010357 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010357";
     schema:identifier "BIB.GLAS.010357", "archive.ugent.be:6650D70E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793953";

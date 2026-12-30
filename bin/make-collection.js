@@ -16,6 +16,8 @@ Optional files next to the collection add to the images:
   <collection>-numbers.tsv   image, number written on the plate, remark
   <collection>-texts.json    descriptions and texts that can be read in the image,
                              region is [left, top, width, height] in percent of the scan
+  <collection>-variants.tsv  other plates of the photographs: plate, first image of the photograph
+  <collection>-captions.tsv  French notes written on those plates: plate, note, translation
   <collection>-places.json   places with their images and reference links,
                              point is [longitude, latitude], map is [x, y] on the map
                              below, within its error in meters, area a heading for the list
@@ -46,11 +48,12 @@ function readOptional(file, parse, fallback) {
   return fs.existsSync(file) ? parse(fs.readFileSync(file, 'utf8')) : fallback;
 }
 
-// Number and description as IIIF metadata.
-function makeMetadata(number, about) {
+// Number, notes and description as IIIF metadata.
+function makeMetadata(number, captions, about) {
   const entry = (label, value) => ({ label: { en: [label] }, value });
   const metadata = [];
   if (number) metadata.push(entry('Number on the plate', { none: [number] }));
+  for (const [plate, note, translation] of captions) metadata.push(entry(`Handwritten on the plate ${plate}`, { fr: [note], en: [translation] }));
   if (about && about.description) metadata.push(entry('Description', { en: [about.description] }));
   return metadata;
 }
@@ -108,6 +111,10 @@ async function main() {
   };
   const twins = groups('-twins.json'), related = groups('-related.json');
 
+  const rows = s => s.split('\n').filter(Boolean).map(line => line.split('\t'));
+  const photograph = new Map(readOptional(beside('-variants.tsv'), rows, []));
+  const captions = Map.groupBy(readOptional(beside('-captions.tsv'), rows, []), ([plate]) => photograph.get(plate));
+
   const lines = fs.readFileSync(path.join(directory, 'list.tsv'), 'utf8').split('\n').filter(Boolean).map(line => line.split('\t'));
   const ids = new Map(lines.map(([file, id]) => [path.parse(file).name, id]));
   const items = [];
@@ -132,7 +139,7 @@ async function main() {
       }))];
     }
     if (reversed.has(label)) item.service = [{ id: 'https://github.com/ugent-library/iiif-stereoviewer', type: 'Service', profile: 'https://github.com/ugent-library/iiif-stereoviewer#reversed' }];
-    const metadata = makeMetadata(numbers.get(label), texts[label]);
+    const metadata = makeMetadata(numbers.get(label), [label, ...same].flatMap(name => captions.get(name) || []), texts[label]);
     if (metadata.length) item.metadata = metadata;
     if (texts[label] && texts[label].texts) item.annotations = makeAnnotations(id, texts[label].texts);
     if (places.has(label)) item.navPlace = makePlace(id, places.get(label));

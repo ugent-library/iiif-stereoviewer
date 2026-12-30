@@ -13,6 +13,7 @@ reads, and:
                              height, rights and notes, all from the library
   <collection>-variants.tsv  other plates of the photographs, not in the collection: plate,
                              first image of the photograph, then as above
+  <collection>-captions.tsv  French notes written on those plates: plate, note, translation
 `;
 
 const SITE = 'https://ugent-library.github.io/iiif-stereoviewer/';
@@ -49,6 +50,8 @@ async function main() {
   const library = new Map(rows(read('-library.tsv')).map(([image, ...rest]) => [image, rest]));
 
   const variants = rows(read('-variants.tsv')), variantsOf = Map.groupBy(variants, ([, image]) => image);
+
+  const captions = new Map(rows(read('-captions.tsv')).map(([plate, ...rest]) => [plate, rest]));
 
   const file = `${SITE}${path.basename(dir)}/${name}.ttl`;
   const writer = new Writer({ prefixes: { '': `${file}#`, ...PREFIXES } });
@@ -89,6 +92,16 @@ async function main() {
     for (const image of images) placeOf.set(image, place);
   }
 
+  const annotate = (annotation, motivation, target, bodies, title) => {
+    add(annotation, {
+      a: 'oa:Annotation', 'rdfs:label': title && literal(title, 'en'), 'oa:motivatedBy': motivation, 'dcterms:creator': ':reader',
+      'oa:hasTarget': target, 'oa:hasBody': bodies.map((_, i) => `${annotation}-body-${i + 1}`),
+    });
+    bodies.forEach(([value, language, purpose], i) => add(`${annotation}-body-${i + 1}`, {
+      a: 'oa:TextualBody', 'rdf:value': literal(value, language), 'dcterms:language': literal(language), 'oa:hasPurpose': purpose,
+    }));
+  };
+
   // A photograph is the work, its plates and cards are the prints.
   const printsOf = new Map(twins.flatMap(group => group.map(image => [image, group])));
   for (const { id, label: { none: [image] } } of items) {
@@ -117,15 +130,6 @@ async function main() {
       'exif:orientation': known && typed(plate !== reversed.has(image) ? MIRRORED : NORMAL, 'integer'),
     });
 
-    const annotate = (annotation, motivation, target, bodies, title) => {
-      add(annotation, {
-        a: 'oa:Annotation', 'rdfs:label': title && literal(title, 'en'), 'oa:motivatedBy': motivation, 'dcterms:creator': ':reader',
-        'oa:hasTarget': target, 'oa:hasBody': bodies.map((_, i) => `${annotation}-body-${i + 1}`),
-      });
-      bodies.forEach(([value, language, purpose], i) => add(`${annotation}-body-${i + 1}`, {
-        a: 'oa:TextualBody', 'rdf:value': literal(value, language), 'dcterms:language': literal(language), 'oa:hasPurpose': purpose,
-      }));
-    };
     if (about.description) annotate(`:${image}-description`, 'oa:describing', scan, [[about.description, 'en', 'oa:describing']]);
     (about.texts || []).forEach(({ place, text, meaning, region }, i) => {
       const pixels = region && region.map((v, k) => Math.round(v / 100 * (k % 2 ? height : width)));
@@ -142,6 +146,8 @@ async function main() {
       'skos:note': notes.split(' | ').map(n => literal(n, 'nl')),
     });
     add(scan, { a: 'schema:ImageObject', 'schema:width': typed(width, 'integer'), 'schema:height': typed(height, 'integer'), 'dcterms:rights': RIGHTS[rights] });
+    const [note, translation] = captions.get(plate) || [];
+    if (note) annotate(`:${plate}-note`, 'http://iiif.io/api/presentation/3#supplementing', scan, [[note, 'fr', ':transcribing'], [translation, 'en', ':translating']], 'Handwritten note');
   }
   for (const [purpose, title] of [[':transcribing', 'transcribing'], [':translating', 'translating']]) add(purpose, { a: 'oa:Motivation', 'rdfs:label': literal(title, 'en') });
 

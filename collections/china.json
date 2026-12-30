@@ -155,6 +155,23 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010296"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Groupe de coolies au repos - Hankow"
+      ],
+      "en": [
+       "Group of laborers at rest, Hankou"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292532090009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -227,6 +244,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010288"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Coolie cherchant ses parasites - Hankow"
+      ],
+      "en": [
+       "Laborer looking for his parasites, Hankou"
+      ]
+     }
     }
    ]
   },
@@ -554,6 +588,23 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010289"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Loueur de pipes - Hankow"
+      ],
+      "en": [
+       "Man who rents out pipes, Hankou"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292021400009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -636,6 +687,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010293"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Porteurs d'eau à Hankow"
+      ],
+      "en": [
+       "Water carriers in Hankou"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -855,6 +923,23 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010282"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Coolies porteurs de terre - Hankow"
+      ],
+      "en": [
+       "Laborers carrying earth, Hankou"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292311860009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -949,6 +1034,23 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010136"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Coolies porteurs de terre - Hankow"
+      ],
+      "en": [
+       "Laborers carrying earth, Hankou"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291760720009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -1041,6 +1143,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010135"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Coolies terrassiers prenant de la terre au bord du fleuve"
+      ],
+      "en": [
+       "Laborers taking earth from the river bank"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -1997,6 +2116,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010131"
+      ]
+     },
+     "value": {
+      "fr": [
+       "398. Sur le rail - En draisine"
+      ],
+      "en": [
+       "On the rails. By handcar"
+      ]
+     }
+    }
    ]
   },
   {
@@ -2599,6 +2735,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010098"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Cour d'entrée du temple de Confucius à Hankow"
+      ],
+      "en": [
+       "Entrance court of the temple of Confucius in Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -2733,6 +2884,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010099"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Temple de Confucius - Médaillon en céramique"
+      ],
+      "en": [
+       "Temple of Confucius. Ceramic medallion"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -3038,6 +3206,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010100"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Temple de Confucius - tour du dieu des lettrés"
+      ],
+      "en": [
+       "Temple of Confucius. Tower of the god of scholars"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -3263,6 +3446,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010101"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Dans le temple de Confucius"
+      ],
+      "en": [
+       "In the temple of Confucius"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -3594,6 +3792,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010107"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Théatre dans le temple de Confucius"
+      ],
+      "en": [
+       "Theater in the temple of Confucius"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -3869,6 +4082,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010096"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Autel de Confucius"
+      ],
+      "en": [
+       "Altar of Confucius"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -4772,6 +5000,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010137"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marchand de fruits aux abords d'un théâtre"
+      ],
+      "en": [
+       "Fruit seller near a theater"
+      ]
+     }
+    }
    ]
   },
   {
@@ -4863,6 +5108,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010291"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Théatre en plein vent - Hankow"
+      ],
+      "en": [
+       "Open-air theater, Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -5135,6 +5395,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010283"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tribunes des femmes près d'un théâtre"
+      ],
+      "en": [
+       "Stands for the women near a theater"
+      ]
+     }
+    }
    ]
   },
   {
@@ -5203,6 +5480,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010284"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Foule aux abords d'un théatre"
+      ],
+      "en": [
+       "Crowd near a theater"
+      ]
+     }
     }
    ]
   },
@@ -5387,6 +5681,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010095"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Campement de soldats chinois - Hankow"
+      ],
+      "en": [
+       "Camp of Chinese soldiers, Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -5575,6 +5884,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010153"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Cycliste militaire chinois (Hankow)"
+      ],
+      "en": [
+       "Chinese military cyclist (Hankou)"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -5926,6 +6250,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010154"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Campement de soldats chinois - filtre à eau"
+      ],
+      "en": [
+       "Camp of Chinese soldiers. Water filter"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -6389,6 +6728,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010152"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Artillerie [chin]oise - [H]ankow"
+      ],
+      "en": [
+       "Chinese artillery, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -6769,6 +7123,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010147"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Indiens Sicks assistant aux courses à Hankow"
+      ],
+      "en": [
+       "Indian Sikhs attending the races in Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -7341,6 +7710,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010148"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Japonaises assistant aux courses - Hankow"
+      ],
+      "en": [
+       "Japanese women attending the races, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -7447,6 +7831,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010145"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tribune du champ de courses"
+      ],
+      "en": [
+       "Grandstand of the race course"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -8765,6 +9164,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010133"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Une noce traversant le Han"
+      ],
+      "en": [
+       "A wedding party crossing the Han"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -8869,6 +9283,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010060"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Cortège nuptial à Hankow"
+      ],
+      "en": [
+       "Wedding procession in Hankou"
+      ]
+     }
     }
    ]
   },
@@ -9683,6 +10114,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010086"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Porte de Tsé Tsia Tsai à Hankow sur le Han"
+      ],
+      "en": [
+       "Gate of Tsé Tsia Tsai in Hankou, on the Han"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -9964,6 +10410,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010059"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Pêcheurs sur les terrains inondés - Hankow"
+      ],
+      "en": [
+       "Fishermen on the flooded land, Hankou"
+      ]
+     }
     }
    ]
   },
@@ -10641,6 +11104,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010085"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Jonques dans le Han"
+      ],
+      "en": [
+       "Junks on the Han"
+      ]
+     }
+    }
    ]
   },
   {
@@ -10819,6 +11299,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010044"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Le coude du Han en face des aciéries - Hanyang"
+      ],
+      "en": [
+       "The bend of the Han opposite the steelworks, Hanyang"
+      ]
+     }
+    }
    ]
   },
   {
@@ -10910,6 +11407,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010141"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Maison \"Panoff\" sur le bund Russe - Hankow"
+      ],
+      "en": [
+       "\"Panoff\" house on the Russian Bund, Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -11033,6 +11545,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010123"
+      ]
+     },
+     "value": {
+      "fr": [
+       "La saison des chrysantèmes - Hankow"
+      ],
+      "en": [
+       "The season of the chrysanthemums, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -11130,6 +11657,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010142"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Sur le bund Allemand à Hankow"
+      ],
+      "en": [
+       "On the German Bund in Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -11349,6 +11891,23 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010036"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Panorama du Yangtsé et de Wuchang vu de la montagne de la tortue - Hanyang"
+      ],
+      "en": [
+       "Panorama of the Yangtze and Wuchang, seen from Tortoise Hill, Hanyang"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023430009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -11441,6 +12000,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010143"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Vue du \"Bund\" anglais - Hankow"
+      ],
+      "en": [
+       "View of the British Bund, Hankou"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -11754,6 +12330,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010048"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Amateurs d'oiseaux chanteurs. Vue prise sur la montagne de la tortue - Hanyang"
+      ],
+      "en": [
+       "Lovers of songbirds. View taken on Tortoise Hill, Hanyang"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -13203,6 +13796,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010138"
+      ]
+     },
+     "value": {
+      "fr": [
+       "388. Hankow - Revue de la police, Concession anglaise"
+      ],
+      "en": [
+       "Hankou. Review of the police, British concession"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -13303,6 +13911,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010139"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Immeuble de la banque japonaise à Hankow"
+      ],
+      "en": [
+       "Building of the Japanese bank in Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -13781,6 +14404,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010267"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Environs de Hankow - Marché d'un village"
+      ],
+      "en": [
+       "Surroundings of Hankou. Village market"
+      ]
+     }
+    }
    ]
   },
   {
@@ -13820,6 +14460,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010272"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marchand de talons de souliers de femmes - Hankow"
+      ],
+      "en": [
+       "Seller of heels for women's shoes, Hankou"
+      ]
+     }
+    }
    ]
   },
   {
@@ -13858,6 +14515,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010091"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marchand de canne à sucre - Hankow"
+      ],
+      "en": [
+       "Sugar cane seller, Hankou"
+      ]
+     }
     }
    ]
   },
@@ -14629,6 +15303,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010277"
+      ]
+     },
+     "value": {
+      "fr": [
+       "515. Wuchang - Un bateleur"
+      ],
+      "en": [
+       "Wuchang. A street performer"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -14815,6 +15504,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010290"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Barbiers en plein vent - Hankow"
+      ],
+      "en": [
+       "Open-air barbers, Hankou"
+      ]
+     }
+    }
    ]
   },
   {
@@ -14896,6 +15602,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010275"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marché dans la concession allemande"
+      ],
+      "en": [
+       "Market in the German concession"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -15377,6 +16098,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010271"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Cordonnier ambulant - Hankow"
+      ],
+      "en": [
+       "Traveling shoemaker, Hankou"
+      ]
+     }
+    }
    ]
   },
   {
@@ -15522,6 +16260,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010235"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Pagode en papier pour bruler en offerande aux ancêtres sur les tombes"
+      ],
+      "en": [
+       "Paper pagoda, to be burned on the graves as an offering to the ancestors"
+      ]
+     }
     }
    ]
   },
@@ -16082,6 +16837,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010087"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Groupe d'enfants chinois"
+      ],
+      "en": [
+       "Group of Chinese children"
+      ]
+     }
+    }
    ]
   },
   {
@@ -16173,6 +16945,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010270"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Boutique et charcutier - Hankow"
+      ],
+      "en": [
+       "Shop and pork butcher, Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -16307,6 +17094,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010062"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Magasin de comestibles - Hankow"
+      ],
+      "en": [
+       "Food shop, Hankou"
+      ]
+     }
+    }
    ]
   },
   {
@@ -16335,6 +17139,23 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010063"
+      ]
+     },
+     "value": {
+      "fr": [
+       "512. Hankow - Fabricant de figurines en pâte"
+      ],
+      "en": [
+       "Hankou. Maker of dough figurines"
+      ]
+     }
     }
    ]
   },
@@ -16819,6 +17640,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010268"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Diseur de bonne aventure - Hankow"
+      ],
+      "en": [
+       "Fortune teller, Hankou"
+      ]
+     }
     }
    ]
   },
@@ -17805,6 +18643,23 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010093"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Sur la muraille de la ville chinoise de Hankow"
+      ],
+      "en": [
+       "On the wall of the Chinese city of Hankou"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292915260009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -18058,6 +18913,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010278"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Supplice de la suspension - Hankow"
+      ],
+      "en": [
+       "Punishment by suspension, Hankou"
+      ]
+     }
+    }
    ]
   },
   {
@@ -18168,6 +19040,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010274"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marché dans la concession allemande"
+      ],
+      "en": [
+       "Market in the German concession"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -18319,6 +19206,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010084"
+      ]
+     },
+     "value": {
+      "fr": [
+       "542. Hankow - un escalier du Han"
+      ],
+      "en": [
+       "Hankou. Stairs to the Han"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -18919,6 +19821,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010037"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Ameublement chinois chez un européen - Hankow"
+      ],
+      "en": [
+       "Chinese furniture in the home of a European, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -19202,6 +20119,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010094"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Noria chinoise mise en mouvement par une vache"
+      ],
+      "en": [
+       "Chinese waterwheel driven by a cow"
+      ]
+     }
     }
    ]
   },
@@ -19563,6 +20497,23 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010285"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Dans le faubourg de Kung"
+      ],
+      "en": [
+       "In the suburb of Kung"
+      ]
+     }
+    }
    ]
   },
   {
@@ -19897,6 +20848,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010244"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Moyens de transport près de Kung"
+      ],
+      "en": [
+       "Means of transport near Kung"
+      ]
+     }
+    }
    ]
   },
   {
@@ -19928,6 +20896,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010276"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Porte du faubourg de Kung"
+      ],
+      "en": [
+       "Gate of the suburb of Kung"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -20260,6 +21243,23 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010263"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Entrée d'un temple à Kung"
+      ],
+      "en": [
+       "Entrance of a temple in Kung"
+      ]
+     }
+    }
    ]
   },
   {
@@ -20417,6 +21417,23 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010243"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Transport du charbon dans la région de Kung"
+      ],
+      "en": [
+       "Transport of coal in the region of Kung"
+      ]
+     }
+    }
    ]
   },
   {
@@ -20525,6 +21542,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010253"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Cortège nuptial près de Kung"
+      ],
+      "en": [
+       "Wedding procession near Kung"
+      ]
+     }
+    }
    ]
   },
   {
@@ -20593,6 +21627,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010249"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Habitations creusées dans le Loës - Kung"
+      ],
+      "en": [
+       "Dwellings dug into the loess, Kung"
+      ]
+     }
     }
    ]
   },
@@ -20782,6 +21833,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010245"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Transport de marchandises dans le Honan"
+      ],
+      "en": [
+       "Transport of goods in Henan"
+      ]
+     }
     }
    ]
   },
@@ -21519,6 +22587,23 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010237"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tombeaux des Soung - Figure de guerrier"
+      ],
+      "en": [
+       "Tombs of the Song. Figure of a warrior"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291602190009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -21761,6 +22846,23 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010241"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tombeaux des Soung - le Bélier"
+      ],
+      "en": [
+       "Tombs of the Song. The ram"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291698130009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -21910,6 +23012,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010240"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tombeaux des Soung - Figures géantes"
+      ],
+      "en": [
+       "Tombs of the Song. Giant figures"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -22164,6 +23283,23 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010238"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tombeaux des Soung - l'éléphant"
+      ],
+      "en": [
+       "Tombs of the Song. The elephant"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291807950009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -22396,6 +23532,23 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010239"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tombeaux des Soung - figures géantes"
+      ],
+      "en": [
+       "Tombs of the Song. Giant figures"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291202600009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -22606,6 +23759,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010246"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Habitation de troglodytes dans le loës près de Kung"
+      ],
+      "en": [
+       "Cave dwelling in the loess near Kung"
+      ]
+     }
     }
    ]
   },
@@ -22923,6 +24093,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010262"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Monument devant le temple de Soung - Kung"
+      ],
+      "en": [
+       "Monument in front of the temple of Soung, Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -23145,6 +24330,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010261"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Rue principale de Kung"
+      ],
+      "en": [
+       "Main street of Kung"
+      ]
+     }
+    }
    ]
   },
   {
@@ -23183,6 +24385,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010236"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Partie inondée de Kung"
+      ],
+      "en": [
+       "Flooded part of Kung"
+      ]
+     }
     }
    ]
   },
@@ -23292,6 +24511,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010260"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Attelage bizarre - Tsen cheou"
+      ],
+      "en": [
+       "Strange team of draft animals, Tsen cheou"
+      ]
+     }
+    }
    ]
   },
   {
@@ -23349,6 +24585,23 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010251"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Sur les bords du Lo-Ho près de Kung"
+      ],
+      "en": [
+       "On the banks of the Luo River near Kung"
+      ]
+     }
     }
    ]
   },
@@ -23543,6 +24796,23 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010134"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Pêcheur en catamaran"
+      ],
+      "en": [
+       "Fisherman on a catamaran"
+      ]
+     }
     }
    ]
   },
@@ -23986,6 +25256,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010256"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Arc monumental dans la ville de Kung"
+      ],
+      "en": [
+       "Monumental arch in the city of Kung"
+      ]
+     }
+    }
    ]
   },
   {
@@ -24044,6 +25331,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010248"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Dans les terrains de Loës près de Kung"
+      ],
+      "en": [
+       "In the loess lands near Kung"
+      ]
+     }
     }
    ]
   },
@@ -24113,6 +25417,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010279"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Génie gardien de la porte au temple de Sang Wang - Kung"
+      ],
+      "en": [
+       "Guardian spirit of the gate at the temple of Sang Wang, Kung"
+      ]
+     }
     }
    ]
   },
@@ -24212,6 +25533,23 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010257"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Entrée du yamen du sous préfet à Kung"
+      ],
+      "en": [
+       "Entrance of the yamen of the subprefect in Kung"
+      ]
+     }
+    }
    ]
   },
   {
@@ -24241,6 +25579,23 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010294"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Vieilles femmes chinoises"
+      ],
+      "en": [
+       "Old Chinese women"
+      ]
+     }
+    }
    ]
   },
   {
@@ -24269,6 +25624,23 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010002"
+      ]
+     },
+     "value": {
+      "fr": [
+       "489. Chih Koun San - Petite chapelle sur la route"
+      ],
+      "en": [
+       "Chih Koun San. Small chapel along the road"
+      ]
+     }
     }
    ]
   },
@@ -24677,6 +26049,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010038"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Environs de Li Kia Tsai"
+      ],
+      "en": [
+       "Surroundings of Li Kia Tsai"
+      ]
+     }
+    }
    ]
   },
   {
@@ -24777,6 +26166,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010119"
+      ]
+     },
+     "value": {
+      "fr": [
+       "413. Wuchang - Le Vice-Roi saluant ses invités"
+      ],
+      "en": [
+       "Wuchang. The viceroy greeting his guests"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -25055,6 +26459,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010117"
+      ]
+     },
+     "value": {
+      "fr": [
+       "412. Wuchang - Le Vice-roi se rendant au lunch"
+      ],
+      "en": [
+       "Wuchang. The viceroy on his way to the lunch"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -25145,6 +26564,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010052"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Rue de Wuchang"
+      ],
+      "en": [
+       "Street in Wuchang"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -25440,6 +26874,23 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010092"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Un prêtre chinois - environs de Hanyang"
+      ],
+      "en": [
+       "A Chinese priest, surroundings of Hanyang"
+      ]
+     }
+    }
    ]
   },
   {
@@ -25677,6 +27128,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010110"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Scène de l'enfer chinois"
+      ],
+      "en": [
+       "Scene of the Chinese hell"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -26194,6 +27660,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010106"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Scène de l'enfer chinois"
+      ],
+      "en": [
+       "Scene of the Chinese hell"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -26342,6 +27823,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010115"
+      ]
+     },
+     "value": {
+      "fr": [
+       "411. Wuchang - L'orchestre du Vice-Roi"
+      ],
+      "en": [
+       "Wuchang. The orchestra of the viceroy"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -26988,6 +28484,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010034"
+      ]
+     },
+     "value": {
+      "fr": [
+       "378. Wuchang. Fête au temple de l'Enfer"
+      ],
+      "en": [
+       "Wuchang. Festival at the Temple of Hell"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -27339,6 +28850,23 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010051"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Monuments de veuves sur la route de la pagode - Wuchang"
+      ],
+      "en": [
+       "Monuments to widows on the road to the pagoda, Wuchang"
+      ]
+     }
+    }
    ]
   },
   {
@@ -27581,6 +29109,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010050"
+      ]
+     },
+     "value": {
+      "fr": [
+       "537. Wuchang - Pagode de Houng San"
+      ],
+      "en": [
+       "Wuchang. Pagoda of Hongshan"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -28025,6 +29570,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010124"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Spectateurs d'un incendie à Hankow"
+      ],
+      "en": [
+       "Spectators of a fire in Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -28184,6 +29744,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010125"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Un incendie à Hankow"
+      ],
+      "en": [
+       "A fire in Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -28292,6 +29867,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010127"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Un incendie à Hankow. Pompiers chinois"
+      ],
+      "en": [
+       "A fire in Hankou. Chinese firefighters"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -28455,6 +30045,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010128"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Un incendie à Hankow"
+      ],
+      "en": [
+       "A fire in Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -28505,6 +30110,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010129"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Spectateurs d'un incendie - Hankow"
+      ],
+      "en": [
+       "Spectators of a fire, Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -30478,6 +32098,23 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010064"
+      ]
+     },
+     "value": {
+      "fr": [
+       "523. Hanyang - Blanchisseuses sur une passerelle"
+      ],
+      "en": [
+       "Hanyang. Washerwomen on a footbridge"
+      ]
+     }
+    }
    ]
   },
   {
@@ -31081,6 +32718,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010081"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Une porte de Hanyang"
+      ],
+      "en": [
+       "A gate of Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -31222,6 +32874,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010047"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Bonze dans un temple à Hanyang"
+      ],
+      "en": [
+       "Monk in a temple in Hanyang"
+      ]
+     }
+    }
    ]
   },
   {
@@ -31291,6 +32960,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010088"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Vieux bonze, portier d'un temple"
+      ],
+      "en": [
+       "Old monk, gatekeeper of a temple"
+      ]
+     }
+    }
    ]
   },
   {
@@ -31339,6 +33025,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010042"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Pagode sur la rive du fleuve à Hanyang"
+      ],
+      "en": [
+       "Pagoda on the river bank in Hanyang"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -31864,6 +33567,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010130"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Musiciens aveugles sur la route du temple des 500 dieux - Hanyang"
+      ],
+      "en": [
+       "Blind musicians on the road to the Temple of the 500 Gods, Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -32070,6 +33788,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010045"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Monument de veuve et vue sur le Yangtzé - Hanyang"
+      ],
+      "en": [
+       "Monument to a widow and view of the Yangtze, Hanyang"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -32306,6 +34039,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010041"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Etang des tortues dans le temple des 500 dieux - Hanyang"
+      ],
+      "en": [
+       "Pond of the tortoises in the Temple of the 500 Gods, Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -32453,6 +34201,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010149"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Pêcheurs à la ligne - Hanyang"
+      ],
+      "en": [
+       "Anglers, Hanyang"
+      ]
+     }
     }
    ]
   },
@@ -32905,6 +34670,23 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010043"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Sur la route de la maison de thé à Hanyang"
+      ],
+      "en": [
+       "On the road to the tea house in Hanyang"
+      ]
+     }
     }
    ]
   },
@@ -33599,6 +35381,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010292"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tresseurs de cables en bambou - Hanyang"
+      ],
+      "en": [
+       "Braiders of bamboo cables, Hanyang"
+      ]
+     }
+    }
    ]
   },
   {
@@ -33667,6 +35466,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010089"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Abri de mendiant"
+      ],
+      "en": [
+       "Shelter of a beggar"
+      ]
+     }
     }
    ]
   },
@@ -33848,6 +35664,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010109"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Dans le jardin de la maison de thé - Hanyang"
+      ],
+      "en": [
+       "In the garden of the tea house, Hanyang"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -34158,6 +35989,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010046"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Maison de thé sur le lac des lotus à Hanyang"
+      ],
+      "en": [
+       "Tea house on the Lotus Lake in Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -34254,6 +36100,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010082"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Entrée de la grande maison de thé - Hanyang"
+      ],
+      "en": [
+       "Entrance of the large tea house, Hanyang"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -34410,6 +36271,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010061"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Récolte de choux - environs de Hankow"
+      ],
+      "en": [
+       "Cabbage harvest, surroundings of Hankou"
+      ]
+     }
+    }
    ]
   },
   {
@@ -34477,6 +36355,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010160"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Un buffle et son gardien"
+      ],
+      "en": [
+       "A buffalo and its keeper"
+      ]
+     }
     }
    ]
   },
@@ -34585,6 +36480,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010295"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Mendiantes portant leurs enfants - Hankow"
+      ],
+      "en": [
+       "Beggar women carrying their children, Hankou"
+      ]
+     }
     }
    ]
   },
@@ -35232,6 +37144,23 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010055"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Transports en brouette chinoise"
+      ],
+      "en": [
+       "Transport by Chinese wheelbarrow"
+      ]
+     }
+    }
    ]
   },
   {
@@ -35544,6 +37473,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010155"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Attelage chinois à Hankow"
+      ],
+      "en": [
+       "Chinese team of draft animals in Hankou"
+      ]
+     }
     }
    ]
   },
@@ -36168,6 +38114,21 @@
        "223"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010267"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Environs de Hankow - Marché d'un village"
+      ],
+      "en": [
+       "Surroundings of Hankou. Village market"
+      ]
+     }
     }
    ]
   },
@@ -36219,6 +38180,21 @@
      "value": {
       "none": [
        "224"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010160"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Un buffle et son gardien"
+      ],
+      "en": [
+       "A buffalo and its keeper"
       ]
      }
     }
@@ -36400,6 +38376,21 @@
        "227"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010295"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Mendiantes portant leurs enfants - Hankow"
+      ],
+      "en": [
+       "Beggar women carrying their children, Hankou"
+      ]
+     }
     }
    ]
   },
@@ -36514,6 +38505,21 @@
      "value": {
       "none": [
        "229"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010149"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Pêcheurs à la ligne - Hanyang"
+      ],
+      "en": [
+       "Anglers, Hanyang"
       ]
      }
     }
@@ -36740,6 +38746,21 @@
        "231"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010057"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Vue du Han - Hankow"
+      ],
+      "en": [
+       "View of the Han, Hankou"
+      ]
+     }
     }
    ]
   },
@@ -36866,6 +38887,21 @@
        "233"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010156"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Laboureur chinois conduisant un buffle"
+      ],
+      "en": [
+       "Chinese plowman leading a buffalo"
+      ]
+     }
     }
    ]
   },
@@ -36927,6 +38963,21 @@
      "value": {
       "none": [
        "234"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010292"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tresseurs de cables en bambou - Hanyang"
+      ],
+      "en": [
+       "Braiders of bamboo cables, Hanyang"
       ]
      }
     }
@@ -37126,6 +39177,21 @@
      "value": {
       "none": [
        "237"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010049"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Pagode sur la route du temple des 500 dieux - Hanyang"
+      ],
+      "en": [
+       "Pagoda on the road to the Temple of the 500 Gods, Hanyang"
       ]
      }
     },
@@ -37404,6 +39470,21 @@
      "value": {
       "none": [
        "240"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010140"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Gare du chemin de fer de Péking - Hankow"
+      ],
+      "en": [
+       "Station of the Beijing railway, Hankou"
       ]
      }
     },
@@ -38081,6 +40162,21 @@
        "246"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010048"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Amateurs d'oiseaux chanteurs. Vue prise sur la montagne de la tortue - Hanyang"
+      ],
+      "en": [
+       "Lovers of songbirds. View taken on Tortoise Hill, Hanyang"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -38360,6 +40456,21 @@
        "248"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010036"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Panorama du Yangtsé et de Wuchang vu de la montagne de la tortue - Hanyang"
+      ],
+      "en": [
+       "Panorama of the Yangtze and Wuchang, seen from Tortoise Hill, Hanyang"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -38618,6 +40729,21 @@
        "250"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010143"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Vue du \"Bund\" anglais - Hankow"
+      ],
+      "en": [
+       "View of the British Bund, Hankou"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -38754,6 +40880,21 @@
      "value": {
       "none": [
        "251"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010141"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Maison \"Panoff\" sur le bund Russe - Hankow"
+      ],
+      "en": [
+       "\"Panoff\" house on the Russian Bund, Hankou"
       ]
      }
     },
@@ -38928,6 +41069,21 @@
        "252"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010044"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Le coude du Han en face des aciéries - Hanyang"
+      ],
+      "en": [
+       "The bend of the Han opposite the steelworks, Hanyang"
+      ]
+     }
     }
    ]
   },
@@ -39029,6 +41185,21 @@
      "value": {
       "none": [
        "253"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010004"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Vue de Kuling"
+      ],
+      "en": [
+       "View of Kuling"
       ]
      }
     }
@@ -40261,6 +42432,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010037"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Ameublement chinois chez un européen - Hankow"
+      ],
+      "en": [
+       "Chinese furniture in the home of a European, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -40992,6 +43178,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010039"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Scène de l'enfer chinois"
+      ],
+      "en": [
+       "Scene of the Chinese hell"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -41503,6 +43704,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010040"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Scène de l'enfer chinois"
+      ],
+      "en": [
+       "Scene of the Chinese hell"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -41651,6 +43867,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010110"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Scène de l'enfer chinois"
+      ],
+      "en": [
+       "Scene of the Chinese hell"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -41793,6 +44024,21 @@
      "value": {
       "none": [
        "277"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010106"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Scène de l'enfer chinois"
+      ],
+      "en": [
+       "Scene of the Chinese hell"
       ]
      }
     },
@@ -42569,6 +44815,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010139"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Immeuble de la banque japonaise à Hankow"
+      ],
+      "en": [
+       "Building of the Japanese bank in Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -42885,6 +45146,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010123"
+      ]
+     },
+     "value": {
+      "fr": [
+       "La saison des chrysantèmes - Hankow"
+      ],
+      "en": [
+       "The season of the chrysanthemums, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -43115,6 +45391,21 @@
        "289"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010272"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marchand de talons de souliers de femmes - Hankow"
+      ],
+      "en": [
+       "Seller of heels for women's shoes, Hankou"
+      ]
+     }
     }
    ]
   },
@@ -43218,6 +45509,21 @@
        "291"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010104"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Une \"Lorcha\" dans le fleuve bleu - Hanyang"
+      ],
+      "en": [
+       "A \"lorcha\" on the Yangtze, Hanyang"
+      ]
+     }
     }
    ]
   },
@@ -43269,6 +45575,21 @@
      "value": {
       "none": [
        "292"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010087"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Groupe d'enfants chinois"
+      ],
+      "en": [
+       "Group of Chinese children"
       ]
      }
     }
@@ -43578,6 +45899,21 @@
      "value": {
       "none": [
        "296"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010035"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Enceinte du temple de l'enfer - Wuchang"
+      ],
+      "en": [
+       "Walls of the Temple of Hell, Wuchang"
       ]
      }
     },
@@ -43992,6 +46328,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010130"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Musiciens aveugles sur la route du temple des 500 dieux - Hanyang"
+      ],
+      "en": [
+       "Blind musicians on the road to the Temple of the 500 Gods, Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -44104,6 +46455,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010082"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Entrée de la grande maison de thé - Hanyang"
+      ],
+      "en": [
+       "Entrance of the large tea house, Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -44209,6 +46575,21 @@
      "value": {
       "none": [
        "300"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010288"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Coolie cherchant ses parasites - Hankow"
+      ],
+      "en": [
+       "Laborer looking for his parasites, Hankou"
       ]
      }
     }
@@ -48164,6 +50545,21 @@
        "490"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010038"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Environs de Li Kia Tsai"
+      ],
+      "en": [
+       "Surroundings of Li Kia Tsai"
+      ]
+     }
     }
    ]
   },
@@ -50712,6 +53108,23 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010284"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Foule aux abords d'un théatre"
+      ],
+      "en": [
+       "Crowd near a theater"
+      ]
+     }
+    }
    ]
   },
   {
@@ -50808,6 +53221,23 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010137"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marchand de fruits aux abords d'un théâtre"
+      ],
+      "en": [
+       "Fruit seller near a theater"
+      ]
+     }
+    }
    ]
   },
   {
@@ -50903,6 +53333,23 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010059"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Pêcheurs sur les terrains inondés - Hankow"
+      ],
+      "en": [
+       "Fishermen on the flooded land, Hankou"
+      ]
+     }
     }
    ]
   },
@@ -51141,6 +53588,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010291"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Théatre en plein vent - Hankow"
+      ],
+      "en": [
+       "Open-air theater, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -51342,6 +53804,23 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010290"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Barbiers en plein vent - Hankow"
+      ],
+      "en": [
+       "Open-air barbers, Hankou"
+      ]
+     }
+    }
    ]
   },
   {
@@ -51430,6 +53909,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010137"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marchand de fruits aux abords d'un théâtre"
+      ],
+      "en": [
+       "Fruit seller near a theater"
+      ]
+     }
     }
    ]
   },
@@ -52213,6 +54709,23 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010061"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Récolte de choux - environs de Hankow"
+      ],
+      "en": [
+       "Cabbage harvest, surroundings of Hankou"
+      ]
+     }
+    }
    ]
   },
   {
@@ -52467,6 +54980,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010046"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Maison de thé sur le lac des lotus à Hanyang"
+      ],
+      "en": [
+       "Tea house on the Lotus Lake in Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -52573,6 +55101,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010124"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Spectateurs d'un incendie à Hankow"
+      ],
+      "en": [
+       "Spectators of a fire in Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -52610,6 +55153,23 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010159"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Chaise à porteurs"
+      ],
+      "en": [
+       "Sedan chair"
+      ]
+     }
     }
    ]
   },
@@ -52652,6 +55212,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010127"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Un incendie à Hankow. Pompiers chinois"
+      ],
+      "en": [
+       "A fire in Hankou. Chinese firefighters"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -52791,6 +55366,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010081"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Une porte de Hanyang"
+      ],
+      "en": [
+       "A gate of Hanyang"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -52934,6 +55524,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010147"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Indiens Sicks assistant aux courses à Hankow"
+      ],
+      "en": [
+       "Indian Sikhs attending the races in Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -53883,6 +56488,23 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010060"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Cortège nuptial à Hankow"
+      ],
+      "en": [
+       "Wedding procession in Hankou"
+      ]
+     }
+    }
    ]
   },
   {
@@ -53951,6 +56573,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010128"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Un incendie à Hankow"
+      ],
+      "en": [
+       "A fire in Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -54159,6 +56796,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010145"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tribune du champ de courses"
+      ],
+      "en": [
+       "Grandstand of the race course"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -54325,6 +56977,23 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010088"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Vieux bonze, portier d'un temple"
+      ],
+      "en": [
+       "Old monk, gatekeeper of a temple"
+      ]
+     }
     }
    ]
   },
@@ -55099,6 +57768,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010041"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Etang des tortues dans le temple des 500 dieux - Hanyang"
+      ],
+      "en": [
+       "Pond of the tortoises in the Temple of the 500 Gods, Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -55446,6 +58130,23 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010155"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Attelage chinois à Hankow"
+      ],
+      "en": [
+       "Chinese team of draft animals in Hankou"
+      ]
+     }
     }
    ]
   },
@@ -56168,6 +58869,23 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010090"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Enterrement chinois"
+      ],
+      "en": [
+       "Chinese funeral"
+      ]
+     }
+    }
    ]
   },
   {
@@ -56278,6 +58996,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010052"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Rue de Wuchang"
+      ],
+      "en": [
+       "Street in Wuchang"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -56584,6 +59317,23 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010093"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Sur la muraille de la ville chinoise de Hankow"
+      ],
+      "en": [
+       "On the wall of the Chinese city of Hankou"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292581640009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -56827,6 +59577,23 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010003"
+      ]
+     },
+     "value": {
+      "fr": [
+       "30. Ligne de Pékin-Hankow - Pont du fleuve Jaune pris d'aval"
+      ],
+      "en": [
+       "Beijing-Hankou railway. Bridge over the Yellow River, taken from downstream"
+      ]
+     }
     }
    ]
   },
@@ -57326,6 +60093,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010095"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Campement de soldats chinois - Hankow"
+      ],
+      "en": [
+       "Camp of Chinese soldiers, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -57504,6 +60286,23 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010047"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Bonze dans un temple à Hanyang"
+      ],
+      "en": [
+       "Monk in a temple in Hanyang"
+      ]
+     }
     }
    ]
   },
@@ -58130,6 +60929,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010154"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Campement de soldats chinois - filtre à eau"
+      ],
+      "en": [
+       "Camp of Chinese soldiers. Water filter"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -58183,6 +60997,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010153"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Cycliste militaire chinois (Hankow)"
+      ],
+      "en": [
+       "Chinese military cyclist (Hankou)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -58233,6 +61062,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010152"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Artillerie [chin]oise - [H]ankow"
+      ],
+      "en": [
+       "Chinese artillery, Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -58640,6 +61484,23 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010290"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Barbiers en plein vent - Hankow"
+      ],
+      "en": [
+       "Open-air barbers, Hankou"
+      ]
+     }
+    }
    ]
   },
   {
@@ -58735,6 +61596,23 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010290"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Barbiers en plein vent - Hankow"
+      ],
+      "en": [
+       "Open-air barbers, Hankou"
+      ]
+     }
     }
    ]
   },
@@ -59031,6 +61909,23 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010137"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marchand de fruits aux abords d'un théâtre"
+      ],
+      "en": [
+       "Fruit seller near a theater"
+      ]
+     }
+    }
    ]
   },
   {
@@ -59079,6 +61974,21 @@
     }
    ],
    "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010129"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Spectateurs d'un incendie - Hankow"
+      ],
+      "en": [
+       "Spectators of a fire, Hankou"
+      ]
+     }
+    },
     {
      "label": {
       "en": [
@@ -59397,6 +62307,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010269"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Forgeron chinois - Hankow"
+      ],
+      "en": [
+       "Chinese blacksmith, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -59619,6 +62544,21 @@
        "305"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010062"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Magasin de comestibles - Hankow"
+      ],
+      "en": [
+       "Food shop, Hankou"
+      ]
+     }
     }
    ]
   },
@@ -59720,6 +62660,21 @@
      "value": {
       "none": [
        "306"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010270"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Boutique et charcutier - Hankow"
+      ],
+      "en": [
+       "Shop and pork butcher, Hankou"
       ]
      }
     },
@@ -59838,6 +62793,21 @@
      "value": {
       "none": [
        "307"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010275"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marché dans la concession allemande"
+      ],
+      "en": [
+       "Market in the German concession"
       ]
      }
     },
@@ -60007,6 +62977,21 @@
      "value": {
       "none": [
        "308"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010271"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Cordonnier ambulant - Hankow"
+      ],
+      "en": [
+       "Traveling shoemaker, Hankou"
       ]
      }
     }
@@ -60356,6 +63341,21 @@
        "312"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010085"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Jonques dans le Han"
+      ],
+      "en": [
+       "Junks on the Han"
+      ]
+     }
     }
    ]
   },
@@ -60407,6 +63407,21 @@
      "value": {
       "none": [
        "313"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010268"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Diseur de bonne aventure - Hankow"
+      ],
+      "en": [
+       "Fortune teller, Hankou"
       ]
      }
     }
@@ -60480,6 +63495,21 @@
      "value": {
       "none": [
        "314"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010086"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Porte de Tsé Tsia Tsai à Hankow sur le Han"
+      ],
+      "en": [
+       "Gate of Tsé Tsia Tsai in Hankou, on the Han"
       ]
      }
     },
@@ -60712,6 +63742,21 @@
        "315"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010293"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Porteurs d'eau à Hankow"
+      ],
+      "en": [
+       "Water carriers in Hankou"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -60798,6 +63843,21 @@
      "value": {
       "none": [
        "316"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010296"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Groupe de coolies au repos - Hankow"
+      ],
+      "en": [
+       "Group of laborers at rest, Hankou"
       ]
      }
     }
@@ -61396,6 +64456,21 @@
        "319"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010135"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Coolies terrassiers prenant de la terre au bord du fleuve"
+      ],
+      "en": [
+       "Laborers taking earth from the river bank"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -61494,6 +64569,21 @@
        "320"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010289"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Loueur de pipes - Hankow"
+      ],
+      "en": [
+       "Man who rents out pipes, Hankou"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -61582,6 +64672,21 @@
        "321"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010235"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Pagode en papier pour bruler en offerande aux ancêtres sur les tombes"
+      ],
+      "en": [
+       "Paper pagoda, to be burned on the graves as an offering to the ancestors"
+      ]
+     }
     }
    ]
   },
@@ -61665,6 +64770,21 @@
        "322"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010055"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Transports en brouette chinoise"
+      ],
+      "en": [
+       "Transport by Chinese wheelbarrow"
+      ]
+     }
     }
    ]
   },
@@ -61736,6 +64856,21 @@
      "value": {
       "none": [
        "323"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010274"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marché dans la concession allemande"
+      ],
+      "en": [
+       "Market in the German concession"
       ]
      }
     },
@@ -62774,6 +65909,21 @@
        "335"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010260"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Attelage bizarre - Tsen cheou"
+      ],
+      "en": [
+       "Strange team of draft animals, Tsen cheou"
+      ]
+     }
     }
    ]
   },
@@ -62845,6 +65995,21 @@
      "value": {
       "none": [
        "336"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010136"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Coolies porteurs de terre - Hankow"
+      ],
+      "en": [
+       "Laborers carrying earth, Hankou"
       ]
      }
     }
@@ -62975,6 +66140,21 @@
        "337"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010282"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Coolies porteurs de terre - Hankow"
+      ],
+      "en": [
+       "Laborers carrying earth, Hankou"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -63081,6 +66261,21 @@
      "value": {
       "none": [
        "338"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010278"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Supplice de la suspension - Hankow"
+      ],
+      "en": [
+       "Punishment by suspension, Hankou"
       ]
      }
     }
@@ -63396,6 +66591,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010118"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Train direct de Péking en gare à Hankow"
+      ],
+      "en": [
+       "Direct train from Beijing in the station in Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -63594,6 +66804,21 @@
      "value": {
       "none": [
        "342"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010093"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Sur la muraille de la ville chinoise de Hankow"
+      ],
+      "en": [
+       "On the wall of the Chinese city of Hankou"
       ]
      }
     }
@@ -64133,6 +67358,21 @@
        "347"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010042"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Pagode sur la rive du fleuve à Hanyang"
+      ],
+      "en": [
+       "Pagoda on the river bank in Hanyang"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -64630,6 +67870,21 @@
        "350"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010088"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Vieux bonze, portier d'un temple"
+      ],
+      "en": [
+       "Old monk, gatekeeper of a temple"
+      ]
+     }
     }
    ]
   },
@@ -64731,6 +67986,21 @@
      "value": {
       "none": [
        "351"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010041"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Etang des tortues dans le temple des 500 dieux - Hanyang"
+      ],
+      "en": [
+       "Pond of the tortoises in the Temple of the 500 Gods, Hanyang"
       ]
      }
     },
@@ -65759,6 +69029,21 @@
        "356"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010047"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Bonze dans un temple à Hanyang"
+      ],
+      "en": [
+       "Monk in a temple in Hanyang"
+      ]
+     }
     }
    ]
   },
@@ -66252,6 +69537,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010052"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Rue de Wuchang"
+      ],
+      "en": [
+       "Street in Wuchang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -66419,6 +69719,21 @@
      "value": {
       "none": [
        "360"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010091"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Marchand de canne à sucre - Hankow"
+      ],
+      "en": [
+       "Sugar cane seller, Hankou"
       ]
      }
     }
@@ -67945,6 +71260,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010034"
+      ]
+     },
+     "value": {
+      "fr": [
+       "378. Wuchang. Fête au temple de l'Enfer"
+      ],
+      "en": [
+       "Wuchang. Festival at the Temple of Hell"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -68949,6 +72279,21 @@
        "387"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010090"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Enterrement chinois"
+      ],
+      "en": [
+       "Chinese funeral"
+      ]
+     }
     }
    ]
   },
@@ -69010,6 +72355,21 @@
      "value": {
       "none": [
        "388"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010138"
+      ]
+     },
+     "value": {
+      "fr": [
+       "388. Hankow - Revue de la police, Concession anglaise"
+      ],
+      "en": [
+       "Hankou. Review of the police, British concession"
       ]
      }
     },
@@ -70244,6 +73604,21 @@
        "398"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010131"
+      ]
+     },
+     "value": {
+      "fr": [
+       "398. Sur le rail - En draisine"
+      ],
+      "en": [
+       "On the rails. By handcar"
+      ]
+     }
     }
    ]
   },
@@ -71322,6 +74697,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010115"
+      ]
+     },
+     "value": {
+      "fr": [
+       "411. Wuchang - L'orchestre du Vice-Roi"
+      ],
+      "en": [
+       "Wuchang. The orchestra of the viceroy"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -71407,6 +74797,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010117"
+      ]
+     },
+     "value": {
+      "fr": [
+       "412. Wuchang - Le Vice-roi se rendant au lunch"
+      ],
+      "en": [
+       "Wuchang. The viceroy on his way to the lunch"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -71466,6 +74871,21 @@
      "value": {
       "none": [
        "413"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010119"
+      ]
+     },
+     "value": {
+      "fr": [
+       "413. Wuchang - Le Vice-Roi saluant ses invités"
+      ],
+      "en": [
+       "Wuchang. The viceroy greeting his guests"
       ]
      }
     },
