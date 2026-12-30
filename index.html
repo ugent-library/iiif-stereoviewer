@@ -45,6 +45,12 @@
   .cards a { display: block; padding: 4px; border: 2px solid transparent; border-radius: 8px; color: var(--dim);
              font-size: .75rem; text-align: center; text-decoration: none; overflow-wrap: anywhere; }
   .cards a:hover { background: #372f28; }
+  .pin { display: inline-flex; }
+  .pin::before { content: ''; width: 14px; height: 18px; background: var(--accent);
+    clip-path: path(evenodd, 'M7 18C3 12 0 10 0 7A7 7 0 0 1 14 7C14 10 11 12 7 18ZM7 4.2A2.8 2.8 0 0 0 7 9.8A2.8 2.8 0 0 0 7 4.2Z'); }
+  .cards a { position: relative; }
+  .cards .pin { position: absolute; top: 8px; right: 8px; padding: 5px 7px; border-radius: 14px; background: #1b1714d9; }
+  #spot .pin { display: none; }
   .cards a:focus-visible { outline: 2px solid var(--ink); }
   .cards a[aria-current] { border-color: var(--accent); color: var(--ink); }
   .cards .thumb { display: block; width: 100%; aspect-ratio: 7 / 6; margin-bottom: 4px; border-radius: 4px; background: var(--bg); object-fit: cover; }
@@ -183,6 +189,8 @@
            background: var(--panel); color: var(--ink); font: inherit; }
   #source { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 12px; margin: 0 auto 8px; font-size: .875rem; overflow-wrap: anywhere; }
   #source a { color: var(--accent); }
+  #source .spot { display: inline-flex; align-items: center; gap: 6px; min-height: 0; padding: 0; border: 0; background: none; color: var(--accent); font-size: inherit; text-decoration: underline; }
+  #source .spot .pin { transform: scale(.8); }
   #source details { color: var(--dim); }
   #source details[open] { flex-basis: 100%; max-width: 42rem; }
   #source summary { cursor: pointer; }

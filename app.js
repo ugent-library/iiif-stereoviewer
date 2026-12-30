@@ -577,6 +577,12 @@ function showSource(info) {
   const link = (parent, content, href) => Object.assign(add(parent, 'a', content), { href, target: '_blank', rel: 'noopener' });
   if (info.name) add(box, 'strong', $('name').textContent).after(' ');
   link(box, plain(info.title) || 'Source', info.link);
+  if (onMap(info.place)) {
+    const pin = Object.assign(add(box, 'button', ''), { className: 'spot', title: 'Show on the map' });
+    add(pin, 'span', '').className = 'pin';
+    pin.append(info.place.name);
+    pin.addEventListener('click', () => $('tomap').click());
+  }
   const [first, ...rest] = plain(info.rights).split(/\r?\n/);
   if (!first && !info.license) return;
   const details = add(box, 'details', '');
@@ -642,6 +648,8 @@ function markCurrent(ref) {
   updateTurns();
 }
 
+const onMap = place => !!(place && place.map && collection && collection.map);
+
 function showItem(item) {
   const li = document.createElement('li'), a = document.createElement('a');
   const thumb = document.createElement(item.thumbnail ? 'img' : 'span');
@@ -651,6 +659,10 @@ function showItem(item) {
   a.dataset.id = item.id;
   a.title = item.kind;
   a.append(thumb, item.label);
+  if (onMap(item.place)) {
+    a.title += `, on the map: ${item.place.name}`;
+    addText(a, 'span', '').className = 'pin';
+  }
   li.append(a);
   return li;
 }

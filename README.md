@@ -97,7 +97,7 @@ The search also covers numbers, texts and places. They come from three files nex
 
 ## Map
 
-A collection with a map opens with it. Each dot is a place, with the number of its images. Click on a dot, or choose a place in the list, to see them. The Map button returns from an image to its place. To link to a place:
+A collection with a map opens with it. Each dot is a place, with the number of its images. Click on a dot, or choose a place in the list, to see them. A pin marks the images that are on the map, and the name of the place beside the title opens it there. To link to a place:
 
 ```
 http://localhost:8000/?place=Dazhimen station, Hankou (Wuhan)
