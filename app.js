@@ -687,7 +687,7 @@ function manifestLink(ref) {
 
 const WITH_TEXT = '#text';
 const hasText = item => item.metadata.some(m => m.region);
-const ON_MAP = '#map';
+const WITH_PLACE = '#place';
 
 // Prints of a photograph share the number of the plate, and stay together: first the plate with the number.
 function numberItems() {
@@ -724,7 +724,7 @@ function filterItems() {
   let unnumbered = 0;
   listed.forEach(({ item, li }) => {
     const text = [item.label, item.kind, item.number, ...item.metadata.flatMap(m => m.values.map(v => v.text)), item.place ? item.place.name : ''].join(' ').toLowerCase();
-    const match = (!kind || (kind === WITH_TEXT ? hasText(item) : kind === ON_MAP ? !!item.place : item.kind === kind)) && words.every(w => text.includes(w));
+    const match = (!kind || (kind === WITH_TEXT ? hasText(item) : kind === WITH_PLACE ? !!item.place : item.kind === kind)) && words.every(w => text.includes(w));
     li.hidden = !match;
     if (match) shown++;
     if (match && !item.number) unnumbered++;
@@ -748,7 +748,7 @@ async function loadCollection(url) {
   const kinds = [...new Set(collection.items.map(i => i.kind).filter(Boolean))];
   const options = kinds.length > 1 && kinds.length <= 12 ? kinds.map(k => new Option(k, k)) : [];
   if (collection.items.some(hasText)) options.push(new Option('With text', WITH_TEXT));
-  if (collection.items.some(i => i.place)) options.push(new Option('On the map', ON_MAP));
+  if (collection.items.some(i => i.place)) options.push(new Option('With place', WITH_PLACE));
   $('kind').replaceChildren(new Option('All', ''), ...options);
   $('kind').hidden = !options.length;
   listItems();

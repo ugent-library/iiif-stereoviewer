@@ -93,7 +93,7 @@ The less common ones are under More.
 - Small map: show where the picture was taken, with links to sources, if the place is known
 - Save PNG, Save GIF: export the current view
 
-The search also covers numbers, texts and places. They come from three files next to the collection: `china-numbers.tsv`, `china-texts.json` and `china-places.json`. Run `bin/make-collection.js` after a change. The Text button shows the texts of an image, and the place if it is known. Click on a text to see where it is. Choose "With text" or "On the map" in the panel to list only the images that have texts or a place. The About link opens `china.html`, with the history of the collection. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
+The search also covers numbers, texts and places. They come from three files next to the collection: `china-numbers.tsv`, `china-texts.json` and `china-places.json`. Run `bin/make-collection.js` after a change. The Text button shows the texts of an image, and the place if it is known. Click on a text to see where it is. Choose "With text" or "With place" in the panel to list only the images that have texts or a place. The About link opens `china.html`, with the history of the collection. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
 
 ## Map
 
