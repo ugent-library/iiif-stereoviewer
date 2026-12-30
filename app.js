@@ -15,7 +15,7 @@ const HINTS = {
 const DEFAULT_SPEED = { wiggle: 3, smooth: 0.7 };
 
 const state = {
-  card: null, rects: null, detected: true, mode: 'smooth', view: 'smooth', color: false, fill: false, zoom: 1, pan: [0.5, 0.5], size: [0, 0], layer: null, panel: null, mapped: true, place: null, region: null, spot: null, swap: false, mirror: false,
+  card: null, rects: null, detected: true, mode: 'smooth', view: 'smooth', color: false, fill: false, zoom: 1, quality: 1, t: 0, pan: [0.5, 0.5], size: [0, 0], layer: null, panel: null, mapped: true, place: null, region: null, spot: null, swap: false, mirror: false,
   speed: { ...DEFAULT_SPEED }, w: 0, h: 0, near: 0, far: 0, look: 0, target: 0, dirty: false,
 };
 
@@ -162,6 +162,7 @@ function upload(name, source, w, h) {
 const isPair = mode => mode === 'parallel' || mode === 'cross';
 
 function draw(t) {
+  state.t = t;
   const { mode, near, far } = state;
   const focus = far + (near - far) * +$('focus').value;
   const reach = Math.max(near - focus, focus - far);
@@ -237,11 +238,28 @@ function select(region) {
 
 const viewpoint = s => 0.5 + 0.5 * s * +$('depth').value;
 
+let last = 0, slow = 0;
+
+// Draws fewer pixels when the graphics chip cannot follow.
+function watchSpeed(now) {
+  const gap = now - last;
+  last = now;
+  slow = gap > 45 && gap < 1000 ? slow + 1 : Math.max(0, slow - 1);
+  if (slow < 12 || state.quality < 0.4) return;
+  slow = 0;
+  state.quality *= 0.75;
+  sharpen();
+}
+
 function frame(now) {
   requestAnimationFrame(frame);
-  if (!state.w || state.mode === 'crop' || isMapped()) return;
+  if (!state.w || state.mode === 'crop' || isMapped() || stop) return;
   const seconds = now / 1000;
-  if (state.mode === 'wiggle') draw(Math.floor(seconds * state.speed.wiggle * 2) % 2);
+  if (state.mode === 'smooth' || state.mode === 'tilt') watchSpeed(now);
+  if (state.mode === 'wiggle') {
+    const side = Math.floor(seconds * state.speed.wiggle * 2) % 2;
+    if (side !== state.t || state.dirty) draw(side);
+  }
   else if (state.mode === 'smooth') draw(viewpoint(Math.sin(seconds * state.speed.smooth * 2 * Math.PI)));
   else if (state.mode === 'tilt') {
     state.look += (state.target - state.look) * 0.18;
@@ -263,7 +281,9 @@ function grayOf(source, sx, sy, sw, sh, w) {
   const c = makeCanvas(w, w * sh / sw);
   const ctx = c.getContext('2d', { willReadFrequently: true });
   ctx.drawImage(source, sx, sy, sw, sh, 0, 0, c.width, c.height);
-  return Stereo.toGray(ctx.getImageData(0, 0, c.width, c.height).data, c.width, c.height);
+  const { data, width, height } = ctx.getImageData(0, 0, c.width, c.height);
+  release(c);
+  return Stereo.toGray(data, width, height);
 }
 
 function cut(rect, source = state.card) {
@@ -274,21 +294,69 @@ function cut(rect, source = state.card) {
   return c;
 }
 
-function process() {
+// Tablets have little memory for pictures.
+function release(...canvases) {
+  for (const c of canvases) c.width = c.height = 0;
+}
+
+let worker = null, stop = null;
+
+// Runs a function of Stereo in the background, or here if that is not possible. Gives null when stopped.
+function compute(name, ...values) {
+  stopComputing();
+  if (worker === null) {
+    try { worker = new Worker('worker.js'); } catch (error) { worker = false; }
+  }
+  if (!worker) return Stereo[name](...values);
+  return new Promise((done, fail) => {
+    stop = () => {
+      worker.terminate();
+      worker = null;
+      done(null);
+    };
+    worker.onmessage = e => {
+      stop = null;
+      done(e.data);
+    };
+    worker.onerror = e => {
+      e.preventDefault();
+      stop = null;
+      worker.terminate();
+      worker = false;
+      try { done(Stereo[name](...values)); } catch (error) { fail(error); }
+    };
+    worker.postMessage([name, values]);
+  });
+}
+
+function stopComputing() {
+  if (stop) stop();
+  stop = null;
+}
+
+// Gives false if something else was asked for in the meantime.
+async function process(isStale = () => false) {
   // Mirroring also exchanges the eyes, which keeps the depth.
   const order = [state.rects.left, state.rects.right];
   if (state.swap !== state.mirror) order.reverse();
   const [a, b] = order.map(rect => cut(rect));
   const w = a.width, h = a.height;
 
-  const matchWidth = Math.min(800, w);
-  const m = Stereo.align(grayOf(a, 0, 0, w, h, matchWidth), grayOf(b, 0, 0, w, h, matchWidth));
+  const matchWidth = Math.min(800, w), start = performance.now();
+  const m = await compute('align', grayOf(a, 0, 0, w, h, matchWidth), grayOf(b, 0, 0, w, h, matchWidth));
+  if (isStale() || !m) {
+    release(a, b);
+    return false;
+  }
 
+  // A slow device gets a coarser depth map.
+  const finest = performance.now() - start > 600 ? 560 : 800;
   if (state.checkOrder) {
     state.checkOrder = false;
     if (m.reversed) {
       state.swap = true;
-      return process();
+      release(a, b);
+      return process(isStale);
     }
   }
 
@@ -308,19 +376,26 @@ function process() {
   const [ox, oy] = back(0, 0);
   rc.setTransform(s * k / det, -s * q / det, s * q / det, s * k / det, (ox - x0) * s, (oy - y0) * s);
   rc.drawImage(b, 0, 0);
+  release(a, b);
 
   // Fractions of the photo width become fractions of the common area.
   const near = m.near * w / (x1 - x0), far = m.far * w / (x1 - x0);
-  let dw = Math.min(800, L.width);
+  let dw = Math.min(finest, L.width);
   const volume = dw * dw * L.height / L.width * dw * (near - far);
   if (volume > 2e7) dw = Math.round(dw * Math.cbrt(2e7 / volume));
   const gl_ = grayOf(L, 0, 0, L.width, L.height, dw), gr = grayOf(R, 0, 0, L.width, L.height, dw);
-  const disparity = Stereo.disparity(gl_, gr, near * dw, far * dw);
+  const disparity = await compute('disparity', gl_, gr, near * dw, far * dw);
+  if (isStale() || !disparity) {
+    release(L, R);
+    return false;
+  }
   const bytes = new Uint8Array(disparity.length);
   for (let i = 0; i < bytes.length; i++) bytes[i] = Math.max(0, Math.min(255, 255 * (disparity[i] / dw - far) / (near - far)));
 
   upload('left', L);
   upload('right', R);
+  const size = { w: L.width, h: L.height };
+  release(L, R);
   if (state.layer) {
     const [la, lb] = order.map(rect => cut(rect, state.layer));
     const z = la.width / w, LT = makeCanvas((x1 - x0) * z, (y1 - y0) * z), RT = makeCanvas(LT.width, LT.height);
@@ -331,21 +406,33 @@ function process() {
     rt.drawImage(lb, 0, 0, w, h);
     upload('leftTint', LT);
     upload('rightTint', RT);
+    release(la, lb, LT, RT);
   }
   upload('depth', bytes, gl_.w, gl_.h);
   Object.assign(state, {
-    w: L.width, h: L.height, near, far, matches: m.matches,
+    ...size, near, far, matches: m.matches,
     area: { order, back, x0, x1, y0, y1 }, map: { data: bytes, w: gl_.w, h: gl_.h },
   });
   select(state.region);
+  return true;
 }
 
 const nextPaint = () => new Promise(done => requestAnimationFrame(() => setTimeout(done)));
 
+let job = 0;
+
 async function refresh() {
+  const ticket = latest, run = ++job, isStale = () => ticket !== latest || run !== job;
   busy('Computing depth');
   await nextPaint();
-  try { process(); } finally { busy(null); }
+  if (isStale()) return;
+  try {
+    if (!await process(isStale)) return;
+  } catch (error) {
+    if (!isStale()) busy(null);
+    throw error;
+  }
+  busy(null);
   $('swap').setAttribute('aria-pressed', state.swap);
   $('mirror').setAttribute('aria-pressed', state.mirror);
   showColor();
@@ -368,9 +455,12 @@ async function load(source, info = null, ticket = ++latest) {
     const s = Math.min(1, 5000 / Math.max(image.width, image.height));
     const card = makeCanvas(image.width * s, image.height * s);
     card.getContext('2d').drawImage(image, 0, 0, card.width, card.height);
+    image.close();
     const w = Math.min(700, card.width), up = card.width / w;
     const found = Stereo.findPhotos(grayOf(card, 0, 0, card.width, card.height, w));
     for (const r of [found.left, found.right]) for (const key in r) r[key] *= up;
+    if (state.card) release(state.card);
+    if (state.layer) state.layer.close();
     Object.assign(state, { card, layer, rects: found, swap: false, mirror: found.plate !== !!(info && info.reversed), checkOrder: true });
   } catch (error) {
     if (ticket === latest) {
@@ -909,6 +999,7 @@ async function loadMap() {
 
 async function showMap(name = null) {
   const ticket = ++latest;
+  stopComputing();
   busy(null);
   $('plan').hidden = false;
   $('page').classList.add('mapped');
@@ -1065,10 +1156,20 @@ function layout() {
     state.size = [shown, shown * state.h / w];
   }
   placeMap(...state.size);
-  const s = Math.min(1, 2048 / w);
-  view.width = Math.round(w * s);
-  view.height = Math.round(state.h * s);
   place();
+  sharpen();
+}
+
+// Sets the number of pixels to draw: about what the screen shows, or all for a picture to save.
+function sharpen(all = false) {
+  if (!state.w) return;
+  const w = isPair(state.mode) ? state.w * 2 / 0.98 : state.w, most = Math.min(1, 2048 / w);
+  const s = all ? most : Math.min(most, state.size[0] * state.zoom * Math.max(2, devicePixelRatio) / w) * state.quality;
+  const [width, height] = [w, state.h].map(v => Math.max(1, Math.round(v * s)));
+  if (view.width === width && view.height === height) return;
+  view.width = width;
+  view.height = height;
+  if (state.mode !== 'crop') draw(state.t);
 }
 
 // Shows the picture at its zoom, with the point state.pan in the middle. A zoomed or filled picture may reach
@@ -1162,14 +1263,21 @@ for (const type of ['pointerup', 'pointercancel']) cardCanvas.addEventListener(t
 
 followHands(view, {
   move: zoomView,
-  tap2: point => zoomView(state.zoom > 1 ? 0 : 2.5, point),
+  end: () => sharpen(),
+  tap2(point) {
+    zoomView(state.zoom > 1 ? 0 : 2.5, point);
+    sharpen();
+  },
 });
+let wheeled = 0;
 // Outside full screen the wheel scrolls the page. A pinch on a trackpad comes as a wheel with Ctrl.
 view.addEventListener('wheel', e => {
   if (!e.ctrlKey && !document.fullscreenElement) return;
   e.preventDefault();
   const pixels = e.deltaY * (e.deltaMode === 1 ? 30 : 1) * (e.ctrlKey ? 4 : 1);
   zoomView(Math.exp(-pixels * 0.0012), [e.clientX, e.clientY]);
+  clearTimeout(wheeled);
+  wheeled = setTimeout(sharpen, 150);
 }, { passive: false });
 view.addEventListener('pointermove', e => {
   if (state.mode === 'tilt') state.target = Math.max(-1, Math.min(1, 2 * e.offsetX / view.clientWidth - 1));
@@ -1271,8 +1379,10 @@ function save(blob, name) {
 }
 
 $('png').addEventListener('click', () => {
+  sharpen(true);
   const c = makeCanvas(view.width, view.height), ctx = c.getContext('2d');
   ctx.drawImage(view, 0, 0);
+  sharpen();
   c.toBlob(blob => save(blob, `iiif-stereoviewer-${state.mode}.png`));
 });
 

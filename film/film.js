@@ -119,6 +119,7 @@
     // Keep what the viewer sends to its own textures
     const send = window.upload;
     window.upload = (name, ...image) => { sources[name] = image; send(name, ...image); };
+    window.release = () => {}; // the film still needs the pictures
   }
 
   // --- Scenes ---
@@ -146,8 +147,8 @@
   }
 
   // Take over the pair that the viewer has open.
-  function add(n) {
-    process();
+  async function add(n) {
+    await process();
     const textures = Object.keys(TEXTURES).map((name, i) => {
       const [source, w, h] = sources[name], texture = g.createTexture();
       g.activeTexture(g.TEXTURE0 + i);

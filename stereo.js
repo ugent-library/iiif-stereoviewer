@@ -459,32 +459,64 @@
   }
 
   // Median of the surroundings where similar tones count most, so depth follows the outlines.
+  // The values around a pixel stay sorted while moving along the row: one column leaves and one enters.
   function guidedMedian(a, guide, w, h) {
-    const r = 3, n = (2 * r + 1) ** 2, out = new Float32Array(a.length);
+    const r = 3, side = 2 * r + 1, n = side ** 2, out = new Float32Array(a.length);
     const similar = Float32Array.from({ length: 256 }, (_, i) => Math.exp(-i / 12) + 1e-3);
-    const values = new Float32Array(n), weights = new Float32Array(n);
-    for (let y = 0; y < h; y++) {
-      for (let x = 0; x < w; x++) {
-        const tone = guide[y * w + x];
-        let k = 0, sum = 0;
-        for (let v = -r; v <= r; v++) {
-          const yy = Math.min(h - 1, Math.max(0, y + v)) * w;
-          for (let u = -r; u <= r; u++) {
-            const p = yy + Math.min(w - 1, Math.max(0, x + u)), value = a[p];
-            const weight = similar[Math.abs(guide[p] - tone) | 0];
-            let j = k++;
-            for (; j > 0 && values[j - 1] > value; j--) {
-              values[j] = values[j - 1];
-              weights[j] = weights[j - 1];
-            }
-            values[j] = value;
-            weights[j] = weight;
-            sum += weight;
-          }
+    const rows = new Int32Array(side), values = new Float32Array(side), points = new Int32Array(side); // the column that enters
+    // The window in two copies, that take turns: values in order, where they are and the column they came with.
+    const sorted = [0, 1].map(() => new Float32Array(n)), at = [0, 1].map(() => new Int32Array(n)), column = [0, 1].map(() => new Int32Array(n));
+    const step = (from, fromAt, fromColumn, to, toAt, toColumn, count, c) => {
+      let k = 0, i = 0;
+      const gone = c - side;
+      for (let j = 0; j < count; j++) {
+        if (fromColumn[j] === gone) continue;
+        const value = from[j];
+        while (i < side && values[i] < value) {
+          to[k] = values[i];
+          toAt[k] = points[i++];
+          toColumn[k++] = c;
         }
-        let j = 0;
-        for (let left = sum / 2 - weights[0]; left > 0 && j < n - 1; left -= weights[j]) j++;
-        out[y * w + x] = values[j];
+        to[k] = value;
+        toAt[k] = fromAt[j];
+        toColumn[k++] = fromColumn[j];
+      }
+      while (i < side) {
+        to[k] = values[i];
+        toAt[k] = points[i++];
+        toColumn[k++] = c;
+      }
+      return k;
+    };
+    const middle = (from, fromAt, tone) => {
+      // Walk from both ends, always on the lighter side, until they meet.
+      let i = 0, j = n - 1;
+      if (from[0] === from[j]) return from[0];
+      let low = similar[Math.abs(guide[fromAt[0]] - tone) | 0], high = similar[Math.abs(guide[fromAt[j]] - tone) | 0];
+      while (i < j) {
+        if (low < high) low += similar[Math.abs(guide[fromAt[++i]] - tone) | 0];
+        else high += similar[Math.abs(guide[fromAt[--j]] - tone) | 0];
+      }
+      return from[i];
+    };
+    for (let y = 0; y < h; y++) {
+      for (let v = -r; v <= r; v++) rows[v + r] = Math.min(h - 1, Math.max(0, y + v)) * w;
+      let count = 0;
+      for (let c = -r; c < w + r; c++) {
+        const cx = Math.min(w - 1, Math.max(0, c));
+        for (let i = 0; i < side; i++) {
+          const p = rows[i] + cx, value = a[p];
+          let j = i;
+          for (; j > 0 && values[j - 1] > value; j--) {
+            values[j] = values[j - 1];
+            points[j] = points[j - 1];
+          }
+          values[j] = value;
+          points[j] = p;
+        }
+        const from = c & 1, to = 1 - from, x = c - r;
+        count = step(sorted[from], at[from], column[from], sorted[to], at[to], column[to], count, c);
+        if (x >= 0) out[y * w + x] = middle(sorted[to], at[to], guide[y * w + x]);
       }
     }
     return out;
