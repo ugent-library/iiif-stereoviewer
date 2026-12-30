@@ -34613,6 +34613,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010679"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006329"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -34632,7 +34652,7 @@
      },
      "value": {
       "en": [
-       "City gate, very probably the east gate of Wuchang."
+       "The Binyang gate, the great east gate of Wuchang."
       ]
      }
     }
@@ -34689,11 +34709,36 @@
         1430
        ],
        "certainty": "proven",
+       "infobox": {
+        "id": "Q17028212",
+        "name": "Wuchang City Walls",
+        "chinese": "武昌城墙",
+        "how": "The city wall that the gate was part of",
+        "text": "The Binyang gate was built in 1371, straight east in the wall and level with the end of Snake Hill. On 5 September 1926 the regiment of Ye Ting attacked the town here, and 191 of its men died below the wall. The wall was taken down from 1927, of its gates only the Zhonghe gate was kept.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%98%8C%E5%9F%8E%E5%A2%99"
+         }
+        ]
+       },
        "summary": {
         "en": [
-         "Very probably the east gate of Wuchang. The name is above the gate."
+         "The great east gate (Dadongmen) of Wuchang, at today's crossing of Wuluo Road and Zhongshan Road. The name is above the gate on BIB.GLAS.010678. BIB.GLAS.010679 perhaps shows the city side: the tower looks the same."
         ]
-       }
+       },
+       "homepage": [
+        {
+         "id": "https://kknews.cc/history/8g8px2e.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the nine gates of Wuchang, with a photograph of this one (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
       },
       "geometry": {
        "type": "Point",
@@ -35529,6 +35574,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116670009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010678"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006323"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292365230009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -35594,11 +35659,71 @@
      },
      "value": {
       "en": [
-       "Gate in a city wall, with a tower with two roofs on top. Bearers come out of the city with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."
+       "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Binyang gate, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1207,
+        1430
+       ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q17028212",
+        "name": "Wuchang City Walls",
+        "chinese": "武昌城墙",
+        "how": "The city wall that the gate was part of",
+        "text": "The Binyang gate was built in 1371, straight east in the wall and level with the end of Snake Hill. On 5 September 1926 the regiment of Ye Ting attacked the town here, and 191 of its men died below the wall. The wall was taken down from 1927, of its gates only the Zhonghe gate was kept.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%98%8C%E5%9F%8E%E5%A2%99"
+         }
+        ]
+       },
+       "summary": {
+        "en": [
+         "The great east gate (Dadongmen) of Wuchang, at today's crossing of Wuluo Road and Zhongshan Road. The name is above the gate on BIB.GLAS.010678. BIB.GLAS.010679 perhaps shows the city side: the tower looks the same."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://kknews.cc/history/8g8px2e.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the nine gates of Wuchang, with a photograph of this one (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.315,
+        30.54
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292625410009161/manifest?iiifVersion=3",
@@ -60556,6 +60681,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010679"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006329"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293360840009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -60587,7 +60732,7 @@
      },
      "value": {
       "en": [
-       "City gate, very probably the east gate of Wuchang."
+       "The Binyang gate, the great east gate of Wuchang."
       ]
      }
     }
@@ -60644,11 +60789,36 @@
         1430
        ],
        "certainty": "proven",
+       "infobox": {
+        "id": "Q17028212",
+        "name": "Wuchang City Walls",
+        "chinese": "武昌城墙",
+        "how": "The city wall that the gate was part of",
+        "text": "The Binyang gate was built in 1371, straight east in the wall and level with the end of Snake Hill. On 5 September 1926 the regiment of Ye Ting attacked the town here, and 191 of its men died below the wall. The wall was taken down from 1927, of its gates only the Zhonghe gate was kept.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%98%8C%E5%9F%8E%E5%A2%99"
+         }
+        ]
+       },
        "summary": {
         "en": [
-         "Very probably the east gate of Wuchang. The name is above the gate."
+         "The great east gate (Dadongmen) of Wuchang, at today's crossing of Wuluo Road and Zhongshan Road. The name is above the gate on BIB.GLAS.010678. BIB.GLAS.010679 perhaps shows the city side: the tower looks the same."
         ]
-       }
+       },
+       "homepage": [
+        {
+         "id": "https://kknews.cc/history/8g8px2e.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the nine gates of Wuchang, with a photograph of this one (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
       },
       "geometry": {
        "type": "Point",
@@ -60697,6 +60867,26 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116670009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010678"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006323"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291817120009161/manifest?iiifVersion=3",
@@ -60776,11 +60966,71 @@
      },
      "value": {
       "en": [
-       "Gate in a city wall, with a tower with two roofs on top. Bearers come out of the city with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."
+       "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Binyang gate, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1207,
+        1430
+       ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q17028212",
+        "name": "Wuchang City Walls",
+        "chinese": "武昌城墙",
+        "how": "The city wall that the gate was part of",
+        "text": "The Binyang gate was built in 1371, straight east in the wall and level with the end of Snake Hill. On 5 September 1926 the regiment of Ye Ting attacked the town here, and 191 of its men died below the wall. The wall was taken down from 1927, of its gates only the Zhonghe gate was kept.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%98%8C%E5%9F%8E%E5%A2%99"
+         }
+        ]
+       },
+       "summary": {
+        "en": [
+         "The great east gate (Dadongmen) of Wuchang, at today's crossing of Wuluo Road and Zhongshan Road. The name is above the gate on BIB.GLAS.010678. BIB.GLAS.010679 perhaps shows the city side: the tower looks the same."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://kknews.cc/history/8g8px2e.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the nine gates of Wuchang, with a photograph of this one (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.315,
+        30.54
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291208940009161/manifest?iiifVersion=3",

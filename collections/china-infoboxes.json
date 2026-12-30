@@ -150,6 +150,19 @@
    }
   ]
  },
+ "Q17028212": {
+  "id": "Q17028212",
+  "name": "Wuchang City Walls",
+  "chinese": "武昌城墙",
+  "how": "The city wall that the gate was part of",
+  "text": "The Binyang gate was built in 1371, straight east in the wall and level with the end of Snake Hill. On 5 September 1926 the regiment of Ye Ting attacked the town here, and 191 of its men died below the wall. The wall was taken down from 1927, of its gates only the Zhonghe gate was kept.",
+  "articles": [
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%98%8C%E5%9F%8E%E5%A2%99"
+   }
+  ]
+ },
  "Q11090196": {
   "id": "Q11090196",
   "name": "Qingchuan Pavilion",

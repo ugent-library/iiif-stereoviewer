@@ -200,8 +200,9 @@
     dwc:coordinateUncertaintyInMeters 250.
 :place-binyang-gate-wuchang-wuhan a schema:Place;
     schema:name "Binyang gate, Wuchang (Wuhan)"@en;
-    schema:description "Very probably the east gate of Wuchang. The name is above the gate."@en;
-    schema:geo :place-binyang-gate-wuchang-wuhan-point.
+    schema:description "The great east gate (Dadongmen) of Wuchang, at today's crossing of Wuluo Road and Zhongshan Road. The name is above the gate on BIB.GLAS.010678. BIB.GLAS.010679 perhaps shows the city side: the tower looks the same."@en;
+    schema:geo :place-binyang-gate-wuchang-wuhan-point;
+    rdfs:seeAlso <https://kknews.cc/history/8g8px2e.html>, <http://www.wikidata.org/entity/Q17028212>.
 :place-binyang-gate-wuchang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.54;
     schema:longitude 114.315.
@@ -10296,7 +10297,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/canvas/13291247440009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010747.
+    dcterms:relation :BIB.GLAS.010679, :BIB.FOT.006329, :BIB.GLAS.010747.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/canvas/13291247440009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1444;
@@ -10308,7 +10309,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/canvas/13291247440009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006323-description-body-1.
 :BIB.FOT.006323-description-body-1 a oa:TextualBody;
-    rdf:value "City gate, very probably the east gate of Wuchang."@en;
+    rdf:value "The Binyang gate, the great east gate of Wuchang."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006323-text-1 a oa:Annotation;
@@ -10586,8 +10587,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-binyang-gate-wuchang-wuhan;
     schema:workExample :BIB.FOT.006329, :BIB.GLAS.010679;
     schema:about <http://www.wikidata.org/entity/Q506131>.
+:photograph-BIB.FOT.006329-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006329;
+    oa:hasBody :place-binyang-gate-wuchang-wuhan;
+    :certainty :guess.
 :BIB.FOT.006329 a schema:VisualArtwork;
     schema:name "BIB.FOT.006329";
     schema:identifier "BIB.FOT.006329", "archive.ugent.be:EB319408-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794680";
@@ -10598,7 +10606,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/canvas/13290879290009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010648, :BIB.GLAS.010724, :BIB.FOT.006326.
+    dcterms:relation :BIB.GLAS.010678, :BIB.FOT.006323, :BIB.GLAS.010648, :BIB.GLAS.010724, :BIB.FOT.006326.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/canvas/13290879290009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2896;
     schema:height 1438;
@@ -10610,7 +10618,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/canvas/13290879290009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006329-description-body-1.
 :BIB.FOT.006329-description-body-1 a oa:TextualBody;
-    rdf:value "Gate in a city wall, with a tower with two roofs on top. Bearers come out of the city with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."@en;
+    rdf:value "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006330 a schema:Photograph;
@@ -17917,7 +17925,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116670009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116670009161/canvas/13293116640009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006236.
+    dcterms:relation :BIB.GLAS.010679, :BIB.FOT.006329, :BIB.FOT.006236.
 :BIB.GLAS.010678-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 482.
@@ -17932,7 +17940,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116670009161/canvas/13293116640009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010678-description-body-1.
 :BIB.GLAS.010678-description-body-1 a oa:TextualBody;
-    rdf:value "City gate, very probably the east gate of Wuchang."@en;
+    rdf:value "The Binyang gate, the great east gate of Wuchang."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010678-text-1 a oa:Annotation;
@@ -17960,7 +17968,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/canvas/13292211640009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010724, :BIB.FOT.006326, :BIB.GLAS.010648.
+    dcterms:relation :BIB.GLAS.010678, :BIB.FOT.006323, :BIB.GLAS.010724, :BIB.FOT.006326, :BIB.GLAS.010648.
 :BIB.GLAS.010679-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 483.
@@ -17975,7 +17983,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/canvas/13292211640009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010679-description-body-1.
 :BIB.GLAS.010679-description-body-1 a oa:TextualBody;
-    rdf:value "Gate in a city wall, with a tower with two roofs on top. Bearers come out of the city with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."@en;
+    rdf:value "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010680 a schema:Photograph;

@@ -504,7 +504,12 @@
  },
  {
   "name": "Binyang gate, Wuchang (Wuhan)",
-  "note": "Very probably the east gate of Wuchang. The name is above the gate.",
+  "related": {
+   "wikidata": "Q17028212",
+   "how": "The city wall that the gate was part of"
+  },
+  "about": "The Binyang gate was built in 1371, straight east in the wall and level with the end of Snake Hill. On 5 September 1926 the regiment of Ye Ting attacked the town here, and 191 of its men died below the wall. The wall was taken down from 1927, of its gates only the Zhonghe gate was kept.",
+  "note": "The great east gate (Dadongmen) of Wuchang, at today's crossing of Wuluo Road and Zhongshan Road. The name is above the gate on BIB.GLAS.010678. BIB.GLAS.010679 perhaps shows the city side: the tower looks the same.",
   "point": [
    114.315,
    30.54
@@ -516,13 +521,24 @@
   ],
   "images": [
    "BIB.GLAS.010678",
-   "BIB.FOT.006323"
+   "BIB.FOT.006323",
+   "BIB.GLAS.010679",
+   "BIB.FOT.006329"
   ],
-  "links": [],
+  "links": [
+   {
+    "label": "Article on the nine gates of Wuchang, with a photograph of this one (Chinese)",
+    "url": "https://kknews.cc/history/8g8px2e.html"
+   }
+  ],
   "certainty": {
    "proven": [
     "BIB.GLAS.010678",
     "BIB.FOT.006323"
+   ],
+   "guess": [
+    "BIB.GLAS.010679",
+    "BIB.FOT.006329"
    ]
   }
  },
