@@ -14199,7 +14199,8 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794222>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751240009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751240009161/canvas/13291751170009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010701.
 :BIB.GLAS.010626-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 270.
@@ -14208,6 +14209,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010626-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751240009161/canvas/13291751170009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010626-description-body-1.
+:BIB.GLAS.010626-description-body-1 a oa:TextualBody;
+    rdf:value "A woman in a suit with dark trim and a man with a beard and a watch chain on a bench, between palms in wooden tubs. A table with a white cloth stands at the left. The woman is perhaps Mania Spruyt, by her likeness to BIB.GLAS.010701."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010627 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -17189,7 +17199,8 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794297>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/canvas/13291405220009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010626.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/canvas/13291405220009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
