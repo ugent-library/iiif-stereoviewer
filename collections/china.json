@@ -55491,7 +55491,7 @@
      },
      "value": {
       "en": [
-       "Two men in European clothes with bicycles beside flooded land. The bicycle on the right, with a single brake lever, is probably the same as on BIB.GLAS.010771, and so is the man with the mustache who holds it."
+       "Two men in European clothes with bicycles beside flooded land. A newspaper caption calls them Philippe Spruyt (left) and a friend. The bicycle on the right, with a single brake lever, is probably the same as on BIB.GLAS.010771, and so is the man with the mustache who holds it."
       ]
      }
     }
@@ -55511,7 +55511,7 @@
        },
        "summary": {
         "en": [
-         "Two men on an outing. A newspaper caption calls them Philippe Spruyt (left) and a friend. The place on the map is approximate."
+         "Europeans on an outing. A newspaper caption calls the two men on BIB.GLAS.010770 Philippe Spruyt (left) and a friend. BIB.GLAS.010771 was probably taken on the same outing. The place on the map is approximate."
         ]
        },
        "homepage": [
@@ -55596,7 +55596,48 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Houhu lakes, Hankou (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Europeans on an outing. A newspaper caption calls the two men on BIB.GLAS.010770 Philippe Spruyt (left) and a friend. BIB.GLAS.010771 was probably taken on the same outing. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.28,
+        30.61
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293236040009161/manifest?iiifVersion=3",

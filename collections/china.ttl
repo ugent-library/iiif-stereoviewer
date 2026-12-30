@@ -183,7 +183,7 @@
     schema:longitude 114.325.
 :place-houhu-lakes-hankou-wuhan a schema:Place;
     schema:name "Houhu lakes, Hankou (Wuhan)"@en;
-    schema:description "Two men on an outing. A newspaper caption calls them Philippe Spruyt (left) and a friend. The place on the map is approximate."@en;
+    schema:description "Europeans on an outing. A newspaper caption calls the two men on BIB.GLAS.010770 Philippe Spruyt (left) and a friend. BIB.GLAS.010771 was probably taken on the same outing. The place on the map is approximate."@en;
     schema:geo :place-houhu-lakes-hankou-wuhan-point;
     rdfs:seeAlso <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>.
 :place-houhu-lakes-hankou-wuhan-point a schema:GeoCoordinates;
@@ -19559,13 +19559,14 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/canvas/13292297020009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010770-description-body-1.
 :BIB.GLAS.010770-description-body-1 a oa:TextualBody;
-    rdf:value "Two men in European clothes with bicycles beside flooded land. The bicycle on the right, with a single brake lever, is probably the same as on BIB.GLAS.010771, and so is the man with the mustache who holds it."@en;
+    rdf:value "Two men in European clothes with bicycles beside flooded land. A newspaper caption calls them Philippe Spruyt (left) and a friend. The bicycle on the right, with a single brake lever, is probably the same as on BIB.GLAS.010771, and so is the man with the mustache who holds it."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010771 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-houhu-lakes-hankou-wuhan;
     schema:workExample :BIB.GLAS.010771.
 :BIB.GLAS.010771 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010771";
