@@ -2863,7 +2863,7 @@
     "text": "如意吉祥",
     "meaning": "May all go as wished, good fortune",
     "region": [
-     37.42,
+     61.31,
      24.32,
      1.27,
      21.08
@@ -2874,7 +2874,7 @@
     "text": "長命富貴",
     "meaning": "Long life, wealth and honor. The first character is hard to see",
     "region": [
-     20.38,
+     78.68,
      30.11,
      0.94,
      26.64
@@ -2885,7 +2885,7 @@
     "text": "如意吉祥",
     "meaning": "May all go as wished, good fortune. Only 吉 is clear",
     "region": [
-     6.42,
+     92.49,
      33.97,
      1.09,
      23.55
@@ -2901,7 +2901,7 @@
     "text": "如意吉祥",
     "meaning": "May all go as wished, good fortune",
     "region": [
-     10.6,
+     88.19,
      21.62,
      1.21,
      21.23
@@ -2912,7 +2912,7 @@
     "text": "長命富貴",
     "meaning": "Long life, wealth and honor. The first character is hard to see",
     "region": [
-     19.98,
+     78.93,
      22.78,
      1.09,
      20.61
@@ -3811,7 +3811,7 @@
     "text": "…命富貴",
     "meaning": "Long life, wealth and honor: 長命富貴, the first character is not visible",
     "region": [
-     17.05,
+     81.67,
      16.69,
      1.28,
      31.64
@@ -3820,16 +3820,16 @@
   ]
  },
  "BIB.GLAS.010700": {
-  "description": "Stone pillar and incense burner in front of a Buddhist temple.",
+  "description": "Stone pillar and incense burner in front of a Buddhist temple, with monks behind the railing. On the steps sit a woman with roses on her hat and a girl who turns her face away, in the same clothes as on BIB.GLAS.010703. Perhaps Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine.",
   "texts": [
    {
     "place": "Pillar, right",
-    "text": "南無寶勝如來",
-    "meaning": "Homage to the Buddha Ratnaketu (Jewel Victory)",
+    "text": "南無阿彌陀如來",
+    "meaning": "Homage to the Buddha Amitabha",
     "region": [
-     75.48,
+     77.33,
      58.71,
-     0.92,
+     0.77,
      19.27
     ]
    },
@@ -3846,19 +3846,25 @@
    },
    {
     "place": "Pillar, left",
-    "text": "南無阿彌陀如來",
-    "meaning": "Homage to the Buddha Amitabha",
+    "text": "南無寶勝如來",
+    "meaning": "Homage to the Buddha Ratnaketu (Jewel Victory)",
     "region": [
-     77.33,
+     75.48,
      58.71,
-     0.77,
+     0.92,
      19.27
     ]
    }
   ]
  },
+ "BIB.GLAS.010701": {
+  "description": "Mania Spruyt, the wife of Adolphe Spruyt, in a white dress and a large hat in front of a brick wall. Named in the book A Belgian Passage to China (2020), which shows this photograph."
+ },
  "BIB.GLAS.010702": {
   "description": "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."
+ },
+ "BIB.GLAS.010703": {
+  "description": "Woman in a suit with roses on her hat and a girl in a light dress among stone stupas on a hillside, probably the tombs of monks. The same clothes as on BIB.GLAS.010700. Perhaps Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine."
  },
  "BIB.GLAS.010704": {
   "description": "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."
@@ -4075,7 +4081,7 @@
     "text": "帶厲",
     "meaning": "Belt and whetstone, uncertain. An old wish that something may last until the Yellow River is as narrow as a belt and Mount Tai as small as a whetstone",
     "region": [
-     9.49,
+     85.44,
      42.88,
      5.07,
      7.12

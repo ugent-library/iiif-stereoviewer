@@ -38189,7 +38189,7 @@
          "language": "en"
         }
        ],
-       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3#xywh=pct:37.42,24.32,1.27,21.08"
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3#xywh=pct:61.31,24.32,1.27,21.08"
       },
       {
        "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3#text-2",
@@ -38214,7 +38214,7 @@
          "language": "en"
         }
        ],
-       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3#xywh=pct:20.38,30.11,0.94,26.64"
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3#xywh=pct:78.68,30.11,0.94,26.64"
       },
       {
        "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3#text-3",
@@ -38239,7 +38239,7 @@
          "language": "en"
         }
        ],
-       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3#xywh=pct:6.42,33.97,1.09,23.55"
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3#xywh=pct:92.49,33.97,1.09,23.55"
       }
      ]
     }
@@ -38387,7 +38387,7 @@
          "language": "en"
         }
        ],
-       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/manifest?iiifVersion=3#xywh=pct:10.6,21.62,1.21,21.23"
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/manifest?iiifVersion=3#xywh=pct:88.19,21.62,1.21,21.23"
       },
       {
        "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/manifest?iiifVersion=3#text-2",
@@ -38412,7 +38412,7 @@
          "language": "en"
         }
        ],
-       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/manifest?iiifVersion=3#xywh=pct:19.98,22.78,1.09,20.61"
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/manifest?iiifVersion=3#xywh=pct:78.93,22.78,1.09,20.61"
       }
      ]
     }
@@ -47351,7 +47351,7 @@
          "language": "en"
         }
        ],
-       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/manifest?iiifVersion=3#xywh=pct:17.05,16.69,1.28,31.64"
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/manifest?iiifVersion=3#xywh=pct:81.67,16.69,1.28,31.64"
       }
      ]
     }
@@ -47490,6 +47490,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
    ]
   },
   {
@@ -47580,6 +47587,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -47589,7 +47603,7 @@
      },
      "value": {
       "en": [
-       "Stone pillar and incense burner in front of a Buddhist temple."
+       "Stone pillar and incense burner in front of a Buddhist temple, with monks behind the railing. On the steps sit a woman with roses on her hat and a girl who turns her face away, in the same clothes as on BIB.GLAS.010703. Perhaps Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine."
       ]
      }
     }
@@ -47612,17 +47626,17 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "南無寶勝如來",
+         "value": "南無阿彌陀如來",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Homage to the Buddha Ratnaketu (Jewel Victory)",
+         "value": "Homage to the Buddha Amitabha",
          "language": "en"
         }
        ],
-       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/manifest?iiifVersion=3#xywh=pct:75.48,58.71,0.92,19.27"
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/manifest?iiifVersion=3#xywh=pct:77.33,58.71,0.77,19.27"
       },
       {
        "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/manifest?iiifVersion=3#text-2",
@@ -47662,17 +47676,17 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "南無阿彌陀如來",
+         "value": "南無寶勝如來",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Homage to the Buddha Amitabha",
+         "value": "Homage to the Buddha Ratnaketu (Jewel Victory)",
          "language": "en"
         }
        ],
-       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/manifest?iiifVersion=3#xywh=pct:77.33,58.71,0.77,19.27"
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/manifest?iiifVersion=3#xywh=pct:75.48,58.71,0.92,19.27"
       }
      ]
     }
@@ -47704,6 +47718,20 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Mania Spruyt, the wife of Adolphe Spruyt, in a white dress and a large hat in front of a brick wall. Named in the book A Belgian Passage to China (2020), which shows this photograph."
+      ]
+     }
     }
    ]
   },
@@ -47837,6 +47865,20 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Woman in a suit with roses on her hat and a girl in a light dress among stone stupas on a hillside, probably the tombs of monks. The same clothes as on BIB.GLAS.010700. Perhaps Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine."
+      ]
+     }
     }
    ]
   },
@@ -51267,7 +51309,7 @@
          "language": "en"
         }
        ],
-       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/manifest?iiifVersion=3#xywh=pct:9.49,42.88,5.07,7.12"
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/manifest?iiifVersion=3#xywh=pct:85.44,42.88,5.07,7.12"
       }
      ]
     }

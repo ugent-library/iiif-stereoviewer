@@ -14020,7 +14020,7 @@
     rdfs:label "Post of the gate at the right"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
-    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=2595,662,88,573>;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=4252,662,88,573>;
     oa:hasBody :BIB.GLAS.010621-text-1-body-1, :BIB.GLAS.010621-text-1-body-2.
 :BIB.GLAS.010621-text-1-body-1 a oa:TextualBody;
     rdf:value "如意吉祥"@zh-hant;
@@ -14030,12 +14030,12 @@
     rdf:value "May all go as wished, good fortune"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=2595,662,88,573> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3>.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=4252,662,88,573> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3>.
 :BIB.GLAS.010621-text-2 a oa:Annotation;
     rdfs:label "Right post beside the embroidery"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
-    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=1414,819,65,725>;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=5457,819,65,725>;
     oa:hasBody :BIB.GLAS.010621-text-2-body-1, :BIB.GLAS.010621-text-2-body-2.
 :BIB.GLAS.010621-text-2-body-1 a oa:TextualBody;
     rdf:value "長命富貴"@zh-hant;
@@ -14045,12 +14045,12 @@
     rdf:value "Long life, wealth and honor. The first character is hard to see"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=1414,819,65,725> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3>.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=5457,819,65,725> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3>.
 :BIB.GLAS.010621-text-3 a oa:Annotation;
     rdfs:label "Left post beside the embroidery"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
-    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=445,924,76,641>;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=6415,924,76,641>;
     oa:hasBody :BIB.GLAS.010621-text-3-body-1, :BIB.GLAS.010621-text-3-body-2.
 :BIB.GLAS.010621-text-3-body-1 a oa:TextualBody;
     rdf:value "如意吉祥"@zh-hant;
@@ -14060,7 +14060,7 @@
     rdf:value "May all go as wished, good fortune. Only 吉 is clear"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=445,924,76,641> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3>.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3#xywh=6415,924,76,641> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/canvas/13291416040009161?iiifVersion=3>.
 :BIB.GLAS.010622 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010622";
     schema:identifier "BIB.GLAS.010622", "archive.ugent.be:9E627382-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794218", :BIB.GLAS.010622-number;
@@ -14093,7 +14093,7 @@
     rdfs:label "Left post of the gate"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
-    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3#xywh=735,588,84,577>;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3#xywh=6117,588,84,577>;
     oa:hasBody :BIB.GLAS.010622-text-1-body-1, :BIB.GLAS.010622-text-1-body-2.
 :BIB.GLAS.010622-text-1-body-1 a oa:TextualBody;
     rdf:value "如意吉祥"@zh-hant;
@@ -14103,12 +14103,12 @@
     rdf:value "May all go as wished, good fortune"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3#xywh=735,588,84,577> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3>.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3#xywh=6117,588,84,577> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3>.
 :BIB.GLAS.010622-text-2 a oa:Annotation;
     rdfs:label "Right post of the gate"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
-    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3#xywh=1386,620,76,561>;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3#xywh=5475,620,76,561>;
     oa:hasBody :BIB.GLAS.010622-text-2-body-1, :BIB.GLAS.010622-text-2-body-2.
 :BIB.GLAS.010622-text-2-body-1 a oa:TextualBody;
     rdf:value "長命富貴"@zh-hant;
@@ -14118,7 +14118,7 @@
     rdf:value "Long life, wealth and honor. The first character is hard to see"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3#xywh=1386,620,76,561> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3>.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3#xywh=5475,620,76,561> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/canvas/13292667140009161?iiifVersion=3>.
 :BIB.GLAS.010623 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010623";
     schema:identifier "BIB.GLAS.010623", "archive.ugent.be:9FAEFB3E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794219", :BIB.GLAS.010623-number;
@@ -17052,7 +17052,7 @@
     rdfs:label "Post beside the embroidery"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
-    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/canvas/13290992440009161?iiifVersion=3#xywh=1182,445,89,843>;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/canvas/13290992440009161?iiifVersion=3#xywh=5662,445,89,843>;
     oa:hasBody :BIB.GLAS.010697-text-1-body-1, :BIB.GLAS.010697-text-1-body-2.
 :BIB.GLAS.010697-text-1-body-1 a oa:TextualBody;
     rdf:value "…命富貴"@zh-hant;
@@ -17062,7 +17062,7 @@
     rdf:value "Long life, wealth and honor: 長命富貴, the first character is not visible"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/canvas/13290992440009161?iiifVersion=3#xywh=1182,445,89,843> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/canvas/13290992440009161?iiifVersion=3>.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/canvas/13290992440009161?iiifVersion=3#xywh=5662,445,89,843> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/canvas/13290992440009161?iiifVersion=3>.
 :BIB.GLAS.010698 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010698";
     schema:identifier "BIB.GLAS.010698", "archive.ugent.be:AD6B939A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794294";
@@ -17098,7 +17098,8 @@
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291208090009161/canvas/13291196020009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6933;
     schema:height 2665;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
 :photograph-BIB.GLAS.010700 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -17119,31 +17120,31 @@
     schema:width 6970;
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
-    exif:orientation 2.
+    exif:orientation 1.
 :BIB.GLAS.010700-description a oa:Annotation;
     oa:motivatedBy oa:describing;
     dcterms:creator :reader;
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010700-description-body-1.
 :BIB.GLAS.010700-description-body-1 a oa:TextualBody;
-    rdf:value "Stone pillar and incense burner in front of a Buddhist temple."@en;
+    rdf:value "Stone pillar and incense burner in front of a Buddhist temple, with monks behind the railing. On the steps sit a woman with roses on her hat and a girl who turns her face away, in the same clothes as on BIB.GLAS.010703. Perhaps Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010700-text-1 a oa:Annotation;
     rdfs:label "Pillar, right"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
-    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3#xywh=5261,1586,64,521>;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3#xywh=5390,1586,54,521>;
     oa:hasBody :BIB.GLAS.010700-text-1-body-1, :BIB.GLAS.010700-text-1-body-2.
 :BIB.GLAS.010700-text-1-body-1 a oa:TextualBody;
-    rdf:value "南無寶勝如來"@zh-hant;
+    rdf:value "南無阿彌陀如來"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.GLAS.010700-text-1-body-2 a oa:TextualBody;
-    rdf:value "Homage to the Buddha Ratnaketu (Jewel Victory)"@en;
+    rdf:value "Homage to the Buddha Amitabha"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3#xywh=5261,1586,64,521> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3>.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3#xywh=5390,1586,54,521> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3>.
 :BIB.GLAS.010700-text-2 a oa:Annotation;
     rdfs:label "Pillar, middle"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
@@ -17163,17 +17164,17 @@
     rdfs:label "Pillar, left"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
-    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3#xywh=5390,1586,54,521>;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3#xywh=5261,1586,64,521>;
     oa:hasBody :BIB.GLAS.010700-text-3-body-1, :BIB.GLAS.010700-text-3-body-2.
 :BIB.GLAS.010700-text-3-body-1 a oa:TextualBody;
-    rdf:value "南無阿彌陀如來"@zh-hant;
+    rdf:value "南無寶勝如來"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.GLAS.010700-text-3-body-2 a oa:TextualBody;
-    rdf:value "Homage to the Buddha Amitabha"@en;
+    rdf:value "Homage to the Buddha Ratnaketu (Jewel Victory)"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3#xywh=5390,1586,54,521> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3>.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3#xywh=5261,1586,64,521> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010701 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -17193,6 +17194,15 @@
     schema:width 6970;
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010701-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/canvas/13291405220009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010701-description-body-1.
+:BIB.GLAS.010701-description-body-1 a oa:TextualBody;
+    rdf:value "Mania Spruyt, the wife of Adolphe Spruyt, in a white dress and a large hat in front of a brick wall. Named in the book A Belgian Passage to China (2020), which shows this photograph."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010702 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010702";
     schema:identifier "BIB.GLAS.010702", "archive.ugent.be:AF44E28E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794298";
@@ -17236,6 +17246,15 @@
     schema:width 6970;
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010703-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292304680009161/canvas/13292304580009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010703-description-body-1.
+:BIB.GLAS.010703-description-body-1 a oa:TextualBody;
+    rdf:value "Woman in a suit with roses on her hat and a girl in a light dress among stone stupas on a hillside, probably the tombs of monks. The same clothes as on BIB.GLAS.010700. Perhaps Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010704 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010704";
     schema:identifier "BIB.GLAS.010704", "archive.ugent.be:AEA62A72-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794300";
@@ -18144,7 +18163,7 @@
     rdfs:label "Left panel of the gate, right to left"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
-    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3#xywh=661,1159,353,192>;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3#xywh=5955,1159,353,192>;
     oa:hasBody :BIB.GLAS.010737-text-1-body-1, :BIB.GLAS.010737-text-1-body-2.
 :BIB.GLAS.010737-text-1-body-1 a oa:TextualBody;
     rdf:value "帶厲"@zh-hant;
@@ -18154,7 +18173,7 @@
     rdf:value "Belt and whetstone, uncertain. An old wish that something may last until the Yellow River is as narrow as a belt and Mount Tai as small as a whetstone"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3#xywh=661,1159,353,192> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3>.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3#xywh=5955,1159,353,192> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3>.
 :BIB.GLAS.010738 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010738";
     schema:identifier "BIB.GLAS.010738", "archive.ugent.be:B574552C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794334";
