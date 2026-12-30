@@ -356,7 +356,7 @@
   "name": "Lijiazhai station, Henan",
   "wikidata": "Q11096135",
   "about": "Station on the line from Beijing to Guangzhou, opened in 1902.",
-  "note": "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place.",
+  "note": "Station about 150 km north of Hankou, on the line to Beijing, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place.",
   "point": [
    114.0939,
    31.8975
@@ -2125,6 +2125,29 @@
   "certainty": {
    "proven": [
     "BIB.FOT.006330"
+   ]
+  }
+ },
+ {
+  "name": "Mount Jigong, Henan",
+  "wikidata": "Q834052",
+  "note": "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. A plate outside this collection, BIB.GLAS.010005, shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\".",
+  "point": [
+   114.0846,
+   31.8037
+  ],
+  "area": "Elsewhere in China",
+  "images": [
+   "BIB.GLAS.010681",
+   "BIB.FOT.006301",
+   "BIB.GLAS.010682"
+  ],
+  "links": [],
+  "certainty": {
+   "guess": [
+    "BIB.GLAS.010681",
+    "BIB.FOT.006301",
+    "BIB.GLAS.010682"
    ]
   }
  }

@@ -156,7 +156,7 @@
     schema:longitude 115.9768.
 :place-lijiazhai-station-henan a schema:Place;
     schema:name "Lijiazhai station, Henan"@en;
-    schema:description "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."@en;
+    schema:description "Station about 150 km north of Hankou, on the line to Beijing, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."@en;
     schema:geo :place-lijiazhai-station-henan-point;
     schema:sameAs <http://www.wikidata.org/entity/Q11096135>;
     rdfs:seeAlso <https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E5%AF%A8%E7%AB%99>.
@@ -605,6 +605,14 @@
     schema:latitude 30.5385;
     schema:longitude 114.3307;
     dwc:coordinateUncertaintyInMeters 400.
+:place-mount-jigong-henan a schema:Place;
+    schema:name "Mount Jigong, Henan"@en;
+    schema:description "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. A plate outside this collection, BIB.GLAS.010005, shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\"."@en;
+    schema:geo :place-mount-jigong-henan-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q834052>.
+:place-mount-jigong-henan-point a schema:GeoCoordinates;
+    schema:latitude 31.8037;
+    schema:longitude 114.0846.
 :photograph-BIB.FOT.006029 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -9553,7 +9561,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-mount-jigong-henan;
     schema:workExample :BIB.FOT.006301, :BIB.GLAS.010681.
+:photograph-BIB.FOT.006301-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006301;
+    oa:hasBody :place-mount-jigong-henan;
+    :certainty :guess.
 :BIB.FOT.006301 a schema:VisualArtwork;
     schema:name "BIB.FOT.006301";
     schema:identifier "BIB.FOT.006301", "archive.ugent.be:DCA7F29C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794652";
@@ -18053,7 +18068,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291208940009161/canvas/13291208920009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010680-description-body-1.
 :BIB.GLAS.010680-description-body-1 a oa:TextualBody;
-    rdf:value "Railway station of Lijiazhai, on the line from Beijing to Hankou."@en;
+    rdf:value "Railway station of Lijiazhai, about 150 km north of Hankou on the line to Beijing."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010680-text-1 a oa:Annotation;
@@ -18094,7 +18109,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-mount-jigong-henan;
     schema:workExample :BIB.GLAS.010682.
+:photograph-BIB.GLAS.010682-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010682;
+    oa:hasBody :place-mount-jigong-henan;
+    :certainty :guess.
 :BIB.GLAS.010682 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010682";
     schema:identifier "BIB.GLAS.010682", "archive.ugent.be:A9B0B668-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794278", :BIB.GLAS.010682-number;

@@ -32240,7 +32240,64 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Mount Jigong, Henan"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q834052",
+        "name": "Mount Jigong",
+        "chinese": "鸡公山",
+        "text": "Mount Jigong is a mountain in Shihe District, Xinyang, Henan Province, China, located near the border with Hubei Province to the south. The name, which means Rooster Mountain or Cockerel Mountain, is derived from its shape.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Mount_Jigong"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%B8%A1%E5%85%AC%E5%B1%B1"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q834052.jpg",
+         "width": 500,
+         "height": 750,
+         "page": "https://commons.wikimedia.org/wiki/File:Jigongshan_(Rooster_Mountain)_-_10323711716.jpg",
+         "year": "2010",
+         "by": "Gary Lee Todd, Ph.D.",
+         "license": "CC0",
+         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+       },
+       "summary": {
+        "en": [
+         "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. A plate outside this collection, BIB.GLAS.010005, shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\"."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.0846,
+        31.8037
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292680240009161/manifest?iiifVersion=3",
@@ -32376,7 +32433,7 @@
        },
        "summary": {
         "en": [
-         "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."
+         "Station about 150 km north of Hankou, on the line to Beijing, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."
         ]
        },
        "homepage": [
@@ -61157,7 +61214,7 @@
      },
      "value": {
       "en": [
-       "Railway station of Lijiazhai, on the line from Beijing to Hankou."
+       "Railway station of Lijiazhai, about 150 km north of Hankou on the line to Beijing."
       ]
      }
     }
@@ -61225,7 +61282,7 @@
        },
        "summary": {
         "en": [
-         "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."
+         "Station about 150 km north of Hankou, on the line to Beijing, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."
         ]
        },
        "homepage": [
@@ -61353,7 +61410,64 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293291310009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293291310009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Mount Jigong, Henan"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q834052",
+        "name": "Mount Jigong",
+        "chinese": "鸡公山",
+        "text": "Mount Jigong is a mountain in Shihe District, Xinyang, Henan Province, China, located near the border with Hubei Province to the south. The name, which means Rooster Mountain or Cockerel Mountain, is derived from its shape.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Mount_Jigong"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%B8%A1%E5%85%AC%E5%B1%B1"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q834052.jpg",
+         "width": 500,
+         "height": 750,
+         "page": "https://commons.wikimedia.org/wiki/File:Jigongshan_(Rooster_Mountain)_-_10323711716.jpg",
+         "year": "2010",
+         "by": "Gary Lee Todd, Ph.D.",
+         "license": "CC0",
+         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+       },
+       "summary": {
+        "en": [
+         "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. A plate outside this collection, BIB.GLAS.010005, shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\"."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.0846,
+        31.8037
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
@@ -61456,7 +61570,64 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Mount Jigong, Henan"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q834052",
+        "name": "Mount Jigong",
+        "chinese": "鸡公山",
+        "text": "Mount Jigong is a mountain in Shihe District, Xinyang, Henan Province, China, located near the border with Hubei Province to the south. The name, which means Rooster Mountain or Cockerel Mountain, is derived from its shape.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Mount_Jigong"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%B8%A1%E5%85%AC%E5%B1%B1"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q834052.jpg",
+         "width": 500,
+         "height": 750,
+         "page": "https://commons.wikimedia.org/wiki/File:Jigongshan_(Rooster_Mountain)_-_10323711716.jpg",
+         "year": "2010",
+         "by": "Gary Lee Todd, Ph.D.",
+         "license": "CC0",
+         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+       },
+       "summary": {
+        "en": [
+         "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. A plate outside this collection, BIB.GLAS.010005, shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\"."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.0846,
+        31.8037
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740890009161/manifest?iiifVersion=3",
@@ -61630,7 +61801,7 @@
        },
        "summary": {
         "en": [
-         "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."
+         "Station about 150 km north of Hankou, on the line to Beijing, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."
         ]
        },
        "homepage": [

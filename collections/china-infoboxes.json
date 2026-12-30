@@ -485,6 +485,32 @@
    "licenseUrl": ""
   }
  },
+ "Q834052": {
+  "id": "Q834052",
+  "name": "Mount Jigong",
+  "chinese": "鸡公山",
+  "text": "Mount Jigong is a mountain in Shihe District, Xinyang, Henan Province, China, located near the border with Hubei Province to the south. The name, which means Rooster Mountain or Cockerel Mountain, is derived from its shape.",
+  "articles": [
+   {
+    "language": "English",
+    "url": "https://en.wikipedia.org/wiki/Mount_Jigong"
+   },
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E9%B8%A1%E5%85%AC%E5%B1%B1"
+   }
+  ],
+  "photo": {
+   "file": "china-commons/Q834052.jpg",
+   "width": 500,
+   "height": 750,
+   "page": "https://commons.wikimedia.org/wiki/File:Jigongshan_(Rooster_Mountain)_-_10323711716.jpg",
+   "year": "2010",
+   "by": "Gary Lee Todd, Ph.D.",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+ },
  "Q225932": {
   "id": "Q225932",
   "name": "arhat",
