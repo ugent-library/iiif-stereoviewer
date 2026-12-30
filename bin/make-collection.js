@@ -169,6 +169,8 @@ async function main() {
     items.push(item);
   }
 
+  const pages = [['.html', 'About'], ['-query.html', 'Query']].filter(([suffix]) => fs.existsSync(beside(suffix)))
+    .map(([suffix, title]) => ({ id: name + suffix, type: 'Text', format: 'text/html', label: { en: [title] } }));
   const seeAlso = [];
   if (fs.existsSync(beside('.ttl'))) seeAlso.push({ id: `https://ugent-library.github.io/iiif-stereoviewer/collections/${name}.ttl`, type: 'Dataset', format: 'text/turtle', label: { en: ['Linked data'] } });
   if (fs.existsSync(beside('-map.svg'))) seeAlso.push({ id: `${name}-map.svg`, type: 'Image', format: 'image/svg+xml', label: { en: ['Map'] }, profile: 'https://github.com/ugent-library/iiif-stereoviewer#map' });
@@ -183,7 +185,7 @@ async function main() {
     summary: { en: ['Stereo photographs by Adolphe and Philippe Spruyt, early 20th century. Ghent University Library, "Onverwerkt materiaal China".'] },
     // The viewer opens no other images beside this collection.
     service: [{ id: 'https://github.com/ugent-library/iiif-stereoviewer', type: 'Service', profile: 'https://github.com/ugent-library/iiif-stereoviewer#closed' }],
-    ...fs.existsSync(beside('.html')) && { homepage: [{ id: `${name}.html`, type: 'Text', format: 'text/html', label: { en: ['About this collection'] } }] },
+    ...pages.length && { homepage: pages },
     ...seeAlso.length && { seeAlso },
     items,
   }, null, 1) + '\n');

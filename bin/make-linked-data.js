@@ -7,13 +7,17 @@ const path = require('path');
 const USAGE = `Usage: make-linked-data <collection.json>
 
 Write the metadata of a collection made by make-collection as Turtle, to
-<collection>.ttl. Uses the files next to the collection that make-collection
+<collection>.ttl, and the corrections of the notes also as a page of Web
+Annotations, to <collection>-corrections.json. Uses the files next to the collection that make-collection
 reads, and:
   <collection>-library.tsv   image, catalogue number, archive number, canvas, width,
                              height, rights and notes, all from the library
   <collection>-variants.tsv  other plates of the photographs, not in the collection: plate,
                              first image of the photograph, then as above
   <collection>-captions.tsv  French notes written on those plates: plate, note, translation
+  <collection>-plates.tsv    plates of other photographs: plate, then as in the first file
+  <collection>-corrections.tsv  plates with another note in the catalogue: plate, difference
+                             (meaning or spelling), note in the catalogue, note on the plate
 `;
 
 const SITE = 'https://ugent-library.github.io/iiif-stereoviewer/';
@@ -39,6 +43,13 @@ const CERTAINTY = {
   supported: 'A publication names the place, or it is recognized on other pictures.',
   guess: 'Probable, but not settled by a text or another picture.',
 };
+const DIFFERENCE = {
+  meaning: 'The note in the catalogue says something else than the note on the plate.',
+  spelling: 'The note in the catalogue says the same as the note on the plate, in another spelling.',
+};
+// The notes are on the strip between the two pictures: left, top, width and height in percent.
+const NOTE = [39, 0, 22, 100];
+const UNCHECKED = 'Not checked by an expert';
 const NORMAL = 1, MIRRORED = 2; // orientation as in EXIF
 
 async function main() {
@@ -59,6 +70,8 @@ async function main() {
 
   const captions = new Map(rows(read('-captions.tsv')).map(([plate, ...rest]) => [plate, rest]));
 
+  const plates = rows(read('-plates.tsv')), corrections = rows(read('-corrections.tsv'));
+
   const file = `${SITE}${path.basename(dir)}/${name}.ttl`;
   const writer = new Writer({ prefixes: { '': `${file}#`, ...PREFIXES } });
   const iri = value => namedNode(value.replace(/^(\w*):(?!\/\/)/, (_, p) => (p ? PREFIXES[p] : `${file}#`)));
@@ -73,7 +86,7 @@ async function main() {
   add(file, {
     a: 'schema:Dataset',
     'schema:name': literal(`Metadata of ${label.fr[0]}`, 'en'),
-    'schema:description': literal('Descriptions, texts, places, orientation, matching prints and other plates of the stereo photographs of China by Adolphe and Philippe Spruyt. Annotations by :reader were made by a computer and not checked by an expert, and so were the places, the matching prints and plates, the orientation and the similar scenes.', 'en'),
+    'schema:description': literal('Descriptions, texts, places, orientation, matching prints, other plates and corrections of the catalogue of the stereo photographs of China by Adolphe and Philippe Spruyt. Annotations by :reader were made by a computer and not checked by an expert, and so were the places, the matching prints and plates, the orientation and the similar scenes.', 'en'),
     'schema:license': ODBL,
     'schema:about': ':collection',
     'schema:isBasedOn': `${SITE}${path.basename(dir)}/${name}.json`,
@@ -114,6 +127,8 @@ async function main() {
       a: 'oa:TextualBody', 'rdf:value': literal(value, language), 'dcterms:language': literal(language), 'oa:hasPurpose': purpose,
     }));
   };
+
+  const regionOf = (scan, region, width, height) => `${scan}#xywh=${region.map((v, k) => Math.round(v / 100 * (k % 2 ? height : width)))}`;
 
   // A photograph is the work, its plates and cards are the prints.
   const printsOf = new Map(twins.flatMap(group => group.map(image => [image, group])));
@@ -159,30 +174,64 @@ async function main() {
 
     if (about.description) annotate(`:${image}-description`, 'oa:describing', scan, [[about.description, 'en', 'oa:describing']]);
     (about.texts || []).forEach(({ place, text, meaning, region }, i) => {
-      const pixels = region && region.map((v, k) => Math.round(v / 100 * (k % 2 ? height : width)));
-      annotate(`:${image}-text-${i + 1}`, 'http://iiif.io/api/presentation/3#supplementing', pixels ? `${scan}#xywh=${pixels}` : scan,
+      const part = region && regionOf(scan, region, width, height);
+      annotate(`:${image}-text-${i + 1}`, 'http://iiif.io/api/presentation/3#supplementing', part || scan,
         [[text, /\p{Script=Han}/u.test(text) ? 'zh-Hant' : 'und', ':transcribing'], [meaning, 'en', ':translating']], place);
-      if (pixels) add(`${scan}#xywh=${pixels}`, { 'dcterms:isPartOf': scan });
+      if (part) add(part, { 'dcterms:isPartOf': scan });
     });
   }
-  for (const [plate, image, catalogue, archive, scan, width, height, rights, notes] of variants) {
+  const noteOf = new Map();
+  for (const [plate, image, catalogue, archive, scan, width, height, rights, notes] of [...variants, ...plates.map(([plate, ...rest]) => [plate, null, ...rest])]) {
     add(`:${plate}`, {
       a: 'schema:VisualArtwork', 'schema:name': literal(plate), 'schema:identifier': [literal(plate), literal(archive), literal(catalogue)],
-      'schema:exampleOfWork': `:photograph-${image}`, 'schema:material': literal('glass', 'en'), 'schema:artform': literal('stereo glass plate', 'en'),
+      'schema:exampleOfWork': image && `:photograph-${image}`, 'schema:material': literal('glass', 'en'), 'schema:artform': literal('stereo glass plate', 'en'),
       'schema:sameAs': `https://lib.ugent.be/catalog/${catalogue}`, 'schema:subjectOf': scan.replace(/canvas.*\?/, 'manifest?'), 'schema:image': scan,
       'skos:note': notes.split(' | ').map(n => literal(n, 'nl')),
     });
     add(scan, { a: 'schema:ImageObject', 'schema:width': typed(width, 'integer'), 'schema:height': typed(height, 'integer'), 'dcterms:rights': RIGHTS[rights] });
     const [note, translation] = captions.get(plate) || [];
-    if (note) annotate(`:${plate}-note`, 'http://iiif.io/api/presentation/3#supplementing', scan, [[note, 'fr', ':transcribing'], [translation, 'en', ':translating']], 'Handwritten note');
+    const strip = regionOf(scan, NOTE, width, height);
+    noteOf.set(plate, { strip, record: `https://lib.ugent.be/catalog/${catalogue}`, notes });
+    if (note) annotate(`:${plate}-note`, 'http://iiif.io/api/presentation/3#supplementing', strip, [[note, 'fr', ':transcribing'], [translation, 'en', ':translating']], 'Handwritten note');
   }
+
+  // A correction replaces the words in the record, and is the text on the plate.
+  const annotations = corrections.map(([plate, difference, catalogue, reading]) => {
+    const { strip, record, notes } = noteOf.get(plate), id = `:${plate}-correction`;
+    const quotes = notes.includes(catalogue) ? [catalogue] : catalogue.split(' / ');
+    if (quotes.some(q => !notes.includes(q))) throw new Error(`${plate}: "${catalogue}" is not in the notes of the catalogue`);
+    add(strip, { 'dcterms:isPartOf': strip.split('#')[0] });
+    add(id, {
+      a: 'oa:Annotation', 'rdfs:label': literal('Correction of the handwritten note', 'en'), 'oa:motivatedBy': 'oa:editing', 'dcterms:creator': ':reader',
+      'oa:hasBody': `${id}-body`, 'oa:hasTarget': [strip, `${id}-record`], ':difference': `:${difference}`, 'schema:creativeWorkStatus': literal(UNCHECKED, 'en'),
+    });
+    add(`${id}-body`, { a: 'oa:TextualBody', 'rdf:value': literal(reading, 'fr'), 'dcterms:language': literal('fr'), 'oa:hasPurpose': ':transcribing' });
+    add(`${id}-record`, { a: 'oa:SpecificResource', 'oa:hasSource': record, 'oa:hasSelector': quotes.map((_, i) => `${id}-quote-${i + 1}`) });
+    quotes.forEach((q, i) => add(`${id}-quote-${i + 1}`, { a: 'oa:TextQuoteSelector', 'oa:exact': literal(q) }));
+    const full = name => `${file}#${name.slice(1)}`;
+    return {
+      id: full(id), type: 'Annotation', label: { en: 'Correction of the handwritten note' }, motivation: 'editing', creator: { id: full(':reader'), type: 'Software', name: 'Claude, an AI model by Anthropic' },
+      difference: full(`:${difference}`), status: { en: UNCHECKED },
+      body: { id: full(`${id}-body`), type: 'TextualBody', value: reading, language: 'fr', purpose: full(':transcribing') },
+      target: [strip, { id: full(`${id}-record`), type: 'SpecificResource', source: record, selector: quotes.map((q, i) => ({ id: full(`${id}-quote-${i + 1}`), type: 'TextQuoteSelector', exact: q })) }],
+    };
+  });
+  fs.writeFileSync(path.join(dir, `${name}-corrections.json`), `${JSON.stringify({
+    '@context': ['http://www.w3.org/ns/anno.jsonld', {
+      label: { '@id': 'rdfs:label', '@container': '@language' }, status: { '@id': 'schema:creativeWorkStatus', '@container': '@language' }, schema: PREFIXES.schema,
+      difference: { '@id': `${file}#difference`, '@type': '@id' },
+    }],
+    id: `${SITE}${path.basename(dir)}/${name}-corrections.json`, type: 'AnnotationPage', items: annotations,
+  }, null, 1)}\n`);
+  add(':difference', { a: 'rdf:Property', 'rdfs:label': literal('difference', 'en'), 'rdfs:comment': literal('How the note in the catalogue differs from the note on the plate.', 'en'), 'rdfs:range': 'skos:Concept' });
+  for (const kind in DIFFERENCE) add(`:${kind}`, { a: 'skos:Concept', 'skos:prefLabel': literal(kind, 'en'), 'skos:definition': literal(DIFFERENCE[kind], 'en') });
   add(':certainty', { a: 'rdf:Property', 'rdfs:label': literal('certainty', 'en'), 'rdfs:comment': literal('How sure it is that the photograph shows the place or subject.', 'en'), 'rdfs:range': 'skos:Concept' });
   for (const level in CERTAINTY) add(`:${level}`, { a: 'skos:Concept', 'skos:prefLabel': literal(level, 'en'), 'skos:definition': literal(CERTAINTY[level], 'en') });
   for (const [purpose, title] of [[':transcribing', 'transcribing'], [':translating', 'translating']]) add(purpose, { a: 'oa:Motivation', 'rdfs:label': literal(title, 'en') });
 
   const turtle = await new Promise((done, fail) => writer.end((error, result) => (error ? fail(error) : done(result))));
   fs.writeFileSync(path.join(dir, `${name}.ttl`), turtle);
-  console.log(`${items.length} images, ${new Set(items.map(i => (printsOf.get(i.label.none[0]) || [i.label.none[0]])[0])).size} photographs`);
+  console.log(`${items.length} images, ${corrections.length} corrections, ${new Set(items.map(i => (printsOf.get(i.label.none[0]) || [i.label.none[0]])[0])).size} photographs`);
 }
 
 main().catch(error => {

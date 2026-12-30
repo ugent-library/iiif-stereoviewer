@@ -909,8 +909,7 @@ async function loadCollection(url) {
   collection = Iiif.parseCollection(await response.json(), response.url);
   const title = document.title = collection.title || 'Collection';
   $('collection').textContent = title;
-  $('about').hidden = !collection.about;
-  if (collection.about) $('about').href = collection.about;
+  $('pages').replaceChildren(...collection.pages.map(p => Object.assign(document.createElement('a'), { href: p.url, textContent: p.label })));
   $('collection').title = collection.summary;
   numberItems();
   $('order').hidden = !collection.items.some(i => i.number);

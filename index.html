@@ -21,6 +21,7 @@
   #browser header { display: flex; align-items: center; justify-content: space-between; padding: 12px; }
   #heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 16px 8px; }
   #heading a { color: var(--accent); font-size: .875rem; }
+  #pages { display: flex; gap: 14px; }
   #browser h1 { margin: 0; font-size: 1.05rem; line-height: 1.25; text-wrap: balance; }
   #close, .close { min-width: 44px; justify-content: center; font-size: 1.25rem; }
   #tabs { display: flex; gap: 8px; margin: 0 12px 8px; }
@@ -244,7 +245,7 @@
     <a class="logo" href="https://lib.ugent.be"><img src="logo.svg" width="99" height="55" alt="Ghent University Library"></a>
     <button id="close" aria-label="Close the collection">&times;</button>
   </header>
-  <div id="heading"><h1 id="collection"></h1><a id="about" hidden>About</a></div>
+  <div id="heading"><h1 id="collection"></h1><span id="pages"></span></div>
   <div id="tabs" hidden>
     <button id="images" aria-pressed="true">Images</button>
     <button id="places" aria-pressed="false">Map</button>

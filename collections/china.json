@@ -29,7 +29,17 @@
    "format": "text/html",
    "label": {
     "en": [
-     "About this collection"
+     "About"
+    ]
+   }
+  },
+  {
+   "id": "china-query.html",
+   "type": "Text",
+   "format": "text/html",
+   "label": {
+    "en": [
+     "Query"
     ]
    }
   }

@@ -2,6 +2,8 @@
 
 Differences between the handwritten notes on the glass plates BIB.GLAS.010000 to BIB.GLAS.010296 and the notes, titles and places in the catalogue of Ghent University Library. All 285 plates with a note in the catalogue were compared. The notes were read from the scans by a computer (Claude, an AI model by Anthropic) and not checked by an expert. The catalogue text is that of the export of 28 December 2026.
 
+The corrected notes are also available as [Web Annotations](../collections/china-corrections.json).
+
 The dash stands for a line between two parts of a note. Letters between brackets are not readable.
 
 ## Notes with another meaning

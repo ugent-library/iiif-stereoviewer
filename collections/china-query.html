@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Query Souvenirs de Chine</title>
+<style>
+  :root { color-scheme: dark; --bg: #1b1714; --panel: #2a241f; --ink: #efe4d2; --dim: #b3a38d; --accent: #d9a45b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, sans-serif; }
+  header, main { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding-top: 16px; }
+  main { padding-bottom: 64px; }
+  .logo { padding: 6px 10px; border-radius: 8px; background: #fff; line-height: 0; }
+  h1 { margin: 32px 0 8px; font-size: 2rem; line-height: 1.2; }
+  .lead { max-width: 720px; margin-top: 0; color: var(--dim); }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  label { display: block; margin: 16px 0 6px; color: var(--dim); font-size: .9375rem; }
+  select, textarea, button { border: 1px solid rgb(255 255 255 / .16); border-radius: 8px; background: var(--panel); color: var(--ink); font: inherit; }
+  select { width: 100%; max-width: 720px; min-height: 44px; padding: 0 10px; }
+  textarea { display: block; width: 100%; height: 320px; padding: 12px; font: 14px/1.5 ui-monospace, monospace; resize: vertical; }
+  button { min-width: 96px; min-height: 44px; margin-top: 12px; padding: 0 20px; cursor: pointer; }
+  #run { border-color: var(--accent); background: var(--accent); color: var(--bg); }
+  button:disabled { opacity: .5; cursor: default; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  #status { margin: 16px 0; color: var(--dim); overflow-wrap: anywhere; }
+  #status.error { color: #ff9d85; }
+  .table { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+  th, td { padding: 8px 12px; border-bottom: 1px solid rgb(255 255 255 / .12); text-align: left; vertical-align: top; }
+  th { color: var(--dim); font-weight: 600; }
+  td { min-width: 90px; }
+  td img { display: block; width: 140px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="https://lib.ugent.be"><img src="../logo.svg" width="99" height="55" alt="Ghent University Library"></a>
+  <a href="../">View the photographs</a>
+  <a href="china.html">About</a>
+</header>
+<main>
+<h1>Query Souvenirs de Chine</h1>
+<p class="lead">Ask questions about the photographs in SPARQL. The query runs in your browser, with <a href="https://comunica.dev/">Comunica</a>, on the <a href="china.ttl">metadata</a> of the collection. Most of it was made by a computer and not checked by an expert.</p>
+<label for="examples">Examples</label>
+<select id="examples"></select>
+<label for="query">Query</label>
+<textarea id="query" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<button id="run">Run</button>
+<button id="stop" disabled>Stop</button>
+<p id="status" role="status"></p>
+<div class="table"><table id="results"></table></div>
+</main>
+<script src="../iiif.js"></script>
+<script src="../comunica/comunica-browser.js"></script>
+<script src="china-query.js"></script>
+</body>
+</html>

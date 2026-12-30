@@ -1,0 +1,3749 @@
+{
+ "@context": [
+  "http://www.w3.org/ns/anno.jsonld",
+  {
+   "label": {
+    "@id": "rdfs:label",
+    "@container": "@language"
+   },
+   "status": {
+    "@id": "schema:creativeWorkStatus",
+    "@container": "@language"
+   },
+   "schema": "https://schema.org/",
+   "difference": {
+    "@id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#difference",
+    "@type": "@id"
+   }
+  }
+ ],
+ "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china-corrections.json",
+ "type": "AnnotationPage",
+ "items": [
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010001-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010001-correction-body",
+    "type": "TextualBody",
+    "value": "Torrent dans les montagnes de Sin tien au Nord de Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292063230009161/canvas/13292063150009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010001-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793597",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010001-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Correct / Dans les montagnes de Sintian au nord de Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010041-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010041-correction-body",
+    "type": "TextualBody",
+    "value": "Etang des tortues dans le temple des 500 dieux - Hanyang",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291610980009161/canvas/13291599030009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010041-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793637",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010041-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Etang des tortues dans le temples des 500 vieux - Hanyang"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010044-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010044-correction-body",
+    "type": "TextualBody",
+    "value": "Le coude du Han en face des aciéries - Hanyang",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032380009161/canvas/13292044150009161?iiifVersion=3#xywh=2626,0,1481,2694",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010044-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793640",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010044-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Le coude du Han en face des acidries - Hanyang"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010051-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010051-correction-body",
+    "type": "TextualBody",
+    "value": "Monuments de veuves sur la route de la pagode - Wuchang",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291008980009161/canvas/13291008900009161?iiifVersion=3#xywh=2626,0,1481,2694",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010051-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793647",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010051-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Monuments de veuves sur la route de la pagode, Wuchang"
+      },
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010051-correction-quote-2",
+       "type": "TextQuoteSelector",
+       "exact": "537. Wuchang."
+      },
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010051-correction-quote-3",
+       "type": "TextQuoteSelector",
+       "exact": "Pagode de Hong San"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010056-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010056-correction-body",
+    "type": "TextualBody",
+    "value": "Plafond du théâtre - Temple de Confucius",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292982930009161/canvas/13292996540009161?iiifVersion=3#xywh=2626,0,1481,2694",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010056-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793652",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010056-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Transports en brouette Chinois"
+      },
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010056-correction-quote-2",
+       "type": "TextQuoteSelector",
+       "exact": "Plafond du théâtre."
+      },
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010056-correction-quote-3",
+       "type": "TextQuoteSelector",
+       "exact": "Temple de Confucius"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010059-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010059-correction-body",
+    "type": "TextualBody",
+    "value": "Pêcheurs sur les terrains inondés - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293076060009161/canvas/13293075980009161?iiifVersion=3#xywh=2626,0,1481,2694",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010059-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793655",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010059-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Pêcheurs sur les terrains incudés, Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010061-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010061-correction-body",
+    "type": "TextualBody",
+    "value": "Récolte de choux - environs de Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292910230009161/canvas/13292910120009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010061-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793657",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010061-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "moeilijk leesbaar / environs de Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010092-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010092-correction-body",
+    "type": "TextualBody",
+    "value": "Un prêtre chinois - environs de Hanyang",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293265500009161/canvas/13293275430009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010092-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793688",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010092-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Un (...?) chinois / environs de Hanyang"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010094-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010094-correction-body",
+    "type": "TextualBody",
+    "value": "Noria chinoise mise en mouvement par une vache",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292953260009161/canvas/13292969000009161?iiifVersion=3#xywh=2633,0,1485,2693",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010094-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793690",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010094-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "(Noria?) chinoises (niet leesbaar) en mouvement par une vache"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010096-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010096-correction-body",
+    "type": "TextualBody",
+    "value": "Autel de Confucius",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292780920009161/canvas/13292763480009161?iiifVersion=3#xywh=2626,0,1481,2654",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010096-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793692",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010096-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "(...?) de Confucius"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010100-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010100-correction-body",
+    "type": "TextualBody",
+    "value": "Temple de Confucius - tour du dieu des lettrés",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292523650009161/canvas/13292523570009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010100-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793696",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010100-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Temple de Confucius / Tour du dieu des lettres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010114-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010114-correction-body",
+    "type": "TextualBody",
+    "value": "Steamer de haute mer ancré en face de Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292674780009161/canvas/13292686280009161?iiifVersion=3#xywh=2633,0,1485,2739",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010114-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793710",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010114-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Steamer de haute mer amarré en face de Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010119-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010119-correction-body",
+    "type": "TextualBody",
+    "value": "413. Wuchang - Le Vice-Roi saluant ses invités",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292338020009161/canvas/13292312460009161?iiifVersion=3#xywh=2741,0,1546,2792",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010119-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793715",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010119-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "413. Wuchang / Le Vice-Roi saluant les invités"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010122-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010122-correction-body",
+    "type": "TextualBody",
+    "value": "Allèges chargées de tourteaux de haricots - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292220180009161/canvas/13292230420009161?iiifVersion=3#xywh=2741,0,1546,2792",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010122-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793718",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010122-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Alliges chargées de tourteaux de haricots"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010130-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010130-correction-body",
+    "type": "TextualBody",
+    "value": "Musiciens aveugles sur la route du temple des 500 dieux - Hanyang",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291628030009161/canvas/13291616020009161?iiifVersion=3#xywh=2741,0,1546,2812",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010130-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793726",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010130-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "(...?) aveugles sur la route du Temple des 500 Dieux - Hanyang"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010131-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010131-correction-body",
+    "type": "TextualBody",
+    "value": "398. Sur le rail - En draisine",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292253160009161/canvas/13292263740009161?iiifVersion=3#xywh=2746,0,1549,2772",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010131-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793727",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010131-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "398 / Sur le rail / Un draisine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010141-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010141-correction-body",
+    "type": "TextualBody",
+    "value": "Maison \"Panoff\" sur le bund Russe - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291290390009161/canvas/13291290380009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010141-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793737",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010141-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Maison \"Panoff\" sur le ... (moeilijk leesbaar, vermoedelijk 'blvrd' = boulevard) Russe / Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010143-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010143-correction-body",
+    "type": "TextualBody",
+    "value": "Vue du \"Bund\" anglais - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293338430009161/canvas/13293328530009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010143-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793739",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010143-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Vue du \"buui?' Anglais / Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010147-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010147-correction-body",
+    "type": "TextualBody",
+    "value": "Indiens Sicks assistant aux courses à Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293372130009161/canvas/13293372010009161?iiifVersion=3#xywh=2626,0,1481,2628",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010147-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793743",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010147-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Indicus 'sicks?' (vermoedelijk wordt 'Sihks' bedoeld) assistant aux courses de Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010154-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010154-correction-body",
+    "type": "TextualBody",
+    "value": "Campement de soldats chinois - filtre à eau",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292999330009161/canvas/13292985800009161?iiifVersion=3#xywh=2626,0,1481,2681",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010154-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793750",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010154-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Campement de la ...? (niet leesbaar) Chinois / filtre à eau"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010171-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010171-correction-body",
+    "type": "TextualBody",
+    "value": "Rivière charriant des glaçons - le long du Transsiberien",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684220009161/canvas/13291684060009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010171-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793767",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010171-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Rivière charriant des glaceus / le long du transsiberien"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010173-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010173-correction-body",
+    "type": "TextualBody",
+    "value": "Fleuve charriant des glaçons - Sibérie",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291560510009161/canvas/13291560440009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010173-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793769",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010173-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Fleuve charriant des glaceus / Siberie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010175-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010175-correction-body",
+    "type": "TextualBody",
+    "value": "Chaumière près d'une gare du Transsiberien - Sibérie",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292138620009161/canvas/13292149720009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010175-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793771",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010175-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Chaunière près d'une gare du transsiberien"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010177-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010177-correction-body",
+    "type": "TextualBody",
+    "value": "Rocher en pleine mer à 2 heures de la rade de Vladivostock",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293237720009161/canvas/13293237650009161?iiifVersion=3#xywh=2736,0,1544,2766",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010177-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793773",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010177-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Rocher en pleine mer à deux heures de la cote de Vladivostok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010178-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010178-correction-body",
+    "type": "TextualBody",
+    "value": "Rocher en pleine mer à 2 heures de la rade de Vladivostock",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291940010009161/canvas/13291951870009161?iiifVersion=3#xywh=2741,0,1546,2759",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010178-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793774",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010178-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Rocher en pleine mer à deux heures de la cote de Vladivostok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010179-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010179-correction-body",
+    "type": "TextualBody",
+    "value": "Entrée de la rade de Vladivostock - Sibérie",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290511760009161/canvas/13290511690009161?iiifVersion=3#xywh=2723,0,1536,2766",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010179-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793775",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010179-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Entrées de la roche de Vladivostok / Sibérie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010193-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010193-correction-body",
+    "type": "TextualBody",
+    "value": "Chute Nunobiki près de Kobé - Japon",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292729460009161/canvas/13292717540009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010193-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793789",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010193-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Chute Nunobiki, pris de Kobe - Japon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010195-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010195-correction-body",
+    "type": "TextualBody",
+    "value": "Ecoliers japonais assistant à un spectacle théatral en plein air - K[...]",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291972160009161/canvas/13291983420009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010195-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793791",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010195-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Scoliers Japonais assistant à un spectacle théatre en plain air"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010236-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010236-correction-body",
+    "type": "TextualBody",
+    "value": "Partie inondée de Kung",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291098530009161/canvas/13291098470009161?iiifVersion=3#xywh=2682,0,1513,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010236-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793832",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010236-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Partie mondée de Kung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010242-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010242-correction-body",
+    "type": "TextualBody",
+    "value": "Tombeaux de la dynastie des Soung - écuyers et chevaux",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292780190009161/canvas/13292762710009161?iiifVersion=3#xywh=2621,0,1478,2714",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010242-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793838",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010242-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Tombeaux de la dynastie des Soung / écuiers et chevaux"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010246-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010246-correction-body",
+    "type": "TextualBody",
+    "value": "Habitation de troglodytes dans le loës près de Kung",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291112390009161/canvas/13291124420009161?iiifVersion=3#xywh=2643,0,1491,2713",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010246-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793842",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010246-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Habitation de tyoglodites dans le lac près en Kung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010249-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010249-correction-body",
+    "type": "TextualBody",
+    "value": "Habitations creusées dans le Loës - Kung",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290948260009161/canvas/13290961770009161?iiifVersion=3#xywh=2677,0,1510,2739",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010249-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793845",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010249-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Habitations creusies dans le Loïs / Kung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010257-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010257-correction-body",
+    "type": "TextualBody",
+    "value": "Entrée du yamen du sous préfet à Kung",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291653170009161/canvas/13291664800009161?iiifVersion=3#xywh=2662,0,1502,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010257-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793853",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010257-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Entrée du ... (niet leesbaar) du sous ... (?) à Kung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010260-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010260-correction-body",
+    "type": "TextualBody",
+    "value": "Attelage bizarre - Tsen cheou",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292013700009161/canvas/13292024890009161?iiifVersion=3#xywh=2708,0,1528,2714",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010260-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793856",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010260-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Attelage bizons / Henchkow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010268-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010268-correction-body",
+    "type": "TextualBody",
+    "value": "Diseur de bonne aventure - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290972400009161/canvas/13290987390009161?iiifVersion=3#xywh=2608,0,1471,2654",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010268-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793864",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010268-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Discur de bonneaventure - Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010277-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010277-correction-body",
+    "type": "TextualBody",
+    "value": "515. Wuchang - Un bateleur",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292225310009161/canvas/13292225280009161?iiifVersion=3#xywh=2621,0,1478,2707",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010277-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793873",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010277-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Wuchang / un bateleur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010278-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010278-correction-body",
+    "type": "TextualBody",
+    "value": "Supplice de la suspension - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291448380009161/canvas/13291448290009161?iiifVersion=3#xywh=2621,0,1478,2681",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010278-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793874",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010278-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Supplice de la suspection / Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010290-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010290-correction-body",
+    "type": "TextualBody",
+    "value": "Barbiers en plein vent - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292314810009161/canvas/13292314690009161?iiifVersion=3#xywh=2625,0,1481,2700",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010290-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793886",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010290-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Barbiers ... (niet leesbaar)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010291-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010291-correction-body",
+    "type": "TextualBody",
+    "value": "Théatre en plein vent - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291549730009161/canvas/13291536870009161?iiifVersion=3#xywh=2626,0,1481,2694",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010291-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793887",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010291-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Théatre en plein veut / Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010295-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#meaning",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010295-correction-body",
+    "type": "TextualBody",
+    "value": "Mendiantes portant leurs enfants - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293050300009161/canvas/13293050260009161?iiifVersion=3#xywh=2626,0,1481,2707",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010295-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793891",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010295-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "(...?) portant leurs enfants / Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010000-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010000-correction-body",
+    "type": "TextualBody",
+    "value": "Dans les montagnes de Shih Kung San - Chine",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402220009161/canvas/13292418310009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010000-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793596",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010000-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Dans les montagnes le Shih Kung San"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010002-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010002-correction-body",
+    "type": "TextualBody",
+    "value": "489. Chih Koun San - Petite chapelle sur la route",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290981100009161/canvas/13290966480009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010002-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793598",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010002-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "489 / Chih Koun San / Petite Chapelle sun la route"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010005-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010005-correction-body",
+    "type": "TextualBody",
+    "value": "Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291901590009161/canvas/13291901550009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010005-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793601",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010005-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Bungalows européens dans les montagnes de Sin-tian au nord de Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010006-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010006-correction-body",
+    "type": "TextualBody",
+    "value": "Temple de Boudda au Nord de Péking",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/canvas/13292441790009161?iiifVersion=3#xywh=2723,0,1536,2753",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010006-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793602",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010006-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": ": \"Temple de Bouddha au nord de Piking"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010007-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010007-correction-body",
+    "type": "TextualBody",
+    "value": "Cavaliers de l'armée régulière chinoise - Péking",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/canvas/13291001770009161?iiifVersion=3#xywh=2723,0,1536,2753",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010007-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793603",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010007-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Cavaliers de l'armée régulière Chinoises / Piking"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010009-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010009-correction-body",
+    "type": "TextualBody",
+    "value": "Mr De Vos et Vanderstichele chez Mr Bourdeau à Péking",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/canvas/13293159530009161?iiifVersion=3#xywh=2728,0,1539,2733",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010009-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793605",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010009-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "M. De Vos et Vanderstichele chez Mr. Bourdeau à Peking"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010013-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010013-correction-body",
+    "type": "TextualBody",
+    "value": "Bas relief dans le Temple Jaune au Nord de Péking",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/canvas/13291315130009161?iiifVersion=3#xywh=2728,0,1539,2733",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010013-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793609",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010013-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Bas relief dans les Temples Jaunes au nord de Péking"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010022-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010022-correction-body",
+    "type": "TextualBody",
+    "value": "Un cortège mandarinal dans les rues de Péking",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/canvas/13293208180009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010022-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793618",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010022-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Un cortige mandarinal dans les rues de Péking"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010025-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010025-correction-body",
+    "type": "TextualBody",
+    "value": "Scieurs de long à Péking",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/canvas/13292283140009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010025-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793621",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010025-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Scieurs d. long à Péking"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010027-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010027-correction-body",
+    "type": "TextualBody",
+    "value": "Chameau employé comme bête de somme à Péking",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/canvas/13293332930009161?iiifVersion=3#xywh=2633,0,1485,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010027-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793623",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010027-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Chameau employé comme bête de sommes à Péking"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010034-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010034-correction-body",
+    "type": "TextualBody",
+    "value": "378. Wuchang. Fête au temple de l'Enfer",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402970009161/canvas/13291402940009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010034-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793630",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010034-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "378 Wuchang / Fête au Temple d'Enfer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010036-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010036-correction-body",
+    "type": "TextualBody",
+    "value": "Panorama du Yangtsé et de Wuchang vu de la montagne de la tortue - Hanyang",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291612980009161/canvas/13291612880009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010036-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793632",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010036-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Panorama de Yangtsé et de Wuchang vue de la montagne de la tortue - Hanyang"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010038-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010038-correction-body",
+    "type": "TextualBody",
+    "value": "Environs de Li Kia Tsai",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293156130009161/canvas/13293156090009161?iiifVersion=3#xywh=2726,0,1538,2746",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010038-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793634",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010038-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Environs des Li Kia Tsai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010045-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010045-correction-body",
+    "type": "TextualBody",
+    "value": "Monument de veuve et vue sur le Yangtzé - Hanyang",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293061600009161/canvas/13293047730009161?iiifVersion=3#xywh=2626,0,1481,2694",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010045-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793641",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010045-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Monument du Veuve et vue sur le Yangtzé - Hanyang"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010048-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010048-correction-body",
+    "type": "TextualBody",
+    "value": "Amateurs d'oiseaux chanteurs. Vue prise sur la montagne de la tortue - Hanyang",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292470290009161/canvas/13292455910009161?iiifVersion=3#xywh=2626,0,1481,2694",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010048-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793644",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010048-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Amateurs d'oiseaux chanteux. Vue priée sur la Montagne de la Tortue, Hanyang"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010050-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010050-correction-body",
+    "type": "TextualBody",
+    "value": "537. Wuchang - Pagode de Houng San",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292746410009161/canvas/13292746390009161?iiifVersion=3#xywh=2626,0,1481,2694",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010050-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793646",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010050-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "537. Wuchang. / Pagode de Hong San"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010053-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010053-correction-body",
+    "type": "TextualBody",
+    "value": "Canonnière anglaise sur le Yangtzé - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291210210009161/canvas/13291210180009161?iiifVersion=3#xywh=2626,0,1481,2694",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010053-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793649",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010053-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Cannonière anglaise sur les Youngtzé, Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010054-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010054-correction-body",
+    "type": "TextualBody",
+    "value": "Radeaux sur le Yangtzé à Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291936800009161/canvas/13291949220009161?iiifVersion=3#xywh=2626,0,1481,2694",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010054-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793650",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010054-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Radeause sur les Youngtzé à Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010055-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010055-correction-body",
+    "type": "TextualBody",
+    "value": "Transports en brouette chinoise",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292966840009161/canvas/13292980440009161?iiifVersion=3#xywh=2633,0,1485,2693",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010055-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793651",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010055-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Transports en brouette Chinois"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010065-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010065-correction-body",
+    "type": "TextualBody",
+    "value": "Pont au chemin de fer du Shansi",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292179850009161/canvas/13292179730009161?iiifVersion=3#xywh=2759,0,1557,2746",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010065-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793661",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010065-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Pont ou Chemin de fer de Shanxi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010085-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010085-correction-body",
+    "type": "TextualBody",
+    "value": "Jonques dans le Han",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292226320009161/canvas/13292215390009161?iiifVersion=3#xywh=2643,0,1491,2746",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010085-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793681",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010085-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Jonque dans le Han"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010088-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010088-correction-body",
+    "type": "TextualBody",
+    "value": "Vieux bonze, portier d'un temple",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291968850009161/canvas/13291968790009161?iiifVersion=3#xywh=2628,0,1483,2707",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010088-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793684",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010088-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Vieux bonzes portier d'un temple"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010098-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010098-correction-body",
+    "type": "TextualBody",
+    "value": "Cour d'entrée du temple de Confucius à Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290886820009161/canvas/13290872820009161?iiifVersion=3#xywh=2625,0,1481,2700",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010098-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793694",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010098-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Cour d'entrées du temple de Confucius à Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010102-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010102-correction-body",
+    "type": "TextualBody",
+    "value": "Steamers fluviaux à Hankow sur le Yangtzé",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/canvas/13292064610009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010102-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793698",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010102-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Steamers fluviaux à Hankow sur le Youngtzé"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010108-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010108-correction-body",
+    "type": "TextualBody",
+    "value": "Jonque et radeaux sur le Yangtzé - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016910009161/canvas/13291016830009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010108-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793704",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010108-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Jouque et radeaux sur le Yangtzé - Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010110-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010110-correction-body",
+    "type": "TextualBody",
+    "value": "Scène de l'enfer chinois",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292054510009161/canvas/13292066400009161?iiifVersion=3#xywh=2626,0,1481,2681",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010110-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793706",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010110-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Scènes de l'enfer chinois"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010111-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010111-correction-body",
+    "type": "TextualBody",
+    "value": "Scène de l'enfer chinois",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/canvas/13292044350009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010111-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793707",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010111-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Scènes de l'enfer chinois"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010120-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010120-correction-body",
+    "type": "TextualBody",
+    "value": "Scène de l'enfer chinois",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/canvas/13291732090009161?iiifVersion=3#xywh=2741,0,1546,2792",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010120-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793716",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010120-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Scènes de l'enfer chinois"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010123-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010123-correction-body",
+    "type": "TextualBody",
+    "value": "La saison des chrysantèmes - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292790160009161/canvas/13292790110009161?iiifVersion=3#xywh=2741,0,1546,2792",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010123-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793719",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010123-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "La saison des chrysanthèmes - Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010126-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010126-correction-body",
+    "type": "TextualBody",
+    "value": "Un incendie à Hankow - Sauvetage de mobilier",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291671860009161/canvas/13291671770009161?iiifVersion=3#xywh=2741,0,1546,2792",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010126-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793722",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010126-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Un incendie à Hankow / sauvatage de mobilier"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010132-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010132-correction-body",
+    "type": "TextualBody",
+    "value": "Pagode de Houng San - Wuchang",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293088300009161/canvas/13293100750009161?iiifVersion=3#xywh=2746,0,1549,2772",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010132-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793728",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010132-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Pagode de Hongshan - Wuchang"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010135-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010135-correction-body",
+    "type": "TextualBody",
+    "value": "Coolies terrassiers prenant de la terre au bord du fleuve",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291494700009161/canvas/13291494690009161?iiifVersion=3#xywh=2641,0,1490,2759",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010135-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793731",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010135-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Coolies terassiers prenant de la terre au bord du fleuve"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010137-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010137-correction-body",
+    "type": "TextualBody",
+    "value": "Marchand de fruits aux abords d'un théâtre",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292173550009161/canvas/13292173490009161?iiifVersion=3#xywh=2657,0,1499,2773",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010137-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793733",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010137-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Marchands de fruits aux abords d'un théâtre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010152-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010152-correction-body",
+    "type": "TextualBody",
+    "value": "Artillerie [chin]oise - [H]ankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292831680009161/canvas/13292818220009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010152-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793748",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010152-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Artillerie (Chin)oise / Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010156-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010156-correction-body",
+    "type": "TextualBody",
+    "value": "Laboureur chinois conduisant un buffle",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292288480009161/canvas/13292277210009161?iiifVersion=3#xywh=2641,0,1490,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010156-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793752",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010156-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Laboureur Chinois couduilant un buffle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010158-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010158-correction-body",
+    "type": "TextualBody",
+    "value": "Chaise portée par 2 mules - Nord de la Chine",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291261180009161/canvas/13291244050009161?iiifVersion=3#xywh=2649,0,1494,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010158-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793754",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010158-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Chaises portable par 2 mules / Nord de la Chine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010160-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010160-correction-body",
+    "type": "TextualBody",
+    "value": "Un buffle et son gardien",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292197820009161/canvas/13292208440009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010160-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793756",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010160-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Un buffe et son gardieu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010181-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010181-correction-body",
+    "type": "TextualBody",
+    "value": "Forêt de Bouleaux le long du Transsibérien - Sibérie",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293402370009161/canvas/13293402290009161?iiifVersion=3#xywh=2641,0,1490,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010181-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793777",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010181-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Forêt de bouleaux le long du transsiberien"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010182-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010182-correction-body",
+    "type": "TextualBody",
+    "value": "Pont de un kilomètre sur le Volga - Russie",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291921900009161/canvas/13291921860009161?iiifVersion=3#xywh=2626,0,1481,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010182-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793778",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010182-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Pont des un kilomètre sur le Volga / Russie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010192-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010192-correction-body",
+    "type": "TextualBody",
+    "value": "Cascade de Nunobiki à Kobe",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291594590009161/canvas/13291594530009161?iiifVersion=3#xywh=2636,0,1487,2687",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010192-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793788",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010192-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Casdcade de Nunobiki à Kobe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010204-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010204-correction-body",
+    "type": "TextualBody",
+    "value": "Un cortège festival dans les rues de Kioto",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291764360009161/canvas/13291764250009161?iiifVersion=3#xywh=2657,0,1499,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010204-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793800",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010204-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Un cortige festival dans les rues de Kioto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010206-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010206-correction-body",
+    "type": "TextualBody",
+    "value": "Un cortège de festival dans les rues de Kioto",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292634730009161/canvas/13292646830009161?iiifVersion=3#xywh=2662,0,1502,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010206-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793802",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010206-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Un cortige festival dans les rues de Kioto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010209-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010209-correction-body",
+    "type": "TextualBody",
+    "value": "Vue prise du haut de l'île Enoshima - Japon",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292215770009161/canvas/13292226520009161?iiifVersion=3#xywh=2680,0,1512,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010209-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793805",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010209-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Vue prise du hout de l'île Enoshima, Japon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010234-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010234-correction-body",
+    "type": "TextualBody",
+    "value": "Murs de Kung - cheval en papier pour sacrifice",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290901890009161/canvas/13290885660009161?iiifVersion=3#xywh=2628,0,1483,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010234-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793830",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010234-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Murs de Kung / Cheval en papier pour sacrifier"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010235-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010235-correction-body",
+    "type": "TextualBody",
+    "value": "Pagode en papier pour bruler en offerande aux ancêtres sur les tombes",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291670310009161/canvas/13291670220009161?iiifVersion=3#xywh=2682,0,1513,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010235-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793831",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010235-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Pagode en papier pour brûler en offerande aux encètres sur les tombes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010237-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010237-correction-body",
+    "type": "TextualBody",
+    "value": "Tombeaux des Soung - Figure de guerrier",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291559240009161/canvas/13291559190009161?iiifVersion=3#xywh=2682,0,1513,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010237-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793833",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010237-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Tombeau des Soung / Figure de guerrier"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010243-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010243-correction-body",
+    "type": "TextualBody",
+    "value": "Transport du charbon dans la région de Kung",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291784620009161/canvas/13291784560009161?iiifVersion=3#xywh=2643,0,1491,2713",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010243-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793839",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010243-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Transport du charbon dans la région du Kung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010244-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010244-correction-body",
+    "type": "TextualBody",
+    "value": "Moyens de transport près de Kung",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291774740009161/canvas/13291774690009161?iiifVersion=3#xywh=2620,0,1478,2667",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010244-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793840",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010244-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Moyeus de transport près de Kung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010245-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010245-correction-body",
+    "type": "TextualBody",
+    "value": "Transport de marchandises dans le Honan",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293057580009161/canvas/13293043670009161?iiifVersion=3#xywh=2608,0,1471,2687",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010245-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793841",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010245-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Transport de marchandise dans le Honau"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010254-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010254-correction-body",
+    "type": "TextualBody",
+    "value": "Ville de Kung - Dans le temple de Soung",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016140009161/canvas/13291028560009161?iiifVersion=3#xywh=2662,0,1502,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010254-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793850",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010254-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Ville de Kung / Dans le temple de la Soung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010259-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010259-correction-body",
+    "type": "TextualBody",
+    "value": "Lion de pierre près des tombeaux des Sung (Honan)",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291311180009161/canvas/13291311130009161?iiifVersion=3#xywh=2613,0,1474,2720",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010259-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793855",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010259-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Lion de pierre près des tombeaux des Song"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010269-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010269-correction-body",
+    "type": "TextualBody",
+    "value": "Forgeron chinois - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293054970009161/canvas/13293071090009161?iiifVersion=3#xywh=2613,0,1474,2694",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010269-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793865",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010269-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Forgerou Chinois / Hankow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010279-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010279-correction-body",
+    "type": "TextualBody",
+    "value": "Génie gardien de la porte au temple de Sang Wang - Kung",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292488720009161/canvas/13292474850009161?iiifVersion=3#xywh=2600,0,1467,2687",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010279-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793875",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010279-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Génic gardien de la porte au Temple de Sang Wang / Kung"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010284-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010284-correction-body",
+    "type": "TextualBody",
+    "value": "Foule aux abords d'un théatre",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292087510009161/canvas/13292075540009161?iiifVersion=3#xywh=2621,0,1478,2707",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010284-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793880",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010284-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Foules aux abords d'un théatre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010288-correction",
+   "type": "Annotation",
+   "label": {
+    "en": "Correction of the handwritten note"
+   },
+   "motivation": "editing",
+   "creator": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#reader",
+    "type": "Software",
+    "name": "Claude, an AI model by Anthropic"
+   },
+   "difference": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#spelling",
+   "status": {
+    "en": "Not checked by an expert"
+   },
+   "body": {
+    "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010288-correction-body",
+    "type": "TextualBody",
+    "value": "Coolie cherchant ses parasites - Hankow",
+    "language": "fr",
+    "purpose": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#transcribing"
+   },
+   "target": [
+    "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291159890009161/canvas/13291159820009161?iiifVersion=3#xywh=2621,0,1478,2707",
+    {
+     "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010288-correction-record",
+     "type": "SpecificResource",
+     "source": "https://lib.ugent.be/catalog/rug01:002793884",
+     "selector": [
+      {
+       "id": "https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl#BIB.GLAS.010288-correction-quote-1",
+       "type": "TextQuoteSelector",
+       "exact": "Coolie cherchant des parasites / Hankow"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

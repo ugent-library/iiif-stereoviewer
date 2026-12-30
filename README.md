@@ -94,7 +94,7 @@ The less common ones are under More.
 - Small map: show where the picture was taken, with links to sources, if the place is known
 - Save PNG, Save GIF: export the current view
 
-The search also covers numbers, texts, places and handwritten notes. They come from files next to the collection: `china-numbers.tsv`, `china-texts.json`, `china-places.json` and `china-captions.tsv`, with the notes on the plates in `china-variants.tsv`. Run `bin/make-collection.js` after a change. The Text button shows the texts of an image, and the place if it is known. Click on a text to see where it is. Choose "With text", "With place" or "With infobox" in the panel to list only the images that have texts, a place or an infobox. The About link opens `china.html`, with the history of the collection. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
+The search also covers numbers, texts, places and handwritten notes. They come from files next to the collection: `china-numbers.tsv`, `china-texts.json`, `china-places.json` and `china-captions.tsv`, with the notes on the plates in `china-variants.tsv`. Run `bin/make-collection.js` after a change. The Text button shows the texts of an image, and the place if it is known. Click on a text to see where it is. Choose "With text", "With place" or "With infobox" in the panel to list only the images that have texts, a place or an infobox. The About link opens `china.html`, with the history of the collection. The Query link opens `china-query.html`, see Linked data. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
 
 ## Map
 
@@ -192,13 +192,14 @@ The metadata is available as Turtle in [`collections/china.ttl`](https://ugent-l
 | Number on the plate | `schema:identifier` of the plate |
 | Texts and descriptions | Web Annotations on the scan, with the Chinese text and a translation |
 | Handwritten notes | Web Annotations on the scan of the plate, in French with a translation |
+| Corrections of the catalogue | Web Annotations on the note of the plate and on the words in the record, with `:difference` `:meaning` or `:spelling` |
 | Location | `schema:contentLocation` of the photograph, with coordinates and Wikidata |
 | Subjects | `schema:about` of the photograph, with Wikidata. If not certain, also an annotation with `:certainty` `:guess` |
 | Certainty of the location | `:certainty` of an annotation on the photograph: `:proven`, `:supported` or `:guess`, and `dwc:coordinateUncertaintyInMeters` of the point |
 | Orientation of the scan | `exif:orientation`: 1 is normal, 2 is mirrored |
 | Similar scenes | `dcterms:relation` |
 
-For example, the texts and where they are:
+[Query the metadata](https://ugent-library.github.io/iiif-stereoviewer/collections/china-query.html) in the browser with SPARQL and [Comunica](https://comunica.dev/). A query can also ask other sources, such as Wikidata. For example, the texts and where they are:
 
 ```sparql
 PREFIX oa: <http://www.w3.org/ns/oa#>
@@ -216,13 +217,19 @@ After a change, run `bin/make-collection.js` and then:
 bin/make-linked-data.js collections/china.json
 ```
 
+The corrections are in `collections/china-corrections.tsv`. The same command writes them as a page of Web Annotations in JSON-LD, [`collections/china-corrections.json`](https://ugent-library.github.io/iiif-stereoviewer/collections/china-corrections.json). For the tables in [`docs/corrections.md`](docs/corrections.md):
+
+```
+bin/make-corrections.js collections/china.json docs/corrections.md
+```
+
 ## Installation
 
 ```
 git clone https://github.com/ugent-library/iiif-stereoviewer.git
 ```
 
-The viewer has no dependencies. `bin/colorize.js`, `bin/make-similar.js` and `bin/make-linked-data.js` need Node.js 20.9 or newer and:
+The viewer has no dependencies. The query page uses the copy of Comunica in `comunica`. `bin/colorize.js`, `bin/make-similar.js` and `bin/make-linked-data.js` need Node.js 20.9 or newer and:
 
 ```
 npm install
