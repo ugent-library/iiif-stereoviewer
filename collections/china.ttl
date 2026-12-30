@@ -288,6 +288,21 @@
 :place-yokohama-specie-bank-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5816;
     schema:longitude 114.2936.
+:place-the-bund-seen-from-the-river-hankou-wuhan a schema:Place;
+    schema:name "The Bund seen from the river, Hankou (Wuhan)"@en;
+    schema:description "The British concession. BIB.GLAS.010606 looks north, with the Yokohama Specie Bank at the left. BIB.GLAS.010605 looks south, with the building with two domes, very probably the Custom House, at the far left. The two were probably taken from about the same spot."@en;
+    schema:geo :place-the-bund-seen-from-the-river-hankou-wuhan-point.
+:place-the-bund-seen-from-the-river-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5813;
+    schema:longitude 114.2931.
+:place-old-custom-house-hankou-wuhan a schema:Place;
+    schema:name "Old Custom House, Hankou (Wuhan)"@en;
+    schema:description "Very probably this building, recognized on a photograph of November 1911, beside the Imperial Post Office. The map of 1915 prints the post office here, but the Custom House about 300 m to the south."@en;
+    schema:geo :place-old-custom-house-hankou-wuhan-point;
+    rdfs:seeAlso <https://www.hpcbristol.sjtu.edu.cn/visual/WS01-099>.
+:place-old-custom-house-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5787;
+    schema:longitude 114.29.
 :place-melchers-co-hankou-wuhan a schema:Place;
     schema:name "Melchers & Co., Hankou (Wuhan)"@en;
     schema:description "A map of 1909 gives this place on the Bund, near today's Qingdao Road, to the German trading house Melchers (美最时). The place on the map is approximate."@en;
@@ -3886,6 +3901,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-the-bund-seen-from-the-river-hankou-wuhan;
     schema:workExample :BIB.FOT.006150, :BIB.GLAS.010606.
 :BIB.FOT.006150 a schema:VisualArtwork;
     schema:name "BIB.FOT.006150";
@@ -4009,6 +4025,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-the-bund-seen-from-the-river-hankou-wuhan;
     schema:workExample :BIB.FOT.006155, :BIB.GLAS.010605.
 :BIB.FOT.006155 a schema:VisualArtwork;
     schema:name "BIB.FOT.006155";
@@ -4039,6 +4056,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-custom-house-hankou-wuhan;
     schema:workExample :BIB.FOT.006156, :BIB.GLAS.010663.
 :BIB.FOT.006156 a schema:VisualArtwork;
     schema:name "BIB.FOT.006156";

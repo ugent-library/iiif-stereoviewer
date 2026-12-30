@@ -10768,7 +10768,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292054620009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292054620009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "The Bund seen from the river, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        857,
+        682
+       ],
+       "within": 150,
+       "summary": {
+        "en": [
+         "The British concession. BIB.GLAS.010606 looks north, with the Yokohama Specie Bank at the left. BIB.GLAS.010605 looks south, with the building with two domes, very probably the Custom House, at the far left. The two were probably taken from about the same spot."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2931,
+        30.5813
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293426810009161/manifest?iiifVersion=3",
@@ -11249,7 +11284,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292232000009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292232000009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "The Bund seen from the river, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        857,
+        682
+       ],
+       "within": 150,
+       "summary": {
+        "en": [
+         "The British concession. BIB.GLAS.010606 looks north, with the Yokohama Specie Bank at the left. BIB.GLAS.010605 looks south, with the building with two domes, very probably the Custom House, at the far left. The two were probably taken from about the same spot."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2931,
+        30.5813
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006730009161/manifest?iiifVersion=3",
@@ -11308,7 +11378,54 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006730009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006730009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old Custom House, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        806,
+        730
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "Very probably this building, recognized on a photograph of November 1911, beside the Imperial Post Office. The map of 1915 prints the post office here, but the Custom House about 300 m to the south."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/WS01-099",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The Custom House and the post office in 1911"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.29,
+        30.5787
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/manifest?iiifVersion=3",
@@ -37392,7 +37509,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293077800009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293077800009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "The Bund seen from the river, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        857,
+        682
+       ],
+       "within": 150,
+       "summary": {
+        "en": [
+         "The British concession. BIB.GLAS.010606 looks north, with the Yokohama Specie Bank at the left. BIB.GLAS.010605 looks south, with the building with two domes, very probably the Custom House, at the far left. The two were probably taken from about the same spot."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2931,
+        30.5813
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293119110009161/manifest?iiifVersion=3",
@@ -37465,7 +37617,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293119110009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293119110009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "The Bund seen from the river, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        857,
+        682
+       ],
+       "within": 150,
+       "summary": {
+        "en": [
+         "The British concession. BIB.GLAS.010606 looks north, with the Yokohama Specie Bank at the left. BIB.GLAS.010605 looks south, with the building with two domes, very probably the Custom House, at the far left. The two were probably taken from about the same spot."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2931,
+        30.5813
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291827750009161/manifest?iiifVersion=3",
@@ -44903,7 +45090,54 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291470070009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291470070009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old Custom House, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        806,
+        730
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "Very probably this building, recognized on a photograph of November 1911, beside the Imperial Post Office. The map of 1915 prints the post office here, but the Custom House about 300 m to the south."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/WS01-099",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The Custom House and the post office in 1911"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.29,
+        30.5787
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293061100009161/manifest?iiifVersion=3",
