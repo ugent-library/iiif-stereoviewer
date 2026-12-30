@@ -89,9 +89,18 @@
 :place-dazhimen-station-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5966;
     schema:longitude 114.292.
+:place-yellow-river-bridge-near-zhengzhou a schema:Place;
+    schema:name "Yellow River bridge, near Zhengzhou"@en;
+    schema:description "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. Seen from downstream, after the note on the original plate, very probably from the south bank. Five spans remain there."@en;
+    schema:geo :place-yellow-river-bridge-near-zhengzhou-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q85879466>;
+    rdfs:seeAlso <https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E9%83%91%E5%B7%9E%E9%BB%84%E6%B2%B3%E6%A1%A5>.
+:place-yellow-river-bridge-near-zhengzhou-point a schema:GeoCoordinates;
+    schema:latitude 34.9527;
+    schema:longitude 113.5138.
 :place-lijiazhai-station-henan a schema:Place;
     schema:name "Lijiazhai station, Henan"@en;
-    schema:description "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI."@en;
+    schema:description "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."@en;
     schema:geo :place-lijiazhai-station-henan-point;
     schema:sameAs <http://www.wikidata.org/entity/Q11096135>;
     rdfs:seeAlso <https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E5%AF%A8%E7%AB%99>.
@@ -8685,6 +8694,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-lijiazhai-station-henan;
     schema:workExample :BIB.FOT.006303, :BIB.GLAS.010684, :BIB.GLAS.010038.
 :BIB.FOT.006303 a schema:VisualArtwork;
     schema:name "BIB.FOT.006303";
@@ -19534,6 +19544,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-yellow-river-bridge-near-zhengzhou;
     schema:workExample :BIB.GLAS.010760, :BIB.GLAS.010003, :BIB.GLAS.010386.
 :BIB.GLAS.010760 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010760";

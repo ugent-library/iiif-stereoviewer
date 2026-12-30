@@ -181,16 +181,37 @@
   ]
  },
  {
+  "name": "Yellow River bridge, near Zhengzhou",
+  "wikidata": "Q85879466",
+  "note": "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. Seen from downstream, after the note on the original plate, very probably from the south bank. Five spans remain there.",
+  "point": [
+   113.5138,
+   34.9527
+  ],
+  "area": "Elsewhere in China",
+  "images": [
+   "BIB.GLAS.010760"
+  ],
+  "links": [
+   {
+    "label": "Yellow River bridge on Wikipedia (Chinese)",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E9%83%91%E5%B7%9E%E9%BB%84%E6%B2%B3%E6%A1%A5"
+   }
+  ]
+ },
+ {
   "name": "Lijiazhai station, Henan",
   "wikidata": "Q11096135",
-  "note": "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI.",
+  "note": "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place.",
   "point": [
    114.0939,
    31.8975
   ],
   "area": "Elsewhere in China",
   "images": [
-   "BIB.GLAS.010680"
+   "BIB.GLAS.010680",
+   "BIB.GLAS.010684",
+   "BIB.FOT.006303"
   ],
   "links": [
    {
