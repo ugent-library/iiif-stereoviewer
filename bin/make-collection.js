@@ -12,12 +12,14 @@ made from the images in <directory> and stored in a directory next to the
 collection. Color layers written by make-colors are linked as well. The collection
 links to the manifests for the images themselves.
 
-Six optional files next to the collection add to the images:
+Optional files next to the collection add to the images:
   <collection>-numbers.tsv   image, number written on the plate, remark
   <collection>-texts.json    descriptions and texts that can be read in the image,
                              region is [left, top, width, height] in percent of the scan
   <collection>-places.json   places with their images and reference links,
-                             point is [longitude, latitude]
+                             point is [longitude, latitude], map is [x, y] on the map
+                             below, within its error in meters, area a heading for the list
+  <collection>-map.svg       map on which the viewer shows the places
   <collection>-similar.json  similar scenes per image, written by make-similar
   <collection>-related.json  lists of images that belong together, added by hand
   <collection>-twins.json    lists of images that are prints of the same photograph
@@ -71,8 +73,8 @@ function makeAnnotations(id, texts) {
 }
 
 // Place with its references, as in the navPlace extension of IIIF.
-function makePlace(id, { name, note, point, links }) {
-  const properties = { label: { en: [name] } };
+function makePlace(id, { name, note, point, links, area, map, within }) {
+  const properties = { label: { en: [name] }, area, map, within };
   if (note) properties.summary = { en: [note] };
   if (links && links.length) properties.homepage = links.map(({ label, url }) => ({ id: url, type: 'Text', label: { en: [label] }, format: 'text/html' }));
   return {
@@ -137,6 +139,10 @@ async function main() {
     items.push(item);
   }
 
+  const seeAlso = [];
+  if (fs.existsSync(beside('.ttl'))) seeAlso.push({ id: `https://ugent-library.github.io/iiif-stereoviewer/collections/${name}.ttl`, type: 'Dataset', format: 'text/turtle', label: { en: ['Linked data'] } });
+  if (fs.existsSync(beside('-map.svg'))) seeAlso.push({ id: `${name}-map.svg`, type: 'Image', format: 'image/svg+xml', label: { en: ['Map'] }, profile: 'https://github.com/ugent-library/iiif-stereoviewer#map' });
+
   fs.writeFileSync(output, JSON.stringify({
     '@context': places.size
       ? ['http://iiif.io/api/extension/navplace/context.json', 'http://iiif.io/api/presentation/3/context.json']
@@ -148,7 +154,7 @@ async function main() {
     // The viewer opens no other images beside this collection.
     service: [{ id: 'https://github.com/ugent-library/iiif-stereoviewer', type: 'Service', profile: 'https://github.com/ugent-library/iiif-stereoviewer#closed' }],
     ...fs.existsSync(beside('.html')) && { homepage: [{ id: `${name}.html`, type: 'Text', format: 'text/html', label: { en: ['About this collection'] } }] },
-    ...fs.existsSync(beside('.ttl')) && { seeAlso: [{ id: `https://ugent-library.github.io/iiif-stereoviewer/collections/${name}.ttl`, type: 'Dataset', format: 'text/turtle', label: { en: ['Linked data'] } }] },
+    ...seeAlso.length && { seeAlso },
     items,
   }, null, 1) + '\n');
   console.log(`${items.length} images, ${missing} without a thumbnail`);

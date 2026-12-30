@@ -44,6 +44,17 @@
      "Linked data"
     ]
    }
+  },
+  {
+   "id": "china-map.svg",
+   "type": "Image",
+   "format": "image/svg+xml",
+   "label": {
+    "en": [
+     "Map"
+    ]
+   },
+   "profile": "https://github.com/ugent-library/iiif-stereoviewer#map"
   }
  ],
  "items": [
@@ -1410,6 +1421,11 @@
          "Dazhimen station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        855,
+        403
+       ],
        "summary": {
         "en": [
          "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. The station building is still there."
@@ -2291,6 +2307,12 @@
          "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -2411,6 +2433,12 @@
          "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -2548,6 +2576,12 @@
          "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -2770,6 +2804,12 @@
          "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -2967,6 +3007,12 @@
          "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -3057,6 +3103,12 @@
          "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -3358,6 +3410,12 @@
          "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -3555,6 +3613,12 @@
          "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -3852,6 +3916,12 @@
          "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -5028,6 +5098,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -5112,6 +5187,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -5309,6 +5389,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -5453,6 +5538,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -5630,6 +5720,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -5774,6 +5869,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -5888,6 +5988,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -6025,6 +6130,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -6261,6 +6371,11 @@
          "Hankow Race Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
@@ -6365,6 +6480,11 @@
          "Hankow Race Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
@@ -6532,6 +6652,11 @@
          "Hankow Race Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
@@ -6758,6 +6883,11 @@
          "Hankow Race Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
@@ -6872,6 +7002,11 @@
          "Hankow Race Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
@@ -7009,6 +7144,11 @@
          "Hankow Race Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
@@ -9741,6 +9881,11 @@
          "Dragon King Temple landing, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        722,
+        893
+       ],
        "summary": {
         "en": [
          "Where the river Han meets the Yangtze. The name is on the gate. Very probably Hankou."
@@ -10152,6 +10297,12 @@
          "House of Panoff, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        932,
+        503
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "House of the Russian merchant J.K. Panoff on the river front of the Russian concession, later rented by the American consulate. The building still stands."
@@ -10266,6 +10417,12 @@
          "Banque de l'Indochine, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        938,
+        494
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
@@ -10360,6 +10517,12 @@
          "River street, German concession, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1043,
+        337
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Between today's Siwei Road and Liuhe Road. The Belgian consulate rented one of these houses for some time, others served as consulates of the Netherlands, the United States and Italy. Destroyed by American bombs in December 1944. The place on the map is approximate."
@@ -10454,6 +10617,12 @@
          "Melchers & Co., Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        859,
+        631
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "A map of 1909 gives this place on the Bund, near today's Qingdao Road, to the German trading house Melchers (美最时). The place on the map is approximate."
@@ -10805,6 +10974,12 @@
          "Banque de l'Indochine, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        938,
+        494
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
@@ -10948,6 +11123,12 @@
          "River bank, German concession, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        978,
+        438
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession."
@@ -11214,6 +11395,12 @@
          "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."
@@ -11358,6 +11545,12 @@
          "Russian municipal council and police, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        877,
+        516
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Built in 1902 on the corner of today's Shengli Street and Lihuangpi Road. No longer standing."
@@ -11512,6 +11705,11 @@
          "Russian consulate, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        927,
+        513
+       ],
        "summary": {
         "en": [
          "Built in 1902 or 1903 (the sources differ). The building still stands, with floors added."
@@ -11636,6 +11834,11 @@
          "British consulate, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        873,
+        603
+       ],
        "summary": {
         "en": [
          "On the Bund near today's Tianjin Road. The place on the map is approximate."
@@ -11766,6 +11969,11 @@
          "German consulate, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        963,
+        443
+       ],
        "summary": {
         "en": [
          "Built from 1904 to 1905, so photographed later. The building still stands."
@@ -11943,6 +12151,12 @@
          "French Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        906,
+        486
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Founded in 1899, in the French concession, at the corner of today's Shengli Street and Chezhan Road."
@@ -12067,6 +12281,11 @@
          "Qingchuan pavilion, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        642,
+        1160
+       ],
        "summary": {
         "en": [
          "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s."
@@ -12284,6 +12503,11 @@
          "Yokohama Specie Bank, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        845,
+        655
+       ],
        "summary": {
         "en": [
          "First branch building of the Japanese bank, on the Bund at the corner of today's Nanjing Road. The place on the map is approximate."
@@ -12378,6 +12602,12 @@
          "The Bund, British concession, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        838,
+        695
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "The river street (河街) of the British concession, today Yanjiang Avenue (沿江大道). According to a Chinese book on these photographs the view is from the building of the British municipal council. The Belgian book prints it mirrored, as the German Bund."
@@ -12492,6 +12722,12 @@
          "River street, French concession, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        955,
+        474
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate."
@@ -13022,6 +13258,11 @@
          "Huajing Street, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        950,
+        362
+       ],
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -13288,6 +13529,11 @@
          "Huajing Street, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        950,
+        362
+       ],
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -13411,6 +13657,12 @@
          "Open ground near Sandeli, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        900,
+        443
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."
@@ -13902,6 +14154,11 @@
          "Huajing Street, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        950,
+        362
+       ],
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -15665,6 +15922,12 @@
          "Shopping street, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        808,
+        706
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Very probably Hankou, which is named on a sign on the balcony. The street is not known, the place on the map is approximate."
@@ -16019,6 +16282,12 @@
          "Tianyige tower, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        757,
+        723
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909."
@@ -16153,6 +16422,12 @@
          "Open ground near Sandeli, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        900,
+        443
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."
@@ -16670,6 +16945,12 @@
          "Tianyige tower, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        757,
+        723
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909."
@@ -18167,6 +18448,7 @@
          "Longmen Grottoes, near Luoyang"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."
@@ -18304,6 +18586,7 @@
          "Longmen Grottoes, near Luoyang"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."
@@ -19157,6 +19440,7 @@
          "Kuixing tower near Guanlin, Luoyang"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Probably this tower, after the caption of a photograph of 1907 by Edouard Chavannes. The place on the map is approximate: the temple of Guanlin."
@@ -19808,6 +20092,7 @@
          "Longmen Grottoes, near Luoyang"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."
@@ -20085,6 +20370,7 @@
          "Tombs of the Northern Song emperors, Gongyi"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -20205,6 +20491,7 @@
          "Tombs of the Northern Song emperors, Gongyi"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -20325,6 +20612,7 @@
          "Tombs of the Northern Song emperors, Gongyi"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -20435,6 +20723,7 @@
          "Tombs of the Northern Song emperors, Gongyi"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -20565,6 +20854,7 @@
          "Tombs of the Northern Song emperors, Gongyi"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -20715,6 +21005,7 @@
          "Tombs of the Northern Song emperors, Gongyi"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -20845,6 +21136,7 @@
          "Tombs of the Northern Song emperors, Gongyi"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -20965,6 +21257,7 @@
          "Tombs of the Northern Song emperors, Gongyi"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -21095,6 +21388,7 @@
          "Tombs of the Northern Song emperors, Gongyi"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -21195,6 +21489,7 @@
          "Tombs of the Northern Song emperors, Gongyi"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -21305,6 +21600,7 @@
          "Tombs of the Northern Song emperors, Gongyi"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -21852,6 +22148,7 @@
          "Qiyun pagoda, White Horse Temple, near Luoyang"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Pagoda of thirteen storeys beside the oldest Buddhist temple of China."
@@ -23723,6 +24020,11 @@
          "Stupa at the Yellow Crane Tower, Wuchang (Wuhan)"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        822,
+        1335
+       ],
        "summary": {
         "en": [
          "White stupa on the bank of the Yangtze."
@@ -24146,6 +24448,12 @@
          "Wuying pagoda, Wuchang (Wuhan)"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1593,
+        1544
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Stone pagoda of 1270, on its first site at the foot of Hongshan hill. Moved in 1963."
@@ -24315,6 +24623,12 @@
          "Hongshan pagoda, Wuchang (Wuhan)"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1533,
+        1525
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Very probably the pagoda of the Baotong temple, built from 1280 to 1291."
@@ -24833,6 +25147,12 @@
          "Temple of the Eastern Peak, Wuhan"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
@@ -25224,6 +25544,11 @@
          "Binyang gate, Wuchang (Wuhan)"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1207,
+        1430
+       ],
        "summary": {
         "en": [
          "Very probably the east gate of Wuchang. The name is above the gate."
@@ -25342,6 +25667,12 @@
          "Hongshan pagoda, Wuchang (Wuhan)"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1533,
+        1525
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Very probably the pagoda of the Baotong temple, built from 1280 to 1291."
@@ -25943,6 +26274,12 @@
          "Temple of the Eastern Peak, Wuhan"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
@@ -26174,6 +26511,12 @@
          "Temple of the Eastern Peak, Wuhan"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
@@ -26333,6 +26676,12 @@
          "Hongshan pagoda, Wuchang (Wuhan)"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1533,
+        1525
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Very probably the pagoda of the Baotong temple, built from 1280 to 1291."
@@ -26512,6 +26861,12 @@
          "Hongshan pagoda, Wuchang (Wuhan)"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1533,
+        1525
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Very probably the pagoda of the Baotong temple, built from 1280 to 1291."
@@ -29121,6 +29476,12 @@
          "Guiyuan temple, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        188,
+        1275
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -29480,6 +29841,12 @@
          "Gaogong bridge, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        688,
+        985
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Bridge on the Gaogong dike, the way from Hanyang to the ferry to Hankou. The dike was at today's Nan'anzui. No longer standing, the place on the map is approximate."
@@ -29594,6 +29961,12 @@
          "Guiyuan temple, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        188,
+        1275
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -30061,6 +30434,11 @@
          "Qingchuan pavilion, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        642,
+        1160
+       ],
        "summary": {
         "en": [
          "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s."
@@ -30323,6 +30701,12 @@
          "Xiangxiang landing, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        655,
+        1105
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
@@ -30583,6 +30967,12 @@
          "Buqian pavilion, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        334,
+        1134
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Probably this pavilion, also called the hexagonal pavilion. Built in 1846 at the end of Tortoise Hill, rebuilt later and demolished in 1955 for the Yangtze bridge. The place on the map is approximate."
@@ -30869,6 +31259,12 @@
          "Xiangxiang landing, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        655,
+        1105
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
@@ -31046,6 +31442,12 @@
          "Guiyuan temple, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        188,
+        1275
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -31829,6 +32231,12 @@
          "Xiangxiang landing, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        655,
+        1105
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
@@ -32303,6 +32711,11 @@
          "Guqin Terrace, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        237,
+        1100
+       ],
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -32447,6 +32860,11 @@
          "Guqin Terrace, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        237,
+        1100
+       ],
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -32561,6 +32979,11 @@
          "Guqin Terrace, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        237,
+        1100
+       ],
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -32645,6 +33068,11 @@
          "Guqin Terrace, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        237,
+        1100
+       ],
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -32739,6 +33167,11 @@
          "Guqin Terrace, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        237,
+        1100
+       ],
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -32833,6 +33266,11 @@
          "Guqin Terrace, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        237,
+        1100
+       ],
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -35154,6 +35592,11 @@
          "Guqin Terrace, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        237,
+        1100
+       ],
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -35698,6 +36141,12 @@
          "Buqian pavilion, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        334,
+        1134
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Probably this pavilion, also called the hexagonal pavilion. Built in 1846 at the end of Tortoise Hill, rebuilt later and demolished in 1955 for the Yangtze bridge. The place on the map is approximate."
@@ -36128,6 +36577,12 @@
          "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."
@@ -36244,6 +36699,12 @@
          "River street, French concession, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        955,
+        474
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate."
@@ -36360,6 +36821,12 @@
          "River bank, German concession, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        978,
+        438
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession."
@@ -36665,6 +37132,11 @@
          "Qingchuan pavilion, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        642,
+        1160
+       ],
        "summary": {
         "en": [
          "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s."
@@ -37122,6 +37594,12 @@
          "House of Panoff, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        932,
+        503
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "House of the Russian merchant J.K. Panoff on the river front of the Russian concession, later rented by the American consulate. The building still stands."
@@ -40352,6 +40830,11 @@
          "British consulate, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        873,
+        603
+       ],
        "summary": {
         "en": [
          "On the Bund near today's Tianjin Road. The place on the map is approximate."
@@ -40496,6 +40979,11 @@
          "German consulate, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        963,
+        443
+       ],
        "summary": {
         "en": [
          "Built from 1904 to 1905, so photographed later. The building still stands."
@@ -40652,6 +41140,12 @@
          "Corner of Lihuangpi Road and Dongting Street, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        902,
+        531
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "A building in the Russian concession. The Lutheran building (信义大楼) stands here today."
@@ -40808,6 +41302,11 @@
          "Yokohama Specie Bank, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        845,
+        655
+       ],
        "summary": {
         "en": [
          "First branch building of the Japanese bank, on the Bund at the corner of today's Nanjing Road. The place on the map is approximate."
@@ -40997,6 +41496,12 @@
          "French Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        906,
+        486
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Founded in 1899, in the French concession, at the corner of today's Shengli Street and Chezhan Road."
@@ -41113,6 +41618,12 @@
          "Banque de l'Indochine, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        938,
+        494
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
@@ -41229,6 +41740,12 @@
          "Banque de l'Indochine, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        938,
+        494
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
@@ -42066,6 +42583,12 @@
          "Temple of the Eastern Peak, Wuhan"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
@@ -42202,6 +42725,12 @@
          "Buqian pavilion, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        334,
+        1134
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Probably this pavilion, also called the hexagonal pavilion. Built in 1846 at the end of Tortoise Hill, rebuilt later and demolished in 1955 for the Yangtze bridge. The place on the map is approximate."
@@ -42308,6 +42837,11 @@
          "Guqin Terrace, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        237,
+        1100
+       ],
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -45705,6 +46239,11 @@
          "Binyang gate, Wuchang (Wuhan)"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1207,
+        1430
+       ],
        "summary": {
         "en": [
          "Very probably the east gate of Wuchang. The name is above the gate."
@@ -45927,6 +46466,7 @@
          "Lijiazhai station, Henan"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI."
@@ -47034,6 +47574,11 @@
          "Dazhimen station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        855,
+        403
+       ],
        "summary": {
         "en": [
          "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. The station building is still there."
@@ -47376,6 +47921,7 @@
          "Huayuan station, Hubei"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Station on the line from Beijing to Hankou. The sign reads HOA-YEN."
@@ -47477,6 +48023,12 @@
          "The Bund, British concession, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        838,
+        695
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "The river street (河街) of the British concession, today Yanjiang Avenue (沿江大道). According to a Chinese book on these photographs the view is from the building of the British municipal council. The Belgian book prints it mirrored, as the German Bund."
@@ -48115,6 +48667,12 @@
          "River street, French concession, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        955,
+        474
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate."
@@ -48269,6 +48827,12 @@
          "River bank, German concession, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        978,
+        438
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession."
@@ -49946,6 +50510,11 @@
          "Dragon King Temple landing, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        722,
+        893
+       ],
        "summary": {
         "en": [
          "Where the river Han meets the Yangtze. The name is on the gate. Very probably Hankou."
@@ -50574,6 +51143,11 @@
          "Guqin Terrace, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        237,
+        1100
+       ],
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -51039,6 +51613,11 @@
          "Hankow Race Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
@@ -51193,6 +51772,11 @@
          "Hankow Race Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
@@ -51462,6 +52046,12 @@
          "Xiangxiang landing, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        655,
+        1105
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
@@ -51867,6 +52457,12 @@
          "Xiangxiang landing, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        655,
+        1105
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
@@ -52272,6 +52868,11 @@
          "Hankow Race Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
@@ -52728,6 +53329,12 @@
          "Jingjie Tang, home for widows, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        527,
+        1247
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Founded in 1866 by the prefect Zhong Qianjun at the east gate of Hanyang, according to the district gazetteer. The outer couplet on the arch matches a pillar that was found there. No longer standing, the place on the map is approximate."
@@ -53201,6 +53808,12 @@
          "Guiyuan temple, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        188,
+        1275
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -53650,6 +54263,12 @@
          "Guiyuan temple, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        188,
+        1275
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -53781,6 +54400,11 @@
          "Hankow Race Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
@@ -53935,6 +54559,12 @@
          "Banque de l'Indochine, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        938,
+        494
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
@@ -54573,6 +55203,12 @@
          "Tianyige tower, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        757,
+        723
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909."
@@ -54737,6 +55373,11 @@
          "Russian consulate, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        927,
+        513
+       ],
        "summary": {
         "en": [
          "Built in 1902 or 1903 (the sources differ). The building still stands, with floors added."
@@ -54860,6 +55501,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -55011,6 +55657,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -55155,6 +55806,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -55299,6 +55955,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -55844,6 +56505,12 @@
          "Houhu lakes, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        673,
+        156
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Europeans on an outing. A newspaper caption calls the two men on BIB.GLAS.010770 Philippe Spruyt (left) and a friend. BIB.GLAS.010771 was probably taken on the same outing. The place on the map is approximate."
@@ -55945,6 +56612,12 @@
          "Houhu lakes, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        673,
+        156
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Europeans on an outing. A newspaper caption calls the two men on BIB.GLAS.010770 Philippe Spruyt (left) and a friend. BIB.GLAS.010771 was probably taken on the same outing. The place on the map is approximate."
@@ -56178,6 +56851,11 @@
          "Army camp near Jiang'an station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        1143,
+        30
+       ],
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -56793,6 +57471,12 @@
          "Hongshan pagoda, Wuchang (Wuhan)"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1533,
+        1525
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Very probably the pagoda of the Baotong temple, built from 1280 to 1291."
@@ -57800,6 +58484,11 @@
          "Huajing Street, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        950,
+        362
+       ],
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -59034,6 +59723,12 @@
          "Jingjie Tang, home for widows, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        527,
+        1247
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Founded in 1866 by the prefect Zhong Qianjun at the east gate of Hanyang, according to the district gazetteer. The outer couplet on the arch matches a pillar that was found there. No longer standing, the place on the map is approximate."
@@ -61074,6 +61769,11 @@
          "Dazhimen station, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        855,
+        403
+       ],
        "summary": {
         "en": [
          "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. The station building is still there."
@@ -61178,6 +61878,12 @@
          "Tianyige tower, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        757,
+        723
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909."
@@ -61709,6 +62415,11 @@
          "Qingchuan pavilion, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        642,
+        1160
+       ],
        "summary": {
         "en": [
          "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s."
@@ -62302,6 +63013,12 @@
          "Guiyuan temple, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        188,
+        1275
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -62571,6 +63288,12 @@
          "Guiyuan temple, Hanyang (Wuhan)"
         ]
        },
+       "area": "Hanyang",
+       "map": [
+        188,
+        1275
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -63299,6 +64022,12 @@
          "Open ground near Sandeli, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        900,
+        443
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."
@@ -63588,6 +64317,11 @@
          "Huajing Street, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        950,
+        362
+       ],
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -64233,6 +64967,11 @@
          "Hankow Race Club, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
@@ -64520,6 +65259,12 @@
          "Melchers & Co., Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        859,
+        631
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "A map of 1909 gives this place on the Bund, near today's Qingdao Road, to the German trading house Melchers (美最时). The place on the map is approximate."
@@ -65485,6 +66230,12 @@
          "Temple of the Eastern Peak, Wuhan"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
@@ -65579,6 +66330,12 @@
          "Temple of the Eastern Peak, Wuhan"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
@@ -65718,6 +66475,12 @@
          "Temple of the Eastern Peak, Wuhan"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
@@ -68114,6 +68877,12 @@
          "Wuying pagoda, Wuchang (Wuhan)"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        1593,
+        1544
+       ],
+       "within": 400,
        "summary": {
         "en": [
          "Stone pagoda of 1270, on its first site at the foot of Hongshan hill. Moved in 1963."
@@ -68334,6 +69103,11 @@
          "Stupa at the Yellow Crane Tower, Wuchang (Wuhan)"
         ]
        },
+       "area": "Wuchang",
+       "map": [
+        822,
+        1335
+       ],
        "summary": {
         "en": [
          "White stupa on the bank of the Yangtze."
@@ -68811,6 +69585,12 @@
          "Tianyige tower, Hankou (Wuhan)"
         ]
        },
+       "area": "Hankou",
+       "map": [
+        757,
+        723
+       ],
+       "within": 150,
        "summary": {
         "en": [
          "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909."
@@ -70456,6 +71236,7 @@
          "Qiyun pagoda, White Horse Temple, near Luoyang"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Pagoda of thirteen storeys beside the oldest Buddhist temple of China."
@@ -70758,6 +71539,7 @@
          "Kuixing tower near Guanlin, Luoyang"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Probably this tower, after the caption of a photograph of 1907 by Edouard Chavannes. The place on the map is approximate: the temple of Guanlin."
@@ -71548,6 +72330,7 @@
          "Longmen Grottoes, near Luoyang"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."
@@ -71674,6 +72457,7 @@
          "Longmen Grottoes, near Luoyang"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."
@@ -71820,6 +72604,7 @@
          "Longmen Grottoes, near Luoyang"
         ]
        },
+       "area": "Elsewhere in China",
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."

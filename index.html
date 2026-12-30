@@ -22,7 +22,9 @@
   #heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 16px 8px; }
   #heading a { color: var(--accent); font-size: .875rem; }
   #browser h1 { margin: 0; font-size: 1.05rem; line-height: 1.25; text-wrap: balance; }
-  #close { min-width: 44px; justify-content: center; font-size: 1.25rem; }
+  #close, .close { min-width: 44px; justify-content: center; font-size: 1.25rem; }
+  #tabs { display: flex; gap: 8px; margin: 0 12px 8px; }
+  #tabs button { flex: 1; justify-content: center; }
   #filters { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 12px; }
   #filters > * { min-width: 0; flex: 1; min-height: 44px; padding: 8px; border: 1px solid #54483d; border-radius: 8px;
              background: var(--bg); color: var(--ink); font: inherit; }
@@ -31,6 +33,15 @@
   #count { margin: 8px 16px; color: var(--dim); font-size: .875rem; }
   #items { flex: 1; overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 4px 12px 16px; list-style: none;
            display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-content: start; }
+  #spots { flex: 1; overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 0 12px 16px; list-style: none; }
+  #spots .heading { margin: 12px 4px 4px; padding-top: 12px; border-top: 1px solid #54483d; color: var(--dim); font-size: .875rem; }
+  #spots .heading:first-child { margin-top: 0; }
+  #spots button { width: 100%; min-height: 0; justify-content: space-between; gap: 12px; padding: 7px 8px; border: 2px solid transparent;
+                  background: none; text-align: left; font-size: .9375rem; }
+  #spots button:hover { background: #372f28; }
+  #spots button[aria-current] { border-color: var(--accent); }
+  #spots small { color: var(--dim); font-size: .875rem; }
+  #browser.placing :is(#kind, #order, #items), #browser:not(.placing) #spots { display: none; }
   .cards a { display: block; padding: 4px; border: 2px solid transparent; border-radius: 8px; color: var(--dim);
              font-size: .75rem; text-align: center; text-decoration: none; overflow-wrap: anywhere; }
   .cards a:hover { background: #372f28; }
@@ -66,7 +77,44 @@
   .side { display: none; position: absolute; right: 12px; top: 68px; bottom: 12px; width: min(340px, 40%); padding: 0 16px 12px; overflow-y: auto; border-radius: 8px; background: var(--panel); }
   .side.open { display: block; }
   #stage.reading { min-height: max(45vh, 320px); }
-  #alike ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
+  :is(#alike, #spot) ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
+  #plan { position: absolute; inset: 0; z-index: 2; background: var(--bg); }
+  #busy { z-index: 3; }
+  .mapped #stage > :not(#plan, #busy) { visibility: hidden; }
+  .mapped :is(#source, #controls) { display: none; }
+  #chart { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none; font-family: system-ui, sans-serif; }
+  #chart.held { cursor: grabbing; }
+  #chart :is(path, rect) { fill: none; stroke: var(--dim); stroke-width: .8; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  #chart .bank { stroke: var(--accent); stroke-width: 1.2; opacity: .7; }
+  #chart .depth { stroke: var(--accent); stroke-width: .6; }
+  #chart :is(.hill, .house, .frame) { stroke: #54483d; }
+  #chart .house { stroke-width: 2; }
+  #chart .street { opacity: .65; }
+  #chart .road { opacity: .4; }
+  #chart .wall { stroke-width: 2.2; }
+  #chart .ties { stroke-width: 5; stroke-dasharray: 1 7; stroke-linecap: butt; }
+  #chart text { fill: var(--dim); stroke: var(--bg); stroke-linejoin: round; paint-order: stroke; pointer-events: none; }
+  #chart :is(.town, .water) { font-size: calc(15px * var(--scale)); stroke-width: calc(4px * var(--scale)); text-anchor: middle; }
+  #chart .town { fill: var(--ink); font-size: calc(18px * var(--scale)); font-weight: 600; }
+  #chart .water { font-style: italic; }
+  #chart .legend text { stroke: none; font-size: 27px; }
+  #chart .legend .main { fill: var(--ink); font-size: 46px; font-weight: 600; }
+  #chart .around { fill: var(--accent); opacity: .13; pointer-events: none; }
+  #chart .dot { cursor: pointer; }
+  #chart .dot circle { fill: var(--accent); stroke: var(--bg); stroke-width: 2; }
+  #chart .dot:hover circle { fill: var(--ink); }
+  #chart .dot .ring { display: none; }
+  #chart .dot.chosen .ring { display: inline; fill: none; stroke: var(--ink); }
+  #chart .number { fill: var(--bg); stroke: none; font-size: 11px; font-weight: 600; text-anchor: middle; }
+  #chart .label { fill: var(--ink); stroke-width: 4px; font-size: 13px; transition: opacity .2s; }
+  #chart .chosen .label { font-weight: 600; }
+  #chart.moving .label { opacity: 0; }
+  #zoom { position: absolute; top: 12px; right: 12px; display: flex; gap: 8px; }
+  #zoom .step { min-width: 44px; justify-content: center; font-size: 1.25rem; }
+  #spot { padding-top: 12px; }
+  #spot header { display: flex; align-items: start; justify-content: space-between; gap: 12px; }
+  #spot header strong { margin-top: 8px; }
+  #spot .place { font-size: .9375rem; }
   .texts p { margin: 12px 0 0; overflow-wrap: anywhere; }
   .texts button { display: block; width: 100%; min-height: 0; margin: 4px 0 0; padding: 8px 12px; text-align: left; overflow-wrap: anywhere;
                   background: none; color: inherit; border: 1px solid transparent; }
@@ -107,6 +155,7 @@
     #stage:fullscreen #caption { top: 88px; bottom: auto; left: auto; right: 12px; transform: none; max-width: calc(100% - 24px); }
     #caption { left: 50%; right: auto; bottom: 14px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 184px); text-align: center; }
     .side { top: auto; left: 12px; width: auto; bottom: 76px; height: 240px; }
+    #spot { bottom: 12px; height: 46%; }
     #stage:fullscreen .side { height: 42%; }
     #stage.turns { padding: var(--top) 12px 76px; min-height: min(70vh, calc(100vw + 120px)); }
     #name { left: 50%; bottom: 22px; transform: translateX(-50%); max-width: calc(100% - 184px); text-align: center; }
@@ -174,6 +223,10 @@
     <button id="close" aria-label="Close the collection">&times;</button>
   </header>
   <div id="heading"><h1 id="collection"></h1><a id="about" hidden>About</a></div>
+  <div id="tabs" hidden>
+    <button id="images" aria-pressed="true">Images</button>
+    <button id="places" aria-pressed="false">Map</button>
+  </div>
   <div id="filters">
     <input id="search" type="search" placeholder="Search" aria-label="Search the collection">
     <select id="kind" aria-label="Kind"></select>
@@ -184,11 +237,13 @@
   </div>
   <p id="count" role="status"></p>
   <ul id="items" class="cards"></ul>
+  <ul id="spots"></ul>
 </aside>
 <div id="page">
 <header id="bar">
   <a class="logo" href="https://lib.ugent.be"><img src="logo.svg" width="99" height="55" alt="Ghent University Library"></a>
   <button id="browse" hidden>Collection</button>
+  <button id="tomap" hidden>Map</button>
 </header>
 <main id="stage">
   <div id="start">
@@ -224,6 +279,15 @@
   <aside id="map" class="place" aria-label="Place" hidden></aside>
   <div class="mark" hidden></div>
   <div class="mark" hidden></div>
+  <section id="plan" aria-label="Map" hidden>
+    <svg id="chart" role="img" aria-label="Map with the places of the images"></svg>
+    <div id="zoom" class="over">
+      <button id="nearer" class="step" aria-label="Zoom in">+</button>
+      <button id="farther" class="step" aria-label="Zoom out">&#8722;</button>
+      <button id="whole">Whole map</button>
+    </div>
+    <aside id="spot" class="side open over" aria-label="Images of this place" hidden></aside>
+  </section>
   <button id="prev" class="turn" aria-label="Previous image" disabled>&#8249;</button>
   <button id="next" class="turn" aria-label="Next image" disabled>&#8250;</button>
 </main>
@@ -250,7 +314,7 @@
       <summary class="button">More</summary>
       <div>
         <label class="slider" data-for="anaglyph">Ghost <input id="ghost" type="range" min="0" max="0.3" step="0.01" value="0"></label>
-        <button id="where" aria-pressed="true" hidden>Map</button>
+        <button id="where" aria-pressed="true" hidden>Small map</button>
         <button id="swap" aria-pressed="false">Swap eyes</button>
         <button id="mirror" aria-pressed="false">Mirror</button>
         <button data-mode="crop">Crop</button>
@@ -266,6 +330,7 @@
 <script src="gif.js"></script>
 <script src="iiif.js"></script>
 <script src="map.js"></script>
+<script src="places.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

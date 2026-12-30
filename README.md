@@ -90,10 +90,26 @@ The less common ones are under More.
 - Swap eyes: exchange the photos. Reversed pairs, common on glass plates, are swapped automatically
 - Mirror: flip the picture, keeping the depth. Glass plates are mirrored automatically. Exceptions are listed in `collections/china-reversed.txt`
 - Color: show computed colors, if the image has them. Not in Anaglyph
-- Map: show where the picture was taken, with links to sources, if the place is known
+- Small map: show where the picture was taken, with links to sources, if the place is known
 - Save PNG, Save GIF: export the current view
 
 The search also covers numbers, texts and places. They come from three files next to the collection: `china-numbers.tsv`, `china-texts.json` and `china-places.json`. Run `bin/make-collection.js` after a change. The Text button shows the texts of an image, and the place if it is known. Click on a text to see where it is. Choose "With text" or "On the map" in the panel to list only the images that have texts or a place. The About link opens `china.html`, with the history of the collection. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
+
+## Map
+
+A collection with a map opens with it. Each dot is a place, with the number of its images. Click on a dot, or choose a place in the list, to see them. The Map button returns from an image to its place. To link to a place:
+
+```
+http://localhost:8000/?place=Dazhimen station, Hankou (Wuhan)
+```
+
+The map of Souvenirs de Chine is `collections/china-map.svg`, drawn after a map of 1915. The positions are in `collections/china-places.json`:
+
+- `map`: position on the drawing, `[x, y]`
+- `within`: how many meters the place may be off, if the position is an estimate
+- `area`: heading in the list. Places without `map` are listed, but not drawn
+
+The viewer takes only shapes and texts from the drawing. It styles them by class: `bank`, `depth`, `street`, `road`, `wall`, `rail`, `ties`, `hill`, `house`, `frame`, `town`, `water` and `legend`. `data-meter` is the length of a meter on the drawing. Run `bin/make-collection.js` after a change of the positions.
 
 ## Similar scenes
 
@@ -199,7 +215,8 @@ The places on the map come with their own links, kept in `collections/china-plac
 
 - Ma Jianxiong, Sun Qingli and Han Shaobin, *Wuhan wanqing yingxiang* (Images of Late Qing Wuhan), Wuhan Publishing House, 2023, ISBN 9787558258282: [book page](https://book.douban.com/subject/36672900/), [article](http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html) (Chinese)
 - [Souvenirs de Chine](https://www.ugent.be/vandenhove/en/programme/exhibition-archive/souvenirs-de-chine-the-story-of-a-belgian-engineer-and-doctors-in-china-1898-1908), exhibition on the Spruyt doctors, Ghent University
-- [Natural Earth](https://www.naturalearthdata.com/), outline and rivers of the map (public domain)
+- [Hankow, with Hanyang and Wuchang](https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg), in *An Official Guide to Eastern Asia*, volume IV, Imperial Japanese Government Railways, Tokyo, 1915, the base of the map of the places (public domain)
+- [Natural Earth](https://www.naturalearthdata.com/), outline and rivers of the small map (public domain)
 
 ## License
 

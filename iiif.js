@@ -7,6 +7,7 @@
   const SIMILAR = 'https://github.com/ugent-library/iiif-stereoviewer#similar';
   const REVERSED = 'https://github.com/ugent-library/iiif-stereoviewer#reversed';
   const TWIN = 'https://github.com/ugent-library/iiif-stereoviewer#twin';
+  const MAP = 'https://github.com/ugent-library/iiif-stereoviewer#map';
   const CLOSED = 'https://github.com/ugent-library/iiif-stereoviewer#closed';
   const list = v => v === undefined || v === null ? [] : Array.isArray(v) ? v : [v];
   const idOf = v => typeof v === 'string' ? v : v && (v.id || v['@id']);
@@ -42,14 +43,19 @@
     });
   }
 
-  // The first point of a navPlace, with its name, note and links.
+  // The first point of a navPlace, with its name, note and links. On the map of the collection
+  // it has a second position, exact or within a number of meters.
   function parsePlace(collection) {
     const feature = list(collection && collection.features).find(f => f.geometry && f.geometry.type === 'Point');
     if (!feature) return null;
     const point = list(feature.geometry.coordinates).slice(0, 2).map(Number), about = feature.properties || {};
     if (point.length < 2 || !point.every(Number.isFinite)) return null;
+    const map = list(about.map).map(Number);
     return {
       point,
+      map: map.length === 2 && map.every(Number.isFinite) ? map : null,
+      within: Number(about.within) || 0,
+      area: text(about.area).trim(),
       name: text(about.label).trim(),
       note: text(about.summary).trim(),
       links: list(about.homepage).map(h => ({ url: webLink(h), label: text(h.label).trim() || idOf(h) })).filter(l => l.url),
@@ -102,6 +108,7 @@
       title: text(collection.label).trim(),
       summary: text(collection.summary || collection.description).trim(),
       about: list(collection.homepage).map(h => webLink(new URL(idOf(h), url).href))[0] || null,
+      map: list(collection.seeAlso).filter(s => s.profile === MAP).map(s => webLink(new URL(idOf(s), url).href))[0] || null,
       closed: list(collection.service).some(s => s.profile === CLOSED),
       items: items.filter(i => /Manifest$/.test(i.type || i['@type'])).map(i => ({
         id: idOf(i),

@@ -239,7 +239,7 @@ const viewpoint = s => 0.5 + 0.5 * s * +$('depth').value;
 
 function frame(now) {
   requestAnimationFrame(frame);
-  if (!state.w || state.mode === 'crop') return;
+  if (!state.w || state.mode === 'crop' || isMapped()) return;
   const seconds = now / 1000;
   if (state.mode === 'wiggle') draw(Math.floor(seconds * state.speed.wiggle * 2) % 2);
   else if (state.mode === 'smooth') draw(viewpoint(Math.sin(seconds * state.speed.smooth * 2 * Math.PI)));
@@ -379,6 +379,7 @@ async function load(source, info = null, ticket = ++latest) {
     return;
   }
   $('start').hidden = true;
+  hideMap();
   updateTurns();
   showSource(info);
   $('controls').hidden = $('tools').hidden = false;
@@ -508,6 +509,12 @@ function drawMap(point) {
   return svg;
 }
 
+const addText = (box, tag, text) => box.appendChild(Object.assign(document.createElement(tag), { textContent: text }));
+
+function addLinks(box, links) {
+  for (const { label, url } of links) Object.assign(addText(box, 'a', label), { href: url, target: '_blank', rel: 'noopener' });
+}
+
 // The map appears beside the picture if there is room, else below it.
 function showPlace(place) {
   state.place = place || null;
@@ -517,11 +524,10 @@ function showPlace(place) {
   for (const box of [$('map'), inTexts]) {
     box.replaceChildren();
     if (!place) continue;
-    const add = (tag, text) => box.appendChild(Object.assign(document.createElement(tag), { textContent: text }));
     box.append(drawMap(place.point));
-    add('strong', place.name);
-    if (place.note) add('p', place.note);
-    for (const { label, url } of place.links) Object.assign(add('a', label), { href: url, target: '_blank', rel: 'noopener' });
+    addText(box, 'strong', place.name);
+    if (place.note) addText(box, 'p', place.note);
+    addLinks(box, place.links);
   }
   $('where').setAttribute('aria-pressed', state.mapped);
   layout();
@@ -618,6 +624,7 @@ function openBrowser(open) {
   $('browser').hidden = !open;
   $('bar').hidden = open;
   $('browse').hidden = !collection;
+  $('tomap').hidden = !collection || !collection.map;
 }
 
 function showCurrent() {
@@ -673,7 +680,7 @@ function showSimilar(info) {
 
 function manifestLink(ref) {
   const query = new URLSearchParams(location.search);
-  for (const key of ['src', 'page']) query.delete(key);
+  for (const key of ['src', 'page', 'place']) query.delete(key);
   query.set('manifest', Iiif.shortRef(ref));
   return `?${query}`;
 }
@@ -745,18 +752,22 @@ async function loadCollection(url) {
   $('kind').replaceChildren(new Option('All', ''), ...options);
   $('kind').hidden = !options.length;
   listItems();
+  $('tabs').hidden = !collection.map;
+  if (collection.map) listPlaces();
   const current = new URLSearchParams(location.search).get('manifest');
   openBrowser(!isNarrow() || !location.search);
   if (current) markCurrent(current);
   showCurrent();
 }
 
-for (const box of [$('items'), $('alike')]) box.addEventListener('click', e => {
-  const a = e.target.closest('a');
+for (const box of [$('items'), $('alike'), $('spot')]) box.addEventListener('click', e => {
+  const a = e.target.closest('.cards a');
   if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault();
   if (isNarrow()) openBrowser(false);
+  showTab(false);
   openItem(a);
+  if (box === $('spot')) return showCurrent();
   const current = $('items').querySelector('[aria-current]');
   if (current) current.scrollIntoView({ block: 'nearest' });
 });
@@ -791,11 +802,11 @@ function turn(direction) {
 $('prev').addEventListener('click', () => turn(-1));
 $('next').addEventListener('click', () => turn(1));
 addEventListener('keydown', e => {
-  if (!$('stage').classList.contains('turns') || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, select')) return;
+  if (!$('stage').classList.contains('turns') || isMapped() || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, select')) return;
   if (e.key === 'ArrowLeft') turn(-1);
   else if (e.key === 'ArrowRight') turn(1);
 });
-$('search').addEventListener('input', filterItems);
+$('search').addEventListener('input', filterList);
 $('kind').addEventListener('change', filterItems);
 $('order').addEventListener('change', () => {
   saveSettings();
@@ -809,8 +820,148 @@ $('browse').addEventListener('click', () => {
 $('close').addEventListener('click', () => openBrowser(false));
 addEventListener('popstate', () => {
   const query = new URLSearchParams(location.search);
-  if (query.get('manifest')) loadManifest(query.get('manifest'), Number(query.get('page')) || 1);
+  if (query.get('manifest')) {
+    showTab(false);
+    loadManifest(query.get('manifest'), Number(query.get('page')) || 1);
+  } else if (collection && collection.map && !query.get('src')) showMap(query.get('place'));
 });
+
+// --- Map of the places ---
+
+let places = [], townMap = null, mapReady = null;
+const isMapped = () => !$('plan').hidden;
+
+// The places with their images, by area. Areas that are not on the map come last.
+function listPlaces() {
+  const found = new Map();
+  for (const item of collection.items.filter(i => i.place)) {
+    const { name, area } = item.place, end = area ? name.indexOf(`, ${area}`) : -1;
+    if (!found.has(name)) found.set(name, { ...item.place, short: end > 0 ? name.slice(0, end) : name, items: [] });
+    found.get(name).items.push(item);
+  }
+  places = [...found.values()].sort((a, b) => !a.map - !b.map || a.area.localeCompare(b.area) || a.short.localeCompare(b.short));
+  let area = null;
+  for (const place of places) {
+    if (place.area !== area) $('spots').append(Object.assign(document.createElement('li'), { className: 'heading', textContent: area = place.area }));
+    place.li = $('spots').appendChild(document.createElement('li'));
+    place.button = addText(place.li, 'button', '');
+    addText(place.button, 'span', place.short);
+    addText(place.button, 'small', place.items.length);
+    place.button.addEventListener('click', () => {
+      if (isNarrow()) openBrowser(false);
+      openMap(place);
+    });
+  }
+}
+
+function filterPlaces() {
+  const words = $('search').value.toLowerCase().split(/\s+/).filter(Boolean);
+  for (const { li, name, area, note } of places) li.hidden = !words.every(w => `${name} ${area} ${note}`.toLowerCase().includes(w));
+  let heading = null;
+  for (const li of $('spots').children) {
+    if (li.className === 'heading') (heading = li).hidden = true;
+    else if (!li.hidden && heading) heading.hidden = false;
+  }
+  const shown = places.filter(p => !p.li.hidden);
+  $('count').textContent = `${shown.length} places, ${shown.reduce((sum, p) => sum + p.items.length, 0)} images`;
+}
+
+function filterList() {
+  if ($('browser').classList.contains('placing')) filterPlaces();
+  else filterItems();
+}
+
+// The list shows the places or the images.
+function showTab(map) {
+  if (map === $('browser').classList.contains('placing')) return;
+  $('browser').classList.toggle('placing', map);
+  $('images').setAttribute('aria-pressed', !map);
+  $('places').setAttribute('aria-pressed', map);
+  filterList();
+}
+
+// An address without a manifest shows the map.
+function mapLink(place) {
+  const query = new URLSearchParams(location.search);
+  for (const key of ['src', 'page', 'manifest', 'place']) query.delete(key);
+  if (place) query.set('place', place.name);
+  return `?${query}`;
+}
+
+async function loadMap() {
+  const map = createPlaceMap($('chart'), $('spot'), openMap);
+  map.load(await (await get(collection.map, { cache: 'no-cache' })).text(), places);
+  townMap = map;
+}
+
+async function showMap(name = null) {
+  const ticket = ++latest;
+  busy(null);
+  $('plan').hidden = false;
+  $('page').classList.add('mapped');
+  hint('Choose a place on the map or in the list. The numbers count the images.');
+  try {
+    await (mapReady = mapReady || loadMap());
+  } catch (error) {
+    mapReady = null;
+    if (ticket === latest) hint('Could not load the map.');
+  }
+  if (ticket !== latest) return;
+  const place = places.find(p => p.name === name) || null;
+  showSpot(place);
+  if (townMap) townMap.choose(place);
+}
+
+function hideMap() {
+  $('plan').hidden = true;
+  $('page').classList.remove('mapped');
+}
+
+// Opens the map at a place, or as a whole. From an image, Back returns to it.
+function openMap(place = null) {
+  history[isMapped() ? 'replaceState' : 'pushState'](null, '', mapLink(place));
+  showMap(place && place.name);
+}
+
+function showSpot(place) {
+  const box = $('spot');
+  for (const p of places) {
+    if (p === place) p.button.setAttribute('aria-current', 'true');
+    else p.button.removeAttribute('aria-current');
+  }
+  box.hidden = !place;
+  box.replaceChildren();
+  if (!place) return;
+  place.button.scrollIntoView({ block: 'nearest' });
+  const add = (parent, tag, className) => parent.appendChild(Object.assign(document.createElement(tag), { className }));
+  const header = add(box, 'header', ''), about = add(box, 'div', 'place');
+  addText(header, 'strong', place.short);
+  const close = Object.assign(addText(header, 'button', '\u00d7'), { className: 'close' });
+  close.setAttribute('aria-label', 'Close the place');
+  close.addEventListener('click', () => openMap());
+  if (!place.map) about.append(drawMap(place.point));
+  if (place.note) addText(about, 'p', place.note);
+  if (place.map && townMap && townMap.isBeyond(place.map)) addText(about, 'p', 'Beyond the edge of the map.');
+  else if (place.within) addText(about, 'p', `Estimated place on the map, within about ${place.within} m.`);
+  add(box, 'ul', 'cards').append(...place.items.map(showItem));
+  addLinks(add(box, 'div', 'place'), place.links);
+  box.scrollTop = 0;
+}
+
+$('images').addEventListener('click', () => {
+  showTab(false);
+  showCurrent();
+});
+// From an image, the map opens at its place.
+for (const id of ['places', 'tomap']) $(id).addEventListener('click', () => {
+  showTab(true);
+  if (!isMapped()) openMap(state.place);
+  if (isNarrow()) openBrowser(false);
+});
+$('nearer').addEventListener('click', () => { if (townMap) townMap.zoom(0.6); });
+$('farther').addEventListener('click', () => { if (townMap) townMap.zoom(1 / 0.6); });
+$('whole').addEventListener('click', () => openMap());
+addEventListener('keydown', e => { if (e.key === 'Escape' && isMapped() && !$('spot').hidden) openMap(); });
 
 // --- Interface ---
 
@@ -1126,7 +1277,11 @@ if (gl) {
     .then(() => {
       $('start').hidden = isClosed() || !!state.card;
       $('open').hidden = isClosed();
-      if (isClosed() && !state.card) hint('Choose an image from the collection.');
+      if (!isClosed() || state.card) return;
+      if (collection.map && !query.get('manifest') && !src) {
+        showTab(!!query.get('place'));
+        showMap(query.get('place'));
+      } else hint('Choose an image from the collection.');
     });
   if (query.get('manifest')) loadManifest(query.get('manifest'), Number(query.get('page')) || 1);
   else if (src) loadUrl(src);
