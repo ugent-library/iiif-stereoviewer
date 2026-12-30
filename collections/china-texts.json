@@ -1213,6 +1213,74 @@
    }
   ]
  },
+ "BIB.FOT.006223": {
+  "description": "Corner of a room with an embroidered curtain, a statue of a seated deity with a beard in front of a large fan, and chairs of twisted roots. Probably the same room as on BIB.GLAS.010697."
+ },
+ "BIB.FOT.006224": {
+  "description": "Corner of a room full of Chinese art, with an embroidery of phoenixes in a wooden frame shaped like a gate, furniture of twisted roots, vases and a carved elephant tusk on the table. The same room as on BIB.GLAS.010697.",
+  "texts": [
+   {
+    "place": "Post of the gate at the right",
+    "text": "如意吉祥",
+    "meaning": "May all go as wished, good fortune",
+    "region": [
+     39.63,
+     34.01,
+     1.12,
+     14.58
+    ]
+   },
+   {
+    "place": "Right post beside the embroidery",
+    "text": "長命富貴",
+    "meaning": "Long life, wealth and honor. The first character is hard to see",
+    "region": [
+     24.59,
+     38.02,
+     0.83,
+     18.42
+    ]
+   },
+   {
+    "place": "Left post beside the embroidery",
+    "text": "如意吉祥",
+    "meaning": "May all go as wished, good fortune. Only 吉 is clear",
+    "region": [
+     12.28,
+     40.69,
+     0.96,
+     16.29
+    ]
+   }
+  ]
+ },
+ "BIB.FOT.006225": {
+  "description": "Room full of Chinese art, with a carved lion in a wooden frame shaped like a gate, embroideries, a folding screen and a table of twisted roots. The same room as on BIB.GLAS.010697.",
+  "texts": [
+   {
+    "place": "Left post of the gate",
+    "text": "如意吉祥",
+    "meaning": "May all go as wished, good fortune",
+    "region": [
+     15.44,
+     32.04,
+     1.07,
+     14.74
+    ]
+   },
+   {
+    "place": "Right post of the gate",
+    "text": "長命富貴",
+    "meaning": "Long life, wealth and honor. The first character is hard to see",
+    "region": [
+     23.71,
+     32.85,
+     0.96,
+     14.31
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006231": {
   "description": "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably the girl on the white horse in BIB.FOT.006273, probably Nadine, the daughter of Adolphe Spruyt."
  },
@@ -2709,6 +2777,22 @@
    }
   ]
  },
+ "BIB.FOT.006420": {
+  "description": "Small wooden shrine on four high legs, with open doors and a lattice, in front of a row of wooden houses. A person stands at the right. The shadow in the grass in front is probably that of the photographer.",
+  "texts": [
+   {
+    "place": "Sign above the doors, right to left",
+    "text": "有求必應",
+    "meaning": "Every prayer is answered. A common phrase at shrines. The sign is partly washed out by the sun",
+    "region": [
+     22.98,
+     36.58,
+     4.72,
+     3.2
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010586": {
   "description": "Garden pavilion with upturned roof corners and a railing of curved bars, probably at the Guqin Terrace in Hanyang. People sit inside."
  },
@@ -2770,6 +2854,74 @@
  },
  "BIB.GLAS.010607": {
   "description": "Street along the river front of Hankou. In the middle the brick house of the merchant Panoff with its corner tower, on the right a part of the Banque de l'Indochine."
+ },
+ "BIB.GLAS.010621": {
+  "description": "Corner of a room full of Chinese art, with an embroidery of phoenixes in a wooden frame shaped like a gate, furniture of twisted roots, vases and a carved elephant tusk on the table. The same room as on BIB.GLAS.010697.",
+  "texts": [
+   {
+    "place": "Post of the gate at the right",
+    "text": "如意吉祥",
+    "meaning": "May all go as wished, good fortune",
+    "region": [
+     37.42,
+     24.32,
+     1.27,
+     21.08
+    ]
+   },
+   {
+    "place": "Right post beside the embroidery",
+    "text": "長命富貴",
+    "meaning": "Long life, wealth and honor. The first character is hard to see",
+    "region": [
+     20.38,
+     30.11,
+     0.94,
+     26.64
+    ]
+   },
+   {
+    "place": "Left post beside the embroidery",
+    "text": "如意吉祥",
+    "meaning": "May all go as wished, good fortune. Only 吉 is clear",
+    "region": [
+     6.42,
+     33.97,
+     1.09,
+     23.55
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010622": {
+  "description": "Room full of Chinese art, with a carved lion in a wooden frame shaped like a gate, embroideries, a folding screen and a table of twisted roots. The same room as on BIB.GLAS.010697.",
+  "texts": [
+   {
+    "place": "Left post of the gate",
+    "text": "如意吉祥",
+    "meaning": "May all go as wished, good fortune",
+    "region": [
+     10.6,
+     21.62,
+     1.21,
+     21.23
+    ]
+   },
+   {
+    "place": "Right post of the gate",
+    "text": "長命富貴",
+    "meaning": "Long life, wealth and honor. The first character is hard to see",
+    "region": [
+     19.98,
+     22.78,
+     1.09,
+     20.61
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010623": {
+  "description": "Corner of a room with an embroidered curtain, a statue of a seated deity with a beard in front of a large fan, and chairs of twisted roots. Probably the same room as on BIB.GLAS.010697."
  },
  "BIB.GLAS.010628": {
   "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the top sits a figure with a crown, probably the bodhisattva Dizang, with an old man and a monk with a staff beside him. Below are a judge at a table, officials, jailers and the dead. At the right is the mirror that shows the deeds of the dead.",
@@ -3651,6 +3803,22 @@
  "BIB.GLAS.010696": {
   "description": "The Bund, the street along the river in the British concession of Hankou, seen from above. Many people and rickshaws stand along the lawn, as if they wait for something. On the left the trading houses, the nearest two of Jardine Matheson."
  },
+ "BIB.GLAS.010697": {
+  "description": "Man with a moustache in a European suit, seated in a room full of Chinese art, the same room as on BIB.GLAS.010621 and BIB.GLAS.010622. Perhaps the owner of the room.",
+  "texts": [
+   {
+    "place": "Post beside the embroidery",
+    "text": "…命富貴",
+    "meaning": "Long life, wealth and honor: 長命富貴, the first character is not visible",
+    "region": [
+     17.05,
+     16.69,
+     1.28,
+     31.64
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010700": {
   "description": "Stone pillar and incense burner in front of a Buddhist temple.",
   "texts": [
@@ -3988,6 +4156,22 @@
  },
  "BIB.GLAS.010740": {
   "description": "Crowd on open ground with long stone or wooden beams, watching a large fire. A column of dark smoke rises behind a wall and houses. BIB.GLAS.010729 probably shows the same fire from close by."
+ },
+ "BIB.GLAS.010741": {
+  "description": "Small wooden shrine on four high legs, with open doors and a lattice, in front of a row of wooden houses. A person stands at the right. The shadow in the grass in front is probably that of the photographer.",
+  "texts": [
+   {
+    "place": "Sign above the doors, right to left",
+    "text": "有求必應",
+    "meaning": "Every prayer is answered. A common phrase at shrines. The sign is partly washed out by the sun",
+    "region": [
+     18.08,
+     24.87,
+     5.32,
+     4.27
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010743": {
   "description": "Visitors in European dress on the lawn in front of the clubhouse at the race course of Hankou. One carries binoculars, others hold booklets, probably the program of the races.",
