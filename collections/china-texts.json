@@ -598,7 +598,7 @@
      89.01,
      57.57,
      0.88,
-     5.0
+     5
     ]
    }
   ]
@@ -772,7 +772,7 @@
     "region": [
      76.64,
      42.01,
-     2.0,
+     2,
      1.7
     ]
    }
@@ -886,7 +886,7 @@
      21.13,
      20.39,
      3.23,
-     7.0
+     7
     ]
    },
    {
@@ -1436,9 +1436,9 @@
     "text": "普慶安瀾",
     "meaning": "All rejoice in calm waters (last character partly hidden)",
     "region": [
-     79.0,
+     79,
      18.2,
-     5.0,
+     5,
      7.2
     ]
    }
@@ -1769,7 +1769,20 @@
   ]
  },
  "BIB.FOT.006329": {
-  "description": "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."
+  "description": "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large advertisements hang on both sides of the gate. One shows a woman with long loose hair above a name in white: very probably princess Chujo, the trademark of the Japanese medicine Chujoto. The small texts and the other posters are not sharp enough to read.",
+  "texts": [
+   {
+    "place": "Poster at the right of the gate, right to left",
+    "text": "中將湯",
+    "meaning": "Chujoto, a Japanese medicine for women. The middle character is not sharp",
+    "region": [
+     25.95,
+     45.8,
+     1.2,
+     1.3
+    ]
+   }
+  ]
  },
  "BIB.FOT.006340": {
   "description": "People have climbed a high wooden fence to watch a fire. Thick smoke rises from the roof of a large building behind it. A person with a stick stands in the street, probably to keep the crowd back. BIB.FOT.006346 probably shows the same fire from further away."
@@ -1856,7 +1869,7 @@
     "region": [
      15.32,
      40.72,
-     14.0,
+     14,
      12.19
     ]
    },
@@ -3031,7 +3044,7 @@
     "text": "孽鏡臺",
     "meaning": "Terrace of the mirror of sins, where the dead see their own deeds",
     "region": [
-     64.0,
+     64,
      54.25,
      2.27,
      3.01
@@ -3075,7 +3088,7 @@
     "text": "大清光緒…年… 甲子 乙丑 丙寅…",
     "meaning": "Dated in the reign of Guangxu of the Qing (1875 to 1908), year not certain. The columns start with the names of the sixty-year cycle",
     "region": [
-     78.0,
+     78,
      49.15,
      4.45,
      12.52
@@ -3095,7 +3108,7 @@
     "meaning": "Pool. The other part is hidden, probably 血池, pool of blood",
     "region": [
      67.46,
-     70.0,
+     70,
      0.76,
      1.75
     ]
@@ -3395,7 +3408,7 @@
      33.9,
      3.6,
      5.7,
-     57.0
+     57
     ]
    },
    {
@@ -3584,7 +3597,7 @@
     "meaning": "Yutai distillery",
     "region": [
      82.44,
-     2.0,
+     2,
      2.82,
      29.2
     ]
@@ -3595,7 +3608,7 @@
     "meaning": "Yutaizhai (name of a shop)",
     "region": [
      76.59,
-     2.0,
+     2,
      3.9,
      29.46
     ]
@@ -3606,7 +3619,7 @@
     "meaning": "Ham and southern delicacies",
     "region": [
      68.89,
-     2.0,
+     2,
      4.82,
      40.16
     ]
@@ -3793,7 +3806,20 @@
   ]
  },
  "BIB.GLAS.010679": {
-  "description": "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."
+  "description": "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large advertisements hang on both sides of the gate. One shows a woman with long loose hair above a name in white: very probably princess Chujo, the trademark of the Japanese medicine Chujoto. The small texts and the other posters are not sharp enough to read.",
+  "texts": [
+   {
+    "place": "Poster at the right of the gate, right to left",
+    "text": "中將湯",
+    "meaning": "Chujoto, a Japanese medicine for women. The middle character is not sharp",
+    "region": [
+     75.45,
+     44.9,
+     1.4,
+     2
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010680": {
   "description": "Railway station of Lijiazhai, on the line from Beijing to Hankou.",
@@ -3940,7 +3966,7 @@
     "region": [
      76.41,
      58.71,
-     1.0,
+     1,
      19.27
     ]
    },
@@ -4037,7 +4063,7 @@
      34.12,
      46.37,
      1.98,
-     1.0
+     1
     ]
    }
   ]
@@ -4315,7 +4341,7 @@
     "meaning": "Walking in purity",
     "region": [
      14.25,
-     69.0,
+     69,
      3.75,
      4.84
     ]
@@ -4359,7 +4385,7 @@
     "meaning": "Their vow is firm as ice and frost: a great house opens wide to give them shelter",
     "region": [
      18.25,
-     69.0,
+     69,
      1.25,
      20.15
     ]
@@ -4762,7 +4788,7 @@
     "region": [
      13.81,
      69.3,
-     1.0,
+     1,
      3.76
     ]
    }
@@ -5105,7 +5131,7 @@
     "text": "夏口撫民府示",
     "meaning": "Notice of the prefect of Xiakou, the district of Hankou (partly uncertain)",
     "region": [
-     80.0,
+     80,
      33.92,
      3.74,
      16.14
@@ -5762,7 +5788,7 @@
     "text": "同福昌海味號",
     "meaning": "Tongfuchang, dried seafood",
     "region": [
-     75.0,
+     75,
      37.83,
      6.48,
      4.54
@@ -5776,7 +5802,7 @@
      73.78,
      37.23,
      1.17,
-     13.0
+     13
     ]
    },
    {
@@ -5812,7 +5838,7 @@
     "meaning": "Fukang, matured opium. This is our only shop, there are no branches",
     "region": [
      78.55,
-     2.0,
+     2,
      3.33,
      22.83
     ]
@@ -5883,7 +5909,7 @@
     "meaning": "Dasheng, old established oil dealer",
     "region": [
      93.85,
-     2.0,
+     2,
      4.16,
      53.72
     ]
@@ -5922,9 +5948,9 @@
     "meaning": "Baoqing, silversmith",
     "region": [
      88.41,
-     2.0,
+     2,
      1.72,
-     24.0
+     24
     ]
    },
    {
@@ -5933,7 +5959,7 @@
     "meaning": "...kang, ginseng",
     "region": [
      85.65,
-     2.0,
+     2,
      1.9,
      22.13
     ]
@@ -5944,7 +5970,7 @@
     "meaning": "...he, old pharmacy",
     "region": [
      84.43,
-     2.0,
+     2,
      1.31,
      14.17
     ]

@@ -10618,9 +10618,24 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/canvas/13290879290009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006329-description-body-1.
 :BIB.FOT.006329-description-body-1 a oa:TextualBody;
-    rdf:value "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."@en;
+    rdf:value "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large advertisements hang on both sides of the gate. One shows a woman with long loose hair above a name in white: very probably princess Chujo, the trademark of the Japanese medicine Chujoto. The small texts and the other posters are not sharp enough to read."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.FOT.006329-text-1 a oa:Annotation;
+    rdfs:label "Poster at the right of the gate, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/canvas/13290879290009161?iiifVersion=3#xywh=752,659,35,19>;
+    oa:hasBody :BIB.FOT.006329-text-1-body-1, :BIB.FOT.006329-text-1-body-2.
+:BIB.FOT.006329-text-1-body-1 a oa:TextualBody;
+    rdf:value "中將湯"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006329-text-1-body-2 a oa:TextualBody;
+    rdf:value "Chujoto, a Japanese medicine for women. The middle character is not sharp"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/canvas/13290879290009161?iiifVersion=3#xywh=752,659,35,19> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/canvas/13290879290009161?iiifVersion=3>.
 :photograph-BIB.FOT.006330 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -17983,9 +17998,24 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/canvas/13292211640009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010679-description-body-1.
 :BIB.GLAS.010679-description-body-1 a oa:TextualBody;
-    rdf:value "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."@en;
+    rdf:value "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large advertisements hang on both sides of the gate. One shows a woman with long loose hair above a name in white: very probably princess Chujo, the trademark of the Japanese medicine Chujoto. The small texts and the other posters are not sharp enough to read."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.GLAS.010679-text-1 a oa:Annotation;
+    rdfs:label "Poster at the right of the gate, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/canvas/13292211640009161?iiifVersion=3#xywh=5231,1197,97,53>;
+    oa:hasBody :BIB.GLAS.010679-text-1-body-1, :BIB.GLAS.010679-text-1-body-2.
+:BIB.GLAS.010679-text-1-body-1 a oa:TextualBody;
+    rdf:value "中將湯"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010679-text-1-body-2 a oa:TextualBody;
+    rdf:value "Chujoto, a Japanese medicine for women. The middle character is not sharp"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/canvas/13292211640009161?iiifVersion=3#xywh=5231,1197,97,53> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/canvas/13292211640009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010680 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;

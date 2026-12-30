@@ -35659,9 +35659,42 @@
      },
      "value": {
       "en": [
-       "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."
+       "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large advertisements hang on both sides of the gate. One shows a woman with long loose hair above a name in white: very probably princess Chujo, the trademark of the Japanese medicine Chujoto. The small texts and the other posters are not sharp enough to read."
       ]
      }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster at the right of the gate, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "中將湯",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Chujoto, a Japanese medicine for women. The middle character is not sharp",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/manifest?iiifVersion=3#xywh=pct:25.95,45.8,1.2,1.3"
+      }
+     ]
     }
    ],
    "navPlace": {
@@ -60966,9 +60999,42 @@
      },
      "value": {
       "en": [
-       "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large posters, probably advertisements, hang on both sides of the gate. One shows a person with long loose hair above a row of flowers. Their texts are too small to read."
+       "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large advertisements hang on both sides of the gate. One shows a woman with long loose hair above a name in white: very probably princess Chujo, the trademark of the Japanese medicine Chujoto. The small texts and the other posters are not sharp enough to read."
       ]
      }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster at the right of the gate, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "中將湯",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Chujoto, a Japanese medicine for women. The middle character is not sharp",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3#xywh=pct:75.45,44.9,1.4,2"
+      }
+     ]
     }
    ],
    "navPlace": {
