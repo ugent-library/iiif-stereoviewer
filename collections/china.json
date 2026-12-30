@@ -9208,7 +9208,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Jijiazui wharf, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        630,
+        876
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "集家嘴碼頭, a landing on the river Han. The Chinese book on these photographs shows BIB.GLAS.010797 under this name. Its editors found the main street of Jijiazui on the sign of the German firm Taiji (泰記洋行), at the right of the fence."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with this photograph (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2799,
+        30.5705
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291729480009161/manifest?iiifVersion=3",
@@ -16993,7 +17040,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Jijiazui wharf, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        630,
+        876
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "集家嘴碼頭, a landing on the river Han. The Chinese book on these photographs shows BIB.GLAS.010797 under this name. Its editors found the main street of Jijiazui on the sign of the German firm Taiji (泰記洋行), at the right of the fence."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with this photograph (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2799,
+        30.5705
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292991990009161/manifest?iiifVersion=3",
@@ -17803,7 +17897,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Jijiazui wharf, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        630,
+        876
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "集家嘴碼頭, a landing on the river Han. The Chinese book on these photographs shows BIB.GLAS.010797 under this name. Its editors found the main street of Jijiazui on the sign of the German firm Taiji (泰記洋行), at the right of the fence."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with this photograph (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2799,
+        30.5705
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292921800009161/manifest?iiifVersion=3",
@@ -59682,7 +59823,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291151090009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291151090009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Jijiazui wharf, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        630,
+        876
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "集家嘴碼頭, a landing on the river Han. The Chinese book on these photographs shows BIB.GLAS.010797 under this name. Its editors found the main street of Jijiazui on the sign of the German firm Taiji (泰記洋行), at the right of the fence."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with this photograph (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2799,
+        30.5705
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290505650009161/manifest?iiifVersion=3",

@@ -242,6 +242,32 @@
   ]
  },
  {
+  "name": "Jijiazui wharf, Hankou (Wuhan)",
+  "note": "集家嘴碼頭, a landing on the river Han. The Chinese book on these photographs shows BIB.GLAS.010797 under this name. Its editors found the main street of Jijiazui on the sign of the German firm Taiji (泰記洋行), at the right of the fence.",
+  "point": [
+   114.2799,
+   30.5705
+  ],
+  "area": "Hankou",
+  "map": [
+   630,
+   876
+  ],
+  "within": 400,
+  "images": [
+   "BIB.GLAS.010797",
+   "BIB.FOT.006133",
+   "BIB.FOT.006214",
+   "BIB.FOT.006222"
+  ],
+  "links": [
+   {
+    "label": "Excerpt of the book, with this photograph (Chinese)",
+    "url": "https://www.sohu.com/a/715784655_121123867"
+   }
+  ]
+ },
+ {
   "name": "Binyang gate, Wuchang (Wuhan)",
   "note": "Very probably the east gate of Wuchang. The name is above the gate.",
   "point": [
