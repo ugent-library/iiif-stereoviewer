@@ -85,6 +85,7 @@ The less common ones are under More.
 - Size: the width of the pair in Parallel and Cross-eyed
 - Glasses: the colors of the glasses in Anaglyph. Red/blue leaves out the green, which some red glasses let through
 - Ghost: removes the faint second outline that the red eye sees in Anaglyph. Raise it until the outline is gone
+- Zoom: pinch, or tap twice on the picture. Drag to move it. With a mouse, use the wheel in Full screen and Ctrl with the wheel elsewhere. Not in Parallel and Cross-eyed
 - Fill: covers the whole screen in Full screen. Drag to see the parts that fall outside
 - Crop: place the frames by hand
 - Swap eyes: exchange the photos. Reversed pairs, common on glass plates, are swapped automatically

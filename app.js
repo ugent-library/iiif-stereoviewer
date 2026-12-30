@@ -15,7 +15,7 @@ const HINTS = {
 const DEFAULT_SPEED = { wiggle: 3, smooth: 0.7 };
 
 const state = {
-  card: null, rects: null, detected: true, mode: 'smooth', view: 'smooth', color: false, fill: false, pan: [0.5, 0.5], layer: null, panel: null, mapped: true, place: null, region: null, spot: null, swap: false, mirror: false,
+  card: null, rects: null, detected: true, mode: 'smooth', view: 'smooth', color: false, fill: false, zoom: 1, pan: [0.5, 0.5], size: [0, 0], layer: null, panel: null, mapped: true, place: null, region: null, spot: null, swap: false, mirror: false,
   speed: { ...DEFAULT_SPEED }, w: 0, h: 0, near: 0, far: 0, look: 0, target: 0, dirty: false,
 };
 
@@ -363,6 +363,7 @@ async function load(source, info = null, ticket = ++latest) {
     const image = await createImageBitmap(source);
     const layer = info && info.color ? await createImageBitmap(info.color) : null;
     if (ticket !== latest) return;
+    state.zoom = 1;
     state.pan = [0.5, 0.5];
     const s = Math.min(1, 5000 / Math.max(image.width, image.height));
     const card = makeCanvas(image.width * s, image.height * s);
@@ -533,7 +534,7 @@ function showPlace(place) {
   layout();
 }
 
-const MAP_SPACE = 280, WIDE = 1000;
+const MAP_SPACE = 280, WIDE = 1000, MOST = 8; // MOST: the largest zoom
 // The panel with the texts shows the place as well.
 const wantsMap = () => !!state.place && state.mapped && state.mode !== 'crop' && !($('stage').classList.contains('reading') && state.panel === 'texts');
 
@@ -1046,44 +1047,68 @@ function layout() {
     return drawCrop();
   }
   if (!state.w) return;
-  const fillable = document.fullscreenElement === box && !isPair(state.mode);
+  const pair = isPair(state.mode), fillable = document.fullscreenElement === box && !pair, filled = fillable && state.fill;
   $('fill').hidden = !fillable;
   $('fill').setAttribute('aria-pressed', state.fill);
-  box.classList.toggle('filled', fillable && state.fill);
-  view.style.left = view.style.top = '';
-  if (fillable && state.fill) return fillScreen();
+  box.classList.toggle('filled', filled);
+  if (pair) state.zoom = 1;
   view.style.height = 0; // the old size must not stretch the stage
-  const pair = isPair(state.mode), wide = wantsMap() && !document.fullscreenElement && box.clientWidth >= WIDE;
   const w = pair ? state.w * 2 / 0.98 : state.w;
-  const limit = Math.min(pair ? +$('size').value : Infinity, wide ? box.clientWidth - 2 * MAP_SPACE : Infinity);
-  const { maxW, maxH } = findRoom(w / state.h, limit), shown = Math.min(maxW, limit, maxH * w / state.h);
-  view.style.width = shown + 'px';
-  view.style.height = shown * state.h / w + 'px';
-  placeMap(shown, shown * state.h / w);
+  if (filled) {
+    const k = Math.max(box.clientWidth / w, box.clientHeight / state.h);
+    box.classList.remove('topped');
+    state.size = [w * k, state.h * k];
+  } else {
+    const wide = wantsMap() && !document.fullscreenElement && box.clientWidth >= WIDE;
+    const limit = Math.min(pair ? +$('size').value : Infinity, wide ? box.clientWidth - 2 * MAP_SPACE : Infinity);
+    const { maxW, maxH } = findRoom(w / state.h, limit), shown = Math.min(maxW, limit, maxH * w / state.h);
+    state.size = [shown, shown * state.h / w];
+  }
+  placeMap(...state.size);
   const s = Math.min(1, 2048 / w);
   view.width = Math.round(w * s);
   view.height = Math.round(state.h * s);
-  state.dirty = true;
+  place();
 }
 
-// Covers the whole screen. What falls outside is reached by dragging.
-function fillScreen() {
-  const box = $('stage'), k = Math.max(box.clientWidth / state.w, box.clientHeight / state.h), s = Math.min(1, 2048 / state.w);
-  box.classList.remove('topped');
-  view.style.width = state.w * k + 'px';
-  view.style.height = state.h * k + 'px';
-  view.width = Math.round(state.w * s);
-  view.height = Math.round(state.h * s);
-  placeMap(state.w * k, state.h * k);
-  pan(0, 0);
+// Shows the picture at its zoom, with the point state.pan in the middle. A zoomed or filled picture may reach
+// over the edges of the stage, but leaves no space open that it can cover.
+function place() {
+  const box = $('stage'), size = state.size.map(v => v * state.zoom), loose = state.zoom > 1 || box.classList.contains('filled');
+  box.classList.toggle('zoomed', state.zoom > 1);
+  view.style.width = size[0] + 'px';
+  view.style.height = size[1] + 'px';
+  view.style.left = view.style.top = '';
+  state.dirty = true;
+  if (!loose) {
+    state.pan = [0.5, 0.5];
+    return;
+  }
+  const middle = middleOfStage();
+  const corner = [box.clientWidth, box.clientHeight].map((room, i) => {
+    const wanted = middle[i] - state.pan[i] * size[i];
+    return Math.max(Math.min(0, room - size[i]), Math.min(Math.max(0, room - size[i]), wanted));
+  });
+  state.pan = corner.map((v, i) => (middle[i] - v) / size[i]);
+  view.style.left = corner[0] + 'px';
+  view.style.top = corner[1] + 'px';
 }
 
-function pan(dx, dy) {
-  const box = $('stage'), room = [box.clientWidth - view.offsetWidth, box.clientHeight - view.offsetHeight];
-  state.pan = state.pan.map((p, i) => room[i] < -1 ? Math.max(0, Math.min(1, p + [dx, dy][i] / room[i])) : 0.5);
-  view.style.left = room[0] * state.pan[0] + 'px';
-  view.style.top = room[1] * state.pan[1] + 'px';
-  state.dirty = true;
+function middleOfStage() {
+  const box = $('stage');
+  if (box.classList.contains('filled')) return [box.clientWidth / 2, box.clientHeight / 2];
+  const pad = getComputedStyle(box), side = name => parseFloat(pad[`padding${name}`]);
+  return [(side('Left') + box.clientWidth - side('Right')) / 2, (side('Top') + box.clientHeight - side('Bottom')) / 2];
+}
+
+// Zooms by a factor, and brings the point of the picture at from to the point to, both in pixels of the window.
+function zoomView(factor, from, to = from) {
+  if (!state.w || isPair(state.mode) || state.mode === 'crop') return;
+  const zoom = Math.max(1, Math.min(MOST, state.zoom * factor)), old = view.getBoundingClientRect(), box = $('stage').getBoundingClientRect();
+  const point = [(from[0] - old.left) / old.width, (from[1] - old.top) / old.height], middle = middleOfStage();
+  state.zoom = zoom;
+  state.pan = point.map((p, i) => p + (middle[i] - (to[i] - [box.left, box.top][i])) / (state.size[i] * zoom));
+  place();
 }
 
 // The buttons on a filled screen fade when nothing moves.
@@ -1135,11 +1160,18 @@ cardCanvas.addEventListener('pointermove', e => {
 });
 for (const type of ['pointerup', 'pointercancel']) cardCanvas.addEventListener(type, () => { grab = null; });
 
-view.addEventListener('pointerdown', e => {
-  if ($('stage').classList.contains('filled')) view.setPointerCapture(e.pointerId);
+followHands(view, {
+  move: zoomView,
+  tap2: point => zoomView(state.zoom > 1 ? 0 : 2.5, point),
 });
+// Outside full screen the wheel scrolls the page. A pinch on a trackpad comes as a wheel with Ctrl.
+view.addEventListener('wheel', e => {
+  if (!e.ctrlKey && !document.fullscreenElement) return;
+  e.preventDefault();
+  const pixels = e.deltaY * (e.deltaMode === 1 ? 30 : 1) * (e.ctrlKey ? 4 : 1);
+  zoomView(Math.exp(-pixels * 0.0012), [e.clientX, e.clientY]);
+}, { passive: false });
 view.addEventListener('pointermove', e => {
-  if (view.hasPointerCapture(e.pointerId)) pan(e.movementX, e.movementY);
   if (state.mode === 'tilt') state.target = Math.max(-1, Math.min(1, 2 * e.offsetX / view.clientWidth - 1));
 });
 

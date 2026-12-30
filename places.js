@@ -219,30 +219,17 @@
       wheeled = setTimeout(() => { svg.classList.remove('moving'); settle(); }, 150);
     }, { passive: false });
 
-    const held = new Map();
-    svg.addEventListener('pointerdown', e => {
-      if (e.target.closest('.dot, a')) return;
-      goal = null;
-      flight++;
-      svg.classList.remove('moving');
-      held.set(e.pointerId, [e.clientX, e.clientY]);
-      svg.setPointerCapture(e.pointerId);
-      svg.classList.add('held');
-    });
-    svg.addEventListener('pointermove', e => {
-      const old = held.get(e.pointerId);
-      if (!old) return;
-      const now = [e.clientX, e.clientY], other = [...held].find(([id]) => id !== e.pointerId);
-      held.set(e.pointerId, now);
-      view = { ...view, x: view.x - (now[0] - old[0]) * view.scale / held.size, y: view.y - (now[1] - old[1]) * view.scale / held.size };
-      if (!other) return show(view);
-      const [ox, oy] = other[1], { left, top } = box.getBoundingClientRect(), spread = p => Math.max(1, Math.hypot(p[0] - ox, p[1] - oy));
-      show(zoomed(spread(old) / spread(now), (now[0] + ox) / 2 - left, (now[1] + oy) / 2 - top));
-    });
-    for (const type of ['pointerup', 'pointercancel']) svg.addEventListener(type, e => {
-      if (!held.delete(e.pointerId) || held.size) return;
-      svg.classList.remove('held');
-      settle();
+    followHands(svg, {
+      start() {
+        goal = null;
+        flight++;
+        svg.classList.remove('moving');
+      },
+      move(factor, from, to) {
+        const { left, top } = box.getBoundingClientRect(), next = zoomed(1 / factor, from[0] - left, from[1] - top);
+        show({ ...next, x: next.x - (to[0] - from[0]) * next.scale, y: next.y - (to[1] - from[1]) * next.scale });
+      },
+      end: settle,
     });
     new ResizeObserver(refit).observe(box);
 

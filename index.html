@@ -176,8 +176,10 @@
     #tools button { padding: 8px 6px; font-size: .875rem; }
   }
   #view, #card { display: block; touch-action: none; }
+  :is(#view, #card, #chart) { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
   #view.drag { cursor: ew-resize; }
-  .filled #view { position: absolute; cursor: grab; }
+  :is(.filled, .zoomed) #view { position: absolute; cursor: grab; }
+  #stage #view.held { cursor: grabbing; }
   .filled > :not(#view, #busy) { transition: opacity .4s; }
   .filled.idle > :not(#view, #busy, .side, .mark, :focus-within) { opacity: 0; }
   .filled.idle #view { cursor: none; }
@@ -341,6 +343,7 @@
 <script src="gif.js"></script>
 <script src="iiif.js"></script>
 <script src="map.js"></script>
+<script src="hands.js"></script>
 <script src="places.js"></script>
 <script src="app.js"></script>
 </body>
