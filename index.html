@@ -125,10 +125,13 @@
   #spot header strong { margin-top: 8px; }
   #spot .place { font-size: .9375rem; }
   .texts p { margin: 12px 0 0; overflow-wrap: anywhere; }
-  .texts button { display: block; width: 100%; min-height: 0; margin: 4px 0 0; padding: 8px 12px; text-align: left; overflow-wrap: anywhere;
+  .texts :is(button, .region) { display: block; width: 100%; min-height: 0; margin: 4px 0 0; padding: 8px 12px; text-align: left; overflow-wrap: anywhere;
                   background: none; color: inherit; border: 1px solid transparent; }
-  .texts button:hover { background: rgb(255 255 255 / .06); }
-  .texts button[aria-pressed=true] { color: inherit; background: rgb(255 255 255 / .06); border-color: var(--accent); }
+  .texts .region { border-radius: 8px; cursor: pointer; }
+  .texts .region span { cursor: text; }
+  .texts .region:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .texts :is(button, .region):hover { background: rgb(255 255 255 / .06); }
+  .texts .region[aria-pressed=true] { color: inherit; background: rgb(255 255 255 / .06); border-color: var(--accent); }
   .mark { position: absolute; left: 0; top: 0; pointer-events: none; border: 3px solid var(--accent); border-radius: 4px;
           box-shadow: 0 0 0 2px rgb(0 0 0 / .7), inset 0 0 0 1px rgb(0 0 0 / .7); }
   .texts small { display: block; color: var(--dim); }

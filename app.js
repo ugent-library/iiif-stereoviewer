@@ -231,7 +231,7 @@ function locate(region) {
 function select(region) {
   state.region = region;
   state.spot = region && state.w ? locate(region) : null;
-  for (const button of document.querySelectorAll('.texts button')) button.setAttribute('aria-pressed', button.dataset.region === String(region));
+  for (const button of document.querySelectorAll('.texts .region')) button.setAttribute('aria-pressed', button.dataset.region === String(region));
   if (!state.spot) for (const mark of document.querySelectorAll('.mark')) mark.hidden = true;
   state.dirty = true;
 }
@@ -561,15 +561,24 @@ function showTexts(info) {
   box.classList.add('texts');
   box.scrollTop = 0;
   box.replaceChildren(...texts.map(({ label, values, region }) => {
-    const p = document.createElement(region ? 'button' : 'p'), small = document.createElement('small');
+    const p = document.createElement(region ? 'div' : 'p'), small = document.createElement('small');
     small.textContent = label;
     p.append(small, ...values.map(({ lang, text }) => Object.assign(document.createElement('span'), { lang, textContent: text })));
     if (region) {
+      // Not a real button: the text of a button cannot be selected.
+      Object.assign(p, { className: 'region', role: 'button', tabIndex: 0 });
       p.dataset.region = region;
       p.setAttribute('aria-pressed', false);
       p.addEventListener('click', () => {
+        const selection = getSelection();
+        if (!selection.isCollapsed && selection.containsNode(p, true)) return;
         select(state.region === region ? null : region);
         $('stage').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      });
+      p.addEventListener('keydown', e => {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        e.preventDefault();
+        if (!e.repeat) p.click();
       });
     }
     return p;
