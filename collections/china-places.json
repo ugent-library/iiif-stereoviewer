@@ -1340,5 +1340,55 @@
     "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
    }
   ]
+ },
+ {
+  "name": "Prefecture office, Hanyang (Wuhan)",
+  "note": "漢陽府衙. Very probably: the papers above the door read \"...陽府\", prefecture of \"...yang\", and the Chinese book on these photographs names the prefecture office of Hanyang.",
+  "point": [
+   114.2635,
+   30.5388
+  ],
+  "area": "Hanyang",
+  "map": [
+   325,
+   1447
+  ],
+  "within": 400,
+  "images": [
+   "BIB.GLAS.010831",
+   "BIB.GLAS.010769",
+   "BIB.FOT.006379"
+  ],
+  "links": [
+   {
+    "label": "Excerpt of the book, which names this view (Chinese)",
+    "url": "https://www.sohu.com/a/715784655_121123867"
+   }
+  ]
+ },
+ {
+  "name": "Temple of Confucius, Hanyang (Wuhan)",
+  "note": "漢陽府文廟. Perhaps: the Chinese book on these photographs names this temple, and the shrine and the bridge belong to a temple of Confucius. Nothing in the picture names the town.",
+  "point": [
+   114.2709,
+   30.5385
+  ],
+  "area": "Hanyang",
+  "map": [
+   447,
+   1455
+  ],
+  "within": 400,
+  "images": [
+   "BIB.GLAS.010838",
+   "BIB.GLAS.010748",
+   "BIB.FOT.006380"
+  ],
+  "links": [
+   {
+    "label": "Excerpt of the book, which names this view (Chinese)",
+    "url": "https://www.sohu.com/a/715784655_121123867"
+   }
+  ]
  }
 ]

@@ -33043,7 +33043,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Prefecture office, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        325,
+        1447
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "漢陽府衙. Very probably: the papers above the door read \"...陽府\", prefecture of \"...yang\", and the Chinese book on these photographs names the prefecture office of Hanyang."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, which names this view (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2635,
+        30.5388
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291419160009161/manifest?iiifVersion=3",
@@ -33179,7 +33226,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291419160009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291419160009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of Confucius, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        447,
+        1455
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "漢陽府文廟. Perhaps: the Chinese book on these photographs names this temple, and the shrine and the bridge belong to a temple of Confucius. Nothing in the picture names the town."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, which names this view (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2709,
+        30.5385
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292698900009161/manifest?iiifVersion=3",
@@ -54973,7 +55067,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291978390009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291978390009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of Confucius, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        447,
+        1455
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "漢陽府文廟. Perhaps: the Chinese book on these photographs names this temple, and the shrine and the bridge belong to a temple of Confucius. Nothing in the picture names the town."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, which names this view (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2709,
+        30.5385
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292793540009161/manifest?iiifVersion=3",
@@ -57384,7 +57525,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292408060009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292408060009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Prefecture office, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        325,
+        1447
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "漢陽府衙. Very probably: the papers above the door read \"...陽府\", prefecture of \"...yang\", and the Chinese book on these photographs names the prefecture office of Hanyang."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, which names this view (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2635,
+        30.5388
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/manifest?iiifVersion=3",
@@ -63873,7 +64061,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291400980009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291400980009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Prefecture office, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        325,
+        1447
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "漢陽府衙. Very probably: the papers above the door read \"...陽府\", prefecture of \"...yang\", and the Chinese book on these photographs names the prefecture office of Hanyang."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, which names this view (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2635,
+        30.5388
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/manifest?iiifVersion=3",
@@ -65138,7 +65373,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291446010009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291446010009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of Confucius, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        447,
+        1455
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "漢陽府文廟. Perhaps: the Chinese book on these photographs names this temple, and the shrine and the bridge belong to a temple of Confucius. Nothing in the picture names the town."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, which names this view (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2709,
+        30.5385
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291650120009161/manifest?iiifVersion=3",

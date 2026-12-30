@@ -451,6 +451,22 @@
 :place-guqin-terrace-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5567;
     schema:longitude 114.2583.
+:place-prefecture-office-hanyang-wuhan a schema:Place;
+    schema:name "Prefecture office, Hanyang (Wuhan)"@en;
+    schema:description "漢陽府衙. Very probably: the papers above the door read \"...陽府\", prefecture of \"...yang\", and the Chinese book on these photographs names the prefecture office of Hanyang."@en;
+    schema:geo :place-prefecture-office-hanyang-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/715784655_121123867>.
+:place-prefecture-office-hanyang-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5388;
+    schema:longitude 114.2635.
+:place-temple-of-confucius-hanyang-wuhan a schema:Place;
+    schema:name "Temple of Confucius, Hanyang (Wuhan)"@en;
+    schema:description "漢陽府文廟. Perhaps: the Chinese book on these photographs names this temple, and the shrine and the bridge belong to a temple of Confucius. Nothing in the picture names the town."@en;
+    schema:geo :place-temple-of-confucius-hanyang-wuhan-point;
+    rdfs:seeAlso <https://www.sohu.com/a/715784655_121123867>.
+:place-temple-of-confucius-hanyang-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5385;
+    schema:longitude 114.2709.
 :photograph-BIB.FOT.006029 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -12038,6 +12054,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-prefecture-office-hanyang-wuhan;
     schema:workExample :BIB.FOT.006379, :BIB.GLAS.010769, :BIB.GLAS.010831.
 :BIB.FOT.006379 a schema:VisualArtwork;
     schema:name "BIB.FOT.006379";
@@ -12083,6 +12100,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-confucius-hanyang-wuhan;
     schema:workExample :BIB.FOT.006380, :BIB.GLAS.010748, :BIB.GLAS.010838.
 :BIB.FOT.006380 a schema:VisualArtwork;
     schema:name "BIB.FOT.006380";
