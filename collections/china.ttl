@@ -240,12 +240,12 @@
 :place-guiyuan-temple-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5481;
     schema:longitude 114.2547.
-:place-hankow-race-club-hankou-wuhan a schema:Place;
-    schema:name "Hankow Race Club, Hankou (Wuhan)"@en;
+:place-race-course-hankow-race-club-hankou-wuhan a schema:Place;
+    schema:name "Race course, Hankow Race Club, Hankou (Wuhan)"@en;
     schema:description "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."@en;
-    schema:geo :place-hankow-race-club-hankou-wuhan-point;
+    schema:geo :place-race-course-hankow-race-club-hankou-wuhan-point;
     rdfs:seeAlso <https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004>, <https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD>.
-:place-hankow-race-club-hankou-wuhan-point a schema:GeoCoordinates;
+:place-race-course-hankow-race-club-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.6106;
     schema:longitude 114.2938.
 :place-banque-de-l-indochine-hankou-wuhan a schema:Place;
@@ -2422,7 +2422,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
+    schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006097, :BIB.GLAS.010751.
 :BIB.FOT.006097 a schema:VisualArtwork;
     schema:name "BIB.FOT.006097";
@@ -2453,7 +2453,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
+    schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006098, :BIB.GLAS.010734.
 :BIB.FOT.006098 a schema:VisualArtwork;
     schema:name "BIB.FOT.006098";
@@ -2513,7 +2513,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
+    schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006100, :BIB.GLAS.010847.
 :BIB.FOT.006100 a schema:VisualArtwork;
     schema:name "BIB.FOT.006100";
@@ -2564,7 +2564,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
+    schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006102, :BIB.GLAS.010735.
 :BIB.FOT.006102 a schema:VisualArtwork;
     schema:name "BIB.FOT.006102";
@@ -2609,7 +2609,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
+    schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006103.
 :BIB.FOT.006103 a schema:VisualArtwork;
     schema:name "BIB.FOT.006103";
@@ -2640,7 +2640,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-hankow-race-club-hankou-wuhan;
+    schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006104, :BIB.GLAS.010743.
 :BIB.FOT.006104 a schema:VisualArtwork;
     schema:name "BIB.FOT.006104";

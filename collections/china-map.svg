@@ -16,6 +16,7 @@ text { fill: #b3a38d; font: 27px system-ui, sans-serif; }
 .ties { stroke-width: 9; stroke-dasharray: 2 13; stroke-linecap: butt; }
 .town { fill: #efe4d2; font-size: 38px; font-weight: 600; text-anchor: middle; }
 .water { font-style: italic; font-size: 32px; text-anchor: middle; }
+.sight { font-size: 20px; text-anchor: middle; }
 .main { fill: #efe4d2; font-size: 46px; font-weight: 600; }
 </style>
 <path class="frame" d="M30 38H1562V1984H30Z"/>
@@ -47,6 +48,9 @@ text { fill: #b3a38d; font: 27px system-ui, sans-serif; }
 <text class="town" x="330" y="840">Hankou</text>
 <text class="town" x="385" y="1400">Hanyang</text>
 <text class="town" x="1000" y="1480">Wuchang</text>
+<text class="sight" x="304" y="617">Chinese race course</text>
+<text class="sight" x="938" y="1470">Guandi temple</text>
+<text class="sight" x="532" y="1160">Temple of Yu the Great</text>
 <text class="water" x="770" y="1120" transform="rotate(-68 770 1120)">Yangtze</text>
 <text class="water" x="400" y="962" transform="rotate(14 400 962)">Han</text>
 <text class="water" x="145" y="1040">Moon Lake</text>

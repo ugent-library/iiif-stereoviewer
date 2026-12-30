@@ -109,7 +109,7 @@ The map of Souvenirs de Chine is `collections/china-map.svg`, drawn after a map 
 - `within`: how many meters the place may be off, if the position is an estimate
 - `area`: heading in the list. Places without `map` are listed, but not drawn
 
-The viewer takes only shapes and texts from the drawing. It styles them by class: `bank`, `depth`, `street`, `road`, `wall`, `rail`, `ties`, `hill`, `house`, `frame`, `town`, `water` and `legend`. `data-meter` is the length of a meter on the drawing. Run `bin/make-collection.js` after a change of the positions.
+The viewer takes only shapes and texts from the drawing. It styles them by class: `bank`, `depth`, `street`, `road`, `wall`, `rail`, `ties`, `hill`, `house`, `frame`, `town`, `water`, `sight` and `legend`. A `sight` is a name without images, shown when there is room. `data-meter` is the length of a meter on the drawing. Run `bin/make-collection.js` after a change of the positions.
 
 ## Similar scenes
 

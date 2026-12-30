@@ -30,7 +30,7 @@
   function createPlaceMap(svg, panel, onChoose) {
     const box = svg.parentElement, calm = matchMedia('(prefers-reduced-motion: reduce)');
     const pen = document.createElement('canvas').getContext('2d');
-    let frame = null, meter = 0, dots = [], heads = [], names = [], around = null, chosen = null, flight = 0;
+    let frame = null, meter = 0, dots = [], heads = [], names = [], sights = [], around = null, chosen = null, flight = 0;
     let goal = whole; // the view to keep when the size changes, null after moving by hand
     let size = []; // of the box, when last drawn
     let view = { x: 0, y: 0, scale: 1 }; // point in the middle, map units per pixel
@@ -43,6 +43,7 @@
       svg.replaceChildren();
       copy(drawing, draw(svg, 'g'));
       names = svg.querySelectorAll('.town, .water, .legend');
+      sights = svg.querySelectorAll('.sight');
       around = draw(svg, 'circle', { class: 'around' });
       const group = draw(svg, 'g');
       pen.font = `600 13px ${getComputedStyle(svg).fontFamily}`;
@@ -111,7 +112,7 @@
       }
     }
 
-    // Writes the names for which there is room, right or left of the dot.
+    // Writes the names for which there is room, right or left of the dot, and then the sights without images.
     function settle() {
       const { left, top, width, height } = box.getBoundingClientRect();
       const edges = r => [r.left - left, r.top - top, r.right - left, r.bottom - top];
@@ -132,6 +133,12 @@
         dot.label.setAttribute('x', side ? -gap : gap);
         dot.label.setAttribute('text-anchor', side ? 'end' : 'start');
         taken.push(spots[side]);
+      }
+      for (const sight of sights) {
+        sight.style.display = '';
+        const s = edges(sight.getBoundingClientRect());
+        if (taken.some(t => t[0] < s[2] && t[2] > s[0] && t[1] < s[3] && t[3] > s[1])) sight.style.display = 'none';
+        else taken.push(s);
       }
     }
 
