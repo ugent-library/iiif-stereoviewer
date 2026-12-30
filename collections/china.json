@@ -6693,7 +6693,7 @@
        ],
        "summary": {
         "en": [
-         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
         ]
        },
        "homepage": [
@@ -6802,7 +6802,7 @@
        ],
        "summary": {
         "en": [
-         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
         ]
        },
        "homepage": [
@@ -6900,7 +6900,54 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292624570009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292624570009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Road to the race course, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        937,
+        240
+       ],
+       "within": 250,
+       "summary": {
+        "en": [
+         "Probably this road. The plates are numbered just before and after one of the spectators at the races. The map of 1915 shows a road from the race course to a crossing with the railway, and the warning sign may belong to such a crossing."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The map of 1915"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2961,
+        30.6057
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290860570009161/manifest?iiifVersion=3",
@@ -6974,7 +7021,7 @@
        ],
        "summary": {
         "en": [
-         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
         ]
        },
        "homepage": [
@@ -7205,7 +7252,7 @@
        ],
        "summary": {
         "en": [
-         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
         ]
        },
        "homepage": [
@@ -7324,7 +7371,7 @@
        ],
        "summary": {
         "en": [
-         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
         ]
        },
        "homepage": [
@@ -7466,7 +7513,7 @@
        ],
        "summary": {
         "en": [
-         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
         ]
        },
        "homepage": [
@@ -7530,7 +7577,63 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291540070009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291540070009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Race course, Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291877410009161/manifest?iiifVersion=3",
@@ -7559,7 +7662,63 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291877410009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291877410009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Race course, Hankow Race Club, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        905,
+        155
+       ],
+       "summary": {
+        "en": [
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Photograph of the clubhouse, 1910-1920"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the park (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2938,
+        30.6106
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291358450009161/manifest?iiifVersion=3",
@@ -7645,7 +7804,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291358450009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291358450009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Road to the race course, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        937,
+        240
+       ],
+       "within": 250,
+       "summary": {
+        "en": [
+         "Probably this road. The plates are numbered just before and after one of the spectators at the races. The map of 1915 shows a road from the race course to a crossing with the railway, and the warning sign may belong to such a crossing."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The map of 1915"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2961,
+        30.6057
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
@@ -52690,7 +52896,7 @@
        ],
        "summary": {
         "en": [
-         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
         ]
        },
        "homepage": [
@@ -52849,7 +53055,7 @@
        ],
        "summary": {
         "en": [
-         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
         ]
        },
        "homepage": [
@@ -53945,7 +54151,7 @@
        ],
        "summary": {
         "en": [
-         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
         ]
        },
        "homepage": [
@@ -55524,7 +55730,7 @@
        ],
        "summary": {
         "en": [
-         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
         ]
        },
        "homepage": [
@@ -66438,7 +66644,54 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291176150009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291176150009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Road to the race course, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        937,
+        240
+       ],
+       "within": 250,
+       "summary": {
+        "en": [
+         "Probably this road. The plates are numbered just before and after one of the spectators at the races. The map of 1915 shows a road from the race course to a crossing with the railway, and the warning sign may belong to such a crossing."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The map of 1915"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2961,
+        30.6057
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293447820009161/manifest?iiifVersion=3",
@@ -66524,7 +66777,7 @@
        ],
        "summary": {
         "en": [
-         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park."
+         "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
         ]
        },
        "homepage": [
@@ -66657,7 +66910,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293102500009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293102500009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Road to the race course, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        937,
+        240
+       ],
+       "within": 250,
+       "summary": {
+        "en": [
+         "Probably this road. The plates are numbered just before and after one of the spectators at the races. The map of 1915 shows a road from the race course to a crossing with the railway, and the warning sign may belong to such a crossing."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The map of 1915"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2961,
+        30.6057
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293076950009161/manifest?iiifVersion=3",

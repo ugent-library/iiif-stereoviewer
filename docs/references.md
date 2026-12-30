@@ -15,7 +15,7 @@ Sources for the names, places and dates in the China collection, each with its c
 
 ## Maps
 
-- [Hankow, with Hanyang and Wuchang, 1915](https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg), [copy of 2025-08-29](https://web.archive.org/web/20250829192834/https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg): base of the map of the places
+- [Hankow, with Hanyang and Wuchang, 1915](https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg), [copy of 2025-08-29](https://web.archive.org/web/20250829192834/https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg): base of the map of the places; Road to the race course
 - [Natural Earth](https://www.naturalearthdata.com/), [copy of 2026-12-30](https://web.archive.org/web/20261230051906/https://www.naturalearthdata.com/): outline and rivers of the small map
 
 ## Places
