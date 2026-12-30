@@ -728,8 +728,8 @@ function showSource(info) {
   const link = (parent, content, href) => Object.assign(add(parent, 'a', content), { href, target: '_blank', rel: 'noopener' });
   if (info.name) add(box, 'strong', $('name').textContent).after(' ');
   link(box, plain(info.title) || 'Source', info.link);
-  if (onMap(info.place)) {
-    const pin = Object.assign(add(box, 'button', ''), { className: 'spot', title: 'Show on the map' });
+  if (isListed(info.place)) {
+    const pin = Object.assign(add(box, 'button', ''), { className: 'spot', title: info.place.map ? 'Show on the map' : 'Show the place' });
     add(pin, 'span', '').className = 'pin';
     pin.append(info.place.name);
     pin.addEventListener('click', () => $('tomap').click());
@@ -799,7 +799,8 @@ function markCurrent(ref) {
   updateTurns();
 }
 
-const onMap = place => !!(place && place.map && collection && collection.map);
+// Places outside the map of the town are in its list.
+const isListed = place => !!(place && collection && collection.map);
 
 function showItem(item) {
   const li = document.createElement('li'), a = document.createElement('a');
@@ -810,8 +811,8 @@ function showItem(item) {
   a.dataset.id = item.id;
   a.title = item.kind;
   a.append(thumb, item.label);
-  if (onMap(item.place)) {
-    a.title += `, on the map: ${item.place.name}`;
+  if (isListed(item.place)) {
+    a.title += `, ${item.place.map ? 'on the map: ' : ''}${item.place.name}`;
     addText(a, 'span', '').className = 'pin';
   }
   li.append(a);
