@@ -11,6 +11,8 @@ Write the metadata of a collection made by make-collection as Turtle, to
 reads, and:
   <collection>-library.tsv   image, catalogue number, archive number, canvas, width,
                              height, rights and notes, all from the library
+  <collection>-variants.tsv  other plates of the photographs, not in the collection: plate,
+                             first image of the photograph, then as above
 `;
 
 const SITE = 'https://ugent-library.github.io/iiif-stereoviewer/';
@@ -46,6 +48,8 @@ async function main() {
   const reversed = new Set(rows(read('-reversed.txt')).flat());
   const library = new Map(rows(read('-library.tsv')).map(([image, ...rest]) => [image, rest]));
 
+  const variants = rows(read('-variants.tsv')), variantsOf = Map.groupBy(variants, ([, image]) => image);
+
   const file = `${SITE}${path.basename(dir)}/${name}.ttl`;
   const writer = new Writer({ prefixes: { '': `${file}#`, ...PREFIXES } });
   const iri = value => namedNode(value.replace(/^(\w*):(?!\/\/)/, (_, p) => (p ? PREFIXES[p] : `${file}#`)));
@@ -60,7 +64,7 @@ async function main() {
   add(file, {
     a: 'schema:Dataset',
     'schema:name': literal(`Metadata of ${label.fr[0]}`, 'en'),
-    'schema:description': literal('Descriptions, texts, places, orientation and matching prints of the stereo photographs of China by Adolphe and Philippe Spruyt. Annotations by :reader were made by a computer and not checked by an expert, and so were the places, the matching prints, the orientation and the similar scenes.', 'en'),
+    'schema:description': literal('Descriptions, texts, places, orientation, matching prints and other plates of the stereo photographs of China by Adolphe and Philippe Spruyt. Annotations by :reader were made by a computer and not checked by an expert, and so were the places, the matching prints and plates, the orientation and the similar scenes.', 'en'),
     'schema:license': ODBL,
     'schema:about': ':collection',
     'schema:isBasedOn': `${SITE}${path.basename(dir)}/${name}.json`,
@@ -94,7 +98,7 @@ async function main() {
       add(photograph, {
         a: 'schema:Photograph', 'schema:creator': [':adolphe-spruyt', ':philippe-spruyt'],
         'schema:dateCreated': literal('begin 20e eeuw', 'nl'), 'schema:isPartOf': ':collection',
-        'schema:contentLocation': [...new Set(prints.map(p => placeOf.get(p)).filter(Boolean))], 'schema:workExample': prints.map(p => `:${p}`),
+        'schema:contentLocation': [...new Set(prints.map(p => placeOf.get(p)).filter(Boolean))], 'schema:workExample': [...prints, ...(variantsOf.get(image) || []).map(([plate]) => plate)].map(p => `:${p}`),
       });
     }
     add(`:${image}`, {
@@ -129,6 +133,15 @@ async function main() {
         [[text, /\p{Script=Han}/u.test(text) ? 'zh-Hant' : 'und', ':transcribing'], [meaning, 'en', ':translating']], place);
       if (pixels) add(`${scan}#xywh=${pixels}`, { 'dcterms:isPartOf': scan });
     });
+  }
+  for (const [plate, image, catalogue, archive, scan, width, height, rights, notes] of variants) {
+    add(`:${plate}`, {
+      a: 'schema:VisualArtwork', 'schema:name': literal(plate), 'schema:identifier': [literal(plate), literal(archive), literal(catalogue)],
+      'schema:exampleOfWork': `:photograph-${image}`, 'schema:material': literal('glass', 'en'), 'schema:artform': literal('stereo glass plate', 'en'),
+      'schema:sameAs': `https://lib.ugent.be/catalog/${catalogue}`, 'schema:subjectOf': scan.replace(/canvas.*\?/, 'manifest?'), 'schema:image': scan,
+      'skos:note': notes.split(' | ').map(n => literal(n, 'nl')),
+    });
+    add(scan, { a: 'schema:ImageObject', 'schema:width': typed(width, 'integer'), 'schema:height': typed(height, 'integer'), 'dcterms:rights': RIGHTS[rights] });
   }
   for (const [purpose, title] of [[':transcribing', 'transcribing'], [':translating', 'translating']]) add(purpose, { a: 'oa:Motivation', 'rdfs:label': literal(title, 'en') });
 
