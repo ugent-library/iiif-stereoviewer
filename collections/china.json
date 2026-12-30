@@ -12588,9 +12588,67 @@
      },
      "value": {
       "en": [
-       "Crowd around a wooden cage, very probably a standing cage (zhanlong), an instrument of punishment. The prisoner stood on bricks with the neck held at the top. The notice beside it and the paper strip on the post are not readable at this resolution."
+       "Crowd around a wooden cage, very probably a standing cage (zhanlong), an instrument of punishment. The prisoner stood on bricks with the neck held at the top. The same photograph as BIB.GLAS.010822."
       ]
      }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Notice, heading"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "夏口撫民府示",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Notice of the prefect of Xiakou, the district of Hankou (partly uncertain). Read on BIB.GLAS.010822, where it is sharper",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/manifest?iiifVersion=3#xywh=pct:20.6,40.7,2.9,10.7"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Paper strip on the cage"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…十二月…日封",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Sealed on the ... day of the twelfth month (partly uncertain). Read on BIB.GLAS.010822, where it is sharper",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/manifest?iiifVersion=3#xywh=pct:24,38.2,0.8,9.1"
+      }
+     ]
     }
    ]
   },
@@ -28971,6 +29029,81 @@
         }
        ],
        "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#xywh=pct:29.2,33.2,1.6,9.8"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Body of the burner, right to left, in seal script"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "寶鼎爇名香 普徧十方 虔誠奉獻法中王…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Start of a hymn sung when incense is offered: \"In the precious vessel fine incense burns, it spreads in all ten directions, offered with devotion to the King of the Dharma ...\" (the end is not clear). Read on BIB.GLAS.010835, where it is sharper",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#xywh=pct:22.3,57.4,3,4.3"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Rim of the burner, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "阿弥陀佛",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Amitabha Buddha. Read on BIB.GLAS.010835, where it is sharper",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#xywh=pct:24.6,50,3.5,2"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Both sides of the opening"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "香…千… / 金…重霄",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Pair of verses: \"Incense ... thousand ...\" and \"Gold ... the highest heavens\" (partly readable). Read on BIB.GLAS.010835, where it is sharper",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/manifest?iiifVersion=3#xywh=pct:24.1,42,3.4,7.8"
       }
      ]
     }
@@ -31212,6 +31345,56 @@
         }
        ],
        "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/manifest?iiifVersion=3#xywh=pct:38,39.3,2.8,2.5"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/manifest?iiifVersion=3#text-6",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Small characters at the right of the largest board"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…年…月穀旦",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Date of the board: \"... year, ... month, on a lucky day\" (the year is too faint to read). Read on BIB.GLAS.010836, where it is sharper",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/manifest?iiifVersion=3#xywh=pct:33.2,37.3,0.5,3.5"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/manifest?iiifVersion=3#text-7",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Small characters at the left of the largest board"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "信士弟子沐浴敬立",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Respectfully set up by a believing disciple, after ritual washing (a set formula, no name given). Read on BIB.GLAS.010836, where it is sharper",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/manifest?iiifVersion=3#xywh=pct:29.3,37.7,0.4,3.2"
       }
      ]
     }

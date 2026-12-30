@@ -4428,9 +4428,39 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/canvas/13291004120009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006168-description-body-1.
 :BIB.FOT.006168-description-body-1 a oa:TextualBody;
-    rdf:value "Crowd around a wooden cage, very probably a standing cage (zhanlong), an instrument of punishment. The prisoner stood on bricks with the neck held at the top. The notice beside it and the paper strip on the post are not readable at this resolution."@en;
+    rdf:value "Crowd around a wooden cage, very probably a standing cage (zhanlong), an instrument of punishment. The prisoner stood on bricks with the neck held at the top. The same photograph as BIB.GLAS.010822."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.FOT.006168-text-1 a oa:Annotation;
+    rdfs:label "Notice, heading"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/canvas/13291004120009161?iiifVersion=3#xywh=600,589,84,155>;
+    oa:hasBody :BIB.FOT.006168-text-1-body-1, :BIB.FOT.006168-text-1-body-2.
+:BIB.FOT.006168-text-1-body-1 a oa:TextualBody;
+    rdf:value "夏口撫民府示"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006168-text-1-body-2 a oa:TextualBody;
+    rdf:value "Notice of the prefect of Xiakou, the district of Hankou (partly uncertain). Read on BIB.GLAS.010822, where it is sharper"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/canvas/13291004120009161?iiifVersion=3#xywh=600,589,84,155> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/canvas/13291004120009161?iiifVersion=3>.
+:BIB.FOT.006168-text-2 a oa:Annotation;
+    rdfs:label "Paper strip on the cage"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/canvas/13291004120009161?iiifVersion=3#xywh=699,553,23,132>;
+    oa:hasBody :BIB.FOT.006168-text-2-body-1, :BIB.FOT.006168-text-2-body-2.
+:BIB.FOT.006168-text-2-body-1 a oa:TextualBody;
+    rdf:value "…十二月…日封"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006168-text-2-body-2 a oa:TextualBody;
+    rdf:value "Sealed on the ... day of the twelfth month (partly uncertain). Read on BIB.GLAS.010822, where it is sharper"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/canvas/13291004120009161?iiifVersion=3#xywh=699,553,23,132> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/canvas/13291004120009161?iiifVersion=3>.
 :photograph-BIB.FOT.006169 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -10826,6 +10856,51 @@
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/canvas/13291267690009161?iiifVersion=3#xywh=847,478,46,141> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/canvas/13291267690009161?iiifVersion=3>.
+:BIB.FOT.006356-text-3 a oa:Annotation;
+    rdfs:label "Body of the burner, right to left, in seal script"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/canvas/13291267690009161?iiifVersion=3#xywh=647,827,87,62>;
+    oa:hasBody :BIB.FOT.006356-text-3-body-1, :BIB.FOT.006356-text-3-body-2.
+:BIB.FOT.006356-text-3-body-1 a oa:TextualBody;
+    rdf:value "寶鼎爇名香 普徧十方 虔誠奉獻法中王…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006356-text-3-body-2 a oa:TextualBody;
+    rdf:value "Start of a hymn sung when incense is offered: \"In the precious vessel fine incense burns, it spreads in all ten directions, offered with devotion to the King of the Dharma ...\" (the end is not clear). Read on BIB.GLAS.010835, where it is sharper"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/canvas/13291267690009161?iiifVersion=3#xywh=647,827,87,62> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/canvas/13291267690009161?iiifVersion=3>.
+:BIB.FOT.006356-text-4 a oa:Annotation;
+    rdfs:label "Rim of the burner, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/canvas/13291267690009161?iiifVersion=3#xywh=713,720,102,29>;
+    oa:hasBody :BIB.FOT.006356-text-4-body-1, :BIB.FOT.006356-text-4-body-2.
+:BIB.FOT.006356-text-4-body-1 a oa:TextualBody;
+    rdf:value "阿弥陀佛"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006356-text-4-body-2 a oa:TextualBody;
+    rdf:value "Amitabha Buddha. Read on BIB.GLAS.010835, where it is sharper"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/canvas/13291267690009161?iiifVersion=3#xywh=713,720,102,29> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/canvas/13291267690009161?iiifVersion=3>.
+:BIB.FOT.006356-text-5 a oa:Annotation;
+    rdfs:label "Both sides of the opening"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/canvas/13291267690009161?iiifVersion=3#xywh=699,605,99,112>;
+    oa:hasBody :BIB.FOT.006356-text-5-body-1, :BIB.FOT.006356-text-5-body-2.
+:BIB.FOT.006356-text-5-body-1 a oa:TextualBody;
+    rdf:value "香…千… / 金…重霄"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006356-text-5-body-2 a oa:TextualBody;
+    rdf:value "Pair of verses: \"Incense ... thousand ...\" and \"Gold ... the highest heavens\" (partly readable). Read on BIB.GLAS.010835, where it is sharper"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/canvas/13291267690009161?iiifVersion=3#xywh=699,605,99,112> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291267710009161/canvas/13291267690009161?iiifVersion=3>.
 :photograph-BIB.FOT.006357 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -11644,6 +11719,36 @@
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/canvas/13292074960009161?iiifVersion=3#xywh=1110,567,82,36> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/canvas/13292074960009161?iiifVersion=3>.
+:BIB.FOT.006373-text-6 a oa:Annotation;
+    rdfs:label "Small characters at the right of the largest board"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/canvas/13292074960009161?iiifVersion=3#xywh=970,538,15,50>;
+    oa:hasBody :BIB.FOT.006373-text-6-body-1, :BIB.FOT.006373-text-6-body-2.
+:BIB.FOT.006373-text-6-body-1 a oa:TextualBody;
+    rdf:value "…年…月穀旦"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006373-text-6-body-2 a oa:TextualBody;
+    rdf:value "Date of the board: \"... year, ... month, on a lucky day\" (the year is too faint to read). Read on BIB.GLAS.010836, where it is sharper"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/canvas/13292074960009161?iiifVersion=3#xywh=970,538,15,50> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/canvas/13292074960009161?iiifVersion=3>.
+:BIB.FOT.006373-text-7 a oa:Annotation;
+    rdfs:label "Small characters at the left of the largest board"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/canvas/13292074960009161?iiifVersion=3#xywh=856,544,12,46>;
+    oa:hasBody :BIB.FOT.006373-text-7-body-1, :BIB.FOT.006373-text-7-body-2.
+:BIB.FOT.006373-text-7-body-1 a oa:TextualBody;
+    rdf:value "信士弟子沐浴敬立"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006373-text-7-body-2 a oa:TextualBody;
+    rdf:value "Respectfully set up by a believing disciple, after ritual washing (a set formula, no name given). Read on BIB.GLAS.010836, where it is sharper"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/canvas/13292074960009161?iiifVersion=3#xywh=856,544,12,46> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/canvas/13292074960009161?iiifVersion=3>.
 :photograph-BIB.FOT.006374 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;

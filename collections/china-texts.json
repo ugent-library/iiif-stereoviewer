@@ -607,7 +607,31 @@
   "description": "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."
  },
  "BIB.FOT.006168": {
-  "description": "Crowd around a wooden cage, very probably a standing cage (zhanlong), an instrument of punishment. The prisoner stood on bricks with the neck held at the top. The notice beside it and the paper strip on the post are not readable at this resolution."
+  "description": "Crowd around a wooden cage, very probably a standing cage (zhanlong), an instrument of punishment. The prisoner stood on bricks with the neck held at the top. The same photograph as BIB.GLAS.010822.",
+  "texts": [
+   {
+    "place": "Notice, heading",
+    "text": "夏口撫民府示",
+    "meaning": "Notice of the prefect of Xiakou, the district of Hankou (partly uncertain). Read on BIB.GLAS.010822, where it is sharper",
+    "region": [
+     20.6,
+     40.7,
+     2.9,
+     10.7
+    ]
+   },
+   {
+    "place": "Paper strip on the cage",
+    "text": "…十二月…日封",
+    "meaning": "Sealed on the ... day of the twelfth month (partly uncertain). Read on BIB.GLAS.010822, where it is sharper",
+    "region": [
+     24,
+     38.2,
+     0.8,
+     9.1
+    ]
+   }
+  ]
  },
  "BIB.FOT.006172": {
   "description": "Street barber at work on a seated customer, probably shaving the face or cleaning an ear. The barber's braid is wound around the head. Slabs of food, probably bean curd, lie on a round tray. Advertisements hang at the left. The plate BIB.GLAS.010841 also shows a street sign of Huajing Street in Hankou.",
@@ -2282,6 +2306,39 @@
      1.6,
      9.8
     ]
+   },
+   {
+    "place": "Body of the burner, right to left, in seal script",
+    "text": "寶鼎爇名香 普徧十方 虔誠奉獻法中王…",
+    "meaning": "Start of a hymn sung when incense is offered: \"In the precious vessel fine incense burns, it spreads in all ten directions, offered with devotion to the King of the Dharma ...\" (the end is not clear). Read on BIB.GLAS.010835, where it is sharper",
+    "region": [
+     22.3,
+     57.4,
+     3,
+     4.3
+    ]
+   },
+   {
+    "place": "Rim of the burner, right to left",
+    "text": "阿弥陀佛",
+    "meaning": "Amitabha Buddha. Read on BIB.GLAS.010835, where it is sharper",
+    "region": [
+     24.6,
+     50,
+     3.5,
+     2
+    ]
+   },
+   {
+    "place": "Both sides of the opening",
+    "text": "香…千… / 金…重霄",
+    "meaning": "Pair of verses: \"Incense ... thousand ...\" and \"Gold ... the highest heavens\" (partly readable). Read on BIB.GLAS.010835, where it is sharper",
+    "region": [
+     24.1,
+     42,
+     3.4,
+     7.8
+    ]
    }
   ]
  },
@@ -2592,6 +2649,28 @@
      39.3,
      2.8,
      2.5
+    ]
+   },
+   {
+    "place": "Small characters at the right of the largest board",
+    "text": "…年…月穀旦",
+    "meaning": "Date of the board: \"... year, ... month, on a lucky day\" (the year is too faint to read). Read on BIB.GLAS.010836, where it is sharper",
+    "region": [
+     33.2,
+     37.3,
+     0.5,
+     3.5
+    ]
+   },
+   {
+    "place": "Small characters at the left of the largest board",
+    "text": "信士弟子沐浴敬立",
+    "meaning": "Respectfully set up by a believing disciple, after ritual washing (a set formula, no name given). Read on BIB.GLAS.010836, where it is sharper",
+    "region": [
+     29.3,
+     37.7,
+     0.4,
+     3.2
     ]
    }
   ]
