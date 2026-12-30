@@ -841,11 +841,12 @@ function manifestLink(ref) {
 
 const WITH_TEXT = '#text';
 const hasText = item => item.metadata.some(m => m.region);
-const WITH_PLACE = '#place', WITH_INFOBOX = '#infobox', SUBJECT = '#subject:';
+const WITH_PLACE = '#place', WITH_INFOBOX = '#infobox', SUBJECT = '#subject:', PLACE = '#place:';
 const hasInfobox = item => !!(item.place && item.place.infobox) || item.subjects.some(s => s.infobox);
 
 function isKind(item, kind) {
   if (kind.startsWith(SUBJECT)) return item.subjects.some(s => s.name === kind.slice(SUBJECT.length));
+  if (kind.startsWith(PLACE)) return !!item.place && item.place.name === kind.slice(PLACE.length);
   return kind === WITH_TEXT ? hasText(item) : kind === WITH_PLACE ? !!item.place : kind === WITH_INFOBOX ? hasInfobox(item) : item.kind === kind;
 }
 
@@ -856,6 +857,20 @@ function listSubject(name) {
   showTab(false);
   openBrowser(true);
   $('items').scrollTop = 0;
+}
+
+// Keeps to the images of a place. The menu only has the last chosen place, the map has them all.
+function keepToPlace({ name, items }) {
+  const old = $('kind').querySelector('.place');
+  if (old) old.remove();
+  if (items.length > 1) {
+    const group = Object.assign(document.createElement('optgroup'), { label: 'Place', className: 'place' });
+    group.append(new Option(name, PLACE + name));
+    $('kind').append(group);
+  }
+  $('kind').value = items.length > 1 ? PLACE + name : '';
+  $('search').value = '';
+  filterItems();
 }
 
 // Prints of a photograph share the number of the plate, and stay together: first the plate with the number.
@@ -941,6 +956,7 @@ for (const box of [$('items'), $('alike'), $('spot')]) box.addEventListener('cli
   e.preventDefault();
   if (isNarrow()) openBrowser(false);
   showTab(false);
+  if (box === $('spot')) keepToPlace(places.find(p => p.button.hasAttribute('aria-current')));
   openItem(a);
   if (box === $('spot')) return showCurrent();
   const current = $('items').querySelector('[aria-current]');
