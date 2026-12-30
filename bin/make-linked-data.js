@@ -27,12 +27,18 @@ const PREFIXES = {
   prov: 'http://www.w3.org/ns/prov#',
   skos: 'http://www.w3.org/2004/02/skos/core#',
   exif: 'http://www.w3.org/2003/12/exif/ns#',
+  dwc: 'http://rs.tdwg.org/dwc/terms/',
 };
 const RIGHTS = {
   'IN COPYRIGHT': 'http://rightsstatements.org/vocab/InC/1.0/',
   'COPYRIGHT UNDETERMINED': 'http://rightsstatements.org/vocab/UND/1.0/',
 };
 const ODBL = 'https://opendatacommons.org/licenses/odbl/1-0/';
+const CERTAINTY = {
+  proven: 'The name of the place can be read in the picture, or stands in a handwritten note on a plate of the photograph.',
+  supported: 'A publication names the place, or it is recognized on other pictures.',
+  guess: 'Probable, but not settled by a text or another picture.',
+};
 const NORMAL = 1, MIRRORED = 2; // orientation as in EXIF
 
 async function main() {
@@ -81,15 +87,16 @@ async function main() {
   add(':philippe-spruyt', { a: 'schema:Person', 'schema:name': literal('Philippe Spruyt'), 'schema:deathDate': typed(1908, 'gYear') });
   add(':reader', { a: 'prov:SoftwareAgent', 'rdfs:label': literal('Claude, an AI model by Anthropic', 'en') });
 
-  const placeOf = new Map();
-  for (const { name: title, note, point: [longitude, latitude], wikidata, links, images } of places) {
+  const placeOf = new Map(), certaintyOf = new Map();
+  for (const { name: title, note, point: [longitude, latitude], within, wikidata, links, images, certainty } of places) {
     const place = `:place-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
     add(place, {
       a: 'schema:Place', 'schema:name': literal(title, 'en'), 'schema:description': note && literal(note, 'en'), 'schema:geo': `${place}-point`,
       'schema:sameAs': wikidata && `http://www.wikidata.org/entity/${wikidata}`, 'rdfs:seeAlso': (links || []).map(l => l.url),
     });
-    add(`${place}-point`, { a: 'schema:GeoCoordinates', 'schema:latitude': typed(latitude, 'decimal'), 'schema:longitude': typed(longitude, 'decimal') });
+    add(`${place}-point`, { a: 'schema:GeoCoordinates', 'schema:latitude': typed(latitude, 'decimal'), 'schema:longitude': typed(longitude, 'decimal'), 'dwc:coordinateUncertaintyInMeters': within && typed(within, 'integer') });
     for (const image of images) placeOf.set(image, place);
+    for (const level in certainty) for (const image of certainty[level]) certaintyOf.set(image, level);
   }
 
   const annotate = (annotation, motivation, target, bodies, title) => {
@@ -108,11 +115,18 @@ async function main() {
     const [catalogue, archive, scan, width, height, rights, notes] = library.get(image);
     const prints = printsOf.get(image) || [image], photograph = `:photograph-${prints[0]}`, plate = image.includes('.GLAS.'), number = numbers.get(image);
     if (prints[0] === image) {
+      const located = prints.filter(p => placeOf.has(p)).slice(0, 1);
       add(photograph, {
         a: 'schema:Photograph', 'schema:creator': [':adolphe-spruyt', ':philippe-spruyt'],
         'schema:dateCreated': literal('begin 20e eeuw', 'nl'), 'schema:isPartOf': ':collection',
-        'schema:contentLocation': [...new Set(prints.map(p => placeOf.get(p)).filter(Boolean))], 'schema:workExample': [...prints, ...(variantsOf.get(image) || []).map(([plate]) => plate)].map(p => `:${p}`),
+        'schema:contentLocation': located.map(p => placeOf.get(p)), 'schema:workExample': [...prints, ...(variantsOf.get(image) || []).map(([plate]) => plate)].map(p => `:${p}`),
       });
+      for (const p of located) {
+        add(`${photograph}-place`, {
+          a: 'oa:Annotation', 'oa:motivatedBy': 'oa:identifying', 'dcterms:creator': ':reader', 'oa:hasTarget': photograph, 'oa:hasBody': placeOf.get(p),
+          ':certainty': `:${certaintyOf.get(p)}`,
+        });
+      }
     }
     add(`:${image}`, {
       a: 'schema:VisualArtwork', 'schema:name': literal(image), 'schema:identifier': [literal(image), literal(archive), literal(catalogue), number && `:${image}-number`],
@@ -149,6 +163,8 @@ async function main() {
     const [note, translation] = captions.get(plate) || [];
     if (note) annotate(`:${plate}-note`, 'http://iiif.io/api/presentation/3#supplementing', scan, [[note, 'fr', ':transcribing'], [translation, 'en', ':translating']], 'Handwritten note');
   }
+  add(':certainty', { a: 'rdf:Property', 'rdfs:label': literal('certainty', 'en'), 'rdfs:comment': literal('How sure it is that the photograph shows the place.', 'en'), 'rdfs:range': 'skos:Concept' });
+  for (const level in CERTAINTY) add(`:${level}`, { a: 'skos:Concept', 'skos:prefLabel': literal(level, 'en'), 'skos:definition': literal(CERTAINTY[level], 'en') });
   for (const [purpose, title] of [[':transcribing', 'transcribing'], [':translating', 'translating']]) add(purpose, { a: 'oa:Motivation', 'rdfs:label': literal(title, 'en') });
 
   const turtle = await new Promise((done, fail) => writer.end((error, result) => (error ? fail(error) : done(result))));

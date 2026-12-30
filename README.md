@@ -176,6 +176,7 @@ The metadata is available as Turtle in [`collections/china.ttl`](https://ugent-l
 | Texts and descriptions | Web Annotations on the scan, with the Chinese text and a translation |
 | Handwritten notes | Web Annotations on the scan of the plate, in French with a translation |
 | Location | `schema:contentLocation` of the photograph, with coordinates and Wikidata |
+| Certainty of the location | `:certainty` of an annotation on the photograph: `:proven`, `:supported` or `:guess`, and `dwc:coordinateUncertaintyInMeters` of the point |
 | Orientation of the scan | `exif:orientation`: 1 is normal, 2 is mirrored |
 | Similar scenes | `dcterms:relation` |
 

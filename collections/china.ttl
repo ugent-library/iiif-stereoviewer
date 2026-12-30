@@ -8,6 +8,7 @@
 @prefix prov: <http://www.w3.org/ns/prov#>.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#>.
 @prefix exif: <http://www.w3.org/2003/12/exif/ns#>.
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/>.
 
 <https://ugent-library.github.io/iiif-stereoviewer/collections/china.ttl> a schema:Dataset;
     schema:name "Metadata of Souvenirs de Chine"@en;
@@ -38,7 +39,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/803063769_120183881>, <https://q6.itc.cn/images01/20240823/3ae96eaffefa4f189f74ed39bfa29d56.jpeg>, <https://www.chinanews.com.cn/cul/2013/05-31/4877769.shtml>.
 :place-tianyige-tower-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.579;
-    schema:longitude 114.287.
+    schema:longitude 114.287;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-longmen-grottoes-near-luoyang a schema:Place;
     schema:name "Longmen Grottoes, near Luoyang"@en;
     schema:description "Buddhist caves and statues cut into the rock."@en;
@@ -63,7 +65,8 @@
     rdfs:seeAlso <http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1061/category_id/404837.html>.
 :place-buqian-pavilion-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.556;
-    schema:longitude 114.263.
+    schema:longitude 114.263;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-stupa-at-the-yellow-crane-tower-wuchang-wuhan a schema:Place;
     schema:name "Stupa at the Yellow Crane Tower, Wuchang (Wuhan)"@en;
     schema:description "White stupa on the bank of the Yangtze."@en;
@@ -74,7 +77,7 @@
     schema:longitude 114.2969.
 :place-huajing-street-hankou-wuhan a schema:Place;
     schema:name "Huajing Street, Hankou (Wuhan)"@en;
-    schema:description "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."@en;
+    schema:description "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."@en;
     schema:geo :place-huajing-street-hankou-wuhan-point;
     rdfs:seeAlso <http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html>.
 :place-huajing-street-hankou-wuhan-point a schema:GeoCoordinates;
@@ -82,10 +85,10 @@
     schema:longitude 114.299.
 :place-dazhimen-station-hankou-wuhan a schema:Place;
     schema:name "Dazhimen station, Hankou (Wuhan)"@en;
-    schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. The station building is still there."@en;
+    schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."@en;
     schema:geo :place-dazhimen-station-hankou-wuhan-point;
     schema:sameAs <http://www.wikidata.org/entity/Q10935672>;
-    rdfs:seeAlso <https://en.wikipedia.org/wiki/Dazhimen_railway_station>.
+    rdfs:seeAlso <https://en.wikipedia.org/wiki/Dazhimen_railway_station>, <https://www.sohu.com/a/121393684_556544>.
 :place-dazhimen-station-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5966;
     schema:longitude 114.292.
@@ -98,6 +101,22 @@
 :place-yellow-river-bridge-near-zhengzhou-point a schema:GeoCoordinates;
     schema:latitude 34.9527;
     schema:longitude 113.5138.
+:place-old-city-of-gongxian-kung-gongyi a schema:Place;
+    schema:name "Old city of Gongxian (Kung), Gongyi"@en;
+    schema:description "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."@en;
+    schema:geo :place-old-city-of-gongxian-kung-gongyi-point;
+    rdfs:seeAlso <http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html>.
+:place-old-city-of-gongxian-kung-gongyi-point a schema:GeoCoordinates;
+    schema:latitude 34.791;
+    schema:longitude 113.055.
+:place-kuling-lushan-mountains a schema:Place;
+    schema:name "Kuling, Lushan mountains"@en;
+    schema:description "牯嶺, summer resort of the foreigners in China, in the province of Jiangxi. The note on the original plate says \"Vue de Kuling\"."@en;
+    schema:geo :place-kuling-lushan-mountains-point;
+    rdfs:seeAlso <https://en.wikipedia.org/wiki/Guling,_Jiangxi>.
+:place-kuling-lushan-mountains-point a schema:GeoCoordinates;
+    schema:latitude 29.5702;
+    schema:longitude 115.9768.
 :place-lijiazhai-station-henan a schema:Place;
     schema:name "Lijiazhai station, Henan"@en;
     schema:description "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."@en;
@@ -131,7 +150,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/715784655_121123867>.
 :place-jijiazui-wharf-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5705;
-    schema:longitude 114.2799.
+    schema:longitude 114.2799;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-wushengmiao-wharf-hankou-wuhan a schema:Place;
     schema:name "Wushengmiao wharf, Hankou (Wuhan)"@en;
     schema:description "武聖廟碼頭, Wusheng Temple Pier, a landing on the river Han near the temple of the God of War, with a ferry to Hanyang. The Chinese book on these photographs names the wharf behind the boat. The Jianghan bridge was built here from 1954."@en;
@@ -139,7 +159,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/715784655_121123867>, <http://www.shopmall.org.cn/a/yunying/kongjianyunying/2020/0831/4878.html>.
 :place-wushengmiao-wharf-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5665;
-    schema:longitude 114.2625.
+    schema:longitude 114.2625;
+    dwc:coordinateUncertaintyInMeters 250.
 :place-binyang-gate-wuchang-wuhan a schema:Place;
     schema:name "Binyang gate, Wuchang (Wuhan)"@en;
     schema:description "Very probably the east gate of Wuchang. The name is above the gate."@en;
@@ -154,7 +175,8 @@
     rdfs:seeAlso <http://www.hb.chinanews.com.cn/news/2023/0924/397214.html>, <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>, <https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html>.
 :place-shanxi-shaanxi-guild-hall-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.573;
-    schema:longitude 114.275.
+    schema:longitude 114.275;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-qingchuan-pavilion-hanyang-wuhan a schema:Place;
     schema:name "Qingchuan pavilion, Hanyang (Wuhan)"@en;
     schema:description "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s."@en;
@@ -170,7 +192,8 @@
     schema:geo :place-views-from-tortoise-hill-hanyang-wuhan-point.
 :place-views-from-tortoise-hill-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5541;
-    schema:longitude 114.2783.
+    schema:longitude 114.2783;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-hanyang-iron-and-steel-works-hanyang-wuhan a schema:Place;
     schema:name "Hanyang Iron and Steel Works, Hanyang (Wuhan)"@en;
     schema:description "Recognized on photographs of 1906 and May 1907 in the journal Stahl und Eisen. The article is by a former chief engineer of the works. It says that engineers and foremen of a large Belgian company had put the works into operation in the 1890s."@en;
@@ -178,7 +201,8 @@
     rdfs:seeAlso <https://delibra.bg.polsl.pl//Content/14268/no1.pdf>.
 :place-hanyang-iron-and-steel-works-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5591;
-    schema:longitude 114.2726.
+    schema:longitude 114.2726;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-wuying-pagoda-wuchang-wuhan a schema:Place;
     schema:name "Wuying pagoda, Wuchang (Wuhan)"@en;
     schema:description "Stone pagoda of 1270, on its first site at the foot of Hongshan hill. Moved in 1963."@en;
@@ -187,24 +211,27 @@
     rdfs:seeAlso <https://en.wikipedia.org/wiki/Wuying_Pagoda>, <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>.
 :place-wuying-pagoda-wuchang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.535;
-    schema:longitude 114.34.
+    schema:longitude 114.34;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-hongshan-pagoda-wuchang-wuhan a schema:Place;
     schema:name "Hongshan pagoda, Wuchang (Wuhan)"@en;
-    schema:description "Very probably the pagoda of the Baotong temple, built from 1280 to 1291."@en;
+    schema:description "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."@en;
     schema:geo :place-hongshan-pagoda-wuchang-wuhan-point;
     schema:sameAs <http://www.wikidata.org/entity/Q15942324>;
     rdfs:seeAlso <https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%B1%B1%E5%AE%9D%E5%A1%94>, <https://en.wikipedia.org/wiki/Baotong_Temple>.
 :place-hongshan-pagoda-wuchang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.536;
-    schema:longitude 114.3363.
+    schema:longitude 114.3363;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-temple-of-the-eastern-peak-wuhan a schema:Place;
     schema:name "Temple of the Eastern Peak, Wuhan"@en;
-    schema:description "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."@en;
+    schema:description "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."@en;
     schema:geo :place-temple-of-the-eastern-peak-wuhan-point;
     rdfs:seeAlso <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>.
 :place-temple-of-the-eastern-peak-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.55;
-    schema:longitude 114.31.
+    schema:longitude 114.31;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-german-consulate-hankou-wuhan a schema:Place;
     schema:name "German consulate, Hankou (Wuhan)"@en;
     schema:description "Built from 1904 to 1905, so photographed later. The building still stands."@en;
@@ -228,7 +255,8 @@
     rdfs:seeAlso <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>.
 :place-houhu-lakes-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.61;
-    schema:longitude 114.28.
+    schema:longitude 114.28;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-tombs-of-the-northern-song-emperors-gongyi a schema:Place;
     schema:name "Tombs of the Northern Song emperors, Gongyi"@en;
     schema:description "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."@en;
@@ -254,7 +282,8 @@
     rdfs:seeAlso <https://en.wikipedia.org/wiki/Hankou>.
 :place-shopping-street-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.58;
-    schema:longitude 114.29.
+    schema:longitude 114.29;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-russian-municipal-council-and-police-hankou-wuhan a schema:Place;
     schema:name "Russian municipal council and police, Hankou (Wuhan)"@en;
     schema:description "Built in 1902 on the corner of today's Shengli Street and Lihuangpi Road. No longer standing."@en;
@@ -262,7 +291,8 @@
     rdfs:seeAlso <http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1091/category_id/417107.html>, <https://www.sohu.com/a/768284619_121123867>.
 :place-russian-municipal-council-and-police-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5905;
-    schema:longitude 114.2935.
+    schema:longitude 114.2935;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-jingjie-tang-home-for-widows-hanyang-wuhan a schema:Place;
     schema:name "Jingjie Tang, home for widows, Hanyang (Wuhan)"@en;
     schema:description "Founded in 1866 by the prefect Zhong Qianjun at the east gate of Hanyang, according to the district gazetteer. The outer couplet on the arch matches a pillar that was found there. No longer standing, the place on the map is approximate."@en;
@@ -270,7 +300,8 @@
     rdfs:seeAlso <http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1113/category_id/435522.html>, <https://wapbaike.baidu.com/tashuo/browse/content?id=caaff993d6061488ab7394e7>.
 :place-jingjie-tang-home-for-widows-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.55;
-    schema:longitude 114.275.
+    schema:longitude 114.275;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-guiyuan-temple-hanyang-wuhan a schema:Place;
     schema:name "Guiyuan temple, Hanyang (Wuhan)"@en;
     schema:description "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."@en;
@@ -279,7 +310,8 @@
     rdfs:seeAlso <https://en.wikipedia.org/wiki/Guiyuan_Temple>, <https://commons.wikimedia.org/wiki/File:Guiyuan_Temple_Wuhan3.jpg>, <https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10159964655).jpg>.
 :place-guiyuan-temple-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5481;
-    schema:longitude 114.2547.
+    schema:longitude 114.2547;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-race-course-hankow-race-club-hankou-wuhan a schema:Place;
     schema:name "Race course, Hankow Race Club, Hankou (Wuhan)"@en;
     schema:description "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."@en;
@@ -295,7 +327,8 @@
     rdfs:seeAlso <https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg>.
 :place-road-to-the-race-course-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.6057;
-    schema:longitude 114.2961.
+    schema:longitude 114.2961;
+    dwc:coordinateUncertaintyInMeters 250.
 :place-banque-de-l-indochine-hankou-wuhan a schema:Place;
     schema:name "Banque de l'Indochine, Hankou (Wuhan)"@en;
     schema:description "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."@en;
@@ -303,7 +336,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
 :place-banque-de-l-indochine-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5915;
-    schema:longitude 114.2981.
+    schema:longitude 114.2981;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-house-of-panoff-hankou-wuhan a schema:Place;
     schema:name "House of Panoff, Hankou (Wuhan)"@en;
     schema:description "House of the Russian merchant J.K. Panoff on the river front of the Russian concession, later rented by the American consulate. The building still stands."@en;
@@ -311,7 +345,8 @@
     rdfs:seeAlso <https://biblio.ugent.be/publication/8687556>, <https://www.sohu.com/a/768284619_121123867>.
 :place-house-of-panoff-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5912;
-    schema:longitude 114.2978.
+    schema:longitude 114.2978;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-russian-consulate-hankou-wuhan a schema:Place;
     schema:name "Russian consulate, Hankou (Wuhan)"@en;
     schema:description "Built in 1902 or 1903 (the sources differ). The building still stands, with floors added."@en;
@@ -327,7 +362,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>, <https://biblio.ugent.be/publication/8687556>.
 :place-the-bund-british-concession-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5795;
-    schema:longitude 114.2928.
+    schema:longitude 114.2928;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-yokohama-specie-bank-hankou-wuhan a schema:Place;
     schema:name "Yokohama Specie Bank, Hankou (Wuhan)"@en;
     schema:description "First branch building of the Japanese bank, on the Bund at the corner of today's Nanjing Road. The place on the map is approximate."@en;
@@ -342,35 +378,40 @@
     schema:geo :place-the-bund-seen-from-the-river-hankou-wuhan-point.
 :place-the-bund-seen-from-the-river-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5813;
-    schema:longitude 114.2931.
+    schema:longitude 114.2931;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-river-bank-below-the-bund-hankou-wuhan a schema:Place;
     schema:name "River bank below the Bund, Hankou (Wuhan)"@en;
     schema:description "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."@en;
     schema:geo :place-river-bank-below-the-bund-hankou-wuhan-point.
 :place-river-bank-below-the-bund-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5839;
-    schema:longitude 114.294.
+    schema:longitude 114.294;
+    dwc:coordinateUncertaintyInMeters 600.
 :place-river-bank-british-concession-hankou-wuhan a schema:Place;
     schema:name "River bank, British concession, Hankou (Wuhan)"@en;
     schema:description "Looks north. The house with the shutters is the second house of BIB.GLAS.010696: a side with shuttered windows, one arch at the corner and a row of arches along the river."@en;
     schema:geo :place-river-bank-british-concession-hankou-wuhan-point.
 :place-river-bank-british-concession-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5802;
-    schema:longitude 114.2927.
+    schema:longitude 114.2927;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-river-bank-near-the-yokohama-specie-bank-hankou-wuhan a schema:Place;
     schema:name "River bank near the Yokohama Specie Bank, Hankou (Wuhan)"@en;
     schema:description "Probably here: the house with the columns looks like the tall house to the north of the bank on BIB.GLAS.010606."@en;
     schema:geo :place-river-bank-near-the-yokohama-specie-bank-hankou-wuhan-point.
 :place-river-bank-near-the-yokohama-specie-bank-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5825;
-    schema:longitude 114.2934.
+    schema:longitude 114.2934;
+    dwc:coordinateUncertaintyInMeters 250.
 :place-river-bank-looking-south-hankou-wuhan a schema:Place;
     schema:name "River bank, looking south, Hankou (Wuhan)"@en;
     schema:description "The row of houses of BIB.GLAS.010606 from the other side: the house with seven arches in front, the pointed gables of the Yokohama Specie Bank far away."@en;
     schema:geo :place-river-bank-looking-south-hankou-wuhan-point.
 :place-river-bank-looking-south-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5855;
-    schema:longitude 114.2947.
+    schema:longitude 114.2947;
+    dwc:coordinateUncertaintyInMeters 250.
 :place-old-custom-house-hankou-wuhan a schema:Place;
     schema:name "Old Custom House, Hankou (Wuhan)"@en;
     schema:description "Very probably this building, recognized on a photograph of November 1911, beside the Imperial Post Office. The map of 1915 prints the post office here, but the Custom House about 300 m to the south."@en;
@@ -378,7 +419,8 @@
     rdfs:seeAlso <https://www.hpcbristol.sjtu.edu.cn/visual/WS01-099>.
 :place-old-custom-house-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5787;
-    schema:longitude 114.29.
+    schema:longitude 114.29;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-melchers-co-hankou-wuhan a schema:Place;
     schema:name "Melchers & Co., Hankou (Wuhan)"@en;
     schema:description "A map of 1909 gives this place on the Bund, near today's Qingdao Road, to the German trading house Melchers (美最时). The place on the map is approximate."@en;
@@ -386,7 +428,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
 :place-melchers-co-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5829;
-    schema:longitude 114.2944.
+    schema:longitude 114.2944;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-british-consulate-hankou-wuhan a schema:Place;
     schema:name "British consulate, Hankou (Wuhan)"@en;
     schema:description "On the Bund near today's Tianjin Road. The place on the map is approximate."@en;
@@ -402,7 +445,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
 :place-corner-of-lihuangpi-road-and-dongting-street-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5897;
-    schema:longitude 114.295.
+    schema:longitude 114.295;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-french-club-hankou-wuhan a schema:Place;
     schema:name "French Club, Hankou (Wuhan)"@en;
     schema:description "Founded in 1899, in the French concession, at the corner of today's Shengli Street and Chezhan Road."@en;
@@ -410,7 +454,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
 :place-french-club-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5922;
-    schema:longitude 114.2951.
+    schema:longitude 114.2951;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-office-of-the-beijing-hankou-railway-hankou-wuhan a schema:Place;
     schema:name "Office of the Beijing-Hankou railway, Hankou (Wuhan)"@en;
     schema:description "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."@en;
@@ -418,7 +463,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
 :place-office-of-the-beijing-hankou-railway-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5925;
-    schema:longitude 114.2954.
+    schema:longitude 114.2954;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-river-street-french-concession-hankou-wuhan a schema:Place;
     schema:name "River street, French concession, Hankou (Wuhan)"@en;
     schema:description "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate."@en;
@@ -426,7 +472,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
 :place-river-street-french-concession-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5928;
-    schema:longitude 114.2988.
+    schema:longitude 114.2988;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-river-bank-german-concession-hankou-wuhan a schema:Place;
     schema:name "River bank, German concession, Hankou (Wuhan)"@en;
     schema:description "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession."@en;
@@ -434,7 +481,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
 :place-river-bank-german-concession-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5944;
-    schema:longitude 114.3.
+    schema:longitude 114.3;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-river-street-german-concession-hankou-wuhan a schema:Place;
     schema:name "River street, German concession, Hankou (Wuhan)"@en;
     schema:description "Between today's Siwei Road and Liuhe Road. The Belgian consulate rented one of these houses for some time, others served as consulates of the Netherlands, the United States and Italy. Destroyed by American bombs in December 1944. The place on the map is approximate."@en;
@@ -442,7 +490,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
 :place-river-street-german-concession-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.6005;
-    schema:longitude 114.3035.
+    schema:longitude 114.3035;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-open-ground-near-sandeli-hankou-wuhan a schema:Place;
     schema:name "Open ground near Sandeli, Hankou (Wuhan)"@en;
     schema:description "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."@en;
@@ -450,7 +499,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
 :place-open-ground-near-sandeli-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5945;
-    schema:longitude 114.2946.
+    schema:longitude 114.2946;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-gaogong-bridge-hanyang-wuhan a schema:Place;
     schema:name "Gaogong bridge, Hanyang (Wuhan)"@en;
     schema:description "Bridge on the Gaogong dike, the way from Hanyang to the ferry to Hankou. The dike was at today's Nan'anzui. No longer standing, the place on the map is approximate."@en;
@@ -458,7 +508,8 @@
     rdfs:seeAlso <http://hbwh.wenming.cn/sense_wh/202310/t20231019_8291529.html>.
 :place-gaogong-bridge-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.563;
-    schema:longitude 114.282.
+    schema:longitude 114.282;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-xiangxiang-landing-hanyang-wuhan a schema:Place;
     schema:name "Xiangxiang landing, Hanyang (Wuhan)"@en;
     schema:description "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."@en;
@@ -466,7 +517,8 @@
     rdfs:seeAlso <https://blog.sina.com.cn/s/blog_4945b4f80102vjdb.html>.
 :place-xiangxiang-landing-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5602;
-    schema:longitude 114.2805.
+    schema:longitude 114.2805;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-guqin-terrace-hanyang-wuhan a schema:Place;
     schema:name "Guqin Terrace, Hanyang (Wuhan)"@en;
     schema:description "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."@en;
@@ -483,7 +535,8 @@
     rdfs:seeAlso <https://www.sohu.com/a/715784655_121123867>.
 :place-prefecture-office-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5388;
-    schema:longitude 114.2635.
+    schema:longitude 114.2635;
+    dwc:coordinateUncertaintyInMeters 400.
 :place-temple-of-confucius-hanyang-wuhan a schema:Place;
     schema:name "Temple of Confucius, Hanyang (Wuhan)"@en;
     schema:description "漢陽府文廟. Perhaps: the Chinese book on these photographs names this temple, and the shrine and the bridge belong to a temple of Confucius. Nothing in the picture names the town."@en;
@@ -491,7 +544,24 @@
     rdfs:seeAlso <https://www.sohu.com/a/715784655_121123867>.
 :place-temple-of-confucius-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5385;
-    schema:longitude 114.2709.
+    schema:longitude 114.2709;
+    dwc:coordinateUncertaintyInMeters 400.
+:place-bend-of-the-han-hanyang-wuhan a schema:Place;
+    schema:name "Bend of the Han, Hanyang (Wuhan)"@en;
+    schema:description "The note on the original plate says \"Le coude du Han en face des aciéries\", the bend of the Han opposite the steelworks. Tortoise Hill is in the background. The place on the map is approximate."@en;
+    schema:geo :place-bend-of-the-han-hanyang-wuhan-point.
+:place-bend-of-the-han-hanyang-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5687;
+    schema:longitude 114.2776;
+    dwc:coordinateUncertaintyInMeters 400.
+:place-monuments-to-widows-wuchang-wuhan a schema:Place;
+    schema:name "Monuments to widows, Wuchang (Wuhan)"@en;
+    schema:description "The note on the original plate says \"Monuments de veuves sur la route de la pagode\". The Hongshan pagoda is on the hill at the right. The place on the map is approximate."@en;
+    schema:geo :place-monuments-to-widows-wuchang-wuhan-point.
+:place-monuments-to-widows-wuchang-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5385;
+    schema:longitude 114.3307;
+    dwc:coordinateUncertaintyInMeters 400.
 :photograph-BIB.FOT.006029 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -518,6 +588,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-near-the-yokohama-specie-bank-hankou-wuhan;
     schema:workExample :BIB.FOT.006030, :BIB.GLAS.010799, :BIB.GLAS.010296.
+:photograph-BIB.FOT.006030-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006030;
+    oa:hasBody :place-river-bank-near-the-yokohama-specie-bank-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006030 a schema:VisualArtwork;
     schema:name "BIB.FOT.006030";
     schema:identifier "BIB.FOT.006030", "archive.ugent.be:29D23E48-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794381";
@@ -581,6 +657,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006033, :BIB.GLAS.010880.
+:photograph-BIB.FOT.006033-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006033;
+    oa:hasBody :place-river-bank-below-the-bund-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006033 a schema:VisualArtwork;
     schema:name "BIB.FOT.006033";
     schema:identifier "BIB.FOT.006033", "archive.ugent.be:2E1647B0-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794384";
@@ -624,6 +706,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006035, :BIB.GLAS.010875.
+:photograph-BIB.FOT.006035-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006035;
+    oa:hasBody :place-river-bank-below-the-bund-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006035 a schema:VisualArtwork;
     schema:name "BIB.FOT.006035";
     schema:identifier "BIB.FOT.006035", "archive.ugent.be:2BA3F25C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794386";
@@ -645,6 +733,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-british-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006036, :BIB.GLAS.010803, :BIB.GLAS.010289.
+:photograph-BIB.FOT.006036-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006036;
+    oa:hasBody :place-river-bank-british-concession-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006036 a schema:VisualArtwork;
     schema:name "BIB.FOT.006036";
     schema:identifier "BIB.FOT.006036", "archive.ugent.be:2C643AEE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794387";
@@ -667,6 +761,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-british-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006037, :BIB.GLAS.010798, :BIB.GLAS.010293.
+:photograph-BIB.FOT.006037-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006037;
+    oa:hasBody :place-river-bank-british-concession-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006037 a schema:VisualArtwork;
     schema:name "BIB.FOT.006037";
     schema:identifier "BIB.FOT.006037", "archive.ugent.be:2EF039CA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794388";
@@ -689,6 +789,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006038, :BIB.GLAS.010881.
+:photograph-BIB.FOT.006038-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006038;
+    oa:hasBody :place-river-bank-below-the-bund-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006038 a schema:VisualArtwork;
     schema:name "BIB.FOT.006038";
     schema:identifier "BIB.FOT.006038", "archive.ugent.be:2D252F1A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794389";
@@ -730,6 +836,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006040, :BIB.GLAS.010820, :BIB.GLAS.010282.
+:photograph-BIB.FOT.006040-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006040;
+    oa:hasBody :place-river-bank-below-the-bund-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006040 a schema:VisualArtwork;
     schema:name "BIB.FOT.006040";
     schema:identifier "BIB.FOT.006040", "archive.ugent.be:346477C2-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794391";
@@ -752,6 +864,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-looking-south-hankou-wuhan;
     schema:workExample :BIB.FOT.006041, :BIB.GLAS.010819, :BIB.GLAS.010136.
+:photograph-BIB.FOT.006041-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006041;
+    oa:hasBody :place-river-bank-looking-south-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006041 a schema:VisualArtwork;
     schema:name "BIB.FOT.006041";
     schema:identifier "BIB.FOT.006041", "archive.ugent.be:2FBB15B4-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794392";
@@ -774,6 +892,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006042, :BIB.GLAS.010802, :BIB.GLAS.010135.
+:photograph-BIB.FOT.006042-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006042;
+    oa:hasBody :place-river-bank-below-the-bund-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006042 a schema:VisualArtwork;
     schema:name "BIB.FOT.006042";
     schema:identifier "BIB.FOT.006042", "archive.ugent.be:35384B2E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794393";
@@ -1004,6 +1128,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-dazhimen-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006050, :BIB.GLAS.010693.
+:photograph-BIB.FOT.006050-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006050;
+    oa:hasBody :place-dazhimen-station-hankou-wuhan;
+    :certainty :proven.
 :BIB.FOT.006050 a schema:VisualArtwork;
     schema:name "BIB.FOT.006050";
     schema:identifier "BIB.FOT.006050", "archive.ugent.be:37AA4772-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794401";
@@ -1353,6 +1483,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
     schema:workExample :BIB.FOT.006061, :BIB.GLAS.010098, :BIB.GLAS.010520.
+:photograph-BIB.FOT.006061-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006061;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006061 a schema:VisualArtwork;
     schema:name "BIB.FOT.006061";
     schema:identifier "BIB.FOT.006061", "archive.ugent.be:3FB90E6C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794412";
@@ -1384,6 +1520,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
     schema:workExample :BIB.FOT.006062, :BIB.GLAS.010099, :BIB.GLAS.010529.
+:photograph-BIB.FOT.006062-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006062;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006062 a schema:VisualArtwork;
     schema:name "BIB.FOT.006062";
     schema:identifier "BIB.FOT.006062", "archive.ugent.be:40619780-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794413";
@@ -1406,6 +1548,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
     schema:workExample :BIB.FOT.006063, :BIB.GLAS.010522.
+:photograph-BIB.FOT.006063-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006063;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006063 a schema:VisualArtwork;
     schema:name "BIB.FOT.006063";
     schema:identifier "BIB.FOT.006063", "archive.ugent.be:41071AFC-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794414";
@@ -1451,6 +1599,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
     schema:workExample :BIB.FOT.006064, :BIB.GLAS.010100, :BIB.GLAS.010531.
+:photograph-BIB.FOT.006064-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006064;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006064 a schema:VisualArtwork;
     schema:name "BIB.FOT.006064";
     schema:identifier "BIB.FOT.006064", "archive.ugent.be:42F8F128-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794415";
@@ -1512,6 +1666,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
     schema:workExample :BIB.FOT.006065, :BIB.GLAS.010101, :BIB.GLAS.010527.
+:photograph-BIB.FOT.006065-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006065;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006065 a schema:VisualArtwork;
     schema:name "BIB.FOT.006065";
     schema:identifier "BIB.FOT.006065", "archive.ugent.be:41BE4434-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794416";
@@ -1558,6 +1718,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
     schema:workExample :BIB.FOT.006066.
+:photograph-BIB.FOT.006066-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006066;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006066 a schema:VisualArtwork;
     schema:name "BIB.FOT.006066";
     schema:identifier "BIB.FOT.006066", "archive.ugent.be:4441AC1E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794417";
@@ -1599,6 +1765,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
     schema:workExample :BIB.FOT.006068, :BIB.GLAS.010107, :BIB.GLAS.010524.
+:photograph-BIB.FOT.006068-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006068;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006068 a schema:VisualArtwork;
     schema:name "BIB.FOT.006068";
     schema:identifier "BIB.FOT.006068", "archive.ugent.be:47E3F12E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794419";
@@ -1690,6 +1862,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
     schema:workExample :BIB.FOT.006069, :BIB.GLAS.010096, :BIB.GLAS.010533.
+:photograph-BIB.FOT.006069-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006069;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006069 a schema:VisualArtwork;
     schema:name "BIB.FOT.006069";
     schema:identifier "BIB.FOT.006069", "archive.ugent.be:492EE6B0-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794420";
@@ -1736,6 +1914,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
     schema:workExample :BIB.FOT.006070, :BIB.GLAS.010523.
+:photograph-BIB.FOT.006070-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006070;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006070 a schema:VisualArtwork;
     schema:name "BIB.FOT.006070";
     schema:identifier "BIB.FOT.006070", "archive.ugent.be:455B691E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794421";
@@ -2169,6 +2353,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006085, :BIB.GLAS.010764, :BIB.GLAS.010095, :BIB.GLAS.010387.
+:photograph-BIB.FOT.006085-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006085;
+    oa:hasBody :place-army-camp-near-jiang-an-station-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006085 a schema:VisualArtwork;
     schema:name "BIB.FOT.006085";
     schema:identifier "BIB.FOT.006085", "archive.ugent.be:52417CFE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794436";
@@ -2200,6 +2390,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006086, :BIB.GLAS.010396.
+:photograph-BIB.FOT.006086-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006086;
+    oa:hasBody :place-army-camp-near-jiang-an-station-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006086 a schema:VisualArtwork;
     schema:name "BIB.FOT.006086";
     schema:identifier "BIB.FOT.006086", "archive.ugent.be:52FCC3F6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794437";
@@ -2259,6 +2455,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006088, :BIB.GLAS.010388.
+:photograph-BIB.FOT.006088-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006088;
+    oa:hasBody :place-army-camp-near-jiang-an-station-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006088 a schema:VisualArtwork;
     schema:name "BIB.FOT.006088";
     schema:identifier "BIB.FOT.006088", "archive.ugent.be:5595DA76-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794439";
@@ -2290,6 +2492,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006089, :BIB.GLAS.010762, :BIB.GLAS.010390.
+:photograph-BIB.FOT.006089-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006089;
+    oa:hasBody :place-army-camp-near-jiang-an-station-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006089 a schema:VisualArtwork;
     schema:name "BIB.FOT.006089";
     schema:identifier "BIB.FOT.006089", "archive.ugent.be:54634828-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794440";
@@ -2350,6 +2558,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006091, :BIB.GLAS.010392.
+:photograph-BIB.FOT.006091-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006091;
+    oa:hasBody :place-army-camp-near-jiang-an-station-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006091 a schema:VisualArtwork;
     schema:name "BIB.FOT.006091";
     schema:identifier "BIB.FOT.006091", "archive.ugent.be:5105B77E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794442";
@@ -2381,6 +2595,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006092, :BIB.GLAS.010763, :BIB.GLAS.010389.
+:photograph-BIB.FOT.006092-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006092;
+    oa:hasBody :place-army-camp-near-jiang-an-station-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006092 a schema:VisualArtwork;
     schema:name "BIB.FOT.006092";
     schema:identifier "BIB.FOT.006092", "archive.ugent.be:5626C838-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794443";
@@ -2412,6 +2632,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006093, :BIB.GLAS.010761, :BIB.GLAS.010391.
+:photograph-BIB.FOT.006093-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006093;
+    oa:hasBody :place-army-camp-near-jiang-an-station-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006093 a schema:VisualArtwork;
     schema:name "BIB.FOT.006093";
     schema:identifier "BIB.FOT.006093", "archive.ugent.be:5A02D988-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794444";
@@ -2443,6 +2669,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-army-camp-near-jiang-an-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006094, :BIB.GLAS.010774, :BIB.GLAS.010152, :BIB.GLAS.010393.
+:photograph-BIB.FOT.006094-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006094;
+    oa:hasBody :place-army-camp-near-jiang-an-station-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006094 a schema:VisualArtwork;
     schema:name "BIB.FOT.006094";
     schema:identifier "BIB.FOT.006094", "archive.ugent.be:58AF7CDA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794445";
@@ -2540,6 +2772,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006097, :BIB.GLAS.010751, :BIB.GLAS.010411.
+:photograph-BIB.FOT.006097-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006097;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006097 a schema:VisualArtwork;
     schema:name "BIB.FOT.006097";
     schema:identifier "BIB.FOT.006097", "archive.ugent.be:59502BEE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794448";
@@ -2571,6 +2809,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006098, :BIB.GLAS.010734, :BIB.GLAS.010147, :BIB.GLAS.010415.
+:photograph-BIB.FOT.006098-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006098;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006098 a schema:VisualArtwork;
     schema:name "BIB.FOT.006098";
     schema:identifier "BIB.FOT.006098", "archive.ugent.be:576817B0-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794449";
@@ -2601,6 +2845,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-road-to-the-race-course-hankou-wuhan;
     schema:workExample :BIB.FOT.006099, :BIB.GLAS.010846.
+:photograph-BIB.FOT.006099-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006099;
+    oa:hasBody :place-road-to-the-race-course-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006099 a schema:VisualArtwork;
     schema:name "BIB.FOT.006099";
     schema:identifier "BIB.FOT.006099", "archive.ugent.be:5801BD2A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794450";
@@ -2632,6 +2882,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006100, :BIB.GLAS.010847.
+:photograph-BIB.FOT.006100-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006100;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006100 a schema:VisualArtwork;
     schema:name "BIB.FOT.006100";
     schema:identifier "BIB.FOT.006100", "archive.ugent.be:5B3ACB62-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794451";
@@ -2683,6 +2939,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006102, :BIB.GLAS.010735, :BIB.GLAS.010414.
+:photograph-BIB.FOT.006102-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006102;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006102 a schema:VisualArtwork;
     schema:name "BIB.FOT.006102";
     schema:identifier "BIB.FOT.006102", "archive.ugent.be:602A4788-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794453";
@@ -2728,6 +2990,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006103, :BIB.GLAS.010148, :BIB.GLAS.010412.
+:photograph-BIB.FOT.006103-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006103;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006103 a schema:VisualArtwork;
     schema:name "BIB.FOT.006103";
     schema:identifier "BIB.FOT.006103", "archive.ugent.be:60C387CC-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794454";
@@ -2759,6 +3027,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006104, :BIB.GLAS.010743, :BIB.GLAS.010116, :BIB.GLAS.010145, :BIB.GLAS.010410.
+:photograph-BIB.FOT.006104-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006104;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006104 a schema:VisualArtwork;
     schema:name "BIB.FOT.006104";
     schema:identifier "BIB.FOT.006104", "archive.ugent.be:5EF682AA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794455";
@@ -2804,6 +3078,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006105, :BIB.GLAS.010418.
+:photograph-BIB.FOT.006105-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006105;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006105 a schema:VisualArtwork;
     schema:name "BIB.FOT.006105";
     schema:identifier "BIB.FOT.006105", "archive.ugent.be:61570A6A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794456";
@@ -2825,6 +3105,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006106, :BIB.GLAS.010417.
+:photograph-BIB.FOT.006106-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006106;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006106 a schema:VisualArtwork;
     schema:name "BIB.FOT.006106";
     schema:identifier "BIB.FOT.006106", "archive.ugent.be:5C5B80AE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794457";
@@ -2846,6 +3132,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-road-to-the-race-course-hankou-wuhan;
     schema:workExample :BIB.FOT.006107, :BIB.GLAS.010848.
+:photograph-BIB.FOT.006107-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006107;
+    oa:hasBody :place-road-to-the-race-course-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006107 a schema:VisualArtwork;
     schema:name "BIB.FOT.006107";
     schema:identifier "BIB.FOT.006107", "archive.ugent.be:5CEFE9B0-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794458";
@@ -3205,6 +3497,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-wushengmiao-wharf-hankou-wuhan;
     schema:workExample :BIB.FOT.006120, :BIB.GLAS.010133, :BIB.GLAS.010538.
+:photograph-BIB.FOT.006120-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006120;
+    oa:hasBody :place-wushengmiao-wharf-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006120 a schema:VisualArtwork;
     schema:name "BIB.FOT.006120";
     schema:identifier "BIB.FOT.006120", "archive.ugent.be:694DBD86-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794471";
@@ -3529,6 +3827,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-jijiazui-wharf-hankou-wuhan;
     schema:workExample :BIB.FOT.006133, :BIB.GLAS.010797, :BIB.GLAS.010086.
+:photograph-BIB.FOT.006133-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006133;
+    oa:hasBody :place-jijiazui-wharf-hankou-wuhan;
+    :certainty :proven.
 :BIB.FOT.006133 a schema:VisualArtwork;
     schema:name "BIB.FOT.006133";
     schema:identifier "BIB.FOT.006133", "archive.ugent.be:708F7D96-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794484";
@@ -3766,6 +4070,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-dragon-king-temple-landing-hankou-wuhan;
     schema:workExample :BIB.FOT.006141, :BIB.GLAS.010721, :BIB.GLAS.010366.
+:photograph-BIB.FOT.006141-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006141;
+    oa:hasBody :place-dragon-king-temple-landing-hankou-wuhan;
+    :certainty :proven.
 :BIB.FOT.006141 a schema:VisualArtwork;
     schema:name "BIB.FOT.006141";
     schema:identifier "BIB.FOT.006141", "archive.ugent.be:755D05C8-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794492";
@@ -3852,7 +4162,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-bend-of-the-han-hanyang-wuhan;
     schema:workExample :BIB.FOT.006144, :BIB.GLAS.010608, :BIB.GLAS.010044.
+:photograph-BIB.FOT.006144-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006144;
+    oa:hasBody :place-bend-of-the-han-hanyang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006144 a schema:VisualArtwork;
     schema:name "BIB.FOT.006144";
     schema:identifier "BIB.FOT.006144", "archive.ugent.be:761BEB82-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794495";
@@ -3875,6 +4192,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-house-of-panoff-hankou-wuhan;
     schema:workExample :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.GLAS.010141.
+:photograph-BIB.FOT.006145-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006145;
+    oa:hasBody :place-house-of-panoff-hankou-wuhan;
+    :certainty :proven.
 :BIB.FOT.006145 a schema:VisualArtwork;
     schema:name "BIB.FOT.006145";
     schema:identifier "BIB.FOT.006145", "archive.ugent.be:7740A7C8-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794496";
@@ -3906,6 +4229,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-banque-de-l-indochine-hankou-wuhan;
     schema:workExample :BIB.FOT.006146, :BIB.GLAS.010641, :BIB.GLAS.010123.
+:photograph-BIB.FOT.006146-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006146;
+    oa:hasBody :place-banque-de-l-indochine-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006146 a schema:VisualArtwork;
     schema:name "BIB.FOT.006146";
     schema:identifier "BIB.FOT.006146", "archive.ugent.be:788884E8-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794497";
@@ -3937,6 +4266,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-street-german-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006147, :BIB.GLAS.010142, :BIB.GLAS.010382.
+:photograph-BIB.FOT.006147-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006147;
+    oa:hasBody :place-river-street-german-concession-hankou-wuhan;
+    :certainty :proven.
 :BIB.FOT.006147 a schema:VisualArtwork;
     schema:name "BIB.FOT.006147";
     schema:identifier "BIB.FOT.006147", "archive.ugent.be:7C4C599C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794498";
@@ -3968,6 +4303,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-melchers-co-hankou-wuhan;
     schema:workExample :BIB.FOT.006148, :BIB.GLAS.010850.
+:photograph-BIB.FOT.006148-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006148;
+    oa:hasBody :place-melchers-co-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006148 a schema:VisualArtwork;
     schema:name "BIB.FOT.006148";
     schema:identifier "BIB.FOT.006148", "archive.ugent.be:7D92EB68-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794499";
@@ -3998,6 +4339,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-views-from-tortoise-hill-hanyang-wuhan;
     schema:workExample :BIB.FOT.006149, :BIB.GLAS.010604, :BIB.GLAS.010036.
+:photograph-BIB.FOT.006149-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006149;
+    oa:hasBody :place-views-from-tortoise-hill-hanyang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006149 a schema:VisualArtwork;
     schema:name "BIB.FOT.006149";
     schema:identifier "BIB.FOT.006149", "archive.ugent.be:7E3C2520-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794500";
@@ -4020,6 +4367,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-the-bund-seen-from-the-river-hankou-wuhan;
     schema:workExample :BIB.FOT.006150, :BIB.GLAS.010606, :BIB.GLAS.010143.
+:photograph-BIB.FOT.006150-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006150;
+    oa:hasBody :place-the-bund-seen-from-the-river-hankou-wuhan;
+    :certainty :proven.
 :BIB.FOT.006150 a schema:VisualArtwork;
     schema:name "BIB.FOT.006150";
     schema:identifier "BIB.FOT.006150", "archive.ugent.be:7ED5185C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794501";
@@ -4063,6 +4416,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-banque-de-l-indochine-hankou-wuhan;
     schema:workExample :BIB.FOT.006152, :BIB.GLAS.010752, :BIB.GLAS.010379.
+:photograph-BIB.FOT.006152-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006152;
+    oa:hasBody :place-banque-de-l-indochine-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006152 a schema:VisualArtwork;
     schema:name "BIB.FOT.006152";
     schema:identifier "BIB.FOT.006152", "archive.ugent.be:7A901210-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794503";
@@ -4094,6 +4453,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-views-from-tortoise-hill-hanyang-wuhan;
     schema:workExample :BIB.FOT.006153, :BIB.GLAS.010602, :BIB.GLAS.010048.
+:photograph-BIB.FOT.006153-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006153;
+    oa:hasBody :place-views-from-tortoise-hill-hanyang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006153 a schema:VisualArtwork;
     schema:name "BIB.FOT.006153";
     schema:identifier "BIB.FOT.006153", "archive.ugent.be:7CE5F764-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794504";
@@ -4115,6 +4480,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-german-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006154, :BIB.GLAS.010599, :BIB.GLAS.010704.
+:photograph-BIB.FOT.006154-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006154;
+    oa:hasBody :place-river-bank-german-concession-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006154 a schema:VisualArtwork;
     schema:name "BIB.FOT.006154";
     schema:identifier "BIB.FOT.006154", "archive.ugent.be:7B1D559E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794505";
@@ -4145,6 +4516,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-the-bund-seen-from-the-river-hankou-wuhan;
     schema:workExample :BIB.FOT.006155, :BIB.GLAS.010605.
+:photograph-BIB.FOT.006155-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006155;
+    oa:hasBody :place-the-bund-seen-from-the-river-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006155 a schema:VisualArtwork;
     schema:name "BIB.FOT.006155";
     schema:identifier "BIB.FOT.006155", "archive.ugent.be:7BB65E38-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794506";
@@ -4176,6 +4553,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-old-custom-house-hankou-wuhan;
     schema:workExample :BIB.FOT.006156, :BIB.GLAS.010663.
+:photograph-BIB.FOT.006156-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006156;
+    oa:hasBody :place-old-custom-house-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006156 a schema:VisualArtwork;
     schema:name "BIB.FOT.006156";
     schema:identifier "BIB.FOT.006156", "archive.ugent.be:813C851C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794507";
@@ -4198,6 +4581,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
     schema:workExample :BIB.FOT.006157, :BIB.GLAS.010597.
+:photograph-BIB.FOT.006157-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006157;
+    oa:hasBody :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006157 a schema:VisualArtwork;
     schema:name "BIB.FOT.006157";
     schema:identifier "BIB.FOT.006157", "archive.ugent.be:7F7C01A8-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794508";
@@ -4229,6 +4618,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-russian-municipal-council-and-police-hankou-wuhan;
     schema:workExample :BIB.FOT.006158.
+:photograph-BIB.FOT.006158-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006158;
+    oa:hasBody :place-russian-municipal-council-and-police-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006158 a schema:VisualArtwork;
     schema:name "BIB.FOT.006158";
     schema:identifier "BIB.FOT.006158", "archive.ugent.be:81CD0BE6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794509";
@@ -4260,6 +4655,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-russian-consulate-hankou-wuhan;
     schema:workExample :BIB.FOT.006159, :BIB.GLAS.010759, :BIB.GLAS.010381.
+:photograph-BIB.FOT.006159-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006159;
+    oa:hasBody :place-russian-consulate-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006159 a schema:VisualArtwork;
     schema:name "BIB.FOT.006159";
     schema:identifier "BIB.FOT.006159", "archive.ugent.be:82FF3746-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794510";
@@ -4291,6 +4692,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-british-consulate-hankou-wuhan;
     schema:workExample :BIB.FOT.006160, :BIB.GLAS.010636.
+:photograph-BIB.FOT.006160-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006160;
+    oa:hasBody :place-british-consulate-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006160 a schema:VisualArtwork;
     schema:name "BIB.FOT.006160";
     schema:identifier "BIB.FOT.006160", "archive.ugent.be:844D2C0C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794511";
@@ -4322,6 +4729,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-german-consulate-hankou-wuhan;
     schema:workExample :BIB.FOT.006161, :BIB.GLAS.010637.
+:photograph-BIB.FOT.006161-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006161;
+    oa:hasBody :place-german-consulate-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006161 a schema:VisualArtwork;
     schema:name "BIB.FOT.006161";
     schema:identifier "BIB.FOT.006161", "archive.ugent.be:80097A42-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794512";
@@ -4344,6 +4757,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-french-club-hankou-wuhan;
     schema:workExample :BIB.FOT.006162, :BIB.GLAS.010640.
+:photograph-BIB.FOT.006162-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006162;
+    oa:hasBody :place-french-club-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006162 a schema:VisualArtwork;
     schema:name "BIB.FOT.006162";
     schema:identifier "BIB.FOT.006162", "archive.ugent.be:80A3EBC2-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794513";
@@ -4390,6 +4809,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-qingchuan-pavilion-hanyang-wuhan;
     schema:workExample :BIB.FOT.006163, :BIB.GLAS.010603.
+:photograph-BIB.FOT.006163-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006163;
+    oa:hasBody :place-qingchuan-pavilion-hanyang-wuhan;
+    :certainty :supported.
 :BIB.FOT.006163 a schema:VisualArtwork;
     schema:name "BIB.FOT.006163";
     schema:identifier "BIB.FOT.006163", "archive.ugent.be:83AEAD84-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794514";
@@ -4451,6 +4876,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-yokohama-specie-bank-hankou-wuhan;
     schema:workExample :BIB.FOT.006165, :BIB.GLAS.010639, :BIB.GLAS.010139.
+:photograph-BIB.FOT.006165-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006165;
+    oa:hasBody :place-yokohama-specie-bank-hankou-wuhan;
+    :certainty :proven.
 :BIB.FOT.006165 a schema:VisualArtwork;
     schema:name "BIB.FOT.006165";
     schema:identifier "BIB.FOT.006165", "archive.ugent.be:896D872C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794516";
@@ -4482,6 +4913,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-the-bund-british-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006166.
+:photograph-BIB.FOT.006166-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006166;
+    oa:hasBody :place-the-bund-british-concession-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006166 a schema:VisualArtwork;
     schema:name "BIB.FOT.006166";
     schema:identifier "BIB.FOT.006166", "archive.ugent.be:84F0B2AA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794517";
@@ -4513,6 +4950,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-street-french-concession-hankou-wuhan;
     schema:workExample :BIB.FOT.006167, :BIB.GLAS.010598, :BIB.GLAS.010702.
+:photograph-BIB.FOT.006167-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006167;
+    oa:hasBody :place-river-street-french-concession-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006167 a schema:VisualArtwork;
     schema:name "BIB.FOT.006167";
     schema:identifier "BIB.FOT.006167", "archive.ugent.be:8833436A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794518";
@@ -4664,6 +5107,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-huajing-street-hankou-wuhan;
     schema:workExample :BIB.FOT.006172, :BIB.GLAS.010841.
+:photograph-BIB.FOT.006172-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006172;
+    oa:hasBody :place-huajing-street-hankou-wuhan;
+    :certainty :proven.
 :BIB.FOT.006172 a schema:VisualArtwork;
     schema:name "BIB.FOT.006172";
     schema:identifier "BIB.FOT.006172", "archive.ugent.be:8A14A4BC-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794523";
@@ -4776,6 +5225,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-huajing-street-hankou-wuhan;
     schema:workExample :BIB.FOT.006174, :BIB.GLAS.010273, :BIB.GLAS.010431.
+:photograph-BIB.FOT.006174-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006174;
+    oa:hasBody :place-huajing-street-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006174 a schema:VisualArtwork;
     schema:name "BIB.FOT.006174";
     schema:identifier "BIB.FOT.006174", "archive.ugent.be:8AA8BB16-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794525";
@@ -4842,6 +5297,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-open-ground-near-sandeli-hankou-wuhan;
     schema:workExample :BIB.FOT.006176.
+:photograph-BIB.FOT.006176-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006176;
+    oa:hasBody :place-open-ground-near-sandeli-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006176 a schema:VisualArtwork;
     schema:name "BIB.FOT.006176";
     schema:identifier "BIB.FOT.006176", "archive.ugent.be:8C6F7DF4-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794527";
@@ -4986,6 +5447,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-huajing-street-hankou-wuhan;
     schema:workExample :BIB.FOT.006182, :BIB.GLAS.010790, :BIB.GLAS.010275.
+:photograph-BIB.FOT.006182-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006182;
+    oa:hasBody :place-huajing-street-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006182 a schema:VisualArtwork;
     schema:name "BIB.FOT.006182";
     schema:identifier "BIB.FOT.006182", "archive.ugent.be:8FDD552E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794533";
@@ -5752,6 +6219,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-shopping-street-hankou-wuhan;
     schema:workExample :BIB.FOT.006208.
+:photograph-BIB.FOT.006208-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006208;
+    oa:hasBody :place-shopping-street-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006208 a schema:VisualArtwork;
     schema:name "BIB.FOT.006208";
     schema:identifier "BIB.FOT.006208", "archive.ugent.be:9F00692E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794559";
@@ -5971,6 +6444,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tianyige-tower-hankou-wuhan;
     schema:workExample :BIB.FOT.006212, :BIB.GLAS.010895.
+:photograph-BIB.FOT.006212-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006212;
+    oa:hasBody :place-tianyige-tower-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006212 a schema:VisualArtwork;
     schema:name "BIB.FOT.006212";
     schema:identifier "BIB.FOT.006212", "archive.ugent.be:A6586DAC-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794563";
@@ -5993,6 +6472,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-open-ground-near-sandeli-hankou-wuhan;
     schema:workExample :BIB.FOT.006213.
+:photograph-BIB.FOT.006213-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006213;
+    oa:hasBody :place-open-ground-near-sandeli-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006213 a schema:VisualArtwork;
     schema:name "BIB.FOT.006213";
     schema:identifier "BIB.FOT.006213", "archive.ugent.be:A50834C8-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794564";
@@ -6024,6 +6509,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-jijiazui-wharf-hankou-wuhan;
     schema:workExample :BIB.FOT.006214, :BIB.GLAS.010376.
+:photograph-BIB.FOT.006214-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006214;
+    oa:hasBody :place-jijiazui-wharf-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006214 a schema:VisualArtwork;
     schema:name "BIB.FOT.006214";
     schema:identifier "BIB.FOT.006214", "archive.ugent.be:A29D327E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794565";
@@ -6278,6 +6769,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tianyige-tower-hankou-wuhan;
     schema:workExample :BIB.FOT.006216, :BIB.GLAS.010758, :BIB.GLAS.010825, :BIB.GLAS.010093.
+:photograph-BIB.FOT.006216-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006216;
+    oa:hasBody :place-tianyige-tower-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006216 a schema:VisualArtwork;
     schema:name "BIB.FOT.006216";
     schema:identifier "BIB.FOT.006216", "archive.ugent.be:A33023AE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794567";
@@ -6380,7 +6877,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-huajing-street-hankou-wuhan;
     schema:workExample :BIB.FOT.006221, :BIB.GLAS.010806, :BIB.GLAS.010274.
+:photograph-BIB.FOT.006221-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006221;
+    oa:hasBody :place-huajing-street-hankou-wuhan;
+    :certainty :guess.
 :BIB.FOT.006221 a schema:VisualArtwork;
     schema:name "BIB.FOT.006221";
     schema:identifier "BIB.FOT.006221", "archive.ugent.be:A9F7CBF6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794572";
@@ -6472,6 +6976,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-jijiazui-wharf-hankou-wuhan;
     schema:workExample :BIB.FOT.006222, :BIB.GLAS.010084.
+:photograph-BIB.FOT.006222-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006222;
+    oa:hasBody :place-jijiazui-wharf-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006222 a schema:VisualArtwork;
     schema:name "BIB.FOT.006222";
     schema:identifier "BIB.FOT.006222", "archive.ugent.be:A7A77F72-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794573";
@@ -6861,6 +7371,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-longmen-grottoes-near-luoyang;
     schema:workExample :BIB.FOT.006231, :BIB.GLAS.010930.
+:photograph-BIB.FOT.006231-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006231;
+    oa:hasBody :place-longmen-grottoes-near-luoyang;
+    :certainty :supported.
 :BIB.FOT.006231 a schema:VisualArtwork;
     schema:name "BIB.FOT.006231";
     schema:identifier "BIB.FOT.006231", "archive.ugent.be:AF46C44A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794582";
@@ -6892,6 +7408,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-longmen-grottoes-near-luoyang;
     schema:workExample :BIB.FOT.006232, :BIB.GLAS.010929.
+:photograph-BIB.FOT.006232-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006232;
+    oa:hasBody :place-longmen-grottoes-near-luoyang;
+    :certainty :supported.
 :BIB.FOT.006232 a schema:VisualArtwork;
     schema:name "BIB.FOT.006232";
     schema:identifier "BIB.FOT.006232", "archive.ugent.be:B0892122-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794583";
@@ -6936,7 +7458,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006233, :BIB.GLAS.010285, :BIB.GLAS.010484.
+:photograph-BIB.FOT.006233-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006233;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006233 a schema:VisualArtwork;
     schema:name "BIB.FOT.006233";
     schema:identifier "BIB.FOT.006233", "archive.ugent.be:AFE291AE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794584";
@@ -7059,7 +7588,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006239, :BIB.GLAS.010244, :BIB.GLAS.010499.
+:photograph-BIB.FOT.006239-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006239;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006239 a schema:VisualArtwork;
     schema:name "BIB.FOT.006239";
     schema:identifier "BIB.FOT.006239", "archive.ugent.be:B2694206-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794590";
@@ -7080,7 +7616,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006240, :BIB.GLAS.010276, :BIB.GLAS.010482.
+:photograph-BIB.FOT.006240-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006240;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006240 a schema:VisualArtwork;
     schema:name "BIB.FOT.006240";
     schema:identifier "BIB.FOT.006240", "archive.ugent.be:B6486CF8-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794591";
@@ -7102,7 +7645,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324280009161/canvas/13293333690009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006240-description-body-1.
 :BIB.FOT.006240-description-body-1 a oa:TextualBody;
-    rdf:value "Brick gate over a rutted road, probably in or near Luoyang after the text above the arch. A person with a stick, children in padded clothes and a horse stand before it. Iron tools lie for sale on the ground at the right."@en;
+    rdf:value "Brick gate over a rutted road, the gate of a suburb of Kung (Gongxian), east of Luoyang. A person with a stick, children in padded clothes and a horse stand before it. Iron tools lie for sale on the ground at the right."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006240-text-1 a oa:Annotation;
@@ -7245,7 +7788,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006245, :BIB.GLAS.010263, :BIB.GLAS.010477.
+:photograph-BIB.FOT.006245-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006245;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006245 a schema:VisualArtwork;
     schema:name "BIB.FOT.006245";
     schema:identifier "BIB.FOT.006245", "archive.ugent.be:B6EAE500-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794596";
@@ -7267,6 +7817,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-kuixing-tower-near-guanlin-luoyang;
     schema:workExample :BIB.FOT.006246, :BIB.GLAS.010920.
+:photograph-BIB.FOT.006246-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006246;
+    oa:hasBody :place-kuixing-tower-near-guanlin-luoyang;
+    :certainty :guess.
 :BIB.FOT.006246 a schema:VisualArtwork;
     schema:name "BIB.FOT.006246";
     schema:identifier "BIB.FOT.006246", "archive.ugent.be:B83004A4-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794597";
@@ -7310,7 +7866,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006247, :BIB.GLAS.010243, :BIB.GLAS.010495.
+:photograph-BIB.FOT.006247-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006247;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006247 a schema:VisualArtwork;
     schema:name "BIB.FOT.006247";
     schema:identifier "BIB.FOT.006247", "archive.ugent.be:B8C3DD50-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794598";
@@ -7351,7 +7914,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006249, :BIB.GLAS.010253, :BIB.GLAS.010488.
+:photograph-BIB.FOT.006249-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006249;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006249 a schema:VisualArtwork;
     schema:name "BIB.FOT.006249";
     schema:identifier "BIB.FOT.006249", "archive.ugent.be:B9713DEC-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794600";
@@ -7372,7 +7942,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006250, :BIB.GLAS.010249.
+:photograph-BIB.FOT.006250-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006250;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006250 a schema:VisualArtwork;
     schema:name "BIB.FOT.006250";
     schema:identifier "BIB.FOT.006250", "archive.ugent.be:BA46ED7A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794601";
@@ -7547,6 +8124,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-longmen-grottoes-near-luoyang;
     schema:workExample :BIB.FOT.006256, :BIB.GLAS.010931.
+:photograph-BIB.FOT.006256-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006256;
+    oa:hasBody :place-longmen-grottoes-near-luoyang;
+    :certainty :supported.
 :BIB.FOT.006256 a schema:VisualArtwork;
     schema:name "BIB.FOT.006256";
     schema:identifier "BIB.FOT.006256", "archive.ugent.be:C1A64278-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794607";
@@ -7641,6 +8224,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006260, :BIB.GLAS.010504.
+:photograph-BIB.FOT.006260-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006260;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :supported.
 :BIB.FOT.006260 a schema:VisualArtwork;
     schema:name "BIB.FOT.006260";
     schema:identifier "BIB.FOT.006260", "archive.ugent.be:C11A2482-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794611";
@@ -7662,6 +8251,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006261, :BIB.GLAS.010509.
+:photograph-BIB.FOT.006261-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006261;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :supported.
 :BIB.FOT.006261 a schema:VisualArtwork;
     schema:name "BIB.FOT.006261";
     schema:identifier "BIB.FOT.006261", "archive.ugent.be:C22E7D6E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794612";
@@ -7684,6 +8279,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006262, :BIB.GLAS.010237, :BIB.GLAS.010513.
+:photograph-BIB.FOT.006262-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006262;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :proven.
 :BIB.FOT.006262 a schema:VisualArtwork;
     schema:name "BIB.FOT.006262";
     schema:identifier "BIB.FOT.006262", "archive.ugent.be:BF3EFBEC-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794613";
@@ -7706,6 +8307,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006263, :BIB.GLAS.010505.
+:photograph-BIB.FOT.006263-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006263;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :supported.
 :BIB.FOT.006263 a schema:VisualArtwork;
     schema:name "BIB.FOT.006263";
     schema:identifier "BIB.FOT.006263", "archive.ugent.be:C2C54FF0-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794614";
@@ -7728,6 +8335,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006264, :BIB.GLAS.010241, :BIB.GLAS.010507.
+:photograph-BIB.FOT.006264-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006264;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :proven.
 :BIB.FOT.006264 a schema:VisualArtwork;
     schema:name "BIB.FOT.006264";
     schema:identifier "BIB.FOT.006264", "archive.ugent.be:C58127FA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794615";
@@ -7750,6 +8363,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006265, :BIB.GLAS.010240, :BIB.GLAS.010508.
+:photograph-BIB.FOT.006265-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006265;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :proven.
 :BIB.FOT.006265 a schema:VisualArtwork;
     schema:name "BIB.FOT.006265";
     schema:identifier "BIB.FOT.006265", "archive.ugent.be:C60BB91A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794616";
@@ -7772,6 +8391,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006266, :BIB.GLAS.010506.
+:photograph-BIB.FOT.006266-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006266;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :supported.
 :BIB.FOT.006266 a schema:VisualArtwork;
     schema:name "BIB.FOT.006266";
     schema:identifier "BIB.FOT.006266", "archive.ugent.be:C35A622A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794617";
@@ -7794,6 +8419,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006267, :BIB.GLAS.010238, :BIB.GLAS.010503.
+:photograph-BIB.FOT.006267-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006267;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :proven.
 :BIB.FOT.006267 a schema:VisualArtwork;
     schema:name "BIB.FOT.006267";
     schema:identifier "BIB.FOT.006267", "archive.ugent.be:C6A75F46-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794618";
@@ -7816,6 +8447,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006268, :BIB.GLAS.010510.
+:photograph-BIB.FOT.006268-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006268;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :supported.
 :BIB.FOT.006268 a schema:VisualArtwork;
     schema:name "BIB.FOT.006268";
     schema:identifier "BIB.FOT.006268", "archive.ugent.be:C3E4AD22-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794619";
@@ -7838,6 +8475,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006269, :BIB.GLAS.010239, :BIB.GLAS.010502.
+:photograph-BIB.FOT.006269-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006269;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :proven.
 :BIB.FOT.006269 a schema:VisualArtwork;
     schema:name "BIB.FOT.006269";
     schema:identifier "BIB.FOT.006269", "archive.ugent.be:C73033E8-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794620";
@@ -7860,6 +8503,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006270, :BIB.GLAS.010515.
+:photograph-BIB.FOT.006270-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006270;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :supported.
 :BIB.FOT.006270 a schema:VisualArtwork;
     schema:name "BIB.FOT.006270";
     schema:identifier "BIB.FOT.006270", "archive.ugent.be:C46936B4-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794621";
@@ -7880,7 +8529,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006271, :BIB.GLAS.010246, :BIB.GLAS.010455.
+:photograph-BIB.FOT.006271-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006271;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006271 a schema:VisualArtwork;
     schema:name "BIB.FOT.006271";
     schema:identifier "BIB.FOT.006271", "archive.ugent.be:C4FBCE70-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794622";
@@ -8020,7 +8676,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006274, :BIB.GLAS.010262, :BIB.GLAS.010480.
+:photograph-BIB.FOT.006274-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006274;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006274 a schema:VisualArtwork;
     schema:name "BIB.FOT.006274";
     schema:identifier "BIB.FOT.006274", "archive.ugent.be:C8511BF2-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794625";
@@ -8067,6 +8730,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-qiyun-pagoda-white-horse-temple-near-luoyang;
     schema:workExample :BIB.FOT.006275, :BIB.GLAS.010918.
+:photograph-BIB.FOT.006275-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006275;
+    oa:hasBody :place-qiyun-pagoda-white-horse-temple-near-luoyang;
+    :certainty :supported.
 :BIB.FOT.006275 a schema:VisualArtwork;
     schema:name "BIB.FOT.006275";
     schema:identifier "BIB.FOT.006275", "archive.ugent.be:CB41AFA2-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794626";
@@ -8087,7 +8756,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006276, :BIB.GLAS.010261, :BIB.GLAS.010471.
+:photograph-BIB.FOT.006276-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006276;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006276 a schema:VisualArtwork;
     schema:name "BIB.FOT.006276";
     schema:identifier "BIB.FOT.006276", "archive.ugent.be:CBFE3046-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794627";
@@ -8108,7 +8784,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006277, :BIB.GLAS.010236, :BIB.GLAS.010470.
+:photograph-BIB.FOT.006277-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006277;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006277 a schema:VisualArtwork;
     schema:name "BIB.FOT.006277";
     schema:identifier "BIB.FOT.006277", "archive.ugent.be:C8F2DEB0-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794628";
@@ -8190,7 +8873,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006281, :BIB.GLAS.010251, :BIB.GLAS.010491.
+:photograph-BIB.FOT.006281-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006281;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006281 a schema:VisualArtwork;
     schema:name "BIB.FOT.006281";
     schema:identifier "BIB.FOT.006281", "archive.ugent.be:CAB7396C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794632";
@@ -8417,7 +9107,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006290, :BIB.GLAS.010256, :BIB.GLAS.010473.
+:photograph-BIB.FOT.006290-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006290;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006290 a schema:VisualArtwork;
     schema:name "BIB.FOT.006290";
     schema:identifier "BIB.FOT.006290", "archive.ugent.be:CFFFB66A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794641";
@@ -8438,7 +9135,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006291, :BIB.GLAS.010248, :BIB.GLAS.010449.
+:photograph-BIB.FOT.006291-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006291;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006291 a schema:VisualArtwork;
     schema:name "BIB.FOT.006291";
     schema:identifier "BIB.FOT.006291", "archive.ugent.be:D51E2B04-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794642";
@@ -8459,7 +9163,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006292, :BIB.GLAS.010279, :BIB.GLAS.010478.
+:photograph-BIB.FOT.006292-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006292;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006292 a schema:VisualArtwork;
     schema:name "BIB.FOT.006292";
     schema:identifier "BIB.FOT.006292", "archive.ugent.be:D605C6D0-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794643";
@@ -8501,7 +9212,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
     schema:workExample :BIB.FOT.006294, :BIB.GLAS.010257, :BIB.GLAS.010472.
+:photograph-BIB.FOT.006294-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006294;
+    oa:hasBody :place-old-city-of-gongxian-kung-gongyi;
+    :certainty :proven.
 :BIB.FOT.006294 a schema:VisualArtwork;
     schema:name "BIB.FOT.006294";
     schema:identifier "BIB.FOT.006294", "archive.ugent.be:D3693BE6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794645";
@@ -8696,6 +9414,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-lijiazhai-station-henan;
     schema:workExample :BIB.FOT.006303, :BIB.GLAS.010684, :BIB.GLAS.010038.
+:photograph-BIB.FOT.006303-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006303;
+    oa:hasBody :place-lijiazhai-station-henan;
+    :certainty :proven.
 :BIB.FOT.006303 a schema:VisualArtwork;
     schema:name "BIB.FOT.006303";
     schema:identifier "BIB.FOT.006303", "archive.ugent.be:D9869686-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794654";
@@ -8809,6 +9533,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-stupa-at-the-yellow-crane-tower-wuchang-wuhan;
     schema:workExample :BIB.FOT.006308, :BIB.GLAS.010889.
+:photograph-BIB.FOT.006308-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006308;
+    oa:hasBody :place-stupa-at-the-yellow-crane-tower-wuchang-wuhan;
+    :certainty :supported.
 :BIB.FOT.006308 a schema:VisualArtwork;
     schema:name "BIB.FOT.006308";
     schema:identifier "BIB.FOT.006308", "archive.ugent.be:DA31C5E2-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794659";
@@ -8969,6 +9699,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-wuying-pagoda-wuchang-wuhan;
     schema:workExample :BIB.FOT.006312, :BIB.GLAS.010886.
+:photograph-BIB.FOT.006312-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006312;
+    oa:hasBody :place-wuying-pagoda-wuchang-wuhan;
+    :certainty :supported.
 :BIB.FOT.006312 a schema:VisualArtwork;
     schema:name "BIB.FOT.006312";
     schema:identifier "BIB.FOT.006312", "archive.ugent.be:DE7711AC-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794663";
@@ -9011,6 +9747,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-hongshan-pagoda-wuchang-wuhan;
     schema:workExample :BIB.FOT.006314.
+:photograph-BIB.FOT.006314-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006314;
+    oa:hasBody :place-hongshan-pagoda-wuchang-wuhan;
+    :certainty :supported.
 :BIB.FOT.006314 a schema:VisualArtwork;
     schema:name "BIB.FOT.006314";
     schema:identifier "BIB.FOT.006314", "archive.ugent.be:DEFEAB76-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794665";
@@ -9031,7 +9773,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.FOT.006315, :BIB.GLAS.010632, :BIB.GLAS.010110.
+:photograph-BIB.FOT.006315-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006315;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :guess.
 :BIB.FOT.006315 a schema:VisualArtwork;
     schema:name "BIB.FOT.006315";
     schema:identifier "BIB.FOT.006315", "archive.ugent.be:DF91EEEA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794666";
@@ -9173,6 +9922,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.FOT.006318, :BIB.GLAS.010860.
+:photograph-BIB.FOT.006318-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006318;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :supported.
 :BIB.FOT.006318 a schema:VisualArtwork;
     schema:name "BIB.FOT.006318";
     schema:identifier "BIB.FOT.006318", "archive.ugent.be:E3C454B2-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794669";
@@ -9217,7 +9972,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.FOT.006319, :BIB.GLAS.010633, :BIB.GLAS.010106.
+:photograph-BIB.FOT.006319-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006319;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :guess.
 :BIB.FOT.006319 a schema:VisualArtwork;
     schema:name "BIB.FOT.006319";
     schema:identifier "BIB.FOT.006319", "archive.ugent.be:E6DFFFDE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794670";
@@ -9319,6 +10081,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-binyang-gate-wuchang-wuhan;
     schema:workExample :BIB.FOT.006323, :BIB.GLAS.010678.
+:photograph-BIB.FOT.006323-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006323;
+    oa:hasBody :place-binyang-gate-wuchang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006323 a schema:VisualArtwork;
     schema:name "BIB.FOT.006323";
     schema:identifier "BIB.FOT.006323", "archive.ugent.be:E810046C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794674";
@@ -9365,6 +10133,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-hongshan-pagoda-wuchang-wuhan;
     schema:workExample :BIB.FOT.006324.
+:photograph-BIB.FOT.006324-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006324;
+    oa:hasBody :place-hongshan-pagoda-wuchang-wuhan;
+    :certainty :supported.
 :BIB.FOT.006324 a schema:VisualArtwork;
     schema:name "BIB.FOT.006324";
     schema:identifier "BIB.FOT.006324", "archive.ugent.be:E8B850E0-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794675";
@@ -9473,6 +10247,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.FOT.006328, :BIB.GLAS.010858, :BIB.GLAS.010034.
+:photograph-BIB.FOT.006328-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006328;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :proven.
 :BIB.FOT.006328 a schema:VisualArtwork;
     schema:name "BIB.FOT.006328";
     schema:identifier "BIB.FOT.006328", "archive.ugent.be:E95C245E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794679";
@@ -9637,7 +10417,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-monuments-to-widows-wuchang-wuhan;
     schema:workExample :BIB.FOT.006330, :BIB.GLAS.010051, :BIB.GLAS.010576.
+:photograph-BIB.FOT.006330-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006330;
+    oa:hasBody :place-monuments-to-widows-wuchang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006330 a schema:VisualArtwork;
     schema:name "BIB.FOT.006330";
     schema:identifier "BIB.FOT.006330", "archive.ugent.be:EBB66750-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794681";
@@ -9680,6 +10467,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.FOT.006332, :BIB.GLAS.010859.
+:photograph-BIB.FOT.006332-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006332;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :supported.
 :BIB.FOT.006332 a schema:VisualArtwork;
     schema:name "BIB.FOT.006332";
     schema:identifier "BIB.FOT.006332", "archive.ugent.be:ECE0FAAA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794683";
@@ -9721,6 +10514,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-hongshan-pagoda-wuchang-wuhan;
     schema:workExample :BIB.FOT.006334, :BIB.GLAS.010050.
+:photograph-BIB.FOT.006334-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006334;
+    oa:hasBody :place-hongshan-pagoda-wuchang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006334 a schema:VisualArtwork;
     schema:name "BIB.FOT.006334";
     schema:identifier "BIB.FOT.006334", "archive.ugent.be:E9FD8B96-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794685";
@@ -9763,6 +10562,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-hongshan-pagoda-wuchang-wuhan;
     schema:workExample :BIB.FOT.006336, :BIB.GLAS.010780, :BIB.GLAS.010571.
+:photograph-BIB.FOT.006336-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006336;
+    oa:hasBody :place-hongshan-pagoda-wuchang-wuhan;
+    :certainty :supported.
 :BIB.FOT.006336 a schema:VisualArtwork;
     schema:name "BIB.FOT.006336";
     schema:identifier "BIB.FOT.006336", "archive.ugent.be:EE8BCE16-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794687";
@@ -10941,6 +11746,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-guiyuan-temple-hanyang-wuhan;
     schema:workExample :BIB.FOT.006356, :BIB.GLAS.010750, :BIB.GLAS.010835.
+:photograph-BIB.FOT.006356-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006356;
+    oa:hasBody :place-guiyuan-temple-hanyang-wuhan;
+    :certainty :supported.
 :BIB.FOT.006356 a schema:VisualArtwork;
     schema:name "BIB.FOT.006356";
     schema:identifier "BIB.FOT.006356", "archive.ugent.be:FE76B84A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794707";
@@ -11095,6 +11906,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-gaogong-bridge-hanyang-wuhan;
     schema:workExample :BIB.FOT.006359.
+:photograph-BIB.FOT.006359-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006359;
+    oa:hasBody :place-gaogong-bridge-hanyang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006359 a schema:VisualArtwork;
     schema:name "BIB.FOT.006359";
     schema:identifier "BIB.FOT.006359", "archive.ugent.be:FD479DAE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794710";
@@ -11230,6 +12047,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-guiyuan-temple-hanyang-wuhan;
     schema:workExample :BIB.FOT.006360.
+:photograph-BIB.FOT.006360-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006360;
+    oa:hasBody :place-guiyuan-temple-hanyang-wuhan;
+    :certainty :supported.
 :BIB.FOT.006360 a schema:VisualArtwork;
     schema:name "BIB.FOT.006360";
     schema:identifier "BIB.FOT.006360", "archive.ugent.be:FABBBB7E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794711";
@@ -11407,6 +12230,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-qingchuan-pavilion-hanyang-wuhan;
     schema:workExample :BIB.FOT.006365, :BIB.GLAS.010830, :BIB.GLAS.010042.
+:photograph-BIB.FOT.006365-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006365;
+    oa:hasBody :place-qingchuan-pavilion-hanyang-wuhan;
+    :certainty :supported.
 :BIB.FOT.006365 a schema:VisualArtwork;
     schema:name "BIB.FOT.006365";
     schema:identifier "BIB.FOT.006365", "archive.ugent.be:046EBA54-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794716";
@@ -11429,6 +12258,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-xiangxiang-landing-hanyang-wuhan;
     schema:workExample :BIB.FOT.006366, :BIB.GLAS.010736, :BIB.GLAS.010374.
+:photograph-BIB.FOT.006366-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006366;
+    oa:hasBody :place-xiangxiang-landing-hanyang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006366 a schema:VisualArtwork;
     schema:name "BIB.FOT.006366";
     schema:identifier "BIB.FOT.006366", "archive.ugent.be:053A83F0-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794717";
@@ -11565,6 +12400,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-buqian-pavilion-hanyang-wuhan;
     schema:workExample :BIB.FOT.006368, :BIB.GLAS.010650, :BIB.GLAS.010130.
+:photograph-BIB.FOT.006368-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006368;
+    oa:hasBody :place-buqian-pavilion-hanyang-wuhan;
+    :certainty :guess.
 :BIB.FOT.006368 a schema:VisualArtwork;
     schema:name "BIB.FOT.006368";
     schema:identifier "BIB.FOT.006368", "archive.ugent.be:08B2E360-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794719";
@@ -11617,6 +12458,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-xiangxiang-landing-hanyang-wuhan;
     schema:workExample :BIB.FOT.006370, :BIB.GLAS.010045, :BIB.GLAS.010568.
+:photograph-BIB.FOT.006370-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006370;
+    oa:hasBody :place-xiangxiang-landing-hanyang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006370 a schema:VisualArtwork;
     schema:name "BIB.FOT.006370";
     schema:identifier "BIB.FOT.006370", "archive.ugent.be:069DDC56-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794721";
@@ -11693,6 +12540,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-guiyuan-temple-hanyang-wuhan;
     schema:workExample :BIB.FOT.006371, :BIB.GLAS.010747, :BIB.GLAS.010834, :BIB.GLAS.010041.
+:photograph-BIB.FOT.006371-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006371;
+    oa:hasBody :place-guiyuan-temple-hanyang-wuhan;
+    :certainty :supported.
 :BIB.FOT.006371 a schema:VisualArtwork;
     schema:name "BIB.FOT.006371";
     schema:identifier "BIB.FOT.006371", "archive.ugent.be:074C80F8-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794722";
@@ -11975,6 +12828,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-xiangxiang-landing-hanyang-wuhan;
     schema:workExample :BIB.FOT.006378, :BIB.GLAS.010738, :BIB.GLAS.010373.
+:photograph-BIB.FOT.006378-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006378;
+    oa:hasBody :place-xiangxiang-landing-hanyang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006378 a schema:VisualArtwork;
     schema:name "BIB.FOT.006378";
     schema:identifier "BIB.FOT.006378", "archive.ugent.be:0C6D2B28-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794729";
@@ -12096,6 +12955,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-prefecture-office-hanyang-wuhan;
     schema:workExample :BIB.FOT.006379, :BIB.GLAS.010769, :BIB.GLAS.010831.
+:photograph-BIB.FOT.006379-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006379;
+    oa:hasBody :place-prefecture-office-hanyang-wuhan;
+    :certainty :guess.
 :BIB.FOT.006379 a schema:VisualArtwork;
     schema:name "BIB.FOT.006379";
     schema:identifier "BIB.FOT.006379", "archive.ugent.be:0D07AFD6-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794730";
@@ -12142,6 +13007,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-temple-of-confucius-hanyang-wuhan;
     schema:workExample :BIB.FOT.006380, :BIB.GLAS.010748, :BIB.GLAS.010838.
+:photograph-BIB.FOT.006380-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006380;
+    oa:hasBody :place-temple-of-confucius-hanyang-wuhan;
+    :certainty :guess.
 :BIB.FOT.006380 a schema:VisualArtwork;
     schema:name "BIB.FOT.006380";
     schema:identifier "BIB.FOT.006380", "archive.ugent.be:0DAF7C20-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794731";
@@ -12230,6 +13101,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006383.
+:photograph-BIB.FOT.006383-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006383;
+    oa:hasBody :place-guqin-terrace-hanyang-wuhan;
+    :certainty :guess.
 :BIB.FOT.006383 a schema:VisualArtwork;
     schema:name "BIB.FOT.006383";
     schema:identifier "BIB.FOT.006383", "archive.ugent.be:11565614-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794734";
@@ -12260,6 +13137,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006384, :BIB.GLAS.010109, :BIB.GLAS.010547.
+:photograph-BIB.FOT.006384-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006384;
+    oa:hasBody :place-guqin-terrace-hanyang-wuhan;
+    :certainty :guess.
 :BIB.FOT.006384 a schema:VisualArtwork;
     schema:name "BIB.FOT.006384";
     schema:identifier "BIB.FOT.006384", "archive.ugent.be:13D6EA8E-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794735";
@@ -12291,6 +13174,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006385, :BIB.GLAS.010586.
+:photograph-BIB.FOT.006385-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006385;
+    oa:hasBody :place-guqin-terrace-hanyang-wuhan;
+    :certainty :guess.
 :BIB.FOT.006385 a schema:VisualArtwork;
     schema:name "BIB.FOT.006385";
     schema:identifier "BIB.FOT.006385", "archive.ugent.be:11FB4A5C-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794736";
@@ -12322,6 +13211,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006386.
+:photograph-BIB.FOT.006386-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006386;
+    oa:hasBody :place-guqin-terrace-hanyang-wuhan;
+    :certainty :guess.
 :BIB.FOT.006386 a schema:VisualArtwork;
     schema:name "BIB.FOT.006386";
     schema:identifier "BIB.FOT.006386", "archive.ugent.be:0F75BA38-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794737";
@@ -12352,6 +13247,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006387, :BIB.GLAS.010728, :BIB.GLAS.010046, :BIB.GLAS.010544.
+:photograph-BIB.FOT.006387-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006387;
+    oa:hasBody :place-guqin-terrace-hanyang-wuhan;
+    :certainty :guess.
 :BIB.FOT.006387 a schema:VisualArtwork;
     schema:name "BIB.FOT.006387";
     schema:identifier "BIB.FOT.006387", "archive.ugent.be:1026C5A8-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794738";
@@ -12382,6 +13283,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006388, :BIB.GLAS.010651, :BIB.GLAS.010082.
+:photograph-BIB.FOT.006388-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006388;
+    oa:hasBody :place-guqin-terrace-hanyang-wuhan;
+    :certainty :guess.
 :BIB.FOT.006388 a schema:VisualArtwork;
     schema:name "BIB.FOT.006388";
     schema:identifier "BIB.FOT.006388", "archive.ugent.be:1472E4FC-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794739";
@@ -13506,6 +14413,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-buqian-pavilion-hanyang-wuhan;
     schema:workExample :BIB.GLAS.010593, :BIB.GLAS.010049.
+:photograph-BIB.GLAS.010593-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010593;
+    oa:hasBody :place-buqian-pavilion-hanyang-wuhan;
+    :certainty :guess.
 :BIB.GLAS.010593 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010593";
     schema:identifier "BIB.GLAS.010593", "archive.ugent.be:9839886A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794189", :BIB.GLAS.010593-number;
@@ -13586,7 +14499,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-dazhimen-station-hankou-wuhan;
     schema:workExample :BIB.GLAS.010596, :BIB.GLAS.010140.
+:photograph-BIB.GLAS.010596-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010596;
+    oa:hasBody :place-dazhimen-station-hankou-wuhan;
+    :certainty :supported.
 :BIB.GLAS.010596 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010596";
     schema:identifier "BIB.GLAS.010596", "archive.ugent.be:9A2DEC74-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794192", :BIB.GLAS.010596-number;
@@ -13748,6 +14668,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-views-from-tortoise-hill-hanyang-wuhan;
     schema:workExample :BIB.GLAS.010600.
+:photograph-BIB.GLAS.010600-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010600;
+    oa:hasBody :place-views-from-tortoise-hill-hanyang-wuhan;
+    :certainty :supported.
 :BIB.GLAS.010600 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010600";
     schema:identifier "BIB.GLAS.010600", "archive.ugent.be:98FC6D6C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794196", :BIB.GLAS.010600-number;
@@ -13953,7 +14879,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-kuling-lushan-mountains;
     schema:workExample :BIB.GLAS.010609, :BIB.GLAS.010004.
+:photograph-BIB.GLAS.010609-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010609;
+    oa:hasBody :place-kuling-lushan-mountains;
+    :certainty :proven.
 :BIB.GLAS.010609 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010609";
     schema:identifier "BIB.GLAS.010609", "archive.ugent.be:9BC14C8E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794205", :BIB.GLAS.010609-number;
@@ -14481,6 +15414,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-hanyang-iron-and-steel-works-hanyang-wuhan;
     schema:workExample :BIB.GLAS.010627.
+:photograph-BIB.GLAS.010627-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010627;
+    oa:hasBody :place-hanyang-iron-and-steel-works-hanyang-wuhan;
+    :certainty :supported.
 :BIB.GLAS.010627 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010627";
     schema:identifier "BIB.GLAS.010627", "archive.ugent.be:9EBF779E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794223", :BIB.GLAS.010627-number;
@@ -14513,7 +15452,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010628, :BIB.GLAS.010039.
+:photograph-BIB.GLAS.010628-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010628;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :guess.
 :BIB.GLAS.010628 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010628";
     schema:identifier "BIB.GLAS.010628", "archive.ugent.be:9F56559C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794224", :BIB.GLAS.010628-number;
@@ -14702,7 +15648,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010631, :BIB.GLAS.010040.
+:photograph-BIB.GLAS.010631-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010631;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :guess.
 :BIB.GLAS.010631 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010631";
     schema:identifier "BIB.GLAS.010631", "archive.ugent.be:A05F6A28-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794227", :BIB.GLAS.010631-number;
@@ -14950,6 +15903,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-corner-of-lihuangpi-road-and-dongting-street-hankou-wuhan;
     schema:workExample :BIB.GLAS.010638.
+:photograph-BIB.GLAS.010638-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010638;
+    oa:hasBody :place-corner-of-lihuangpi-road-and-dongting-street-hankou-wuhan;
+    :certainty :supported.
 :BIB.GLAS.010638 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010638";
     schema:identifier "BIB.GLAS.010638", "archive.ugent.be:A180A6F6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794234", :BIB.GLAS.010638-number;
@@ -15083,6 +16042,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-banque-de-l-indochine-hankou-wuhan;
     schema:workExample :BIB.GLAS.010642.
+:photograph-BIB.GLAS.010642-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010642;
+    oa:hasBody :place-banque-de-l-indochine-hankou-wuhan;
+    :certainty :supported.
 :BIB.GLAS.010642 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010642";
     schema:identifier "BIB.GLAS.010642", "archive.ugent.be:A2AC20BE-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794238", :BIB.GLAS.010642-number;
@@ -15223,7 +16188,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010648, :BIB.GLAS.010035.
+:photograph-BIB.GLAS.010648-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010648;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :proven.
 :BIB.GLAS.010648 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010648";
     schema:identifier "BIB.GLAS.010648", "archive.ugent.be:A378E48C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794244", :BIB.GLAS.010648-number;
@@ -15273,6 +16245,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010649.
+:photograph-BIB.GLAS.010649-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010649;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :proven.
 :BIB.GLAS.010649 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010649";
     schema:identifier "BIB.GLAS.010649", "archive.ugent.be:A3A85E06-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794245", :BIB.GLAS.010649-number;
@@ -16781,6 +17759,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-lijiazhai-station-henan;
     schema:workExample :BIB.GLAS.010680.
+:photograph-BIB.GLAS.010680-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010680;
+    oa:hasBody :place-lijiazhai-station-henan;
+    :certainty :proven.
 :BIB.GLAS.010680 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010680";
     schema:identifier "BIB.GLAS.010680", "archive.ugent.be:A89538DA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794276", :BIB.GLAS.010680-number;
@@ -17222,6 +18206,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-huayuan-station-hubei;
     schema:workExample :BIB.GLAS.010695.
+:photograph-BIB.GLAS.010695-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010695;
+    oa:hasBody :place-huayuan-station-hubei;
+    :certainty :proven.
 :BIB.GLAS.010695 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010695";
     schema:identifier "BIB.GLAS.010695", "archive.ugent.be:ACB958BA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794291", :BIB.GLAS.010695-number;
@@ -17271,6 +18261,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-the-bund-british-concession-hankou-wuhan;
     schema:workExample :BIB.GLAS.010696, :BIB.GLAS.010372.
+:photograph-BIB.GLAS.010696-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010696;
+    oa:hasBody :place-the-bund-british-concession-hankou-wuhan;
+    :certainty :supported.
 :BIB.GLAS.010696 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010696";
     schema:identifier "BIB.GLAS.010696", "archive.ugent.be:ACEB0036-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794292";
@@ -18726,6 +19722,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-jingjie-tang-home-for-widows-hanyang-wuhan;
     schema:workExample :BIB.GLAS.010745, :BIB.GLAS.010801.
+:photograph-BIB.GLAS.010745-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010745;
+    oa:hasBody :place-jingjie-tang-home-for-widows-hanyang-wuhan;
+    :certainty :supported.
 :BIB.GLAS.010745 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010745";
     schema:identifier "BIB.GLAS.010745", "archive.ugent.be:B5DB81CA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794341";
@@ -19546,6 +20548,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-yellow-river-bridge-near-zhengzhou;
     schema:workExample :BIB.GLAS.010760, :BIB.GLAS.010003, :BIB.GLAS.010386.
+:photograph-BIB.GLAS.010760-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010760;
+    oa:hasBody :place-yellow-river-bridge-near-zhengzhou;
+    :certainty :proven.
 :BIB.GLAS.010760 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010760";
     schema:identifier "BIB.GLAS.010760", "archive.ugent.be:B9D7BE24-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794356";
@@ -19819,6 +20827,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-houhu-lakes-hankou-wuhan;
     schema:workExample :BIB.GLAS.010770, :BIB.GLAS.010400.
+:photograph-BIB.GLAS.010770-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010770;
+    oa:hasBody :place-houhu-lakes-hankou-wuhan;
+    :certainty :supported.
 :BIB.GLAS.010770 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010770";
     schema:identifier "BIB.GLAS.010770", "archive.ugent.be:BA3B4D04-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794366";
@@ -19849,6 +20863,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-houhu-lakes-hankou-wuhan;
     schema:workExample :BIB.GLAS.010771, :BIB.GLAS.010401.
+:photograph-BIB.GLAS.010771-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010771;
+    oa:hasBody :place-houhu-lakes-hankou-wuhan;
+    :certainty :guess.
 :BIB.GLAS.010771 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010771";
     schema:identifier "BIB.GLAS.010771", "archive.ugent.be:BA6C030E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794367";
@@ -21142,6 +22162,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.GLAS.010813.
+:photograph-BIB.GLAS.010813-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010813;
+    oa:hasBody :place-river-bank-below-the-bund-hankou-wuhan;
+    :certainty :guess.
 :BIB.GLAS.010813 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010813";
     schema:identifier "BIB.GLAS.010813", "archive.ugent.be:C4B0C4E4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794802", :BIB.GLAS.010813-number;
@@ -21428,6 +22454,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-dazhimen-station-hankou-wuhan;
     schema:workExample :BIB.GLAS.010824, :BIB.GLAS.010118.
+:photograph-BIB.GLAS.010824-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010824;
+    oa:hasBody :place-dazhimen-station-hankou-wuhan;
+    :certainty :proven.
 :BIB.GLAS.010824 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010824";
     schema:identifier "BIB.GLAS.010824", "archive.ugent.be:C60F490A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794813", :BIB.GLAS.010824-number;
@@ -22161,6 +23193,12 @@
     schema:isPartOf :collection;
     schema:contentLocation :place-open-ground-near-sandeli-hankou-wuhan;
     schema:workExample :BIB.GLAS.010840.
+:photograph-BIB.GLAS.010840-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010840;
+    oa:hasBody :place-open-ground-near-sandeli-hankou-wuhan;
+    :certainty :supported.
 :BIB.GLAS.010840 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010840";
     schema:identifier "BIB.GLAS.010840", "archive.ugent.be:C94642B8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794829", :BIB.GLAS.010840-number;
@@ -30823,6 +31861,19 @@
     schema:width 6924;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:certainty a rdf:Property;
+    rdfs:label "certainty"@en;
+    rdfs:comment "How sure it is that the photograph shows the place."@en;
+    rdfs:range skos:Concept.
+:proven a skos:Concept;
+    skos:prefLabel "proven"@en;
+    skos:definition "The name of the place can be read in the picture, or stands in a handwritten note on a plate of the photograph."@en.
+:supported a skos:Concept;
+    skos:prefLabel "supported"@en;
+    skos:definition "A publication names the place, or it is recognized on other pictures."@en.
+:guess a skos:Concept;
+    skos:prefLabel "guess"@en;
+    skos:definition "Probable, but not settled by a text or another picture."@en.
 :transcribing a oa:Motivation;
     rdfs:label "transcribing"@en.
 :translating a oa:Motivation;

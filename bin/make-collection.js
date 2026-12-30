@@ -20,7 +20,8 @@ Optional files next to the collection add to the images:
   <collection>-captions.tsv  French notes written on those plates: plate, note, translation
   <collection>-places.json   places with their images and reference links,
                              point is [longitude, latitude], map is [x, y] on the map
-                             below, within its error in meters, area a heading for the list
+                             below, within its error in meters, area a heading for the list,
+                             certainty the images that are proven, supported or a guess
   <collection>-map.svg       map on which the viewer shows the places
   <collection>-similar.json  similar scenes per image, written by make-similar
   <collection>-related.json  lists of images that belong together, added by hand

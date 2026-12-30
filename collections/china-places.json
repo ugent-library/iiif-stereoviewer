@@ -32,7 +32,16 @@
     "label": "The Hankou water tower of 1909 (Chinese)",
     "url": "https://www.chinanews.com.cn/cul/2013/05-31/4877769.shtml"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010895",
+    "BIB.GLAS.010825",
+    "BIB.GLAS.010758",
+    "BIB.FOT.006212",
+    "BIB.FOT.006216"
+   ]
+  }
  },
  {
   "name": "Longmen Grottoes, near Luoyang",
@@ -56,7 +65,17 @@
     "label": "Longmen Grottoes on Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Longmen_Grottoes"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010929",
+    "BIB.GLAS.010930",
+    "BIB.GLAS.010931",
+    "BIB.FOT.006231",
+    "BIB.FOT.006232",
+    "BIB.FOT.006256"
+   ]
+  }
  },
  {
   "name": "Kuixing tower near Guanlin, Luoyang",
@@ -75,7 +94,13 @@
     "label": "Article with the photograph of 1907, the second tower, after a click on 展开全文 (Chinese)",
     "url": "https://www.sohu.com/a/677600471_121124575"
    }
-  ]
+  ],
+  "certainty": {
+   "guess": [
+    "BIB.GLAS.010920",
+    "BIB.FOT.006246"
+   ]
+  }
  },
  {
   "name": "Buqian pavilion, Hanyang (Wuhan)",
@@ -100,7 +125,14 @@
     "label": "Buqian pavilion in the Wuhan gazetteer (Chinese)",
     "url": "http://szfzg.wuhan.gov.cn/book/dfz/bookread/id/1061/category_id/404837.html"
    }
-  ]
+  ],
+  "certainty": {
+   "guess": [
+    "BIB.GLAS.010593",
+    "BIB.GLAS.010650",
+    "BIB.FOT.006368"
+   ]
+  }
  },
  {
   "name": "Stupa at the Yellow Crane Tower, Wuchang (Wuhan)",
@@ -127,11 +159,17 @@
     "label": "Yellow Crane Tower on Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010889",
+    "BIB.FOT.006308"
+   ]
+  }
  },
  {
   "name": "Huajing Street, Hankou (Wuhan)",
-  "note": "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate.",
+  "note": "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate.",
   "point": [
    114.299,
    30.597
@@ -146,19 +184,34 @@
    "BIB.FOT.006172",
    "BIB.FOT.006174",
    "BIB.GLAS.010790",
-   "BIB.FOT.006182"
+   "BIB.FOT.006182",
+   "BIB.FOT.006221",
+   "BIB.GLAS.010806"
   ],
   "links": [
    {
     "label": "Article on the history of the street (Chinese)",
     "url": "http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010841",
+    "BIB.FOT.006172"
+   ],
+   "guess": [
+    "BIB.FOT.006174",
+    "BIB.GLAS.010790",
+    "BIB.FOT.006182",
+    "BIB.FOT.006221",
+    "BIB.GLAS.010806"
+   ]
+  }
  },
  {
   "name": "Dazhimen station, Hankou (Wuhan)",
   "wikidata": "Q10935672",
-  "note": "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. The station building is still there.",
+  "note": "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917.",
   "point": [
    114.292,
    30.5966
@@ -171,14 +224,29 @@
   "images": [
    "BIB.FOT.006050",
    "BIB.GLAS.010693",
-   "BIB.GLAS.010824"
+   "BIB.GLAS.010824",
+   "BIB.GLAS.010596"
   ],
   "links": [
    {
     "label": "Dazhimen station on Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Dazhimen_railway_station"
+   },
+   {
+    "label": "Article on the two buildings, with a postcard of the first (Chinese)",
+    "url": "https://www.sohu.com/a/121393684_556544"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006050",
+    "BIB.GLAS.010693",
+    "BIB.GLAS.010824"
+   ],
+   "supported": [
+    "BIB.GLAS.010596"
+   ]
+  }
  },
  {
   "name": "Yellow River bridge, near Zhengzhou",
@@ -197,7 +265,88 @@
     "label": "Yellow River bridge on Wikipedia (Chinese)",
     "url": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E9%83%91%E5%B7%9E%E9%BB%84%E6%B2%B3%E6%A1%A5"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010760"
+   ]
+  }
+ },
+ {
+  "name": "Old city of Gongxian (Kung), Gongyi",
+  "note": "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate.",
+  "point": [
+   113.055,
+   34.791
+  ],
+  "area": "Elsewhere in China",
+  "images": [
+   "BIB.FOT.006277",
+   "BIB.FOT.006247",
+   "BIB.FOT.006239",
+   "BIB.FOT.006271",
+   "BIB.FOT.006291",
+   "BIB.FOT.006250",
+   "BIB.FOT.006281",
+   "BIB.FOT.006249",
+   "BIB.FOT.006290",
+   "BIB.FOT.006294",
+   "BIB.FOT.006276",
+   "BIB.FOT.006274",
+   "BIB.FOT.006245",
+   "BIB.FOT.006240",
+   "BIB.FOT.006292",
+   "BIB.FOT.006233"
+  ],
+  "links": [
+   {
+    "label": "The village of Laocheng, with its history (Chinese)",
+    "url": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html"
+   }
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006277",
+    "BIB.FOT.006247",
+    "BIB.FOT.006239",
+    "BIB.FOT.006271",
+    "BIB.FOT.006291",
+    "BIB.FOT.006250",
+    "BIB.FOT.006281",
+    "BIB.FOT.006249",
+    "BIB.FOT.006290",
+    "BIB.FOT.006294",
+    "BIB.FOT.006276",
+    "BIB.FOT.006274",
+    "BIB.FOT.006245",
+    "BIB.FOT.006240",
+    "BIB.FOT.006292",
+    "BIB.FOT.006233"
+   ]
+  }
+ },
+ {
+  "name": "Kuling, Lushan mountains",
+  "note": "牯嶺, summer resort of the foreigners in China, in the province of Jiangxi. The note on the original plate says \"Vue de Kuling\".",
+  "point": [
+   115.9768,
+   29.5702
+  ],
+  "area": "Elsewhere in China",
+  "images": [
+   "BIB.GLAS.010609"
+  ],
+  "links": [
+   {
+    "label": "Kuling on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Guling,_Jiangxi"
+   }
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010609"
+   ]
+  }
  },
  {
   "name": "Lijiazhai station, Henan",
@@ -218,7 +367,14 @@
     "label": "Lijiazhai station on Wikipedia (Chinese)",
     "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E5%AF%A8%E7%AB%99"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010680",
+    "BIB.GLAS.010684",
+    "BIB.FOT.006303"
+   ]
+  }
  },
  {
   "name": "Huayuan station, Hubei",
@@ -237,7 +393,12 @@
     "label": "Huayuan station on Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Huayuan_railway_station"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010695"
+   ]
+  }
  },
  {
   "name": "Dragon King Temple landing, Hankou (Wuhan)",
@@ -260,7 +421,13 @@
     "label": "Article on this part of the river bank today (Chinese)",
     "url": "https://i.ifeng.com/c/8wprCj8RO8n"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010721",
+    "BIB.FOT.006141"
+   ]
+  }
  },
  {
   "name": "Jijiazui wharf, Hankou (Wuhan)",
@@ -286,7 +453,17 @@
     "label": "Excerpt of the book, with this photograph (Chinese)",
     "url": "https://www.sohu.com/a/715784655_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010797",
+    "BIB.FOT.006133"
+   ],
+   "supported": [
+    "BIB.FOT.006214",
+    "BIB.FOT.006222"
+   ]
+  }
  },
  {
   "name": "Wushengmiao wharf, Hankou (Wuhan)",
@@ -313,7 +490,12 @@
     "label": "History of Wusheng Road and the wharf (Chinese)",
     "url": "http://www.shopmall.org.cn/a/yunying/kongjianyunying/2020/0831/4878.html"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006120"
+   ]
+  }
  },
  {
   "name": "Binyang gate, Wuchang (Wuhan)",
@@ -331,7 +513,13 @@
    "BIB.GLAS.010678",
    "BIB.FOT.006323"
   ],
-  "links": []
+  "links": [],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010678",
+    "BIB.FOT.006323"
+   ]
+  }
  },
  {
   "name": "Shanxi-Shaanxi guild hall, Hankou (Wuhan)",
@@ -370,7 +558,20 @@
     "label": "History of the hall (Chinese)",
     "url": "https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006061",
+    "BIB.FOT.006062",
+    "BIB.FOT.006063",
+    "BIB.FOT.006064",
+    "BIB.FOT.006065",
+    "BIB.FOT.006066",
+    "BIB.FOT.006068",
+    "BIB.FOT.006069",
+    "BIB.FOT.006070"
+   ]
+  }
  },
  {
   "name": "Qingchuan pavilion, Hanyang (Wuhan)",
@@ -400,7 +601,15 @@
     "label": "Qingchuan pavilion on Wikipedia (Chinese)",
     "url": "https://zh.wikipedia.org/wiki/%E6%99%B4%E5%B7%9D%E9%96%A3"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010830",
+    "BIB.FOT.006365",
+    "BIB.GLAS.010603",
+    "BIB.FOT.006163"
+   ]
+  }
  },
  {
   "name": "Views from Tortoise Hill, Hanyang (Wuhan)",
@@ -422,7 +631,18 @@
    "BIB.GLAS.010604",
    "BIB.FOT.006149"
   ],
-  "links": []
+  "links": [],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010602",
+    "BIB.FOT.006153",
+    "BIB.GLAS.010604",
+    "BIB.FOT.006149"
+   ],
+   "supported": [
+    "BIB.GLAS.010600"
+   ]
+  }
  },
  {
   "name": "Hanyang Iron and Steel Works, Hanyang (Wuhan)",
@@ -445,7 +665,12 @@
     "label": "Stahl und Eisen, 1 January 1908, pages 1-3 (German)",
     "url": "https://delibra.bg.polsl.pl//Content/14268/no1.pdf"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010627"
+   ]
+  }
  },
  {
   "name": "Wuying pagoda, Wuchang (Wuhan)",
@@ -474,12 +699,18 @@
     "label": "Article on the book of these photographs (Chinese)",
     "url": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010886",
+    "BIB.FOT.006312"
+   ]
+  }
  },
  {
   "name": "Hongshan pagoda, Wuchang (Wuhan)",
   "wikidata": "Q15942324",
-  "note": "Very probably the pagoda of the Baotong temple, built from 1280 to 1291.",
+  "note": "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\".",
   "point": [
    114.3363,
    30.536
@@ -506,11 +737,22 @@
     "label": "Baotong temple on Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Baotong_Temple"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006334"
+   ],
+   "supported": [
+    "BIB.GLAS.010780",
+    "BIB.FOT.006314",
+    "BIB.FOT.006324",
+    "BIB.FOT.006336"
+   ]
+  }
  },
  {
   "name": "Temple of the Eastern Peak, Wuhan",
-  "note": "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here.",
+  "note": "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple.",
   "point": [
    114.31,
    30.55
@@ -528,14 +770,43 @@
    "BIB.GLAS.010860",
    "BIB.FOT.006318",
    "BIB.FOT.006328",
-   "BIB.FOT.006332"
+   "BIB.FOT.006332",
+   "BIB.GLAS.010648",
+   "BIB.GLAS.010628",
+   "BIB.GLAS.010631",
+   "BIB.FOT.006315",
+   "BIB.GLAS.010632",
+   "BIB.FOT.006319",
+   "BIB.GLAS.010633"
   ],
   "links": [
    {
     "label": "Article on the book of these photographs (Chinese)",
     "url": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010649",
+    "BIB.GLAS.010858",
+    "BIB.FOT.006328",
+    "BIB.GLAS.010648"
+   ],
+   "supported": [
+    "BIB.GLAS.010859",
+    "BIB.GLAS.010860",
+    "BIB.FOT.006318",
+    "BIB.FOT.006332"
+   ],
+   "guess": [
+    "BIB.GLAS.010628",
+    "BIB.GLAS.010631",
+    "BIB.FOT.006315",
+    "BIB.GLAS.010632",
+    "BIB.FOT.006319",
+    "BIB.GLAS.010633"
+   ]
+  }
  },
  {
   "name": "German consulate, Hankou (Wuhan)",
@@ -558,7 +829,13 @@
     "label": "The consulate today, on Wikipedia",
     "url": "https://en.wikipedia.org/wiki/German_concession_in_Hankou"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010637",
+    "BIB.FOT.006161"
+   ]
+  }
  },
  {
   "name": "Army camp near Jiang'an station, Hankou (Wuhan)",
@@ -592,7 +869,24 @@
     "label": "Article on the book of these photographs (Chinese)",
     "url": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010764",
+    "BIB.FOT.006085",
+    "BIB.FOT.006086",
+    "BIB.FOT.006088",
+    "BIB.FOT.006089",
+    "BIB.FOT.006091",
+    "BIB.FOT.006092",
+    "BIB.FOT.006093",
+    "BIB.FOT.006094",
+    "BIB.GLAS.010762",
+    "BIB.GLAS.010763",
+    "BIB.GLAS.010761",
+    "BIB.GLAS.010774"
+   ]
+  }
  },
  {
   "name": "Houhu lakes, Hankou (Wuhan)",
@@ -616,7 +910,15 @@
     "label": "Article on the book of these photographs (Chinese)",
     "url": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010770"
+   ],
+   "guess": [
+    "BIB.GLAS.010771"
+   ]
+  }
  },
  {
   "name": "Tombs of the Northern Song emperors, Gongyi",
@@ -653,7 +955,24 @@
     "label": "Rediscovering Henan's forgotten imperial tombs",
     "url": "https://www.theworldofchinese.com/2021/09/rediscovering-henans-forgotten-imperial-tombs"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006262",
+    "BIB.FOT.006264",
+    "BIB.FOT.006265",
+    "BIB.FOT.006267",
+    "BIB.FOT.006269"
+   ],
+   "supported": [
+    "BIB.FOT.006260",
+    "BIB.FOT.006261",
+    "BIB.FOT.006263",
+    "BIB.FOT.006266",
+    "BIB.FOT.006268",
+    "BIB.FOT.006270"
+   ]
+  }
  },
  {
   "name": "Qiyun pagoda, White Horse Temple, near Luoyang",
@@ -677,7 +996,13 @@
     "label": "White Horse Temple on Wikipedia",
     "url": "https://en.wikipedia.org/wiki/White_Horse_Temple"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010918",
+    "BIB.FOT.006275"
+   ]
+  }
  },
  {
   "name": "Shopping street, Hankou (Wuhan)",
@@ -700,7 +1025,12 @@
     "label": "Hankou on Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Hankou"
    }
-  ]
+  ],
+  "certainty": {
+   "guess": [
+    "BIB.FOT.006208"
+   ]
+  }
  },
  {
   "name": "Russian municipal council and police, Hankou (Wuhan)",
@@ -727,7 +1057,12 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006158"
+   ]
+  }
  },
  {
   "name": "Jingjie Tang, home for widows, Hanyang (Wuhan)",
@@ -755,7 +1090,13 @@
     "label": "Essay on old Hanyang, with the pillar (Chinese)",
     "url": "https://wapbaike.baidu.com/tashuo/browse/content?id=caaff993d6061488ab7394e7"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010745",
+    "BIB.GLAS.010801"
+   ]
+  }
  },
  {
   "name": "Guiyuan temple, Hanyang (Wuhan)",
@@ -793,7 +1134,18 @@
     "label": "The incense burner today, on Wikimedia Commons",
     "url": "https://commons.wikimedia.org/wiki/File:Guiyuan_Temple,_Wuhan_(10159964655).jpg"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010834",
+    "BIB.GLAS.010835",
+    "BIB.GLAS.010747",
+    "BIB.GLAS.010750",
+    "BIB.FOT.006356",
+    "BIB.FOT.006360",
+    "BIB.FOT.006371"
+   ]
+  }
  },
  {
   "name": "Race course, Hankow Race Club, Hankou (Wuhan)",
@@ -831,7 +1183,26 @@
     "label": "History of the park (Chinese)",
     "url": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006102",
+    "BIB.GLAS.010735",
+    "BIB.FOT.006103",
+    "BIB.FOT.006104",
+    "BIB.GLAS.010743"
+   ],
+   "guess": [
+    "BIB.FOT.006097",
+    "BIB.GLAS.010751",
+    "BIB.FOT.006100",
+    "BIB.GLAS.010847",
+    "BIB.FOT.006098",
+    "BIB.GLAS.010734",
+    "BIB.FOT.006105",
+    "BIB.FOT.006106"
+   ]
+  }
  },
  {
   "name": "Road to the race course, Hankou (Wuhan)",
@@ -857,7 +1228,15 @@
     "label": "The map of 1915",
     "url": "https://commons.wikimedia.org/wiki/File:Hankow_1915.jpg"
    }
-  ]
+  ],
+  "certainty": {
+   "guess": [
+    "BIB.FOT.006099",
+    "BIB.GLAS.010846",
+    "BIB.FOT.006107",
+    "BIB.GLAS.010848"
+   ]
+  }
  },
  {
   "name": "Banque de l'Indochine, Hankou (Wuhan)",
@@ -884,7 +1263,16 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006152",
+    "BIB.GLAS.010752",
+    "BIB.FOT.006146",
+    "BIB.GLAS.010641",
+    "BIB.GLAS.010642"
+   ]
+  }
  },
  {
   "name": "House of Panoff, Hankou (Wuhan)",
@@ -912,7 +1300,13 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006145",
+    "BIB.GLAS.010607"
+   ]
+  }
  },
  {
   "name": "Russian consulate, Hankou (Wuhan)",
@@ -935,7 +1329,13 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006159",
+    "BIB.GLAS.010759"
+   ]
+  }
  },
  {
   "name": "The Bund, British concession, Hankou (Wuhan)",
@@ -963,7 +1363,13 @@
     "label": "A Belgian passage to China, p. 231",
     "url": "https://biblio.ugent.be/publication/8687556"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006166",
+    "BIB.GLAS.010696"
+   ]
+  }
  },
  {
   "name": "Yokohama Specie Bank, Hankou (Wuhan)",
@@ -986,7 +1392,13 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006165",
+    "BIB.GLAS.010639"
+   ]
+  }
  },
  {
   "name": "The Bund seen from the river, Hankou (Wuhan)",
@@ -1007,7 +1419,17 @@
    "BIB.GLAS.010606",
    "BIB.FOT.006150"
   ],
-  "links": []
+  "links": [],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010606",
+    "BIB.FOT.006150"
+   ],
+   "supported": [
+    "BIB.GLAS.010605",
+    "BIB.FOT.006155"
+   ]
+  }
  },
  {
   "name": "River bank below the Bund, Hankou (Wuhan)",
@@ -1035,7 +1457,22 @@
    "BIB.GLAS.010875",
    "BIB.FOT.006035"
   ],
-  "links": []
+  "links": [],
+  "certainty": {
+   "guess": [
+    "BIB.GLAS.010802",
+    "BIB.FOT.006042",
+    "BIB.GLAS.010813",
+    "BIB.GLAS.010820",
+    "BIB.FOT.006040",
+    "BIB.GLAS.010880",
+    "BIB.FOT.006033",
+    "BIB.GLAS.010881",
+    "BIB.FOT.006038",
+    "BIB.GLAS.010875",
+    "BIB.FOT.006035"
+   ]
+  }
  },
  {
   "name": "River bank, British concession, Hankou (Wuhan)",
@@ -1056,7 +1493,15 @@
    "BIB.GLAS.010803",
    "BIB.FOT.006036"
   ],
-  "links": []
+  "links": [],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010798",
+    "BIB.FOT.006037",
+    "BIB.GLAS.010803",
+    "BIB.FOT.006036"
+   ]
+  }
  },
  {
   "name": "River bank near the Yokohama Specie Bank, Hankou (Wuhan)",
@@ -1075,7 +1520,13 @@
    "BIB.GLAS.010799",
    "BIB.FOT.006030"
   ],
-  "links": []
+  "links": [],
+  "certainty": {
+   "guess": [
+    "BIB.GLAS.010799",
+    "BIB.FOT.006030"
+   ]
+  }
  },
  {
   "name": "River bank, looking south, Hankou (Wuhan)",
@@ -1094,7 +1545,13 @@
    "BIB.GLAS.010819",
    "BIB.FOT.006041"
   ],
-  "links": []
+  "links": [],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010819",
+    "BIB.FOT.006041"
+   ]
+  }
  },
  {
   "name": "Old Custom House, Hankou (Wuhan)",
@@ -1118,7 +1575,13 @@
     "label": "The Custom House and the post office in 1911",
     "url": "https://www.hpcbristol.sjtu.edu.cn/visual/WS01-099"
    }
-  ]
+  ],
+  "certainty": {
+   "guess": [
+    "BIB.GLAS.010663",
+    "BIB.FOT.006156"
+   ]
+  }
  },
  {
   "name": "Melchers & Co., Hankou (Wuhan)",
@@ -1142,7 +1605,13 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006148",
+    "BIB.GLAS.010850"
+   ]
+  }
  },
  {
   "name": "British consulate, Hankou (Wuhan)",
@@ -1165,7 +1634,13 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006160",
+    "BIB.GLAS.010636"
+   ]
+  }
  },
  {
   "name": "Corner of Lihuangpi Road and Dongting Street, Hankou (Wuhan)",
@@ -1188,7 +1663,12 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010638"
+   ]
+  }
  },
  {
   "name": "French Club, Hankou (Wuhan)",
@@ -1212,7 +1692,13 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006162",
+    "BIB.GLAS.010640"
+   ]
+  }
  },
  {
   "name": "Office of the Beijing-Hankou railway, Hankou (Wuhan)",
@@ -1236,7 +1722,13 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006157",
+    "BIB.GLAS.010597"
+   ]
+  }
  },
  {
   "name": "River street, French concession, Hankou (Wuhan)",
@@ -1261,7 +1753,14 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006167",
+    "BIB.GLAS.010598",
+    "BIB.GLAS.010702"
+   ]
+  }
  },
  {
   "name": "River bank, German concession, Hankou (Wuhan)",
@@ -1286,7 +1785,14 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006154",
+    "BIB.GLAS.010599",
+    "BIB.GLAS.010704"
+   ]
+  }
  },
  {
   "name": "River street, German concession, Hankou (Wuhan)",
@@ -1309,7 +1815,12 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006147"
+   ]
+  }
  },
  {
   "name": "Open ground near Sandeli, Hankou (Wuhan)",
@@ -1334,7 +1845,14 @@
     "label": "Old photographs of Hankou with captions (Chinese)",
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006213",
+    "BIB.FOT.006176",
+    "BIB.GLAS.010840"
+   ]
+  }
  },
  {
   "name": "Gaogong bridge, Hanyang (Wuhan)",
@@ -1357,7 +1875,12 @@
     "label": "Article with this photograph (Chinese)",
     "url": "http://hbwh.wenming.cn/sense_wh/202310/t20231019_8291529.html"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006359"
+   ]
+  }
  },
  {
   "name": "Xiangxiang landing, Hanyang (Wuhan)",
@@ -1384,7 +1907,16 @@
     "label": "Article on the gate, with old maps (Chinese)",
     "url": "https://blog.sina.com.cn/s/blog_4945b4f80102vjdb.html"
    }
-  ]
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006366",
+    "BIB.GLAS.010736",
+    "BIB.FOT.006370",
+    "BIB.FOT.006378",
+    "BIB.GLAS.010738"
+   ]
+  }
  },
  {
   "name": "Guqin Terrace, Hanyang (Wuhan)",
@@ -1415,7 +1947,20 @@
     "label": "Guqin Terrace on Wikipedia, with old pictures (Chinese)",
     "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
    }
-  ]
+  ],
+  "certainty": {
+   "guess": [
+    "BIB.GLAS.010728",
+    "BIB.FOT.006387",
+    "BIB.FOT.006384",
+    "BIB.FOT.006383",
+    "BIB.FOT.006385",
+    "BIB.GLAS.010586",
+    "BIB.FOT.006386",
+    "BIB.FOT.006388",
+    "BIB.GLAS.010651"
+   ]
+  }
  },
  {
   "name": "Prefecture office, Hanyang (Wuhan)",
@@ -1440,7 +1985,14 @@
     "label": "Excerpt of the book, which names this view (Chinese)",
     "url": "https://www.sohu.com/a/715784655_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "guess": [
+    "BIB.GLAS.010831",
+    "BIB.GLAS.010769",
+    "BIB.FOT.006379"
+   ]
+  }
  },
  {
   "name": "Temple of Confucius, Hanyang (Wuhan)",
@@ -1465,6 +2017,61 @@
     "label": "Excerpt of the book, which names this view (Chinese)",
     "url": "https://www.sohu.com/a/715784655_121123867"
    }
-  ]
+  ],
+  "certainty": {
+   "guess": [
+    "BIB.GLAS.010838",
+    "BIB.GLAS.010748",
+    "BIB.FOT.006380"
+   ]
+  }
+ },
+ {
+  "name": "Bend of the Han, Hanyang (Wuhan)",
+  "note": "The note on the original plate says \"Le coude du Han en face des aciéries\", the bend of the Han opposite the steelworks. Tortoise Hill is in the background. The place on the map is approximate.",
+  "point": [
+   114.2776,
+   30.5687
+  ],
+  "area": "Hanyang",
+  "images": [
+   "BIB.FOT.006144",
+   "BIB.GLAS.010608"
+  ],
+  "links": [],
+  "map": [
+   590,
+   908
+  ],
+  "within": 400,
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006144",
+    "BIB.GLAS.010608"
+   ]
+  }
+ },
+ {
+  "name": "Monuments to widows, Wuchang (Wuhan)",
+  "note": "The note on the original plate says \"Monuments de veuves sur la route de la pagode\". The Hongshan pagoda is on the hill at the right. The place on the map is approximate.",
+  "point": [
+   114.3307,
+   30.5385
+  ],
+  "area": "Wuchang",
+  "images": [
+   "BIB.FOT.006330"
+  ],
+  "links": [],
+  "map": [
+   1442,
+   1477
+  ],
+  "within": 400,
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006330"
+   ]
+  }
  }
 ]

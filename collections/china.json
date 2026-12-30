@@ -1862,7 +1862,7 @@
        ],
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. The station building is still there."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -1872,6 +1872,16 @@
          "label": {
           "en": [
            "Dazhimen station on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.sohu.com/a/121393684_556544",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the two buildings, with a postcard of the first (Chinese)"
           ]
          },
          "format": "text/html"
@@ -11316,7 +11326,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293170720009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293170720009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Bend of the Han, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        590,
+        908
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "The note on the original plate says \"Le coude du Han en face des aciéries\", the bend of the Han opposite the steelworks. Tortoise Hill is in the background. The place on the map is approximate."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2776,
+        30.5687
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/manifest?iiifVersion=3",
@@ -14765,7 +14810,7 @@
        ],
        "summary": {
         "en": [
-         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
         ]
        },
        "homepage": [
@@ -15036,7 +15081,7 @@
        ],
        "summary": {
         "en": [
-         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
         ]
        },
        "homepage": [
@@ -15708,7 +15753,7 @@
        ],
        "summary": {
         "en": [
-         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
         ]
        },
        "homepage": [
@@ -19175,7 +19220,53 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291407210009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Huajing Street, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        950,
+        362
+       ],
+       "summary": {
+        "en": [
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the history of the street (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.299,
+        30.597
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292701470009161/manifest?iiifVersion=3",
@@ -20514,7 +20605,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292198740009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292198740009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291903160009161/manifest?iiifVersion=3",
@@ -20865,7 +20998,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716200009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716200009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324280009161/manifest?iiifVersion=3",
@@ -20919,7 +21094,7 @@
      },
      "value": {
       "en": [
-       "Brick gate over a rutted road, probably in or near Luoyang after the text above the arch. A person with a stick, children in padded clothes and a horse stand before it. Iron tools lie for sale on the ground at the right."
+       "Brick gate over a rutted road, the gate of a suburb of Kung (Gongxian), east of Luoyang. A person with a stick, children in padded clothes and a horse stand before it. Iron tools lie for sale on the ground at the right."
       ]
      }
     }
@@ -20956,7 +21131,49 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324280009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324280009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290624300009161/manifest?iiifVersion=3",
@@ -21260,7 +21477,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291532050009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291532050009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292962260009161/manifest?iiifVersion=3",
@@ -21434,7 +21693,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290861940009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290861940009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292024550009161/manifest?iiifVersion=3",
@@ -21559,7 +21860,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290848590009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290848590009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291157090009161/manifest?iiifVersion=3",
@@ -21645,7 +21988,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291157090009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291157090009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291220500009161/manifest?iiifVersion=3",
@@ -23777,7 +24162,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292021520009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292021520009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292004230009161/manifest?iiifVersion=3",
@@ -24150,7 +24577,49 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461360009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461360009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293018960009161/manifest?iiifVersion=3",
@@ -24347,7 +24816,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290729200009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290729200009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292534650009161/manifest?iiifVersion=3",
@@ -24403,7 +24914,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292534650009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292534650009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783130009161/manifest?iiifVersion=3",
@@ -24603,7 +25156,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291445470009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291445470009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275570009161/manifest?iiifVersion=3",
@@ -25273,7 +25868,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292362640009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292362640009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291469530009161/manifest?iiifVersion=3",
@@ -25349,7 +25986,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291469530009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291469530009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293170900009161/manifest?iiifVersion=3",
@@ -25435,7 +26114,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293170900009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293170900009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290504690009161/manifest?iiifVersion=3",
@@ -25550,7 +26271,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292001510009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292001510009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291571550009161/manifest?iiifVersion=3",
@@ -27044,7 +27807,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "Very probably the pagoda of the Baotong temple, built from 1280 to 1291."
+         "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."
         ]
        },
        "homepage": [
@@ -27230,7 +27993,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of the Eastern Peak, Wuhan"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.31,
+        30.55
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/manifest?iiifVersion=3",
@@ -27583,7 +28393,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
         ]
        },
        "homepage": [
@@ -27726,7 +28536,54 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291383790009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291383790009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of the Eastern Peak, Wuhan"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.31,
+        30.55
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292501870009161/manifest?iiifVersion=3",
@@ -28133,7 +28990,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "Very probably the pagoda of the Baotong temple, built from 1280 to 1291."
+         "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."
         ]
        },
        "homepage": [
@@ -28755,7 +29612,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
         ]
        },
        "homepage": [
@@ -28909,7 +29766,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292625410009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292625410009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Monuments to widows, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1442,
+        1477
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "The note on the original plate says \"Monuments de veuves sur la route de la pagode\". The Hongshan pagoda is on the hill at the right. The place on the map is approximate."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3307,
+        30.5385
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291954730009161/manifest?iiifVersion=3",
@@ -29009,7 +29901,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
         ]
        },
        "homepage": [
@@ -29191,7 +30083,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "Very probably the pagoda of the Baotong temple, built from 1280 to 1291."
+         "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."
         ]
        },
        "homepage": [
@@ -29376,7 +30268,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "Very probably the pagoda of the Baotong temple, built from 1280 to 1291."
+         "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."
         ]
        },
        "homepage": [
@@ -39625,7 +40517,63 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357490009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357490009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Dazhimen station, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        855,
+        403
+       ],
+       "summary": {
+        "en": [
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Dazhimen_railway_station",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Dazhimen station on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.sohu.com/a/121393684_556544",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the two buildings, with a postcard of the first (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.292,
+        30.5966
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292635550009161/manifest?iiifVersion=3",
@@ -41127,7 +42075,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292919140009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292919140009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Bend of the Han, Hanyang (Wuhan)"
+        ]
+       },
+       "area": "Hanyang",
+       "map": [
+        590,
+        908
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "The note on the original plate says \"Le coude du Han en face des aciéries\", the bend of the Han opposite the steelworks. Tortoise Hill is in the background. The place on the map is approximate."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2776,
+        30.5687
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292881630009161/manifest?iiifVersion=3",
@@ -41245,7 +42228,49 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292881630009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292881630009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Kuling, Lushan mountains"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "summary": {
+        "en": [
+         "牯嶺, summer resort of the foreigners in China, in the province of Jiangxi. The note on the original plate says \"Vue de Kuling\"."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Guling,_Jiangxi",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Kuling on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        115.9768,
+        29.5702
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292361120009161/manifest?iiifVersion=3",
@@ -43377,7 +44402,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292899910009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292899910009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of the Eastern Peak, Wuhan"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.31,
+        30.55
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293363000009161/manifest?iiifVersion=3",
@@ -43803,7 +44875,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292468300009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292468300009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of the Eastern Peak, Wuhan"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.31,
+        30.55
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291621670009161/manifest?iiifVersion=3",
@@ -43966,7 +45085,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291621670009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291621670009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of the Eastern Peak, Wuhan"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.31,
+        30.55
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292902680009161/manifest?iiifVersion=3",
@@ -44096,7 +45262,54 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292902680009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292902680009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of the Eastern Peak, Wuhan"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.31,
+        30.55
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293161890009161/manifest?iiifVersion=3",
@@ -46004,7 +47217,54 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292365230009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292365230009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of the Eastern Peak, Wuhan"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1110,
+        1260
+       ],
+       "within": 400,
+       "summary": {
+        "en": [
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.31,
+        30.55
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292829960009161/manifest?iiifVersion=3",
@@ -46259,7 +47519,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
         ]
        },
        "homepage": [
@@ -51398,7 +52658,7 @@
        ],
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. The station building is still there."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -51408,6 +52668,16 @@
          "label": {
           "en": [
            "Dazhimen station on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.sohu.com/a/121393684_556544",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the two buildings, with a postcard of the first (Chinese)"
           ]
          },
          "format": "text/html"
@@ -61931,7 +63201,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "Very probably the pagoda of the Baotong temple, built from 1280 to 1291."
+         "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."
         ]
        },
        "homepage": [
@@ -63035,7 +64305,7 @@
        ],
        "summary": {
         "en": [
-         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
         ]
        },
        "homepage": [
@@ -65127,7 +66397,53 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293356110009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Huajing Street, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        950,
+        362
+       ],
+       "summary": {
+        "en": [
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://hubei.xhgmw.com/yiji/xunfang/20200819/27165.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the history of the street (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.299,
+        30.597
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292069880009161/manifest?iiifVersion=3",
@@ -66852,7 +68168,7 @@
        ],
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. The station building is still there."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -66862,6 +68178,16 @@
          "label": {
           "en": [
            "Dazhimen station on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.sohu.com/a/121393684_556544",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the two buildings, with a postcard of the first (Chinese)"
           ]
          },
          "format": "text/html"
@@ -69569,7 +70895,7 @@
        ],
        "summary": {
         "en": [
-         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
+         "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
         ]
        },
        "homepage": [
@@ -71622,7 +72948,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
         ]
        },
        "homepage": [
@@ -71722,7 +73048,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
         ]
        },
        "homepage": [
@@ -71867,7 +73193,7 @@
        "within": 400,
        "summary": {
         "en": [
-         "The name is above the door. The book of these photographs places it in Wuhan, the exact spot is not known here."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
         ]
        },
        "homepage": [
