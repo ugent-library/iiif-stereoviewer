@@ -154,7 +154,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292532090009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292532090009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290851550009161/manifest?iiifVersion=3",
@@ -301,7 +336,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291895550009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291895550009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291082280009161/manifest?iiifVersion=3",
@@ -399,7 +469,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290997550009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290997550009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292021400009161/manifest?iiifVersion=3",
@@ -448,7 +553,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292021400009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292021400009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293350640009161/manifest?iiifVersion=3",
@@ -497,7 +637,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293350640009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293350640009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293191920009161/manifest?iiifVersion=3",
@@ -536,7 +711,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293191920009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293191920009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740210009161/manifest?iiifVersion=3",
@@ -644,7 +854,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292311860009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292311860009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291760720009161/manifest?iiifVersion=3",
@@ -703,7 +948,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291760720009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291760720009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293071000009161/manifest?iiifVersion=3",
@@ -762,7 +1042,42 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293071000009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293071000009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292935970009161/manifest?iiifVersion=3",
@@ -59933,7 +60248,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290505650009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290505650009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292835590009161/manifest?iiifVersion=3",
@@ -59986,7 +60336,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292835590009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292835590009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290940240009161/manifest?iiifVersion=3",
@@ -60547,7 +60932,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292188660009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292188660009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293176140009161/manifest?iiifVersion=3",
@@ -60610,7 +61030,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293176140009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293176140009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098050009161/manifest?iiifVersion=3",
@@ -61370,7 +61825,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324170009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293324170009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291538130009161/manifest?iiifVersion=3",
@@ -61893,7 +62383,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291292720009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291292720009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291739770009161/manifest?iiifVersion=3",
@@ -61986,7 +62511,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291739770009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291739770009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292965730009161/manifest?iiifVersion=3",
@@ -68788,7 +69348,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292208050009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292208050009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291500900009161/manifest?iiifVersion=3",
@@ -69153,7 +69748,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293085210009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293085210009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017080009161/manifest?iiifVersion=3",
@@ -69206,7 +69836,42 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017080009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017080009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "River bank below the Bund, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        880,
+        652
+       ],
+       "within": 600,
+       "summary": {
+        "en": [
+         "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2941,
+        30.583
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293445300009161/manifest?iiifVersion=3",

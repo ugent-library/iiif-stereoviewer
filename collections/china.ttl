@@ -318,6 +318,13 @@
 :place-the-bund-seen-from-the-river-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5813;
     schema:longitude 114.2931.
+:place-river-bank-below-the-bund-hankou-wuhan a schema:Place;
+    schema:name "River bank below the Bund, Hankou (Wuhan)"@en;
+    schema:description "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."@en;
+    schema:geo :place-river-bank-below-the-bund-hankou-wuhan-point.
+:place-river-bank-below-the-bund-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.583;
+    schema:longitude 114.2941.
 :place-old-custom-house-hankou-wuhan a schema:Place;
     schema:name "Old Custom House, Hankou (Wuhan)"@en;
     schema:description "Very probably this building, recognized on a photograph of November 1911, beside the Imperial Post Office. The map of 1915 prints the post office here, but the Custom House about 300 m to the south."@en;
@@ -447,6 +454,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006030, :BIB.GLAS.010799.
 :BIB.FOT.006030 a schema:VisualArtwork;
     schema:name "BIB.FOT.006030";
@@ -509,6 +517,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006033, :BIB.GLAS.010880.
 :BIB.FOT.006033 a schema:VisualArtwork;
     schema:name "BIB.FOT.006033";
@@ -551,6 +560,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006035, :BIB.GLAS.010875.
 :BIB.FOT.006035 a schema:VisualArtwork;
     schema:name "BIB.FOT.006035";
@@ -571,6 +581,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006036, :BIB.GLAS.010803.
 :BIB.FOT.006036 a schema:VisualArtwork;
     schema:name "BIB.FOT.006036";
@@ -592,6 +603,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006037, :BIB.GLAS.010798.
 :BIB.FOT.006037 a schema:VisualArtwork;
     schema:name "BIB.FOT.006037";
@@ -613,6 +625,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006038, :BIB.GLAS.010881.
 :BIB.FOT.006038 a schema:VisualArtwork;
     schema:name "BIB.FOT.006038";
@@ -653,6 +666,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006040, :BIB.GLAS.010820.
 :BIB.FOT.006040 a schema:VisualArtwork;
     schema:name "BIB.FOT.006040";
@@ -674,6 +688,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006041, :BIB.GLAS.010819.
 :BIB.FOT.006041 a schema:VisualArtwork;
     schema:name "BIB.FOT.006041";
@@ -695,6 +710,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.FOT.006042, :BIB.GLAS.010802.
 :BIB.FOT.006042 a schema:VisualArtwork;
     schema:name "BIB.FOT.006042";
@@ -21043,6 +21059,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-river-bank-below-the-bund-hankou-wuhan;
     schema:workExample :BIB.GLAS.010813.
 :BIB.GLAS.010813 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010813";

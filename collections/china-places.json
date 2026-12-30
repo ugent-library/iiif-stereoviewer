@@ -934,6 +934,42 @@
   "links": []
  },
  {
+  "name": "River bank below the Bund, Hankou (Wuhan)",
+  "note": "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known.",
+  "point": [
+   114.2941,
+   30.583
+  ],
+  "area": "Hankou",
+  "map": [
+   880,
+   652
+  ],
+  "within": 600,
+  "images": [
+   "BIB.GLAS.010798",
+   "BIB.FOT.006037",
+   "BIB.GLAS.010799",
+   "BIB.FOT.006030",
+   "BIB.GLAS.010802",
+   "BIB.FOT.006042",
+   "BIB.GLAS.010803",
+   "BIB.FOT.006036",
+   "BIB.GLAS.010813",
+   "BIB.GLAS.010819",
+   "BIB.FOT.006041",
+   "BIB.GLAS.010820",
+   "BIB.FOT.006040",
+   "BIB.GLAS.010880",
+   "BIB.FOT.006033",
+   "BIB.GLAS.010881",
+   "BIB.FOT.006038",
+   "BIB.GLAS.010875",
+   "BIB.FOT.006035"
+  ],
+  "links": []
+ },
+ {
   "name": "Old Custom House, Hankou (Wuhan)",
   "note": "Very probably this building, recognized on a photograph of November 1911, beside the Imperial Post Office. The map of 1915 prints the post office here, but the Custom House about 300 m to the south.",
   "point": [
