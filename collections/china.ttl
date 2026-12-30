@@ -9276,7 +9276,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/canvas/13291095880009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006288, :BIB.FOT.006258, :BIB.FOT.006282, :BIB.FOT.006292, :BIB.FOT.006235.
+    dcterms:relation :BIB.GLAS.010683, :BIB.FOT.006297, :BIB.FOT.006288, :BIB.FOT.006258, :BIB.FOT.006282, :BIB.FOT.006292, :BIB.FOT.006235.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/canvas/13291095880009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1450;
@@ -9288,7 +9288,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/canvas/13291095880009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006289-description-body-1.
 :BIB.FOT.006289-description-body-1 a oa:TextualBody;
-    rdf:value "Temple statues: a winged figure with claws, a guardian in armor with a raised fist, an official with a tablet and an attendant behind an altar. A European with a beard, a cap and gloves sits in front. BIB.FOT.006288 was probably taken in the same temple, with a person in other clothes in front."@en;
+    rdf:value "Temple statues: a winged figure with claws, a guardian in armor with a raised fist, an official with a tablet and an attendant behind an altar. A European with a beard, a cap and gloves sits in front: Philippe Spruyt, according to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023). BIB.FOT.006288 was probably taken in the same temple, with a person in other clothes in front. Perhaps the same man as on BIB.GLAS.010683, by likeness."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006290 a schema:Photograph;
@@ -9481,7 +9481,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/canvas/13290916130009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006302.
+    dcterms:relation :BIB.GLAS.010682, :BIB.FOT.006302, :BIB.FOT.006289.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/canvas/13290916130009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1430;
@@ -9493,7 +9493,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/canvas/13290916130009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006297-description-body-1.
 :BIB.FOT.006297-description-body-1 a oa:TextualBody;
-    rdf:value "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680."@en;
+    rdf:value "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680. Perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which a book names so. On both the strap of a bag runs over the same shoulder, a white handkerchief is in the same breast pocket, and the person wears knee breeches with long stockings."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006298 a schema:Photograph;
@@ -9579,12 +9579,21 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/canvas/13292389240009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010613, :BIB.GLAS.010615, :BIB.FOT.006304, :BIB.GLAS.010610, :BIB.FOT.006244.
+    dcterms:relation :BIB.GLAS.010770, :BIB.GLAS.010771, :BIB.GLAS.010684, :BIB.FOT.006303, :BIB.GLAS.010682, :BIB.GLAS.010613, :BIB.GLAS.010615, :BIB.FOT.006304, :BIB.GLAS.010610, :BIB.FOT.006244.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/canvas/13292389240009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2922;
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006301-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/canvas/13292389240009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006301-description-body-1.
+:BIB.FOT.006301-description-body-1 a oa:TextualBody;
+    rdf:value "Two men with mustaches and two small children in the tall grass of a mountain slope. The man at the left, in a dark hat, carries one child on his arm. The other man, in white with a sun helmet and a case on a strap over the shoulder, stands beside a child in a white hat. Behind them are huts of straw and, on the next hill, a house with a ladder against the wall. The man at the left is perhaps the man with the mustache on BIB.GLAS.010684, BIB.GLAS.010770 and BIB.GLAS.010771, by likeness."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006302 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -9600,7 +9609,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292680240009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292680240009161/canvas/13292662110009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006297, :BIB.GLAS.010683.
+    dcterms:relation :BIB.GLAS.010682, :BIB.GLAS.010683, :BIB.FOT.006297.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292680240009161/canvas/13292662110009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1454;
@@ -9627,12 +9636,22 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794654>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293266850009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293266850009161/canvas/13293266810009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010770, :BIB.GLAS.010771, :BIB.GLAS.010681, :BIB.FOT.006301.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293266850009161/canvas/13293266810009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2922;
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006303-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293266850009161/canvas/13293266810009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006303-description-body-1.
+:BIB.FOT.006303-description-body-1 a oa:TextualBody;
+    rdf:value "Three Europeans rest on a path in the hills near Lijiazhai, with a large dog. Two stand with walking sticks, the third sits in the grass with a cap. Two Chinese bearers behind them carry suitcases on poles. The trees are bare. The man with the dark hat, the heavy mustache and knee breeches, third from the right, is perhaps the man with the mustache on BIB.GLAS.010681, BIB.GLAS.010770 and BIB.GLAS.010771, by likeness."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006304 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -18096,7 +18115,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293291310009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293291310009161/canvas/13293301640009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010613, :BIB.GLAS.010610, :BIB.GLAS.010682, :BIB.GLAS.010611, :BIB.GLAS.010615.
+    dcterms:relation :BIB.GLAS.010770, :BIB.GLAS.010771, :BIB.GLAS.010684, :BIB.FOT.006303, :BIB.GLAS.010682, :BIB.GLAS.010613, :BIB.GLAS.010610, :BIB.GLAS.010611, :BIB.GLAS.010615.
 :BIB.GLAS.010681-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 485.
@@ -18105,6 +18124,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010681-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293291310009161/canvas/13293301640009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010681-description-body-1.
+:BIB.GLAS.010681-description-body-1 a oa:TextualBody;
+    rdf:value "Two men with mustaches and two small children in the tall grass of a mountain slope. The man at the left, in a dark hat, carries one child on his arm. The other man, in white with a sun helmet and a case on a strap over the shoulder, stands beside a child in a white hat. Behind them are huts of straw and, on the next hill, a house with a ladder against the wall. The man at the left is perhaps the man with the mustache on BIB.GLAS.010684, BIB.GLAS.010770 and BIB.GLAS.010771, by likeness."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010682 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -18127,7 +18155,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/canvas/13291250340009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010681, :BIB.GLAS.010610, :BIB.GLAS.010857, :BIB.GLAS.010612, :BIB.FOT.006298, :BIB.GLAS.010613.
+    dcterms:relation :BIB.GLAS.010681, :BIB.FOT.006301, :BIB.GLAS.010683, :BIB.FOT.006297, :BIB.FOT.006302, :BIB.GLAS.010610, :BIB.GLAS.010857, :BIB.GLAS.010612, :BIB.FOT.006298, :BIB.GLAS.010613.
 :BIB.GLAS.010682-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 487.
@@ -18136,6 +18164,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010682-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/canvas/13291250340009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010682-description-body-1.
+:BIB.GLAS.010682-description-body-1 a oa:TextualBody;
+    rdf:value "View from a mountain slope over a wide valley with fields and a river. Four bearers with baskets on poles come up the path beside a ruined stone wall. Behind them stands a person in white with a sun helmet and a dark case at the hip, very probably the man at the right on BIB.GLAS.010681, who wears the same. The wall is perhaps part of the fort on BIB.GLAS.010683."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010683 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010683";
     schema:identifier "BIB.GLAS.010683", "archive.ugent.be:A8F29BF6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794279", :BIB.GLAS.010683-number;
@@ -18146,7 +18183,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740890009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740890009161/canvas/13292740800009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006302.
+    dcterms:relation :BIB.GLAS.010682, :BIB.FOT.006302, :BIB.FOT.006289.
 :BIB.GLAS.010683-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 488.
@@ -18161,7 +18198,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740890009161/canvas/13292740800009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010683-description-body-1.
 :BIB.GLAS.010683-description-body-1 a oa:TextualBody;
-    rdf:value "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680."@en;
+    rdf:value "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680. Perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which a book names so. On both the strap of a bag runs over the same shoulder, a white handkerchief is in the same breast pocket, and the person wears knee breeches with long stockings."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010684 a schema:VisualArtwork;
@@ -18173,7 +18210,8 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794280>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292502000009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292502000009161/canvas/13292517560009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010770, :BIB.GLAS.010771, :BIB.GLAS.010681, :BIB.FOT.006301.
 :BIB.GLAS.010684-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 490.
@@ -18182,6 +18220,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010684-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292502000009161/canvas/13292517560009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010684-description-body-1.
+:BIB.GLAS.010684-description-body-1 a oa:TextualBody;
+    rdf:value "Three Europeans rest on a path in the hills near Lijiazhai, with a large dog. Two stand with walking sticks, the third sits in the grass with a cap. Two Chinese bearers behind them carry suitcases on poles. The trees are bare. The man with the dark hat, the heavy mustache and knee breeches, third from the right, is perhaps the man with the mustache on BIB.GLAS.010681, BIB.GLAS.010770 and BIB.GLAS.010771, by likeness."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010685 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010685";
     schema:identifier "BIB.GLAS.010685", "archive.ugent.be:AAD8F7F8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794281", :BIB.GLAS.010685-number;
@@ -21134,7 +21181,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/canvas/13292297020009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006288, :BIB.GLAS.010626, :BIB.GLAS.010627, :BIB.GLAS.010771.
+    dcterms:relation :BIB.FOT.006288, :BIB.GLAS.010626, :BIB.GLAS.010627, :BIB.GLAS.010771, :BIB.GLAS.010681, :BIB.FOT.006301, :BIB.GLAS.010684, :BIB.FOT.006303.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/canvas/13292297020009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -21145,7 +21192,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/canvas/13292297020009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010770-description-body-1.
 :BIB.GLAS.010770-description-body-1 a oa:TextualBody;
-    rdf:value "Two men in European clothes with bicycles beside flooded land. A newspaper caption calls them Philippe Spruyt (left) and a friend. The bicycle on the right, with a single brake lever, is probably the same as on BIB.GLAS.010771, and so is the man with the mustache who holds it."@en;
+    rdf:value "Two men in European clothes with bicycles beside flooded land. A newspaper caption calls them Philippe Spruyt (left) and a friend. The bicycle on the right, with a single brake lever, is probably the same as on BIB.GLAS.010771, and so is the man with the mustache who holds it. He is perhaps also the man at the left on BIB.GLAS.010681 and the third from the right on BIB.GLAS.010684, by likeness."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010771 a schema:Photograph;
@@ -21170,7 +21217,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/canvas/13292923070009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010770.
+    dcterms:relation :BIB.GLAS.010770, :BIB.GLAS.010681, :BIB.FOT.006301, :BIB.GLAS.010684, :BIB.FOT.006303.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/canvas/13292923070009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -21182,7 +21229,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/canvas/13292923070009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010771-description-body-1.
 :BIB.GLAS.010771-description-body-1 a oa:TextualBody;
-    rdf:value "Men in European clothes with glasses in their hands beside flooded land, with a folding chair and a parasol. The bicycle at the right, with a single brake lever, is probably the same as on BIB.GLAS.010770, and so is the man with the mustache beside it."@en;
+    rdf:value "Men in European clothes with glasses in their hands beside flooded land, with a folding chair and a parasol. The bicycle at the right, with a single brake lever, is probably the same as on BIB.GLAS.010770, and so is the man with the mustache beside it. He is perhaps also the man at the left on BIB.GLAS.010681 and the third from the right on BIB.GLAS.010684, by likeness."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010772 a schema:VisualArtwork;

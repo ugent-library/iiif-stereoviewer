@@ -31123,6 +31123,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740890009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010683"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006297"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290934260009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -31182,7 +31202,7 @@
      },
      "value": {
       "en": [
-       "Temple statues: a winged figure with claws, a guardian in armor with a raised fist, an official with a tablet and an attendant behind an altar. A European with a beard, a cap and gloves sits in front. BIB.FOT.006288 was probably taken in the same temple, with a person in other clothes in front."
+       "Temple statues: a winged figure with claws, a guardian in armor with a raised fist, an official with a tablet and an attendant behind an altar. A European with a beard, a cap and gloves sits in front: Philippe Spruyt, according to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023). BIB.FOT.006288 was probably taken in the same temple, with a person in other clothes in front. Perhaps the same man as on BIB.GLAS.010683, by likeness."
       ]
      }
     }
@@ -31961,11 +31981,31 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010682"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292680240009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006302"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006289"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -31980,7 +32020,7 @@
      },
      "value": {
       "en": [
-       "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680."
+       "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680. Perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which a book names so. On both the strap of a bag runs over the same shoulder, a white handkerchief is in the same breast pocket, and the person wears knee breeches with long stockings."
       ]
      }
     }
@@ -32191,6 +32231,56 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010770"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010771"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292502000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010684"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293266850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006303"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010682"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291882090009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -32239,6 +32329,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two men with mustaches and two small children in the tall grass of a mountain slope. The man at the left, in a dark hat, carries one child on his arm. The other man, in white with a sun helmet and a case on a strap over the shoulder, stands beside a child in a white hat. Behind them are huts of straw and, on the next hill, a house with a ladder against the wall. The man at the left is perhaps the man with the mustache on BIB.GLAS.010684, BIB.GLAS.010770 and BIB.GLAS.010771, by likeness."
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -32327,11 +32431,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006297"
+       "BIB.GLAS.010682"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -32342,6 +32446,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010683"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006297"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -32384,6 +32498,46 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010770"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010771"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293291310009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010681"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006301"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "metadata": [
@@ -32399,6 +32553,18 @@
       ],
       "en": [
        "Surroundings of Li Kia Tsai"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Three Europeans rest on a path in the hills near Lijiazhai, with a large dog. Two stand with walking sticks, the third sits in the grass with a cap. Two Chinese bearers behind them carry suitcases on poles. The trees are bare. The man with the dark hat, the heavy mustache and knee breeches, third from the right, is perhaps the man with the mustache on BIB.GLAS.010681, BIB.GLAS.010770 and BIB.GLAS.010771, by likeness."
       ]
      }
     }
@@ -61347,6 +61513,56 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010770"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010771"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292502000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010684"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293266850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006303"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010682"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291882090009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -61362,16 +61578,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010610"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010682"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -61407,6 +61613,18 @@
      "value": {
       "none": [
        "485"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two men with mustaches and two small children in the tall grass of a mountain slope. The man at the left, in a dark hat, carries one child on his arm. The other man, in white with a sun helmet and a case on a strap over the shoulder, stands beside a child in a white hat. Behind them are huts of straw and, on the next hill, a house with a ladder against the wall. The man at the left is perhaps the man with the mustache on BIB.GLAS.010684, BIB.GLAS.010770 and BIB.GLAS.010771, by likeness."
       ]
      }
     }
@@ -61507,6 +61725,46 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006301"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740890009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010683"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006297"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292680240009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006302"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292361120009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -61567,6 +61825,18 @@
      "value": {
       "none": [
        "487"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "View from a mountain slope over a wide valley with fields and a river. Four bearers with baskets on poles come up the path beside a ruined stone wall. Behind them stands a person in white with a sun helmet and a dark case at the hip, very probably the man at the right on BIB.GLAS.010681, who wears the same. The wall is perhaps part of the fort on BIB.GLAS.010683."
       ]
      }
     }
@@ -61667,11 +61937,31 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010682"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292680240009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006302"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006289"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -61698,7 +61988,7 @@
      },
      "value": {
       "en": [
-       "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680."
+       "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680. Perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which a book names so. On both the strap of a bag runs over the same shoulder, a white handkerchief is in the same breast pocket, and the person wears knee breeches with long stockings."
       ]
      }
     }
@@ -61740,6 +62030,46 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010770"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010771"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293291310009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010681"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006301"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "metadata": [
@@ -61767,6 +62097,18 @@
       ],
       "en": [
        "Surroundings of Li Kia Tsai"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Three Europeans rest on a path in the hills near Lijiazhai, with a large dog. Two stand with walking sticks, the third sits in the grass with a cap. Two Chinese bearers behind them carry suitcases on poles. The trees are bare. The man with the dark hat, the heavy mustache and knee breeches, third from the right, is perhaps the man with the mustache on BIB.GLAS.010681, BIB.GLAS.010770 and BIB.GLAS.010771, by likeness."
       ]
      }
     }
@@ -73387,6 +73729,46 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293291310009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010681"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006301"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292502000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010684"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293266850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006303"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "metadata": [
@@ -73398,7 +73780,7 @@
      },
      "value": {
       "en": [
-       "Two men in European clothes with bicycles beside flooded land. A newspaper caption calls them Philippe Spruyt (left) and a friend. The bicycle on the right, with a single brake lever, is probably the same as on BIB.GLAS.010771, and so is the man with the mustache who holds it."
+       "Two men in European clothes with bicycles beside flooded land. A newspaper caption calls them Philippe Spruyt (left) and a friend. The bicycle on the right, with a single brake lever, is probably the same as on BIB.GLAS.010771, and so is the man with the mustache who holds it. He is perhaps also the man at the left on BIB.GLAS.010681 and the third from the right on BIB.GLAS.010684, by likeness."
       ]
      }
     }
@@ -73488,6 +73870,46 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293291310009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010681"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006301"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292502000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010684"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293266850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006303"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -73506,7 +73928,7 @@
      },
      "value": {
       "en": [
-       "Men in European clothes with glasses in their hands beside flooded land, with a folding chair and a parasol. The bicycle at the right, with a single brake lever, is probably the same as on BIB.GLAS.010770, and so is the man with the mustache beside it."
+       "Men in European clothes with glasses in their hands beside flooded land, with a folding chair and a parasol. The bicycle at the right, with a single brake lever, is probably the same as on BIB.GLAS.010770, and so is the man with the mustache beside it. He is perhaps also the man at the left on BIB.GLAS.010681 and the third from the right on BIB.GLAS.010684, by likeness."
       ]
      }
     }
