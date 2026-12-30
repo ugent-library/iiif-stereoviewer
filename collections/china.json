@@ -31247,7 +31247,220 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The Xiangxiang landing in Hanyang seen from the water, with the stone gate at the top of the steps. Water carriers and children on the steps, small boats in front, and people on the quay walls who look at the photographer."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Stone above the gate"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "湘鄉碼頭",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Landing of Xiangxiang (a place in Hunan)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#xywh=pct:22.57,51.64,3.13,2.19"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "湘水流長萬頃波濤齊滙漢",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "The river Xiang flows far, its endless waves all join the Han",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#xywh=pct:25.65,49.78,0.49,8.88"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "鄉關話舊一帆風雨且停橈",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Speaking of home and old times: after wind and rain, rest your oars a while",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#xywh=pct:22.06,49.78,0.49,8.88"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Side stone, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "枕江",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Resting on the Yangtze",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#xywh=pct:26.16,55.04,1.43,1.53"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Side stone, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "襟漢",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Bordered by the Han",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#xywh=pct:20.68,55.04,1.4,1.53"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#text-6",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Building behind the gate, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "湘鄉賓…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Xiangxiang guest ..., probably the guild hall of Xiangxiang. The rest is hidden by the gate",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#xywh=pct:22.49,55.48,1.97,1.81"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Xiangxiang landing, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://blog.sina.com.cn/s/blog_4945b4f80102vjdb.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the gate, with old maps (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2805,
+        30.5602
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/manifest?iiifVersion=3",
@@ -31755,7 +31968,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two-storey hall with an open gallery in a garden with rocks, probably at the Guqin Terrace in Hanyang. Probably the hall behind the lake on BIB.GLAS.010728."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293062720009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293062720009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guqin Terrace, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guqin Terrace on Wikipedia, with old pictures (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2583,
+        30.5567
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292762330009161/manifest?iiifVersion=3",
@@ -31882,7 +32150,62 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "White buildings and a hall with upturned roofs behind a lake full of withered lotus, probably the Guqin Terrace at Moon Lake in Hanyang. The hall is probably the one on BIB.FOT.006384."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291467080009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291467080009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guqin Terrace, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guqin Terrace on Wikipedia, with old pictures (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2583,
+        30.5567
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292836280009161/manifest?iiifVersion=3",
@@ -49089,7 +49412,62 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "White buildings and a hall with upturned roofs behind a lake full of withered lotus, probably the Guqin Terrace at Moon Lake in Hanyang. The hall is probably the one on BIB.FOT.006384."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291892920009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291892920009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Guqin Terrace, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guqin Terrace on Wikipedia, with old pictures (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2583,
+        30.5567
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291902380009161/manifest?iiifVersion=3",
@@ -50169,7 +50547,220 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "The Xiangxiang landing in Hanyang seen from the water, with the stone gate at the top of the steps. Water carriers and children on the steps, small boats in front, and people on the quay walls who look at the photographer."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Stone above the gate"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "湘鄉碼頭",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Landing of Xiangxiang (a place in Hunan)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#xywh=pct:18.27,44.13,3.42,2.71"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "湘水流長萬頃波濤齊滙漢",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "The river Xiang flows far, its endless waves all join the Han",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#xywh=pct:21.71,41.56,0.5,12.1"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Couplet, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "鄉關話舊一帆風雨且停橈",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Speaking of home and old times: after wind and rain, rest your oars a while",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#xywh=pct:17.65,41.56,0.52,12.1"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Side stone, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "枕江",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Resting on the Yangtze",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#xywh=pct:22.28,49.19,1.48,1.75"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Side stone, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "襟漢",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Bordered by the Han",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#xywh=pct:16.17,49.19,1.46,1.75"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#text-6",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Building behind the gate, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "湘鄉賓…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Xiangxiang guest ..., probably the guild hall of Xiangxiang. The rest is hidden by the gate",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#xywh=pct:18.18,49.83,2.15,2.02"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Xiangxiang landing, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://blog.sina.com.cn/s/blog_4945b4f80102vjdb.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the gate, with old maps (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2805,
+        30.5602
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292808160009161/manifest?iiifVersion=3",

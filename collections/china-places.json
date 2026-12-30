@@ -885,12 +885,34 @@
   "images": [
    "BIB.FOT.006366",
    "BIB.GLAS.010736",
-   "BIB.FOT.006370"
+   "BIB.FOT.006370",
+   "BIB.FOT.006378",
+   "BIB.GLAS.010738"
   ],
   "links": [
    {
     "label": "Article on the gate, with old maps (Chinese)",
     "url": "https://blog.sina.com.cn/s/blog_4945b4f80102vjdb.html"
+   }
+  ]
+ },
+ {
+  "name": "Guqin Terrace, Hanyang (Wuhan)",
+  "wikidata": "Q10913488",
+  "note": "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times.",
+  "point": [
+   114.2583,
+   30.5567
+  ],
+  "images": [
+   "BIB.GLAS.010728",
+   "BIB.FOT.006387",
+   "BIB.FOT.006384"
+  ],
+  "links": [
+   {
+    "label": "Guqin Terrace on Wikipedia, with old pictures (Chinese)",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
    }
   ]
  }

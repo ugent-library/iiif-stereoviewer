@@ -376,6 +376,15 @@
 :place-xiangxiang-landing-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5602;
     schema:longitude 114.2805.
+:place-guqin-terrace-hanyang-wuhan a schema:Place;
+    schema:name "Guqin Terrace, Hanyang (Wuhan)"@en;
+    schema:description "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."@en;
+    schema:geo :place-guqin-terrace-hanyang-wuhan-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q10913488>;
+    rdfs:seeAlso <https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA>.
+:place-guqin-terrace-hanyang-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5567;
+    schema:longitude 114.2583.
 :photograph-BIB.FOT.006029 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -11618,6 +11627,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-xiangxiang-landing-hanyang-wuhan;
     schema:workExample :BIB.FOT.006378, :BIB.GLAS.010738.
 :BIB.FOT.006378 a schema:VisualArtwork;
     schema:name "BIB.FOT.006378";
@@ -11635,6 +11645,105 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006378-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006378-description-body-1.
+:BIB.FOT.006378-description-body-1 a oa:TextualBody;
+    rdf:value "The Xiangxiang landing in Hanyang seen from the water, with the stone gate at the top of the steps. Water carriers and children on the steps, small boats in front, and people on the quay walls who look at the photographer."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006378-text-1 a oa:Annotation;
+    rdfs:label "Stone above the gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=660,744,92,32>;
+    oa:hasBody :BIB.FOT.006378-text-1-body-1, :BIB.FOT.006378-text-1-body-2.
+:BIB.FOT.006378-text-1-body-1 a oa:TextualBody;
+    rdf:value "湘鄉碼頭"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006378-text-1-body-2 a oa:TextualBody;
+    rdf:value "Landing of Xiangxiang (a place in Hunan)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=660,744,92,32> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3>.
+:BIB.FOT.006378-text-2 a oa:Annotation;
+    rdfs:label "Couplet, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=750,717,14,128>;
+    oa:hasBody :BIB.FOT.006378-text-2-body-1, :BIB.FOT.006378-text-2-body-2.
+:BIB.FOT.006378-text-2-body-1 a oa:TextualBody;
+    rdf:value "湘水流長萬頃波濤齊滙漢"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006378-text-2-body-2 a oa:TextualBody;
+    rdf:value "The river Xiang flows far, its endless waves all join the Han"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=750,717,14,128> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3>.
+:BIB.FOT.006378-text-3 a oa:Annotation;
+    rdfs:label "Couplet, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=645,717,14,128>;
+    oa:hasBody :BIB.FOT.006378-text-3-body-1, :BIB.FOT.006378-text-3-body-2.
+:BIB.FOT.006378-text-3-body-1 a oa:TextualBody;
+    rdf:value "鄉關話舊一帆風雨且停橈"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006378-text-3-body-2 a oa:TextualBody;
+    rdf:value "Speaking of home and old times: after wind and rain, rest your oars a while"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=645,717,14,128> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3>.
+:BIB.FOT.006378-text-4 a oa:Annotation;
+    rdfs:label "Side stone, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=765,793,42,22>;
+    oa:hasBody :BIB.FOT.006378-text-4-body-1, :BIB.FOT.006378-text-4-body-2.
+:BIB.FOT.006378-text-4-body-1 a oa:TextualBody;
+    rdf:value "枕江"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006378-text-4-body-2 a oa:TextualBody;
+    rdf:value "Resting on the Yangtze"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=765,793,42,22> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3>.
+:BIB.FOT.006378-text-5 a oa:Annotation;
+    rdfs:label "Side stone, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=605,793,41,22>;
+    oa:hasBody :BIB.FOT.006378-text-5-body-1, :BIB.FOT.006378-text-5-body-2.
+:BIB.FOT.006378-text-5-body-1 a oa:TextualBody;
+    rdf:value "襟漢"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006378-text-5-body-2 a oa:TextualBody;
+    rdf:value "Bordered by the Han"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=605,793,41,22> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3>.
+:BIB.FOT.006378-text-6 a oa:Annotation;
+    rdfs:label "Building behind the gate, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=658,799,58,26>;
+    oa:hasBody :BIB.FOT.006378-text-6-body-1, :BIB.FOT.006378-text-6-body-2.
+:BIB.FOT.006378-text-6-body-1 a oa:TextualBody;
+    rdf:value "湘鄉賓…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006378-text-6-body-2 a oa:TextualBody;
+    rdf:value "Xiangxiang guest ..., probably the guild hall of Xiangxiang. The rest is hidden by the gate"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3#xywh=658,799,58,26> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800730009161/canvas/13291800640009161?iiifVersion=3>.
 :photograph-BIB.FOT.006379 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -11791,6 +11900,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006384.
 :BIB.FOT.006384 a schema:VisualArtwork;
     schema:name "BIB.FOT.006384";
@@ -11808,6 +11918,15 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006384-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293062720009161/canvas/13293075830009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006384-description-body-1.
+:BIB.FOT.006384-description-body-1 a oa:TextualBody;
+    rdf:value "Two-storey hall with an open gallery in a garden with rocks, probably at the Guqin Terrace in Hanyang. Probably the hall behind the lake on BIB.GLAS.010728."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006385 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -11853,6 +11972,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
     schema:workExample :BIB.FOT.006387, :BIB.GLAS.010728.
 :BIB.FOT.006387 a schema:VisualArtwork;
     schema:name "BIB.FOT.006387";
@@ -11869,6 +11989,15 @@
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006387-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291467080009161/canvas/13291453850009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006387-description-body-1.
+:BIB.FOT.006387-description-body-1 a oa:TextualBody;
+    rdf:value "White buildings and a hall with upturned roofs behind a lake full of withered lotus, probably the Guqin Terrace at Moon Lake in Hanyang. The hall is probably the one on BIB.FOT.006384."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006388 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -17351,6 +17480,15 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010728-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291892920009161/canvas/13291892850009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010728-description-body-1.
+:BIB.GLAS.010728-description-body-1 a oa:TextualBody;
+    rdf:value "White buildings and a hall with upturned roofs behind a lake full of withered lotus, probably the Guqin Terrace at Moon Lake in Hanyang. The hall is probably the one on BIB.FOT.006384."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010729 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010729";
     schema:identifier "BIB.GLAS.010729", "archive.ugent.be:B4A55DE4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794325";
@@ -17722,6 +17860,105 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010738-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010738-description-body-1.
+:BIB.GLAS.010738-description-body-1 a oa:TextualBody;
+    rdf:value "The Xiangxiang landing in Hanyang seen from the water, with the stone gate at the top of the steps. Water carriers and children on the steps, small boats in front, and people on the quay walls who look at the photographer."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010738-text-1 a oa:Annotation;
+    rdfs:label "Stone above the gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1273,1192,238,73>;
+    oa:hasBody :BIB.GLAS.010738-text-1-body-1, :BIB.GLAS.010738-text-1-body-2.
+:BIB.GLAS.010738-text-1-body-1 a oa:TextualBody;
+    rdf:value "湘鄉碼頭"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010738-text-1-body-2 a oa:TextualBody;
+    rdf:value "Landing of Xiangxiang (a place in Hunan)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1273,1192,238,73> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3>.
+:BIB.GLAS.010738-text-2 a oa:Annotation;
+    rdfs:label "Couplet, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1513,1123,35,327>;
+    oa:hasBody :BIB.GLAS.010738-text-2-body-1, :BIB.GLAS.010738-text-2-body-2.
+:BIB.GLAS.010738-text-2-body-1 a oa:TextualBody;
+    rdf:value "湘水流長萬頃波濤齊滙漢"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010738-text-2-body-2 a oa:TextualBody;
+    rdf:value "The river Xiang flows far, its endless waves all join the Han"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1513,1123,35,327> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3>.
+:BIB.GLAS.010738-text-3 a oa:Annotation;
+    rdfs:label "Couplet, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1230,1123,36,327>;
+    oa:hasBody :BIB.GLAS.010738-text-3-body-1, :BIB.GLAS.010738-text-3-body-2.
+:BIB.GLAS.010738-text-3-body-1 a oa:TextualBody;
+    rdf:value "鄉關話舊一帆風雨且停橈"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010738-text-3-body-2 a oa:TextualBody;
+    rdf:value "Speaking of home and old times: after wind and rain, rest your oars a while"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1230,1123,36,327> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3>.
+:BIB.GLAS.010738-text-4 a oa:Annotation;
+    rdfs:label "Side stone, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1553,1329,103,47>;
+    oa:hasBody :BIB.GLAS.010738-text-4-body-1, :BIB.GLAS.010738-text-4-body-2.
+:BIB.GLAS.010738-text-4-body-1 a oa:TextualBody;
+    rdf:value "枕江"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010738-text-4-body-2 a oa:TextualBody;
+    rdf:value "Resting on the Yangtze"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1553,1329,103,47> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3>.
+:BIB.GLAS.010738-text-5 a oa:Annotation;
+    rdfs:label "Side stone, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1127,1329,102,47>;
+    oa:hasBody :BIB.GLAS.010738-text-5-body-1, :BIB.GLAS.010738-text-5-body-2.
+:BIB.GLAS.010738-text-5-body-1 a oa:TextualBody;
+    rdf:value "襟漢"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010738-text-5-body-2 a oa:TextualBody;
+    rdf:value "Bordered by the Han"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1127,1329,102,47> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3>.
+:BIB.GLAS.010738-text-6 a oa:Annotation;
+    rdfs:label "Building behind the gate, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1267,1346,150,55>;
+    oa:hasBody :BIB.GLAS.010738-text-6-body-1, :BIB.GLAS.010738-text-6-body-2.
+:BIB.GLAS.010738-text-6-body-1 a oa:TextualBody;
+    rdf:value "湘鄉賓…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010738-text-6-body-2 a oa:TextualBody;
+    rdf:value "Xiangxiang guest ..., probably the guild hall of Xiangxiang. The rest is hidden by the gate"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3#xywh=1267,1346,150,55> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293306620009161/canvas/13293306560009161?iiifVersion=3>.
 :BIB.GLAS.010739 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010739";
     schema:identifier "BIB.GLAS.010739", "archive.ugent.be:B5A62160-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794335";
