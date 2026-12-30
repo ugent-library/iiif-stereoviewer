@@ -312,6 +312,9 @@
  "BIB.FOT.006078": {
   "description": "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."
  },
+ "BIB.FOT.006083": {
+  "description": "Theatre in the open air, seen from a distance and from above. The stage and the stands of poles and planks are under cloths, with a crowd and food stalls around them. Long warehouses stand behind."
+ },
  "BIB.FOT.006084": {
   "description": "Soldiers in light uniforms with pack animals, mules or donkeys and horses, carrying loads on wooden frames. Low buildings and a ridge of hills stand behind them."
  },
@@ -5938,6 +5941,9 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010913": {
+  "description": "Theatre in the open air, seen from a distance and from above. The stage and the stands of poles and planks are under cloths, with a crowd and food stalls around them. Long warehouses stand behind."
  },
  "BIB.GLAS.010919": {
   "description": "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right.",

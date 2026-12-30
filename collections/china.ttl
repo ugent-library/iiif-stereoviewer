@@ -2056,7 +2056,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292945850009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292945850009161/canvas/13292960410009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006078, :BIB.GLAS.010714, :BIB.GLAS.010775, :BIB.GLAS.010719.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006077, :BIB.FOT.006078, :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010714, :BIB.GLAS.010719, :BIB.GLAS.010775.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292945850009161/canvas/13292960410009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2924;
     schema:height 1430;
@@ -2086,7 +2086,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293174220009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293174220009161/canvas/13293164190009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010864, :BIB.FOT.006074.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006074, :BIB.FOT.006075, :BIB.FOT.006080, :BIB.GLAS.010861, :BIB.GLAS.010862, :BIB.GLAS.010864.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293174220009161/canvas/13293164190009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1444;
@@ -2107,7 +2107,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292107280009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292107280009161/canvas/13292094450009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006073, :BIB.GLAS.010863, :BIB.GLAS.010714, :BIB.GLAS.010775, :BIB.GLAS.010719.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006073, :BIB.FOT.006075, :BIB.FOT.006080, :BIB.GLAS.010861, :BIB.GLAS.010862, :BIB.GLAS.010863, :BIB.GLAS.010714, :BIB.GLAS.010775, :BIB.GLAS.010719.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292107280009161/canvas/13292094450009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2922;
     schema:height 1442;
@@ -2128,7 +2128,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292847490009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292847490009161/canvas/13292861300009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010726, :BIB.FOT.006081, :BIB.FOT.006055, :BIB.GLAS.010714.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006073, :BIB.FOT.006074, :BIB.FOT.006080, :BIB.GLAS.010861, :BIB.GLAS.010863, :BIB.GLAS.010864, :BIB.GLAS.010726, :BIB.FOT.006081, :BIB.FOT.006055, :BIB.GLAS.010714.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292847490009161/canvas/13292861300009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2906;
     schema:height 1436;
@@ -2170,7 +2170,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291438470009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291438470009161/canvas/13291451480009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006078, :BIB.GLAS.010719, :BIB.GLAS.010775, :BIB.GLAS.010863, :BIB.GLAS.010864.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006072, :BIB.FOT.006078, :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010718, :BIB.GLAS.010719, :BIB.GLAS.010775, :BIB.GLAS.010776, :BIB.GLAS.010863, :BIB.GLAS.010864.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291438470009161/canvas/13291451480009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2898;
     schema:height 1440;
@@ -2200,7 +2200,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291350190009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291350190009161/canvas/13291350150009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006077, :BIB.GLAS.010714, :BIB.FOT.006072, :BIB.GLAS.010776.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006072, :BIB.FOT.006077, :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010714, :BIB.GLAS.010718, :BIB.GLAS.010776.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291350190009161/canvas/13291350150009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2894;
     schema:height 1450;
@@ -2249,7 +2249,8 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794431>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017300009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017300009161/canvas/13291017170009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006073, :BIB.FOT.006074, :BIB.FOT.006075, :BIB.GLAS.010862, :BIB.GLAS.010863, :BIB.GLAS.010864.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017300009161/canvas/13291017170009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1442;
@@ -2291,7 +2292,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290627490009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290627490009161/canvas/13290627400009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006414, :BIB.FOT.006071, :BIB.FOT.006096.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006072, :BIB.FOT.006077, :BIB.FOT.006078, :BIB.GLAS.010714, :BIB.GLAS.010718, :BIB.GLAS.010719, :BIB.GLAS.010775, :BIB.GLAS.010776, :BIB.FOT.006414, :BIB.FOT.006071, :BIB.FOT.006096.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290627490009161/canvas/13290627400009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2896;
     schema:height 1448;
@@ -2311,12 +2312,22 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794434>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357710009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357710009161/canvas/13292357640009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006072, :BIB.FOT.006077, :BIB.FOT.006078, :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010714, :BIB.GLAS.010718, :BIB.GLAS.010719, :BIB.GLAS.010775, :BIB.GLAS.010776, :BIB.FOT.006073, :BIB.FOT.006074, :BIB.FOT.006075, :BIB.FOT.006080, :BIB.GLAS.010861, :BIB.GLAS.010862, :BIB.GLAS.010863, :BIB.GLAS.010864.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357710009161/canvas/13292357640009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006083-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357710009161/canvas/13292357640009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006083-description-body-1.
+:BIB.FOT.006083-description-body-1 a oa:TextualBody;
+    rdf:value "Theatre in the open air, seen from a distance and from above. The stage and the stands of poles and planks are under cloths, with a crowd and food stalls around them. Long warehouses stand behind."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006084 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -18659,7 +18670,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290951140009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290951140009161/canvas/13290951030009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006071, :BIB.FOT.006414, :BIB.FOT.006096.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006072, :BIB.FOT.006077, :BIB.FOT.006078, :BIB.GLAS.010714, :BIB.GLAS.010718, :BIB.GLAS.010719, :BIB.GLAS.010775, :BIB.GLAS.010776, :BIB.FOT.006071, :BIB.FOT.006414, :BIB.FOT.006096.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290951140009161/canvas/13290951030009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -18747,7 +18758,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402910009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402910009161/canvas/13292418900009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006078, :BIB.GLAS.010719, :BIB.GLAS.010775, :BIB.GLAS.010776, :BIB.FOT.006072.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006072, :BIB.FOT.006078, :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010718, :BIB.GLAS.010719, :BIB.GLAS.010775, :BIB.GLAS.010776.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402910009161/canvas/13292418900009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -18825,7 +18836,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534240009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534240009161/canvas/13291534180009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010714, :BIB.GLAS.010775.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006077, :BIB.FOT.006078, :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010714, :BIB.GLAS.010719, :BIB.GLAS.010775.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534240009161/canvas/13291534180009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -18850,7 +18861,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544820009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544820009161/canvas/13292544730009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010714, :BIB.FOT.006077, :BIB.GLAS.010776, :BIB.FOT.006072.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006072, :BIB.FOT.006077, :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010714, :BIB.GLAS.010718, :BIB.GLAS.010776.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544820009161/canvas/13292544730009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -20991,7 +21002,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291092990009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291092990009161/canvas/13291092920009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006077, :BIB.GLAS.010714, :BIB.FOT.006072, :BIB.GLAS.010864.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006072, :BIB.FOT.006077, :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010714, :BIB.GLAS.010718, :BIB.GLAS.010776, :BIB.GLAS.010864.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291092990009161/canvas/13291092920009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -21016,7 +21027,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291268070009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291268070009161/canvas/13291268060009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010714, :BIB.FOT.006078, :BIB.GLAS.010719, :BIB.GLAS.010775.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006077, :BIB.FOT.006078, :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010714, :BIB.GLAS.010719, :BIB.GLAS.010775.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291268070009161/canvas/13291268060009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -24043,7 +24054,8 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794850>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291351280009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291351280009161/canvas/13291339540009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006073, :BIB.FOT.006074, :BIB.FOT.006075, :BIB.GLAS.010862, :BIB.GLAS.010863, :BIB.GLAS.010864.
 :BIB.GLAS.010861-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 381.
@@ -24062,7 +24074,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522700009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522700009161/canvas/13291539470009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006081, :BIB.GLAS.010726, :BIB.GLAS.010863, :BIB.FOT.006055, :BIB.GLAS.010849.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006073, :BIB.FOT.006074, :BIB.FOT.006080, :BIB.GLAS.010861, :BIB.GLAS.010863, :BIB.GLAS.010864, :BIB.FOT.006081, :BIB.GLAS.010726, :BIB.FOT.006055, :BIB.GLAS.010849.
 :BIB.GLAS.010862-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 382.
@@ -24081,7 +24093,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291153860009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291153860009161/canvas/13291153850009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010864, :BIB.FOT.006074, :BIB.FOT.006077, :BIB.GLAS.010862, :BIB.GLAS.010714.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006074, :BIB.FOT.006075, :BIB.FOT.006080, :BIB.GLAS.010861, :BIB.GLAS.010862, :BIB.GLAS.010864, :BIB.FOT.006077, :BIB.GLAS.010714.
 :BIB.GLAS.010863-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 383.
@@ -24100,7 +24112,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292642440009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292642440009161/canvas/13292660530009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010863, :BIB.FOT.006073, :BIB.FOT.006077, :BIB.GLAS.010775, :BIB.FOT.006078.
+    dcterms:relation :BIB.FOT.006083, :BIB.GLAS.010913, :BIB.FOT.006073, :BIB.FOT.006075, :BIB.FOT.006080, :BIB.GLAS.010861, :BIB.GLAS.010862, :BIB.GLAS.010863, :BIB.FOT.006077, :BIB.GLAS.010775, :BIB.FOT.006078.
 :BIB.GLAS.010864-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 384.
@@ -25375,7 +25387,8 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794902>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290503720009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290503720009161/canvas/13290511110009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006072, :BIB.FOT.006077, :BIB.FOT.006078, :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010714, :BIB.GLAS.010718, :BIB.GLAS.010719, :BIB.GLAS.010775, :BIB.GLAS.010776, :BIB.FOT.006073, :BIB.FOT.006074, :BIB.FOT.006075, :BIB.FOT.006080, :BIB.GLAS.010861, :BIB.GLAS.010862, :BIB.GLAS.010863, :BIB.GLAS.010864.
 :BIB.GLAS.010913-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 433.
@@ -25384,6 +25397,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010913-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290503720009161/canvas/13290511110009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010913-description-body-1.
+:BIB.GLAS.010913-description-body-1 a oa:TextualBody;
+    rdf:value "Theatre in the open air, seen from a distance and from above. The stage and the stands of poles and planks are under cloths, with a crowd and food stalls around them. Long warehouses stand behind."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010914 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010914";
     schema:identifier "BIB.GLAS.010914", "archive.ugent.be:8B04ECE8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794903", :BIB.GLAS.010914-number;
