@@ -88,11 +88,11 @@ async function main() {
   add(':reader', { a: 'prov:SoftwareAgent', 'rdfs:label': literal('Claude, an AI model by Anthropic', 'en') });
 
   const placeOf = new Map(), certaintyOf = new Map();
-  for (const { name: title, note, point: [longitude, latitude], within, wikidata, links, images, certainty } of places) {
+  for (const { name: title, note, point: [longitude, latitude], within, wikidata, related: other, links, images, certainty } of places) {
     const place = `:place-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
     add(place, {
       a: 'schema:Place', 'schema:name': literal(title, 'en'), 'schema:description': note && literal(note, 'en'), 'schema:geo': `${place}-point`,
-      'schema:sameAs': wikidata && `http://www.wikidata.org/entity/${wikidata}`, 'rdfs:seeAlso': (links || []).map(l => l.url),
+      'schema:sameAs': wikidata && `http://www.wikidata.org/entity/${wikidata}`, 'rdfs:seeAlso': [...(links || []).map(l => l.url), other && `http://www.wikidata.org/entity/${other.wikidata}`],
     });
     add(`${place}-point`, { a: 'schema:GeoCoordinates', 'schema:latitude': typed(latitude, 'decimal'), 'schema:longitude': typed(longitude, 'decimal'), 'dwc:coordinateUncertaintyInMeters': within && typed(within, 'integer') });
     for (const image of images) placeOf.set(image, place);

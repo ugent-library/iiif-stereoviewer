@@ -191,6 +191,7 @@
         662
        ],
        "within": 250,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Probably here: the house with the columns looks like the tall house to the north of the bank on BIB.GLAS.010606."
@@ -390,6 +391,7 @@
         637
        ],
        "within": 600,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
@@ -523,6 +525,7 @@
         637
        ],
        "within": 600,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
@@ -624,6 +627,7 @@
         704
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Looks north. The house with the shutters is the second house of BIB.GLAS.010696: a side with shuttered windows, one arch at the corner and a row of arches along the river."
@@ -725,6 +729,7 @@
         704
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Looks north. The house with the shutters is the second house of BIB.GLAS.010696: a side with shuttered windows, one arch at the corner and a row of arches along the river."
@@ -799,6 +804,7 @@
         637
        ],
        "within": 600,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
@@ -959,6 +965,7 @@
         637
        ],
        "within": 600,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
@@ -1070,6 +1077,7 @@
         608
        ],
        "within": 250,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The row of houses of BIB.GLAS.010606 from the other side: the house with seven arches in front, the pointed gables of the Yokohama Specie Bank far away."
@@ -1181,6 +1189,7 @@
         637
        ],
        "within": 600,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
@@ -1860,6 +1869,36 @@
         855,
         403
        ],
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q10935672",
+        "name": "Dazhimen railway station",
+        "chinese": "大智门火车站",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Dazhimen or Ta-chih-men railway station in Wuhan, China, was the southern terminus of the Beijing–Hankou railway. It is located at the intersection of Jinghan Road and Chezhan Road in Jiang'an District, part of the former city of Hankou.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Dazhimen_railway_station"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%99%BA%E9%97%A8%E7%81%AB%E8%BD%A6%E7%AB%99"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10935672.jpg",
+         "width": 500,
+         "height": 281,
+         "page": "https://commons.wikimedia.org/wiki/File:20240512-%E6%B1%89%E5%8F%A3%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99-%E5%85%A8%E8%A7%88%E4%BF%AF%E7%9E%B0.png",
+         "year": "2024",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
@@ -2789,6 +2828,7 @@
         828
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -2932,6 +2972,7 @@
         828
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -3075,6 +3116,7 @@
         828
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -3318,6 +3360,7 @@
         828
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -3536,6 +3579,7 @@
         828
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -3632,6 +3676,7 @@
         828
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -3954,6 +3999,7 @@
         828
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -4172,6 +4218,7 @@
         828
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -4475,6 +4522,7 @@
         828
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
@@ -6481,6 +6529,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -6570,6 +6619,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -6787,6 +6837,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -6936,6 +6987,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -7133,6 +7185,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -7282,6 +7335,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -7401,6 +7455,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -7558,6 +7613,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -7799,6 +7855,19 @@
         905,
         155
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -7923,6 +7992,19 @@
         905,
         155
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -8043,6 +8125,7 @@
         240
        ],
        "within": 250,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Probably this road. The plates are numbered just before and after one of the spectators at the races. The map of 1915 shows a road from the race course to a crossing with the railway, and the warning sign may belong to such a crossing."
@@ -8142,6 +8225,19 @@
         905,
         155
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -8373,6 +8469,19 @@
         905,
         155
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -8507,6 +8616,19 @@
         905,
         155
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -8664,6 +8786,19 @@
         905,
         155
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -8749,6 +8884,19 @@
         905,
         155
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -8834,6 +8982,19 @@
         905,
         155
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -8977,6 +9138,7 @@
         240
        ],
        "within": 250,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Probably this road. The plates are numbered just before and after one of the spectators at the races. The map of 1915 shows a road from the race course to a crossing with the railway, and the warning sign may belong to such a crossing."
@@ -9962,6 +10124,7 @@
         925
        ],
        "within": 250,
+       "certainty": "supported",
        "summary": {
         "en": [
          "武聖廟碼頭, Wusheng Temple Pier, a landing on the river Han near the temple of the God of War, with a ferry to Hanyang. The Chinese book on these photographs names the wharf behind the boat. The Jianghan bridge was built here from 1954."
@@ -11020,6 +11183,7 @@
         876
        ],
        "within": 400,
+       "certainty": "proven",
        "summary": {
         "en": [
          "集家嘴碼頭, a landing on the river Han. The Chinese book on these photographs shows BIB.GLAS.010797 under this name. Its editors found the main street of Jijiazui on the sign of the German firm Taiji (泰記洋行), at the right of the fence."
@@ -11742,6 +11906,7 @@
         722,
         893
        ],
+       "certainty": "proven",
        "summary": {
         "en": [
          "Where the river Han meets the Yangtze. The name is on the gate. Very probably Hankou."
@@ -12090,6 +12255,7 @@
         908
        ],
        "within": 400,
+       "certainty": "proven",
        "summary": {
         "en": [
          "The note on the original plate says \"Le coude du Han en face des aciéries\", the bend of the Han opposite the steelworks. Tortoise Hill is in the background. The place on the map is approximate."
@@ -12243,6 +12409,7 @@
         503
        ],
        "within": 150,
+       "certainty": "proven",
        "summary": {
         "en": [
          "House of the Russian merchant J.K. Panoff on the river front of the Russian concession, later rented by the American consulate. The building still stands."
@@ -12378,6 +12545,19 @@
         494
        ],
        "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q10870352",
+        "name": "Banque de l'Indochine Building, Hankou",
+        "chinese": "东方汇理银行大楼",
+        "text": "Office of the Banque de l'Indochine in Hankou.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E6%B1%87%E7%90%86%E9%93%B6%E8%A1%8C%E6%B1%89%E5%8F%A3%E6%94%AF%E8%A1%8C%E6%97%A7%E5%9D%80"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
@@ -12493,6 +12673,7 @@
         337
        ],
        "within": 150,
+       "certainty": "proven",
        "summary": {
         "en": [
          "Between today's Siwei Road and Liuhe Road. The Belgian consulate rented one of these houses for some time, others served as consulates of the Netherlands, the United States and Italy. Destroyed by American bombs in December 1944. The place on the map is approximate."
@@ -12593,6 +12774,7 @@
         631
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "A map of 1909 gives this place on the Bund, near today's Qingdao Road, to the German trading house Melchers (美最时). The place on the map is approximate."
@@ -12716,6 +12898,30 @@
         1174
        ],
        "within": 400,
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q11181988",
+        "name": "Tortoise Hill",
+        "chinese": "龜山",
+        "how": "The hill from which the photographs were taken",
+        "text": "Hill in Hanyang where the river Han meets the Yangtze, opposite Snake Hill in Wuchang.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%9C%E5%B1%B1_(%E6%AD%A6%E6%BC%A2)"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q11181988.jpg",
+         "width": 500,
+         "height": 332,
+         "page": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%B1%9F%E6%A1%A5%E7%9C%BA%E9%BE%9F%E5%B1%B1.jpg",
+         "year": "2021",
+         "by": "Augustokremo",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."
@@ -12827,6 +13033,7 @@
         682
        ],
        "within": 150,
+       "certainty": "proven",
        "summary": {
         "en": [
          "The British concession. BIB.GLAS.010606 looks north, with the Yokohama Specie Bank at the left. BIB.GLAS.010605 looks south, with the building with two domes, very probably the Custom House, at the far left. The two were probably taken from about the same spot."
@@ -13054,6 +13261,19 @@
         494
        ],
        "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q10870352",
+        "name": "Banque de l'Indochine Building, Hankou",
+        "chinese": "东方汇理银行大楼",
+        "text": "Office of the Banque de l'Indochine in Hankou.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E6%B1%87%E7%90%86%E9%93%B6%E8%A1%8C%E6%B1%89%E5%8F%A3%E6%94%AF%E8%A1%8C%E6%97%A7%E5%9D%80"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
@@ -13157,6 +13377,30 @@
         1174
        ],
        "within": 400,
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q11181988",
+        "name": "Tortoise Hill",
+        "chinese": "龜山",
+        "how": "The hill from which the photographs were taken",
+        "text": "Hill in Hanyang where the river Han meets the Yangtze, opposite Snake Hill in Wuchang.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%9C%E5%B1%B1_(%E6%AD%A6%E6%BC%A2)"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q11181988.jpg",
+         "width": 500,
+         "height": 332,
+         "page": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%B1%9F%E6%A1%A5%E7%9C%BA%E9%BE%9F%E5%B1%B1.jpg",
+         "year": "2021",
+         "by": "Augustokremo",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."
@@ -13255,6 +13499,7 @@
         438
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession."
@@ -13395,6 +13640,7 @@
         682
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The British concession. BIB.GLAS.010606 looks north, with the Yokohama Specie Bank at the left. BIB.GLAS.010605 looks south, with the building with two domes, very probably the Custom House, at the far left. The two were probably taken from about the same spot."
@@ -13489,6 +13735,7 @@
         730
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably this building, recognized on a photograph of November 1911, beside the Imperial Post Office. The map of 1915 prints the post office here, but the Custom House about 300 m to the south."
@@ -13609,6 +13856,30 @@
         480
        ],
        "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."
@@ -13759,6 +14030,7 @@
         516
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Built in 1902 on the corner of today's Shengli Street and Lihuangpi Road. No longer standing."
@@ -13918,6 +14190,7 @@
         927,
         513
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Built in 1902 or 1903 (the sources differ). The building still stands, with floors added."
@@ -14047,6 +14320,7 @@
         873,
         603
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "On the Bund near today's Tianjin Road. The place on the map is approximate."
@@ -14182,6 +14456,29 @@
         963,
         443
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q19852562",
+        "name": "German Consulate, Wuhan",
+        "chinese": "德国驻汉口领事馆",
+        "text": "Two floors in Victorian style with verandas on all sides, at Yiyuan Road 2. The four round corner towers have domes. The consulate closed in 1917, when China broke with Germany.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%9B%BD%E9%A9%BB%E6%B1%89%E5%8F%A3%E9%A2%86%E4%BA%8B%E9%A6%86"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q19852562.jpg",
+         "width": 500,
+         "height": 369,
+         "page": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E5%8F%A3%E5%BE%B7%E5%9B%BD%E9%A2%86%E4%BA%8B%E9%A6%86.jpg",
+         "year": "1900s",
+         "by": "",
+         "license": "Public domain",
+         "licenseUrl": ""
+        }
+       },
        "summary": {
         "en": [
          "Built from 1904 to 1905, so photographed later. The building still stands."
@@ -14203,8 +14500,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.304,
-        30.604
+        114.2994,
+        30.5951
        ]
       }
      }
@@ -14365,6 +14662,7 @@
         486
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Founded in 1899, in the French concession, at the corner of today's Shengli Street and Chezhan Road."
@@ -14494,6 +14792,32 @@
         642,
         1160
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q11090196",
+        "name": "Qingchuan Pavilion",
+        "chinese": "晴川閣",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "First built between 1547 and 1549. The tower burned down in the revolution of 1911 and was rebuilt in 1983.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%99%B4%E5%B7%9D%E9%96%A3"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q11090196.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Qingchuan_Ge_-_bixi_-_P1130420.JPG",
+         "year": "2012",
+         "by": "Vmenkov",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s."
@@ -14746,6 +15070,30 @@
         845,
         655
        ],
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q11121606",
+        "name": "Yokohama Specie Bank Building",
+        "chinese": "横滨正金银行大楼 (汉口)",
+        "how": "The later building of the bank, on the same spot",
+        "text": "The bank opened its branch in Hankou in 1894. It took down the old building in 1921 for the present one of four floors.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E6%A8%AA%E6%BB%A8%E6%AD%A3%E9%87%91%E9%93%B6%E8%A1%8C%E5%A4%A7%E6%A5%BC"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q11121606.jpg",
+         "width": 500,
+         "height": 335,
+         "page": "https://commons.wikimedia.org/wiki/File:Yokohama_Specie_Bank_in_Hankou_3.jpg",
+         "year": "2012",
+         "by": "Howchou",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "First branch building of the Japanese bank, on the Bund at the corner of today's Nanjing Road. The place on the map is approximate."
@@ -14846,6 +15194,7 @@
         695
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The river street (河街) of the British concession, today Yanjiang Avenue (沿江大道). According to a Chinese book on these photographs the view is from the building of the British municipal council. The Belgian book prints it mirrored, as the German Bund."
@@ -14966,6 +15315,7 @@
         474
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate."
@@ -15552,6 +15902,7 @@
         950,
         362
        ],
+       "certainty": "proven",
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -15823,6 +16174,7 @@
         950,
         362
        ],
+       "certainty": "guess",
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -15952,6 +16304,30 @@
         443
        ],
        "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q142373052",
+        "name": "",
+        "chinese": "三德里",
+        "how": "The neighborhood beside the open ground",
+        "text": "One of the oldest neighborhoods of lane houses in Hankou, built around 1901.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%BE%B7%E9%87%8C_(%E6%AD%A6%E6%B1%89%E5%B8%82)"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q142373052.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20240719-%E4%B8%89%E5%BE%B7%E9%87%8C-%E4%BF%AF%E7%9E%B0.jpg",
+         "year": "2024",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."
@@ -16495,6 +16871,7 @@
         950,
         362
        ],
+       "certainty": "guess",
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -18364,6 +18741,7 @@
         706
        ],
        "within": 150,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably Hankou, which is named on a sign on the balcony. The street is not known, the place on the map is approximate."
@@ -18741,6 +19119,7 @@
         723
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909."
@@ -18881,6 +19260,30 @@
         443
        ],
        "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q142373052",
+        "name": "",
+        "chinese": "三德里",
+        "how": "The neighborhood beside the open ground",
+        "text": "One of the oldest neighborhoods of lane houses in Hankou, built around 1901.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%BE%B7%E9%87%8C_(%E6%AD%A6%E6%B1%89%E5%B8%82)"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q142373052.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20240719-%E4%B8%89%E5%BE%B7%E9%87%8C-%E4%BF%AF%E7%9E%B0.jpg",
+         "year": "2024",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."
@@ -19279,6 +19682,7 @@
         876
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "集家嘴碼頭, a landing on the river Han. The Chinese book on these photographs shows BIB.GLAS.010797 under this name. Its editors found the main street of Jijiazui on the sign of the German firm Taiji (泰記洋行), at the right of the fence."
@@ -19468,6 +19872,7 @@
         723
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909."
@@ -19983,6 +20388,7 @@
         950,
         362
        ],
+       "certainty": "guess",
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -20246,6 +20652,7 @@
         876
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "集家嘴碼頭, a landing on the river Han. The Chinese book on these photographs shows BIB.GLAS.010797 under this name. Its editors found the main street of Jijiazui on the sign of the German firm Taiji (泰記洋行), at the right of the fence."
@@ -21138,6 +21545,37 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q273834",
+        "name": "Longmen Grottoes",
+        "chinese": "龙门石窟",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level",
+         "World Heritage Site"
+        ],
+        "text": "The Longmen Grottoes or Longmen Caves are some of the finest examples of Chinese Buddhist art.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Longmen_Grottoes"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E9%97%A8%E7%9F%B3%E7%AA%9F"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q273834.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_3.jpg",
+         "year": "2008",
+         "by": "Rialfver",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."
@@ -21276,6 +21714,37 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q273834",
+        "name": "Longmen Grottoes",
+        "chinese": "龙门石窟",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level",
+         "World Heritage Site"
+        ],
+        "text": "The Longmen Grottoes or Longmen Caves are some of the finest examples of Chinese Buddhist art.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Longmen_Grottoes"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E9%97%A8%E7%9F%B3%E7%AA%9F"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q273834.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_3.jpg",
+         "year": "2008",
+         "by": "Rialfver",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."
@@ -21364,6 +21833,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -21757,6 +22227,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -21890,6 +22361,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -22236,6 +22708,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -22364,6 +22837,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "guess",
        "summary": {
         "en": [
          "Probably this tower, after the caption of a photograph of 1907 by Edouard Chavannes. The place on the map is approximate: the temple of Guanlin."
@@ -22452,6 +22926,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -22619,6 +23094,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -22747,6 +23223,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -23210,6 +23687,37 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q273834",
+        "name": "Longmen Grottoes",
+        "chinese": "龙门石窟",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level",
+         "World Heritage Site"
+        ],
+        "text": "The Longmen Grottoes or Longmen Caves are some of the finest examples of Chinese Buddhist art.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Longmen_Grottoes"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E9%97%A8%E7%9F%B3%E7%AA%9F"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q273834.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_3.jpg",
+         "year": "2008",
+         "by": "Rialfver",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."
@@ -23488,6 +23996,32 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -23609,6 +24143,32 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -23747,6 +24307,32 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -23858,6 +24444,32 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -24006,6 +24618,32 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -24174,6 +24812,32 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -24305,6 +24969,32 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -24443,6 +25133,32 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -24574,6 +25290,32 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -24692,6 +25434,32 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -24803,6 +25571,32 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
@@ -24921,6 +25715,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -25336,6 +26131,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -25467,6 +26263,19 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q11180187",
+        "name": "",
+        "chinese": "齐云塔",
+        "text": "The first tower was of wood, from the year 69. The present one, of brick with thirteen floors, is from 1175 and 35 m high.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BD%90%E4%BA%91%E5%A1%94"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Pagoda of thirteen storeys beside the oldest Buddhist temple of China."
@@ -25575,6 +26384,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -25673,6 +26483,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -25915,6 +26726,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -26627,6 +27439,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -26745,6 +27558,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -26873,6 +27687,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -27030,6 +27845,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
@@ -27588,6 +28404,20 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q11096135",
+        "name": "Lijiazhai Railway Station",
+        "chinese": "李家寨站",
+        "since": 1902,
+        "text": "Station on the line from Beijing to Guangzhou, opened in 1902.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E5%AF%A8%E7%AB%99"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."
@@ -27898,6 +28728,32 @@
         822,
         1335
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q48929547",
+        "name": "Shengxiang Pagoda",
+        "chinese": "胜像宝塔",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Stupa of white stone, 9.36 m high, built in 1343 and the only one of this shape in Wuhan. It stood on the river bank beside the Yellow Crane Tower. In 1955 it was moved up the hill for the Yangtze bridge.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E8%83%9C%E5%83%8F%E5%AE%9D%E5%A1%94"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q48929547.jpg",
+         "width": 500,
+         "height": 667,
+         "page": "https://commons.wikimedia.org/wiki/File:%E8%83%9C%E5%83%8F%E5%AE%9D%E5%A1%94.jpg",
+         "year": "2018",
+         "by": "霧島聖",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "White stupa on the bank of the Yangtze."
@@ -28357,6 +29213,37 @@
         1544
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q15938261",
+        "name": "Wuying Pagoda",
+        "chinese": "无影塔",
+        "since": 1270,
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "The Wuying Pagoda, also known as the Xingfu Temple Pagoda and The Thousand Year-Old Pagoda of Wuhan, is a Buddhist pagoda in Wuchang, Wuhan, Hubei Province, China.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Wuying_Pagoda"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%97%A0%E5%BD%B1%E5%A1%94_(%E6%AD%A6%E6%B1%89%E5%B8%82)"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q15938261.jpg",
+         "width": 500,
+         "height": 750,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_Wuying_Ta_2012.11.21_10-44-59.jpg",
+         "year": "2012",
+         "by": "Zhangzhugang",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "Stone pagoda of 1270, on its first site at the foot of Hongshan hill. Moved in 1963."
@@ -28549,6 +29436,32 @@
         1525
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q15942324",
+        "name": "Hongshan Pagoda",
+        "chinese": "洪山宝塔",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the Provincial Level in Hubei"
+        ],
+        "text": "Tower of stone and brick with seven floors, 44 m high. Built from 1280 to 1291.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%B1%B1%E5%AE%9D%E5%A1%94"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q15942324.jpg",
+         "width": 500,
+         "height": 667,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_-_Hongshan_Pagoda_-_DSCF1400.JPG",
+         "year": "2015",
+         "by": "Vmenkov",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."
@@ -28757,6 +29670,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -29135,6 +30049,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -29300,6 +30215,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -29608,6 +30524,7 @@
         1207,
         1430
        ],
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the east gate of Wuchang. The name is above the gate."
@@ -29732,6 +30649,32 @@
         1525
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q15942324",
+        "name": "Hongshan Pagoda",
+        "chinese": "洪山宝塔",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the Provincial Level in Hubei"
+        ],
+        "text": "Tower of stone and brick with seven floors, 44 m high. Built from 1280 to 1291.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%B1%B1%E5%AE%9D%E5%A1%94"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q15942324.jpg",
+         "width": 500,
+         "height": 667,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_-_Hongshan_Pagoda_-_DSCF1400.JPG",
+         "year": "2015",
+         "by": "Vmenkov",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."
@@ -30354,6 +31297,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "proven",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -30530,6 +31474,7 @@
         1477
        ],
        "within": 400,
+       "certainty": "proven",
        "summary": {
         "en": [
          "The note on the original plate says \"Monuments de veuves sur la route de la pagode\". The Hongshan pagoda is on the hill at the right. The place on the map is approximate."
@@ -30643,6 +31588,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -30825,6 +31771,32 @@
         1525
        ],
        "within": 400,
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q15942324",
+        "name": "Hongshan Pagoda",
+        "chinese": "洪山宝塔",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the Provincial Level in Hubei"
+        ],
+        "text": "Tower of stone and brick with seven floors, 44 m high. Built from 1280 to 1291.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%B1%B1%E5%AE%9D%E5%A1%94"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q15942324.jpg",
+         "width": 500,
+         "height": 667,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_-_Hongshan_Pagoda_-_DSCF1400.JPG",
+         "year": "2015",
+         "by": "Vmenkov",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."
@@ -31010,6 +31982,32 @@
         1525
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q15942324",
+        "name": "Hongshan Pagoda",
+        "chinese": "洪山宝塔",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the Provincial Level in Hubei"
+        ],
+        "text": "Tower of stone and brick with seven floors, 44 m high. Built from 1280 to 1291.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%B1%B1%E5%AE%9D%E5%A1%94"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q15942324.jpg",
+         "width": 500,
+         "height": 667,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_-_Hongshan_Pagoda_-_DSCF1400.JPG",
+         "year": "2015",
+         "by": "Vmenkov",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."
@@ -33700,6 +34698,36 @@
         1275
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q5616939",
+        "name": "Guiyuan Temple",
+        "chinese": "归元寺",
+        "heritage": [
+         "National Key Buddhist Temples in Han Chinese Area"
+        ],
+        "text": "Guiyuan Temple is a Buddhist temple located on Cuiwei Road in Hanyang District of Wuhan, Hubei, China. It was built in the 15th year of Shunzhi period (1658) of the Qing dynasty (1644–1911), and has a land area of 4.67 acres (1.89 ha).",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Guiyuan_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BD%92%E5%85%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q5616939.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Guiyuan_temple_Wuhan2.jpg",
+         "year": "2006",
+         "by": "gugganij",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -34082,6 +35110,7 @@
         985
        ],
        "within": 150,
+       "certainty": "proven",
        "summary": {
         "en": [
          "Bridge on the Gaogong dike, the way from Hanyang to the ferry to Hankou. The dike was at today's Nan'anzui. No longer standing, the place on the map is approximate."
@@ -34202,6 +35231,36 @@
         1275
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q5616939",
+        "name": "Guiyuan Temple",
+        "chinese": "归元寺",
+        "heritage": [
+         "National Key Buddhist Temples in Han Chinese Area"
+        ],
+        "text": "Guiyuan Temple is a Buddhist temple located on Cuiwei Road in Hanyang District of Wuhan, Hubei, China. It was built in the 15th year of Shunzhi period (1658) of the Qing dynasty (1644–1911), and has a land area of 4.67 acres (1.89 ha).",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Guiyuan_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BD%92%E5%85%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q5616939.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Guiyuan_temple_Wuhan2.jpg",
+         "year": "2006",
+         "by": "gugganij",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -34740,6 +35799,32 @@
         642,
         1160
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q11090196",
+        "name": "Qingchuan Pavilion",
+        "chinese": "晴川閣",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "First built between 1547 and 1549. The tower burned down in the revolution of 1911 and was rebuilt in 1983.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%99%B4%E5%B7%9D%E9%96%A3"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q11090196.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Qingchuan_Ge_-_bixi_-_P1130420.JPG",
+         "year": "2012",
+         "by": "Vmenkov",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s."
@@ -35008,6 +36093,7 @@
         1105
        ],
        "within": 150,
+       "certainty": "proven",
        "summary": {
         "en": [
          "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
@@ -35289,6 +36375,7 @@
         1134
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Probably this pavilion, also called the hexagonal pavilion. Built in 1846 at the end of Tortoise Hill, rebuilt later and demolished in 1955 for the Yangtze bridge. The place on the map is approximate."
@@ -35596,6 +36683,7 @@
         1105
        ],
        "within": 150,
+       "certainty": "proven",
        "summary": {
         "en": [
          "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
@@ -35794,6 +36882,36 @@
         1275
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q5616939",
+        "name": "Guiyuan Temple",
+        "chinese": "归元寺",
+        "heritage": [
+         "National Key Buddhist Temples in Han Chinese Area"
+        ],
+        "text": "Guiyuan Temple is a Buddhist temple located on Cuiwei Road in Hanyang District of Wuhan, Hubei, China. It was built in the 15th year of Shunzhi period (1658) of the Qing dynasty (1644–1911), and has a land area of 4.67 acres (1.89 ha).",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Guiyuan_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BD%92%E5%85%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q5616939.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Guiyuan_temple_Wuhan2.jpg",
+         "year": "2006",
+         "by": "gugganij",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -36617,6 +37735,7 @@
         1105
        ],
        "within": 150,
+       "certainty": "proven",
        "summary": {
         "en": [
          "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
@@ -36800,6 +37919,7 @@
         1447
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "漢陽府衙. Very probably: the papers above the door read \"...陽府\", prefecture of \"...yang\", and the Chinese book on these photographs names the prefecture office of Hanyang."
@@ -36983,6 +38103,7 @@
         1455
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "漢陽府文廟. Perhaps: the Chinese book on these photographs names this temple, and the shrine and the bridge belong to a temple of Confucius. Nothing in the picture names the town."
@@ -37224,6 +38345,33 @@
         237,
         1100
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q10913488",
+        "name": "Lute Platform",
+        "chinese": "古琴臺",
+        "text": "Lute Platform is a memorial site located between Guishan and Moon Lake on the southern bank of the Hanshui in Hanyang, Wuhan, Hubei near the Qintai subway station on Line 6, Wuhan Metro and has been listed as a Key Cultural Heritage Site of Hubei Province. It is dedicated to the well-known Chinese story of Yu Boya and Zhong Ziqi, the events of which are said to have taken place during the Zhou dynasty in the vicinity of Lute Platform.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Lute_Platform"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10913488.jpg",
+         "width": 500,
+         "height": 321,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_7.jpg",
+         "year": "",
+         "by": "",
+         "license": "Public domain",
+         "licenseUrl": ""
+        }
+       },
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -37388,6 +38536,33 @@
         237,
         1100
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q10913488",
+        "name": "Lute Platform",
+        "chinese": "古琴臺",
+        "text": "Lute Platform is a memorial site located between Guishan and Moon Lake on the southern bank of the Hanshui in Hanyang, Wuhan, Hubei near the Qintai subway station on Line 6, Wuhan Metro and has been listed as a Key Cultural Heritage Site of Hubei Province. It is dedicated to the well-known Chinese story of Yu Boya and Zhong Ziqi, the events of which are said to have taken place during the Zhou dynasty in the vicinity of Lute Platform.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Lute_Platform"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10913488.jpg",
+         "width": 500,
+         "height": 321,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_7.jpg",
+         "year": "",
+         "by": "",
+         "license": "Public domain",
+         "licenseUrl": ""
+        }
+       },
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -37507,6 +38682,33 @@
         237,
         1100
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q10913488",
+        "name": "Lute Platform",
+        "chinese": "古琴臺",
+        "text": "Lute Platform is a memorial site located between Guishan and Moon Lake on the southern bank of the Hanshui in Hanyang, Wuhan, Hubei near the Qintai subway station on Line 6, Wuhan Metro and has been listed as a Key Cultural Heritage Site of Hubei Province. It is dedicated to the well-known Chinese story of Yu Boya and Zhong Ziqi, the events of which are said to have taken place during the Zhou dynasty in the vicinity of Lute Platform.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Lute_Platform"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10913488.jpg",
+         "width": 500,
+         "height": 321,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_7.jpg",
+         "year": "",
+         "by": "",
+         "license": "Public domain",
+         "licenseUrl": ""
+        }
+       },
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -37596,6 +38798,33 @@
         237,
         1100
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q10913488",
+        "name": "Lute Platform",
+        "chinese": "古琴臺",
+        "text": "Lute Platform is a memorial site located between Guishan and Moon Lake on the southern bank of the Hanshui in Hanyang, Wuhan, Hubei near the Qintai subway station on Line 6, Wuhan Metro and has been listed as a Key Cultural Heritage Site of Hubei Province. It is dedicated to the well-known Chinese story of Yu Boya and Zhong Ziqi, the events of which are said to have taken place during the Zhou dynasty in the vicinity of Lute Platform.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Lute_Platform"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10913488.jpg",
+         "width": 500,
+         "height": 321,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_7.jpg",
+         "year": "",
+         "by": "",
+         "license": "Public domain",
+         "licenseUrl": ""
+        }
+       },
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -37710,6 +38939,33 @@
         237,
         1100
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q10913488",
+        "name": "Lute Platform",
+        "chinese": "古琴臺",
+        "text": "Lute Platform is a memorial site located between Guishan and Moon Lake on the southern bank of the Hanshui in Hanyang, Wuhan, Hubei near the Qintai subway station on Line 6, Wuhan Metro and has been listed as a Key Cultural Heritage Site of Hubei Province. It is dedicated to the well-known Chinese story of Yu Boya and Zhong Ziqi, the events of which are said to have taken place during the Zhou dynasty in the vicinity of Lute Platform.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Lute_Platform"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10913488.jpg",
+         "width": 500,
+         "height": 321,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_7.jpg",
+         "year": "",
+         "by": "",
+         "license": "Public domain",
+         "licenseUrl": ""
+        }
+       },
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -37824,6 +39080,33 @@
         237,
         1100
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q10913488",
+        "name": "Lute Platform",
+        "chinese": "古琴臺",
+        "text": "Lute Platform is a memorial site located between Guishan and Moon Lake on the southern bank of the Hanshui in Hanyang, Wuhan, Hubei near the Qintai subway station on Line 6, Wuhan Metro and has been listed as a Key Cultural Heritage Site of Hubei Province. It is dedicated to the well-known Chinese story of Yu Boya and Zhong Ziqi, the events of which are said to have taken place during the Zhou dynasty in the vicinity of Lute Platform.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Lute_Platform"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10913488.jpg",
+         "width": 500,
+         "height": 321,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_7.jpg",
+         "year": "",
+         "by": "",
+         "license": "Public domain",
+         "licenseUrl": ""
+        }
+       },
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -40295,6 +41578,33 @@
         237,
         1100
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q10913488",
+        "name": "Lute Platform",
+        "chinese": "古琴臺",
+        "text": "Lute Platform is a memorial site located between Guishan and Moon Lake on the southern bank of the Hanshui in Hanyang, Wuhan, Hubei near the Qintai subway station on Line 6, Wuhan Metro and has been listed as a Key Cultural Heritage Site of Hubei Province. It is dedicated to the well-known Chinese story of Yu Boya and Zhong Ziqi, the events of which are said to have taken place during the Zhou dynasty in the vicinity of Lute Platform.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Lute_Platform"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10913488.jpg",
+         "width": 500,
+         "height": 321,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_7.jpg",
+         "year": "",
+         "by": "",
+         "license": "Public domain",
+         "licenseUrl": ""
+        }
+       },
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -40905,6 +42215,7 @@
         1134
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Probably this pavilion, also called the hexagonal pavilion. Built in 1846 at the end of Tortoise Hill, rebuilt later and demolished in 1955 for the Yangtze bridge. The place on the map is approximate."
@@ -41280,6 +42591,36 @@
         855,
         403
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q10935672",
+        "name": "Dazhimen railway station",
+        "chinese": "大智门火车站",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Dazhimen or Ta-chih-men railway station in Wuhan, China, was the southern terminus of the Beijing–Hankou railway. It is located at the intersection of Jinghan Road and Chezhan Road in Jiang'an District, part of the former city of Hankou.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Dazhimen_railway_station"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%99%BA%E9%97%A8%E7%81%AB%E8%BD%A6%E7%AB%99"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10935672.jpg",
+         "width": 500,
+         "height": 281,
+         "page": "https://commons.wikimedia.org/wiki/File:20240512-%E6%B1%89%E5%8F%A3%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99-%E5%85%A8%E8%A7%88%E4%BF%AF%E7%9E%B0.png",
+         "year": "2024",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
@@ -41412,6 +42753,30 @@
         480
        ],
        "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."
@@ -41534,6 +42899,7 @@
         474
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate."
@@ -41656,6 +43022,7 @@
         438
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession."
@@ -41786,6 +43153,30 @@
         1174
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q11181988",
+        "name": "Tortoise Hill",
+        "chinese": "龜山",
+        "how": "The hill from which the photographs were taken",
+        "text": "Hill in Hanyang where the river Han meets the Yangtze, opposite Snake Hill in Wuchang.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%9C%E5%B1%B1_(%E6%AD%A6%E6%BC%A2)"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q11181988.jpg",
+         "width": 500,
+         "height": 332,
+         "page": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%B1%9F%E6%A1%A5%E7%9C%BA%E9%BE%9F%E5%B1%B1.jpg",
+         "year": "2021",
+         "by": "Augustokremo",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."
@@ -41932,6 +43323,30 @@
         1174
        ],
        "within": 400,
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q11181988",
+        "name": "Tortoise Hill",
+        "chinese": "龜山",
+        "how": "The hill from which the photographs were taken",
+        "text": "Hill in Hanyang where the river Han meets the Yangtze, opposite Snake Hill in Wuchang.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%9C%E5%B1%B1_(%E6%AD%A6%E6%BC%A2)"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q11181988.jpg",
+         "width": 500,
+         "height": 332,
+         "page": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%B1%9F%E6%A1%A5%E7%9C%BA%E9%BE%9F%E5%B1%B1.jpg",
+         "year": "2021",
+         "by": "Augustokremo",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."
@@ -42051,6 +43466,32 @@
         642,
         1160
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q11090196",
+        "name": "Qingchuan Pavilion",
+        "chinese": "晴川閣",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "First built between 1547 and 1549. The tower burned down in the revolution of 1911 and was rebuilt in 1983.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%99%B4%E5%B7%9D%E9%96%A3"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q11090196.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Qingchuan_Ge_-_bixi_-_P1130420.JPG",
+         "year": "2012",
+         "by": "Vmenkov",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s."
@@ -42226,6 +43667,30 @@
         1174
        ],
        "within": 400,
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q11181988",
+        "name": "Tortoise Hill",
+        "chinese": "龜山",
+        "how": "The hill from which the photographs were taken",
+        "text": "Hill in Hanyang where the river Han meets the Yangtze, opposite Snake Hill in Wuchang.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%9C%E5%B1%B1_(%E6%AD%A6%E6%BC%A2)"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q11181988.jpg",
+         "width": 500,
+         "height": 332,
+         "page": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%B1%9F%E6%A1%A5%E7%9C%BA%E9%BE%9F%E5%B1%B1.jpg",
+         "year": "2021",
+         "by": "Augustokremo",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."
@@ -42376,6 +43841,7 @@
         682
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The British concession. BIB.GLAS.010606 looks north, with the Yokohama Specie Bank at the left. BIB.GLAS.010605 looks south, with the building with two domes, very probably the Custom House, at the far left. The two were probably taken from about the same spot."
@@ -42499,6 +43965,7 @@
         682
        ],
        "within": 150,
+       "certainty": "proven",
        "summary": {
         "en": [
          "The British concession. BIB.GLAS.010606 looks north, with the Yokohama Specie Bank at the left. BIB.GLAS.010605 looks south, with the building with two domes, very probably the Custom House, at the far left. The two were probably taken from about the same spot."
@@ -42664,6 +44131,7 @@
         503
        ],
        "within": 150,
+       "certainty": "proven",
        "summary": {
         "en": [
          "House of the Russian merchant J.K. Panoff on the river front of the Russian concession, later rented by the American consulate. The building still stands."
@@ -42839,6 +44307,7 @@
         908
        ],
        "within": 400,
+       "certainty": "proven",
        "summary": {
         "en": [
          "The note on the original plate says \"Le coude du Han en face des aciéries\", the bend of the Han opposite the steelworks. Tortoise Hill is in the background. The place on the map is approximate."
@@ -42987,6 +44456,23 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q107619098",
+        "name": "Guling",
+        "chinese": "牯岭",
+        "text": "Guling, formerly romanized as Kuling, is a summer resort located on top of Mount Lu in Jiujiang, Jiangxi. It was formerly a resort reserved for European missionaries.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Guling%2C_Jiangxi"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E7%89%AF%E5%B2%AD"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "牯嶺, summer resort of the foreigners in China, in the province of Jiangxi. The note on the original plate says \"Vue de Kuling\"."
@@ -44856,6 +46342,19 @@
         1080
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q11133413",
+        "name": "hanyang iron mill",
+        "chinese": "汉阳铁厂",
+        "text": "The first modern iron and steel works of China, founded by viceroy Zhang Zhidong. Building began in 1891, and the first furnace was lit in 1894.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Recognized on photographs of 1906 and May 1907 in the journal Stahl und Eisen. The article is by a former chief engineer of the works. It says that engineers and foremen of a large Belgian company had put the works into operation in the 1890s."
@@ -45166,6 +46665,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -45639,6 +47139,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -45849,6 +47350,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -46026,6 +47528,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -46370,6 +47873,7 @@
         873,
         603
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "On the Bund near today's Tianjin Road. The place on the map is approximate."
@@ -46519,6 +48023,29 @@
         963,
         443
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q19852562",
+        "name": "German Consulate, Wuhan",
+        "chinese": "德国驻汉口领事馆",
+        "text": "Two floors in Victorian style with verandas on all sides, at Yiyuan Road 2. The four round corner towers have domes. The consulate closed in 1917, when China broke with Germany.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%9B%BD%E9%A9%BB%E6%B1%89%E5%8F%A3%E9%A2%86%E4%BA%8B%E9%A6%86"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q19852562.jpg",
+         "width": 500,
+         "height": 369,
+         "page": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E5%8F%A3%E5%BE%B7%E5%9B%BD%E9%A2%86%E4%BA%8B%E9%A6%86.jpg",
+         "year": "1900s",
+         "by": "",
+         "license": "Public domain",
+         "licenseUrl": ""
+        }
+       },
        "summary": {
         "en": [
          "Built from 1904 to 1905, so photographed later. The building still stands."
@@ -46540,8 +48067,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        114.304,
-        30.604
+        114.2994,
+        30.5951
        ]
       }
      }
@@ -46681,6 +48208,7 @@
         531
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "A building in the Russian concession. The Lutheran building (信义大楼) stands here today."
@@ -46857,6 +48385,30 @@
         845,
         655
        ],
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q11121606",
+        "name": "Yokohama Specie Bank Building",
+        "chinese": "横滨正金银行大楼 (汉口)",
+        "how": "The later building of the bank, on the same spot",
+        "text": "The bank opened its branch in Hankou in 1894. It took down the old building in 1921 for the present one of four floors.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E6%A8%AA%E6%BB%A8%E6%AD%A3%E9%87%91%E9%93%B6%E8%A1%8C%E5%A4%A7%E6%A5%BC"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q11121606.jpg",
+         "width": 500,
+         "height": 335,
+         "page": "https://commons.wikimedia.org/wiki/File:Yokohama_Specie_Bank_in_Hankou_3.jpg",
+         "year": "2012",
+         "by": "Howchou",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "First branch building of the Japanese bank, on the Bund at the corner of today's Nanjing Road. The place on the map is approximate."
@@ -47052,6 +48604,7 @@
         486
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Founded in 1899, in the French concession, at the corner of today's Shengli Street and Chezhan Road."
@@ -47189,6 +48742,19 @@
         494
        ],
        "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q10870352",
+        "name": "Banque de l'Indochine Building, Hankou",
+        "chinese": "东方汇理银行大楼",
+        "text": "Office of the Banque de l'Indochine in Hankou.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E6%B1%87%E7%90%86%E9%93%B6%E8%A1%8C%E6%B1%89%E5%8F%A3%E6%94%AF%E8%A1%8C%E6%97%A7%E5%9D%80"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
@@ -47311,6 +48877,19 @@
         494
        ],
        "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q10870352",
+        "name": "Banque de l'Indochine Building, Hankou",
+        "chinese": "东方汇理银行大楼",
+        "text": "Office of the Banque de l'Indochine in Hankou.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E6%B1%87%E7%90%86%E9%93%B6%E8%A1%8C%E6%B1%89%E5%8F%A3%E6%94%AF%E8%A1%8C%E6%97%A7%E5%9D%80"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
@@ -47981,6 +49560,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "proven",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -48261,6 +49841,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "proven",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -48418,6 +49999,7 @@
         1134
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Probably this pavilion, also called the hexagonal pavilion. Built in 1846 at the end of Tortoise Hill, rebuilt later and demolished in 1955 for the Yangtze bridge. The place on the map is approximate."
@@ -48544,6 +50126,33 @@
         237,
         1100
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q10913488",
+        "name": "Lute Platform",
+        "chinese": "古琴臺",
+        "text": "Lute Platform is a memorial site located between Guishan and Moon Lake on the southern bank of the Hanshui in Hanyang, Wuhan, Hubei near the Qintai subway station on Line 6, Wuhan Metro and has been listed as a Key Cultural Heritage Site of Hubei Province. It is dedicated to the well-known Chinese story of Yu Boya and Zhong Ziqi, the events of which are said to have taken place during the Zhou dynasty in the vicinity of Lute Platform.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Lute_Platform"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10913488.jpg",
+         "width": 500,
+         "height": 321,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_7.jpg",
+         "year": "",
+         "by": "",
+         "license": "Public domain",
+         "licenseUrl": ""
+        }
+       },
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -50640,6 +52249,7 @@
         730
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably this building, recognized on a photograph of November 1911, beside the Imperial Post Office. The map of 1915 prints the post office here, but the Custom House about 300 m to the south."
@@ -52008,6 +53618,7 @@
         1207,
         1430
        ],
+       "certainty": "proven",
        "summary": {
         "en": [
          "Very probably the east gate of Wuchang. The name is above the gate."
@@ -52231,6 +53842,20 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q11096135",
+        "name": "Lijiazhai Railway Station",
+        "chinese": "李家寨站",
+        "since": 1902,
+        "text": "Station on the line from Beijing to Guangzhou, opened in 1902.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E5%AF%A8%E7%AB%99"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."
@@ -52622,6 +54247,20 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q11096135",
+        "name": "Lijiazhai Railway Station",
+        "chinese": "李家寨站",
+        "since": 1902,
+        "text": "Station on the line from Beijing to Guangzhou, opened in 1902.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E5%AF%A8%E7%AB%99"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."
@@ -53400,6 +55039,36 @@
         855,
         403
        ],
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q10935672",
+        "name": "Dazhimen railway station",
+        "chinese": "大智门火车站",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Dazhimen or Ta-chih-men railway station in Wuhan, China, was the southern terminus of the Beijing–Hankou railway. It is located at the intersection of Jinghan Road and Chezhan Road in Jiang'an District, part of the former city of Hankou.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Dazhimen_railway_station"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%99%BA%E9%97%A8%E7%81%AB%E8%BD%A6%E7%AB%99"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10935672.jpg",
+         "width": 500,
+         "height": 281,
+         "page": "https://commons.wikimedia.org/wiki/File:20240512-%E6%B1%89%E5%8F%A3%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99-%E5%85%A8%E8%A7%88%E4%BF%AF%E7%9E%B0.png",
+         "year": "2024",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
@@ -53753,6 +55422,23 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q17028904",
+        "name": "Huayuan railway station",
+        "chinese": "花园站",
+        "text": "Huayuan railway station is a station on Beijing–Guangzhou railway in Xiaochang County, Xiaogan, Hubei.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Huayuan_railway_station"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E8%8A%B1%E5%9B%AD%E7%AB%99_(%E6%B9%96%E5%8C%97%E7%9C%81)"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Station on the line from Beijing to Hankou. The sign reads HOA-YEN."
@@ -53860,6 +55546,7 @@
         695
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The river street (河街) of the British concession, today Yanjiang Avenue (沿江大道). According to a Chinese book on these photographs the view is from the building of the British municipal council. The Belgian book prints it mirrored, as the German Bund."
@@ -54514,6 +56201,7 @@
         474
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Seen from a building on today's Cai'e Road. The high building is the office of the French trading house Racine, Ackermann (立兴洋行), built in 1901. The place on the map is approximate."
@@ -54674,6 +56362,7 @@
         438
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The river bank at today's Yiyuan Road, seen through a telephoto lens from the French concession."
@@ -56726,6 +58415,7 @@
         722,
         893
        ],
+       "certainty": "proven",
        "summary": {
         "en": [
          "Where the river Han meets the Yangtze. The name is on the gate. Very probably Hankou."
@@ -57391,6 +59081,33 @@
         237,
         1100
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q10913488",
+        "name": "Lute Platform",
+        "chinese": "古琴臺",
+        "text": "Lute Platform is a memorial site located between Guishan and Moon Lake on the southern bank of the Hanshui in Hanyang, Wuhan, Hubei near the Qintai subway station on Line 6, Wuhan Metro and has been listed as a Key Cultural Heritage Site of Hubei Province. It is dedicated to the well-known Chinese story of Yu Boya and Zhong Ziqi, the events of which are said to have taken place during the Zhou dynasty in the vicinity of Lute Platform.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Lute_Platform"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10913488.jpg",
+         "width": 500,
+         "height": 321,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_7.jpg",
+         "year": "",
+         "by": "",
+         "license": "Public domain",
+         "licenseUrl": ""
+        }
+       },
        "summary": {
         "en": [
          "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."
@@ -57945,6 +59662,19 @@
         905,
         155
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -58104,6 +59834,19 @@
         905,
         155
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -58379,6 +60122,7 @@
         1105
        ],
        "within": 150,
+       "certainty": "proven",
        "summary": {
         "en": [
          "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
@@ -58790,6 +60534,7 @@
         1105
        ],
        "within": 150,
+       "certainty": "proven",
        "summary": {
         "en": [
          "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
@@ -59247,6 +60992,19 @@
         905,
         155
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -59726,6 +61484,7 @@
         1247
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Founded in 1866 by the prefect Zhong Qianjun at the east gate of Hanyang, according to the district gazetteer. The outer couplet on the arch matches a pillar that was found there. No longer standing, the place on the map is approximate."
@@ -60220,6 +61979,36 @@
         1275
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q5616939",
+        "name": "Guiyuan Temple",
+        "chinese": "归元寺",
+        "heritage": [
+         "National Key Buddhist Temples in Han Chinese Area"
+        ],
+        "text": "Guiyuan Temple is a Buddhist temple located on Cuiwei Road in Hanyang District of Wuhan, Hubei, China. It was built in the 15th year of Shunzhi period (1658) of the Qing dynasty (1644–1911), and has a land area of 4.67 acres (1.89 ha).",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Guiyuan_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BD%92%E5%85%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q5616939.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Guiyuan_temple_Wuhan2.jpg",
+         "year": "2006",
+         "by": "gugganij",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -60423,6 +62212,7 @@
         1455
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "漢陽府文廟. Perhaps: the Chinese book on these photographs names this temple, and the shrine and the bridge belong to a temple of Confucius. Nothing in the picture names the town."
@@ -60739,6 +62529,36 @@
         1275
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q5616939",
+        "name": "Guiyuan Temple",
+        "chinese": "归元寺",
+        "heritage": [
+         "National Key Buddhist Temples in Han Chinese Area"
+        ],
+        "text": "Guiyuan Temple is a Buddhist temple located on Cuiwei Road in Hanyang District of Wuhan, Hubei, China. It was built in the 15th year of Shunzhi period (1658) of the Qing dynasty (1644–1911), and has a land area of 4.67 acres (1.89 ha).",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Guiyuan_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BD%92%E5%85%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q5616939.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Guiyuan_temple_Wuhan2.jpg",
+         "year": "2006",
+         "by": "gugganij",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -60875,6 +62695,19 @@
         905,
         155
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -61035,6 +62868,19 @@
         494
        ],
        "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q10870352",
+        "name": "Banque de l'Indochine Building, Hankou",
+        "chinese": "东方汇理银行大楼",
+        "text": "Office of the Banque de l'Indochine in Hankou.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E6%B1%87%E7%90%86%E9%93%B6%E8%A1%8C%E6%B1%89%E5%8F%A3%E6%94%AF%E8%A1%8C%E6%97%A7%E5%9D%80"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."
@@ -61728,6 +63574,7 @@
         723
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909."
@@ -61897,6 +63744,7 @@
         927,
         513
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Built in 1902 or 1903 (the sources differ). The building still stands, with floors added."
@@ -61985,6 +63833,29 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q85879466",
+        "name": "Ping-Han Railway Zhengzhou Yellow River Bridge",
+        "chinese": "平汉铁路郑州黄河桥",
+        "text": "First railway bridge over the Yellow River, 3015 m long with 102 spans. Built by a Belgian company from 1903 to 1905, opened in 1906 and taken down in 1988.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E9%83%91%E5%B7%9E%E9%BB%84%E6%B2%B3%E6%A1%A5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q85879466.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20070818_Remains_of_Peking-Hankow_Railway_Zhengzhou_Bridge_05.jpg",
+         "year": "2007",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. Seen from downstream, after the note on the original plate, very probably from the south bank. Five spans remain there."
@@ -62084,6 +63955,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -62240,6 +64112,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -62389,6 +64262,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -62553,6 +64427,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -63038,6 +64913,7 @@
         1447
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "漢陽府衙. Very probably: the papers above the door read \"...陽府\", prefecture of \"...yang\", and the Chinese book on these photographs names the prefecture office of Hanyang."
@@ -63168,6 +65044,7 @@
         156
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Europeans on an outing. A newspaper caption calls the two men on BIB.GLAS.010770 Philippe Spruyt (left) and a friend. BIB.GLAS.010771 was probably taken on the same outing. The place on the map is approximate."
@@ -63275,6 +65152,7 @@
         156
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Europeans on an outing. A newspaper caption calls the two men on BIB.GLAS.010770 Philippe Spruyt (left) and a friend. BIB.GLAS.010771 was probably taken on the same outing. The place on the map is approximate."
@@ -63558,6 +65436,7 @@
         1143,
         30
        ],
+       "certainty": "supported",
        "summary": {
         "en": [
          "Training camp of the New Army. The place on the map is approximate."
@@ -64323,6 +66202,32 @@
         1525
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q15942324",
+        "name": "Hongshan Pagoda",
+        "chinese": "洪山宝塔",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the Provincial Level in Hubei"
+        ],
+        "text": "Tower of stone and brick with seven floors, 44 m high. Built from 1280 to 1291.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%B1%B1%E5%AE%9D%E5%A1%94"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q15942324.jpg",
+         "width": 500,
+         "height": 667,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_-_Hongshan_Pagoda_-_DSCF1400.JPG",
+         "year": "2015",
+         "by": "Vmenkov",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."
@@ -65427,6 +67332,7 @@
         950,
         362
        ],
+       "certainty": "guess",
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -66180,6 +68086,7 @@
         876
        ],
        "within": 400,
+       "certainty": "proven",
        "summary": {
         "en": [
          "集家嘴碼頭, a landing on the river Han. The Chinese book on these photographs shows BIB.GLAS.010797 under this name. Its editors found the main street of Jijiazui on the sign of the German firm Taiji (泰記洋行), at the right of the fence."
@@ -66305,6 +68212,7 @@
         704
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Looks north. The house with the shutters is the second house of BIB.GLAS.010696: a side with shuttered windows, one arch at the corner and a row of arches along the river."
@@ -66408,6 +68316,7 @@
         662
        ],
        "within": 250,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Probably here: the house with the columns looks like the tall house to the north of the bank on BIB.GLAS.010606."
@@ -66874,6 +68783,7 @@
         1247
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Founded in 1866 by the prefect Zhong Qianjun at the east gate of Hanyang, according to the district gazetteer. The outer couplet on the arch matches a pillar that was found there. No longer standing, the place on the map is approximate."
@@ -67019,6 +68929,7 @@
         637
        ],
        "within": 600,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
@@ -67132,6 +69043,7 @@
         704
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Looks north. The house with the shutters is the second house of BIB.GLAS.010696: a side with shuttered windows, one arch at the corner and a row of arches along the river."
@@ -67540,6 +69452,7 @@
         950,
         362
        ],
+       "certainty": "guess",
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -68018,6 +69931,7 @@
         637
        ],
        "within": 600,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
@@ -68606,6 +70520,7 @@
         608
        ],
        "within": 250,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The row of houses of BIB.GLAS.010606 from the other side: the house with seven arches in front, the pointed gables of the Yokohama Specie Bank far away."
@@ -68749,6 +70664,7 @@
         637
        ],
        "within": 600,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
@@ -69290,6 +71206,36 @@
         855,
         403
        ],
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q10935672",
+        "name": "Dazhimen railway station",
+        "chinese": "大智门火车站",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Dazhimen or Ta-chih-men railway station in Wuhan, China, was the southern terminus of the Beijing–Hankou railway. It is located at the intersection of Jinghan Road and Chezhan Road in Jiang'an District, part of the former city of Hankou.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Dazhimen_railway_station"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%99%BA%E9%97%A8%E7%81%AB%E8%BD%A6%E7%AB%99"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10935672.jpg",
+         "width": 500,
+         "height": 281,
+         "page": "https://commons.wikimedia.org/wiki/File:20240512-%E6%B1%89%E5%8F%A3%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99-%E5%85%A8%E8%A7%88%E4%BF%AF%E7%9E%B0.png",
+         "year": "2024",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
@@ -69425,6 +71371,7 @@
         723
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909."
@@ -69976,6 +71923,32 @@
         642,
         1160
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q11090196",
+        "name": "Qingchuan Pavilion",
+        "chinese": "晴川閣",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "First built between 1547 and 1549. The tower burned down in the revolution of 1911 and was rebuilt in 1983.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%99%B4%E5%B7%9D%E9%96%A3"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q11090196.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Qingchuan_Ge_-_bixi_-_P1130420.JPG",
+         "year": "2012",
+         "by": "Vmenkov",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s."
@@ -70181,6 +72154,7 @@
         1447
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "漢陽府衙. Very probably: the papers above the door read \"...陽府\", prefecture of \"...yang\", and the Chinese book on these photographs names the prefecture office of Hanyang."
@@ -70652,6 +72626,36 @@
         1275
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q5616939",
+        "name": "Guiyuan Temple",
+        "chinese": "归元寺",
+        "heritage": [
+         "National Key Buddhist Temples in Han Chinese Area"
+        ],
+        "text": "Guiyuan Temple is a Buddhist temple located on Cuiwei Road in Hanyang District of Wuhan, Hubei, China. It was built in the 15th year of Shunzhi period (1658) of the Qing dynasty (1644–1911), and has a land area of 4.67 acres (1.89 ha).",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Guiyuan_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BD%92%E5%85%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q5616939.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Guiyuan_temple_Wuhan2.jpg",
+         "year": "2006",
+         "by": "gugganij",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -70927,6 +72931,36 @@
         1275
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q5616939",
+        "name": "Guiyuan Temple",
+        "chinese": "归元寺",
+        "heritage": [
+         "National Key Buddhist Temples in Han Chinese Area"
+        ],
+        "text": "Guiyuan Temple is a Buddhist temple located on Cuiwei Road in Hanyang District of Wuhan, Hubei, China. It was built in the 15th year of Shunzhi period (1658) of the Qing dynasty (1644–1911), and has a land area of 4.67 acres (1.89 ha).",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Guiyuan_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BD%92%E5%85%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q5616939.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Guiyuan_temple_Wuhan2.jpg",
+         "year": "2006",
+         "by": "gugganij",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist temple founded in 1658. The board above the round gate records the gift of the Buddhist canon by the emperor. The tower, the gate, the pond and the incense burner are still there."
@@ -71523,6 +73557,7 @@
         1455
        ],
        "within": 400,
+       "certainty": "guess",
        "summary": {
         "en": [
          "漢陽府文廟. Perhaps: the Chinese book on these photographs names this temple, and the shrine and the bridge belong to a temple of Confucius. Nothing in the picture names the town."
@@ -71723,6 +73758,30 @@
         443
        ],
        "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q142373052",
+        "name": "",
+        "chinese": "三德里",
+        "how": "The neighborhood beside the open ground",
+        "text": "One of the oldest neighborhoods of lane houses in Hankou, built around 1901.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%BE%B7%E9%87%8C_(%E6%AD%A6%E6%B1%89%E5%B8%82)"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q142373052.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20240719-%E4%B8%89%E5%BE%B7%E9%87%8C-%E4%BF%AF%E7%9E%B0.jpg",
+         "year": "2024",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."
@@ -72017,6 +74076,7 @@
         950,
         362
        ],
+       "certainty": "proven",
        "summary": {
         "en": [
          "The name is on a street sign on BIB.GLAS.010841. The market photographs (BIB.GLAS.010790, BIB.FOT.006174) are probably from the same street, because the sign of the same pharmacy hangs there. The notes on two of the original plates say \"Marché dans la concession allemande\", market in the German concession. A busy street beside the German concession, today the part of Zhongshan Avenue between Yiyuan Road and Liuhe Road. A side street had the same name. The place on the map is approximate."
@@ -72633,6 +74693,7 @@
         240
        ],
        "within": 250,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Probably this road. The plates are numbered just before and after one of the spectators at the races. The map of 1915 shows a road from the race course to a crossing with the railway, and the warning sign may belong to such a crossing."
@@ -72744,6 +74805,19 @@
         905,
         155
        ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q142368329",
+        "name": "",
+        "chinese": "汉口西商赛马体育会",
+        "text": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%A5%BF%E5%95%86%E8%B5%9B%E9%A9%AC%E4%BD%93%E8%82%B2%E4%BC%9A"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."
@@ -72899,6 +74973,7 @@
         240
        ],
        "within": 250,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Probably this road. The plates are numbered just before and after one of the spectators at the races. The map of 1915 shows a road from the race course to a crossing with the railway, and the warning sign may belong to such a crossing."
@@ -73084,6 +75159,7 @@
         631
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "A map of 1909 gives this place on the Bund, near today's Qingdao Road, to the German trading house Melchers (美最时). The place on the map is approximate."
@@ -74070,6 +76146,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "proven",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -74170,6 +76247,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -74315,6 +76393,7 @@
         1260
        ],
        "within": 400,
+       "certainty": "supported",
        "summary": {
         "en": [
          "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
@@ -76224,6 +78303,7 @@
         637
        ],
        "within": 600,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
@@ -76639,6 +78719,7 @@
         637
        ],
        "within": 600,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
@@ -76727,6 +78808,7 @@
         637
        ],
        "within": 600,
+       "certainty": "guess",
        "summary": {
         "en": [
          "Very probably the Bund of the concessions: the same high river wall, stone slope, row of trees and wooden gangways as on BIB.GLAS.010605 and BIB.GLAS.010606. Which part of it is not known."
@@ -77127,6 +79209,37 @@
         1544
        ],
        "within": 400,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q15938261",
+        "name": "Wuying Pagoda",
+        "chinese": "无影塔",
+        "since": 1270,
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "The Wuying Pagoda, also known as the Xingfu Temple Pagoda and The Thousand Year-Old Pagoda of Wuhan, is a Buddhist pagoda in Wuchang, Wuhan, Hubei Province, China.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Wuying_Pagoda"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%97%A0%E5%BD%B1%E5%A1%94_(%E6%AD%A6%E6%B1%89%E5%B8%82)"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q15938261.jpg",
+         "width": 500,
+         "height": 750,
+         "page": "https://commons.wikimedia.org/wiki/File:Wuhan_Wuying_Ta_2012.11.21_10-44-59.jpg",
+         "year": "2012",
+         "by": "Zhangzhugang",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+       },
        "summary": {
         "en": [
          "Stone pagoda of 1270, on its first site at the foot of Hongshan hill. Moved in 1963."
@@ -77352,6 +79465,32 @@
         822,
         1335
        ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q48929547",
+        "name": "Shengxiang Pagoda",
+        "chinese": "胜像宝塔",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Stupa of white stone, 9.36 m high, built in 1343 and the only one of this shape in Wuhan. It stood on the river bank beside the Yellow Crane Tower. In 1955 it was moved up the hill for the Yangtze bridge.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E8%83%9C%E5%83%8F%E5%AE%9D%E5%A1%94"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q48929547.jpg",
+         "width": 500,
+         "height": 667,
+         "page": "https://commons.wikimedia.org/wiki/File:%E8%83%9C%E5%83%8F%E5%AE%9D%E5%A1%94.jpg",
+         "year": "2018",
+         "by": "霧島聖",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "White stupa on the bank of the Yangtze."
@@ -77880,6 +80019,7 @@
         723
        ],
        "within": 150,
+       "certainty": "supported",
        "summary": {
         "en": [
          "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909."
@@ -79718,6 +81858,19 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q11180187",
+        "name": "",
+        "chinese": "齐云塔",
+        "text": "The first tower was of wood, from the year 69. The present one, of brick with thirteen floors, is from 1175 and 35 m high.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BD%90%E4%BA%91%E5%A1%94"
+         }
+        ]
+       },
        "summary": {
         "en": [
          "Pagoda of thirteen storeys beside the oldest Buddhist temple of China."
@@ -80021,6 +82174,7 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "guess",
        "summary": {
         "en": [
          "Probably this tower, after the caption of a photograph of 1907 by Edouard Chavannes. The place on the map is approximate: the temple of Guanlin."
@@ -80812,6 +82966,37 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q273834",
+        "name": "Longmen Grottoes",
+        "chinese": "龙门石窟",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level",
+         "World Heritage Site"
+        ],
+        "text": "The Longmen Grottoes or Longmen Caves are some of the finest examples of Chinese Buddhist art.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Longmen_Grottoes"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E9%97%A8%E7%9F%B3%E7%AA%9F"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q273834.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_3.jpg",
+         "year": "2008",
+         "by": "Rialfver",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."
@@ -80939,6 +83124,37 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q273834",
+        "name": "Longmen Grottoes",
+        "chinese": "龙门石窟",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level",
+         "World Heritage Site"
+        ],
+        "text": "The Longmen Grottoes or Longmen Caves are some of the finest examples of Chinese Buddhist art.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Longmen_Grottoes"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E9%97%A8%E7%9F%B3%E7%AA%9F"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q273834.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_3.jpg",
+         "year": "2008",
+         "by": "Rialfver",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."
@@ -81086,6 +83302,37 @@
         ]
        },
        "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q273834",
+        "name": "Longmen Grottoes",
+        "chinese": "龙门石窟",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level",
+         "World Heritage Site"
+        ],
+        "text": "The Longmen Grottoes or Longmen Caves are some of the finest examples of Chinese Buddhist art.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Longmen_Grottoes"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E9%97%A8%E7%9F%B3%E7%AA%9F"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q273834.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_3.jpg",
+         "year": "2008",
+         "by": "Rialfver",
+         "license": "CC BY-SA 3.0",
+         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+        }
+       },
        "summary": {
         "en": [
          "Buddhist caves and statues cut into the rock."

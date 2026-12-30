@@ -45,7 +45,7 @@
 
   // The first point of a navPlace, with its name, note and links. On the map of the collection
   // it has a second position, exact or within a number of meters.
-  function parsePlace(collection) {
+  function parsePlace(collection, url) {
     const feature = list(collection && collection.features).find(f => f.geometry && f.geometry.type === 'Point');
     if (!feature) return null;
     const point = list(feature.geometry.coordinates).slice(0, 2).map(Number), about = feature.properties || {};
@@ -58,8 +58,17 @@
       area: text(about.area).trim(),
       name: text(about.label).trim(),
       note: text(about.summary).trim(),
+      certainty: text(about.certainty),
+      infobox: parseInfobox(about.infobox, url),
       links: list(about.homepage).map(h => ({ url: webLink(h), label: text(h.label).trim() || idOf(h) })).filter(l => l.url),
     };
+  }
+
+  // Facts about the place, collected by make-infoboxes.
+  function parseInfobox(box, url) {
+    if (!box || typeof box !== 'object') return null;
+    const photo = box.photo && { ...box.photo, file: webLink(new URL(box.photo.file, url).href), page: webLink(box.photo.page), licenseUrl: webLink(box.photo.licenseUrl) };
+    return { ...box, photo, heritage: list(box.heritage), articles: list(box.articles).filter(a => webLink(a.url)) };
   }
 
   function webLink(...candidates) {
@@ -115,7 +124,7 @@
         label: text(i.label).trim(),
         kind: text(i.summary || i.description).trim(),
         metadata: [...parseMetadata(i.metadata), ...parseAnnotations(i.annotations)],
-        place: parsePlace(i.navPlace),
+        place: parsePlace(i.navPlace, url),
         color: list(i.seeAlso).filter(s => s.profile === COLOR_LAYER).map(s => webLink(new URL(idOf(s), url).href))[0] || null,
         reversed: list(i.service).some(s => s.profile === REVERSED),
         twins: list(i.seeAlso).filter(s => s.profile === TWIN).map(idOf),

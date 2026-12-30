@@ -606,6 +606,37 @@ function addLinks(box, links) {
   for (const { label, url } of links) Object.assign(addText(box, 'a', label), { href: url, target: '_blank', rel: 'noopener' });
 }
 
+const CERTAINTY = {
+  proven: 'The name of the place is in the picture or in a handwritten note.',
+  supported: 'The place is known from a publication or recognized on other pictures.',
+  guess: 'Perhaps this place, it is not certain.',
+};
+
+// Facts from Wikidata and Wikipedia, with a photograph from Wikimedia Commons.
+function addInfobox(parent, about) {
+  if (!about) return;
+  const box = addText(parent, 'section', ''), link = (to, text, href) => (href ? Object.assign(addText(to, 'a', text), { href, target: '_blank', rel: 'noopener' }) : to.appendChild(new Text(text)));
+  box.className = 'infobox';
+  if (about.how) addText(box, 'small', about.how);
+  if (about.name) addText(box, 'strong', about.name[0].toUpperCase() + about.name.slice(1));
+  if (about.chinese) addText(box, 'span', about.chinese).lang = 'zh';
+  const { photo } = about;
+  if (photo && photo.file) {
+    const figure = addText(box, 'figure', '');
+    figure.append(Object.assign(new Image(photo.width, photo.height), { loading: 'lazy', src: photo.file, alt: about.name || about.chinese }));
+    const caption = addText(figure, 'figcaption', '');
+    link(caption, ['Photograph', photo.by && `by ${photo.by}`, photo.year && `(${photo.year})`].filter(Boolean).join(' '), photo.page);
+    if (photo.license) {
+      caption.append(', ');
+      link(caption, photo.license, photo.licenseUrl);
+    }
+  }
+  if (about.text) addText(box, 'p', about.text);
+  if (about.since) addText(box, 'p', `Since ${about.since}.`);
+  if (about.heritage.length) addText(box, 'p', `Listed as: ${about.heritage.join(', ')}.`);
+  addLinks(box, [...about.articles.map(({ language, url }) => ({ label: `Wikipedia (${language})`, url })), { label: 'Wikidata', url: `https://www.wikidata.org/wiki/${about.id}` }]);
+}
+
 // The map appears beside the picture if there is room, else below it.
 function showPlace(place) {
   state.place = place || null;
@@ -617,7 +648,9 @@ function showPlace(place) {
     if (!place) continue;
     box.append(drawMap(place.point));
     addText(box, 'strong', place.name);
+    if (CERTAINTY[place.certainty]) addText(box, 'p', CERTAINTY[place.certainty]).className = 'certainty';
     if (place.note) addText(box, 'p', place.note);
+    if (box === inTexts) addInfobox(box, place.infobox);
     addLinks(box, place.links);
   }
   $('where').setAttribute('aria-pressed', state.mapped);
@@ -790,7 +823,7 @@ function manifestLink(ref) {
 
 const WITH_TEXT = '#text';
 const hasText = item => item.metadata.some(m => m.region);
-const WITH_PLACE = '#place';
+const WITH_PLACE = '#place', WITH_INFOBOX = '#place-infobox';
 
 // Prints of a photograph share the number of the plate, and stay together: first the plate with the number.
 function numberItems() {
@@ -826,8 +859,8 @@ function filterItems() {
   let shown = 0;
   let unnumbered = 0;
   listed.forEach(({ item, li }) => {
-    const text = [item.label, item.kind, item.number, ...item.metadata.flatMap(m => m.values.map(v => v.text)), item.place ? item.place.name : ''].join(' ').toLowerCase();
-    const match = (!kind || (kind === WITH_TEXT ? hasText(item) : kind === WITH_PLACE ? !!item.place : item.kind === kind)) && words.every(w => text.includes(w));
+    const text = [item.label, item.kind, item.number, ...item.metadata.flatMap(m => m.values.map(v => v.text)), item.place ? item.place.name : '', item.place && item.place.infobox ? item.place.infobox.chinese : ''].join(' ').toLowerCase();
+    const match = (!kind || (kind === WITH_TEXT ? hasText(item) : kind === WITH_PLACE ? !!item.place : kind === WITH_INFOBOX ? !!(item.place && item.place.infobox) : item.kind === kind)) && words.every(w => text.includes(w));
     li.hidden = !match;
     if (match) shown++;
     if (match && !item.number) unnumbered++;
@@ -852,6 +885,7 @@ async function loadCollection(url) {
   const options = kinds.length > 1 && kinds.length <= 12 ? kinds.map(k => new Option(k, k)) : [];
   if (collection.items.some(hasText)) options.push(new Option('With text', WITH_TEXT));
   if (collection.items.some(i => i.place)) options.push(new Option('With place', WITH_PLACE));
+  if (collection.items.some(i => i.place && i.place.infobox)) options.push(new Option('With infobox', WITH_INFOBOX));
   $('kind').replaceChildren(new Option('All', ''), ...options);
   $('kind').hidden = !options.length;
   listItems();
@@ -1053,6 +1087,7 @@ function showSpot(place) {
   if (place.note) addText(about, 'p', place.note);
   if (place.map && townMap && townMap.isBeyond(place.map)) addText(about, 'p', 'Beyond the edge of the map.');
   else if (place.within) addText(about, 'p', `Estimated place on the map, within about ${place.within} m.`);
+  addInfobox(about, place.infobox);
   add(box, 'ul', 'cards').append(...place.items.map(showItem));
   addLinks(add(box, 'div', 'place'), place.links);
   box.scrollTop = 0;

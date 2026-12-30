@@ -71,6 +71,7 @@
     schema:name "Stupa at the Yellow Crane Tower, Wuchang (Wuhan)"@en;
     schema:description "White stupa on the bank of the Yangtze."@en;
     schema:geo :place-stupa-at-the-yellow-crane-tower-wuchang-wuhan-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q48929547>;
     rdfs:seeAlso <https://hpcbristol.net/visual/Wr-s030>, <https://en.wikipedia.org/wiki/Yellow_Crane_Tower>.
 :place-stupa-at-the-yellow-crane-tower-wuchang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5469;
@@ -113,6 +114,7 @@
     schema:name "Kuling, Lushan mountains"@en;
     schema:description "牯嶺, summer resort of the foreigners in China, in the province of Jiangxi. The note on the original plate says \"Vue de Kuling\"."@en;
     schema:geo :place-kuling-lushan-mountains-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q107619098>;
     rdfs:seeAlso <https://en.wikipedia.org/wiki/Guling,_Jiangxi>.
 :place-kuling-lushan-mountains-point a schema:GeoCoordinates;
     schema:latitude 29.5702;
@@ -189,7 +191,8 @@
 :place-views-from-tortoise-hill-hanyang-wuhan a schema:Place;
     schema:name "Views from Tortoise Hill, Hanyang (Wuhan)"@en;
     schema:description "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion."@en;
-    schema:geo :place-views-from-tortoise-hill-hanyang-wuhan-point.
+    schema:geo :place-views-from-tortoise-hill-hanyang-wuhan-point;
+    rdfs:seeAlso <http://www.wikidata.org/entity/Q11181988>.
 :place-views-from-tortoise-hill-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5541;
     schema:longitude 114.2783;
@@ -198,6 +201,7 @@
     schema:name "Hanyang Iron and Steel Works, Hanyang (Wuhan)"@en;
     schema:description "Recognized on photographs of 1906 and May 1907 in the journal Stahl und Eisen. The article is by a former chief engineer of the works. It says that engineers and foremen of a large Belgian company had put the works into operation in the 1890s."@en;
     schema:geo :place-hanyang-iron-and-steel-works-hanyang-wuhan-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q11133413>;
     rdfs:seeAlso <https://delibra.bg.polsl.pl//Content/14268/no1.pdf>.
 :place-hanyang-iron-and-steel-works-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5591;
@@ -236,10 +240,11 @@
     schema:name "German consulate, Hankou (Wuhan)"@en;
     schema:description "Built from 1904 to 1905, so photographed later. The building still stands."@en;
     schema:geo :place-german-consulate-hankou-wuhan-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q19852562>;
     rdfs:seeAlso <https://en.wikipedia.org/wiki/German_concession_in_Hankou>.
 :place-german-consulate-hankou-wuhan-point a schema:GeoCoordinates;
-    schema:latitude 30.604;
-    schema:longitude 114.304.
+    schema:latitude 30.5951;
+    schema:longitude 114.2994.
 :place-army-camp-near-jiang-an-station-hankou-wuhan a schema:Place;
     schema:name "Army camp near Jiang'an station, Hankou (Wuhan)"@en;
     schema:description "Training camp of the New Army. The place on the map is approximate."@en;
@@ -316,6 +321,7 @@
     schema:name "Race course, Hankow Race Club, Hankou (Wuhan)"@en;
     schema:description "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course."@en;
     schema:geo :place-race-course-hankow-race-club-hankou-wuhan-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q142368329>;
     rdfs:seeAlso <https://www.hpcbristol.sjtu.edu.cn/visual/bl03-004>, <https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%85%AC%E5%9B%AD>.
 :place-race-course-hankow-race-club-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.6106;
@@ -333,6 +339,7 @@
     schema:name "Banque de l'Indochine, Hankou (Wuhan)"@en;
     schema:description "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands."@en;
     schema:geo :place-banque-de-l-indochine-hankou-wuhan-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q10870352>;
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
 :place-banque-de-l-indochine-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5915;
@@ -368,7 +375,7 @@
     schema:name "Yokohama Specie Bank, Hankou (Wuhan)"@en;
     schema:description "First branch building of the Japanese bank, on the Bund at the corner of today's Nanjing Road. The place on the map is approximate."@en;
     schema:geo :place-yokohama-specie-bank-hankou-wuhan-point;
-    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>, <http://www.wikidata.org/entity/Q11121606>.
 :place-yokohama-specie-bank-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5816;
     schema:longitude 114.2936.
@@ -460,7 +467,7 @@
     schema:name "Office of the Beijing-Hankou railway, Hankou (Wuhan)"@en;
     schema:description "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."@en;
     schema:geo :place-office-of-the-beijing-hankou-railway-hankou-wuhan-point;
-    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>, <http://www.wikidata.org/entity/Q127433655>.
 :place-office-of-the-beijing-hankou-railway-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5925;
     schema:longitude 114.2954;
@@ -496,7 +503,7 @@
     schema:name "Open ground near Sandeli, Hankou (Wuhan)"@en;
     schema:description "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate."@en;
     schema:geo :place-open-ground-near-sandeli-hankou-wuhan-point;
-    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>.
+    rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>, <http://www.wikidata.org/entity/Q142373052>.
 :place-open-ground-near-sandeli-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5945;
     schema:longitude 114.2946;

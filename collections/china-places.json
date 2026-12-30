@@ -136,6 +136,8 @@
  },
  {
   "name": "Stupa at the Yellow Crane Tower, Wuchang (Wuhan)",
+  "wikidata": "Q48929547",
+  "about": "Stupa of white stone, 9.36 m high, built in 1343 and the only one of this shape in Wuhan. It stood on the river bank beside the Yellow Crane Tower. In 1955 it was moved up the hill for the Yangtze bridge.",
   "note": "White stupa on the bank of the Yangtze.",
   "point": [
    114.2969,
@@ -251,6 +253,7 @@
  {
   "name": "Yellow River bridge, near Zhengzhou",
   "wikidata": "Q85879466",
+  "about": "First railway bridge over the Yellow River, 3015 m long with 102 spans. Built by a Belgian company from 1903 to 1905, opened in 1906 and taken down in 1988.",
   "note": "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. Seen from downstream, after the note on the original plate, very probably from the south bank. Five spans remain there.",
   "point": [
    113.5138,
@@ -327,6 +330,7 @@
  },
  {
   "name": "Kuling, Lushan mountains",
+  "wikidata": "Q107619098",
   "note": "牯嶺, summer resort of the foreigners in China, in the province of Jiangxi. The note on the original plate says \"Vue de Kuling\".",
   "point": [
    115.9768,
@@ -351,6 +355,7 @@
  {
   "name": "Lijiazhai station, Henan",
   "wikidata": "Q11096135",
+  "about": "Station on the line from Beijing to Guangzhou, opened in 1902.",
   "note": "Station on the line from Beijing to Hankou, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place.",
   "point": [
    114.0939,
@@ -576,6 +581,7 @@
  {
   "name": "Qingchuan pavilion, Hanyang (Wuhan)",
   "wikidata": "Q11090196",
+  "about": "First built between 1547 and 1549. The tower burned down in the revolution of 1911 and was rebuilt in 1983.",
   "note": "At the foot of Tortoise Hill, where the Han meets the Yangtze. Rebuilt in the 1980s.",
   "point": [
    114.2798,
@@ -613,6 +619,10 @@
  },
  {
   "name": "Views from Tortoise Hill, Hanyang (Wuhan)",
+  "related": {
+   "wikidata": "Q11181988",
+   "how": "The hill from which the photographs were taken"
+  },
   "note": "Very probably all taken from this hill. BIB.GLAS.010600 and BIB.GLAS.010602 look north over the river Han to Hankou, with the same wall, pond and river bend on both. The yard with rails on BIB.GLAS.010600 is probably part of the Hanyang iron works. BIB.GLAS.010604 looks over the Yangtze to Wuchang, with the same row of hills as on BIB.GLAS.010603, which looks over the Qingchuan pavilion.",
   "point": [
    114.2783,
@@ -642,10 +652,13 @@
    "supported": [
     "BIB.GLAS.010600"
    ]
-  }
+  },
+  "about": "Hill in Hanyang where the river Han meets the Yangtze, opposite Snake Hill in Wuchang."
  },
  {
   "name": "Hanyang Iron and Steel Works, Hanyang (Wuhan)",
+  "wikidata": "Q11133413",
+  "about": "The first modern iron and steel works of China, founded by viceroy Zhang Zhidong. Building began in 1891, and the first furnace was lit in 1894.",
   "note": "Recognized on photographs of 1906 and May 1907 in the journal Stahl und Eisen. The article is by a former chief engineer of the works. It says that engineers and foremen of a large Belgian company had put the works into operation in the 1890s.",
   "point": [
    114.2726,
@@ -710,6 +723,7 @@
  {
   "name": "Hongshan pagoda, Wuchang (Wuhan)",
   "wikidata": "Q15942324",
+  "about": "Tower of stone and brick with seven floors, 44 m high. Built from 1280 to 1291.",
   "note": "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\".",
   "point": [
    114.3363,
@@ -810,10 +824,12 @@
  },
  {
   "name": "German consulate, Hankou (Wuhan)",
+  "wikidata": "Q19852562",
+  "about": "Two floors in Victorian style with verandas on all sides, at Yiyuan Road 2. The four round corner towers have domes. The consulate closed in 1917, when China broke with Germany.",
   "note": "Built from 1904 to 1905, so photographed later. The building still stands.",
   "point": [
-   114.304,
-   30.604
+   114.2994,
+   30.5951
   ],
   "area": "Hankou",
   "map": [
@@ -923,6 +939,7 @@
  {
   "name": "Tombs of the Northern Song emperors, Gongyi",
   "wikidata": "Q1721528",
+  "about": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
   "note": "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known.",
   "point": [
    112.92,
@@ -977,6 +994,7 @@
  {
   "name": "Qiyun pagoda, White Horse Temple, near Luoyang",
   "wikidata": "Q11180187",
+  "about": "The first tower was of wood, from the year 69. The present one, of brick with thirteen floors, is from 1175 and 35 m high.",
   "note": "Pagoda of thirteen storeys beside the oldest Buddhist temple of China.",
   "point": [
    112.6025,
@@ -1149,6 +1167,8 @@
  },
  {
   "name": "Race course, Hankow Race Club, Hankou (Wuhan)",
+  "wikidata": "Q142368329",
+  "about": "Race course and club of the foreign residents. Merchants of six countries bought the ground, and the course opened in 1905. The grounds are now Jiefang Park. The grandstand and the clubhouse still exist.",
   "note": "Race course of the foreign residents, founded in 1905. The tower and veranda of the clubhouse match later photographs of the club. Today Jiefang Park; the place on the map is the park. BIB.FOT.006106 is probably, BIB.FOT.006105 perhaps taken here: they are kept among the prints of the race course.",
   "point": [
    114.2938,
@@ -1240,6 +1260,9 @@
  },
  {
   "name": "Banque de l'Indochine, Hankou (Wuhan)",
+  "wikidata": "Q10870352",
+  "photo": false,
+  "about": "Office of the Banque de l'Indochine in Hankou.",
   "note": "Branch of the French bank, built in 1902 on the river front, at the border of the Russian and French concessions. The building still stands.",
   "point": [
    114.2981,
@@ -1373,6 +1396,11 @@
  },
  {
   "name": "Yokohama Specie Bank, Hankou (Wuhan)",
+  "related": {
+   "wikidata": "Q11121606",
+   "how": "The later building of the bank, on the same spot"
+  },
+  "about": "The bank opened its branch in Hankou in 1894. It took down the old building in 1921 for the present one of four floors.",
   "note": "First branch building of the Japanese bank, on the Bund at the corner of today's Nanjing Road. The place on the map is approximate.",
   "point": [
    114.2936,
@@ -1702,6 +1730,11 @@
  },
  {
   "name": "Office of the Beijing-Hankou railway, Hankou (Wuhan)",
+  "related": {
+   "wikidata": "Q127433655",
+   "how": "The later building of the railway office, in the same street"
+  },
+  "about": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
   "note": "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate.",
   "point": [
    114.2954,
@@ -1824,6 +1857,11 @@
  },
  {
   "name": "Open ground near Sandeli, Hankou (Wuhan)",
+  "related": {
+   "wikidata": "Q142373052",
+   "how": "The neighborhood beside the open ground"
+  },
+  "about": "One of the oldest neighborhoods of lane houses in Hankou, built around 1901.",
   "note": "At the border of the French concession, where the city wall of Hankou stood, near today's Zhongshan Avenue. Some of the houses in the background still stand. The place on the map is approximate.",
   "point": [
    114.2946,

@@ -94,7 +94,7 @@ The less common ones are under More.
 - Small map: show where the picture was taken, with links to sources, if the place is known
 - Save PNG, Save GIF: export the current view
 
-The search also covers numbers, texts, places and handwritten notes. They come from files next to the collection: `china-numbers.tsv`, `china-texts.json`, `china-places.json` and `china-captions.tsv`, with the notes on the plates in `china-variants.tsv`. Run `bin/make-collection.js` after a change. The Text button shows the texts of an image, and the place if it is known. Click on a text to see where it is. Choose "With text" or "With place" in the panel to list only the images that have texts or a place. The About link opens `china.html`, with the history of the collection. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
+The search also covers numbers, texts, places and handwritten notes. They come from files next to the collection: `china-numbers.tsv`, `china-texts.json`, `china-places.json` and `china-captions.tsv`, with the notes on the plates in `china-variants.tsv`. Run `bin/make-collection.js` after a change. The Text button shows the texts of an image, and the place if it is known. Click on a text to see where it is. Choose "With text", "With place" or "With infobox" in the panel to list only the images that have texts, a place or an infobox. The About link opens `china.html`, with the history of the collection. Choose "By plate number" to follow the numbers on the plates, with the prints of a photograph side by side.
 
 ## Map
 
@@ -111,6 +111,22 @@ The map of Souvenirs de Chine is `collections/china-map.svg`, based on a [map fr
 - `area`: heading in the list. Places without `map` are listed, but not drawn
 
 The viewer takes only shapes, texts and `https` links from the drawing. It styles them by class: `bank`, `depth`, `street`, `road`, `wall`, `rail`, `ties`, `hill`, `house`, `frame`, `town`, `water`, `sight` and `legend`. A `sight` is a name without images, shown when there is room. `data-meter` is the length of a meter on the drawing. Run `bin/make-collection.js` after a change of the positions.
+
+## Infoboxes
+
+A place can have an infobox, with a photograph from Wikimedia Commons and facts from Wikidata and Wikipedia. Set these in `collections/china-places.json`:
+
+- `wikidata`: number of the place in Wikidata
+- `related`: something else that tells about the place, such as a later building on the same spot: `{"wikidata": "Q11121606", "how": "The later building of the bank, on the same spot"}`
+- `about`: summary, for places without an English article
+- `photo`: name of a photograph on Commons to use instead of the one in Wikidata, or `false` for none
+
+```
+bin/make-infoboxes.js collections/china.json
+bin/make-collection.js images/china collections/china.json
+```
+
+The facts are kept in `collections/china-infoboxes.json` and the photographs in `collections/china-commons`, so the viewer does not need the other sites. The photographs keep their own license, shown below each one. Texts from Wikipedia are CC BY-SA 4.0.
 
 ## Similar scenes
 

@@ -22,6 +22,7 @@ Optional files next to the collection add to the images:
                              point is [longitude, latitude], map is [x, y] on the map
                              below, within its error in meters, area a heading for the list,
                              certainty the images that are proven, supported or a guess
+  <collection>-infoboxes.json  facts about the places, written by make-infoboxes
   <collection>-map.svg       map on which the viewer shows the places
   <collection>-similar.json  similar scenes per image, written by make-similar
   <collection>-related.json  lists of images that belong together, added by hand
@@ -77,8 +78,8 @@ function makeAnnotations(id, texts) {
 }
 
 // Place with its references, as in the navPlace extension of IIIF.
-function makePlace(id, { name, note, point, links, area, map, within }) {
-  const properties = { label: { en: [name] }, area, map, within };
+function makePlace(id, { name, note, point, links, area, map, within }, certainty, infobox) {
+  const properties = { label: { en: [name] }, area, map, within, certainty, infobox };
   if (note) properties.summary = { en: [note] };
   if (links && links.length) properties.homepage = links.map(({ label, url }) => ({ id: url, type: 'Text', label: { en: [label] }, format: 'text/html' }));
   return {
@@ -100,6 +101,8 @@ async function main() {
   const texts = readOptional(beside('-texts.json'), JSON.parse, {});
 
   const places = new Map(readOptional(beside('-places.json'), JSON.parse, []).flatMap(p => p.images.map(image => [image, p])));
+
+  const infoboxes = readOptional(beside('-infoboxes.json'), JSON.parse, {});
 
   const reversed = new Set(readOptional(beside('-reversed.txt'), s => s.split('\n').filter(Boolean), []));
   const similar = readOptional(beside('-similar.json'), JSON.parse, {});
@@ -143,7 +146,10 @@ async function main() {
     const metadata = makeMetadata(numbers.get(label), [label, ...same].flatMap(name => captions.get(name) || []), texts[label]);
     if (metadata.length) item.metadata = metadata;
     if (texts[label] && texts[label].texts) item.annotations = makeAnnotations(id, texts[label].texts);
-    if (places.has(label)) item.navPlace = makePlace(id, places.get(label));
+    if (places.has(label)) {
+      const { wikidata, related, certainty = {} } = places.get(label);
+      item.navPlace = makePlace(id, places.get(label), Object.keys(certainty).find(level => certainty[level].includes(label)), infoboxes[wikidata || (related && related.wikidata)]);
+    }
     items.push(item);
   }
 
