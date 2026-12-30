@@ -9804,11 +9804,201 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -10098,11 +10288,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010845"
+       "BIB.FOT.006115"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -10118,6 +10308,86 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -10128,11 +10398,91 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006115"
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -10146,6 +10496,52 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q2513821",
+     "type": "Dataset",
+     "label": {
+      "en": [
+       "Funeral"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#subject",
+     "infobox": {
+      "id": "Q2513821",
+      "name": "Chinese funeral rituals",
+      "chinese": "中華喪禮",
+      "text": "Chinese funeral rituals comprise a set of traditions broadly associated with Chinese folk religion, with different rites depending on the age of the deceased, the cause of death, and the deceased's marital and social statuses. Different rituals are carried out in different parts of China and many contemporary Chinese people carry out funerals according to various religious faiths such as Buddhism or Christianity.",
+      "articles": [
+       {
+        "language": "English",
+        "url": "https://en.wikipedia.org/wiki/Chinese_funeral_rituals"
+       }
+      ],
+      "photo": {
+       "file": "china-commons/Q2513821.jpg",
+       "width": 500,
+       "height": 281,
+       "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_137-009055,_Leichenzug_in_Peking.jpg",
+       "year": "1900",
+       "by": "Salzmann, E.v.",
+       "license": "CC BY-SA 3.0 de",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+      }
+     }
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Funeral procession in a crowded street, very probably the same as on BIB.FOT.006123. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.FOT.006108 and BIB.FOT.006122. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat."
+      ]
+     }
     }
    ]
   },
@@ -10187,11 +10583,31 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006125"
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -10207,6 +10623,96 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -10217,11 +10723,61 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -10322,6 +10878,96 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -10332,11 +10978,91 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006113"
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -10352,14 +11078,50 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
-     "type": "Manifest",
+     "id": "http://www.wikidata.org/entity/Q2513821",
+     "type": "Dataset",
      "label": {
-      "none": [
-       "BIB.GLAS.010915"
+      "en": [
+       "Funeral"
       ]
      },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#subject",
+     "infobox": {
+      "id": "Q2513821",
+      "name": "Chinese funeral rituals",
+      "chinese": "中華喪禮",
+      "text": "Chinese funeral rituals comprise a set of traditions broadly associated with Chinese folk religion, with different rites depending on the age of the deceased, the cause of death, and the deceased's marital and social statuses. Different rituals are carried out in different parts of China and many contemporary Chinese people carry out funerals according to various religious faiths such as Buddhism or Christianity.",
+      "articles": [
+       {
+        "language": "English",
+        "url": "https://en.wikipedia.org/wiki/Chinese_funeral_rituals"
+       }
+      ],
+      "photo": {
+       "file": "china-commons/Q2513821.jpg",
+       "width": 500,
+       "height": 281,
+       "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_137-009055,_Leichenzug_in_Peking.jpg",
+       "year": "1900",
+       "by": "Salzmann, E.v.",
+       "license": "CC BY-SA 3.0 de",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+      }
+     }
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowd along a street, probably waiting for the funeral procession on BIB.FOT.006123, which is taken from the same spot. Rickshaws and sedan chairs stand on the left. On the right is a long row of people with flat straw hats."
+      ]
+     }
     }
    ]
   },
@@ -10440,11 +11202,51 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010667"
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -10455,6 +11257,146 @@
      "label": {
       "none": [
        "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -10604,11 +11546,31 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006125"
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -10624,11 +11586,161 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -11062,6 +12174,56 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -11072,11 +12234,141 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -11177,16 +12469,6 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010844"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -11197,11 +12479,181 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -11284,7 +12736,7 @@
      },
      "value": {
       "en": [
-       "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
+       "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory. The funeral on BIB.FOT.006108 looks similar: the bearers wear the same white jackets and flat white caps."
       ]
      }
     }
@@ -11326,6 +12778,206 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291245550009161/manifest?iiifVersion=3",
@@ -11433,21 +13085,41 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006119"
+       "BIB.FOT.006115"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010665"
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -11463,11 +13135,151 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -11624,6 +13436,206 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292801800009161/manifest?iiifVersion=3",
@@ -55737,11 +57749,61 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010669"
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -55757,11 +57819,61 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010671"
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -55777,11 +57889,61 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006114"
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -55917,11 +58079,131 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010669"
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -55937,11 +58219,61 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006125"
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -56044,11 +58376,51 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010668"
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -56064,11 +58436,141 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -56171,11 +58673,51 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010667"
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -56186,6 +58728,146 @@
      "label": {
       "none": [
        "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -56288,21 +58970,31 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010665"
+       "BIB.FOT.006115"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010666"
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -56323,6 +59015,156 @@
      "label": {
       "none": [
        "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -56423,6 +59265,206 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291245550009161/manifest?iiifVersion=3",
@@ -56542,11 +59584,201 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -56680,6 +59912,206 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292801800009161/manifest?iiifVersion=3",
@@ -79536,21 +82968,101 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010845"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -79566,6 +83078,86 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292951390009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -79574,6 +83166,38 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q2513821",
+     "type": "Dataset",
+     "label": {
+      "en": [
+       "Funeral"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#subject",
+     "infobox": {
+      "id": "Q2513821",
+      "name": "Chinese funeral rituals",
+      "chinese": "中華喪禮",
+      "text": "Chinese funeral rituals comprise a set of traditions broadly associated with Chinese folk religion, with different rites depending on the age of the deceased, the cause of death, and the deceased's marital and social statuses. Different rituals are carried out in different parts of China and many contemporary Chinese people carry out funerals according to various religious faiths such as Buddhism or Christianity.",
+      "articles": [
+       {
+        "language": "English",
+        "url": "https://en.wikipedia.org/wiki/Chinese_funeral_rituals"
+       }
+      ],
+      "photo": {
+       "file": "china-commons/Q2513821.jpg",
+       "width": 500,
+       "height": 281,
+       "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_137-009055,_Leichenzug_in_Peking.jpg",
+       "year": "1900",
+       "by": "Salzmann, E.v.",
+       "license": "CC BY-SA 3.0 de",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+      }
+     }
     }
    ],
    "metadata": [
@@ -79586,6 +83210,18 @@
      "value": {
       "none": [
        "364"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowd along a street, probably waiting for the funeral procession on BIB.GLAS.010845, which is taken from the same spot. Rickshaws and sedan chairs stand on the left. On the right is a long row of people with flat straw hats."
       ]
      }
     }
@@ -79629,16 +83265,6 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010844"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -79659,11 +83285,181 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006119"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -79748,7 +83544,7 @@
      },
      "value": {
       "en": [
-       "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
+       "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory. The funeral on BIB.GLAS.010671 looks similar: the bearers wear the same white jackets and flat white caps."
       ]
      }
     }
@@ -87160,21 +90956,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010845"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010844"
+       "BIB.FOT.006115"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -87190,14 +90976,216 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006115"
+       "BIB.FOT.006119"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006114"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006122"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006125"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006108"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006128"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010665"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010666"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010667"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010669"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010671"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010672"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q2513821",
+     "type": "Dataset",
+     "label": {
+      "en": [
+       "Funeral"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#subject",
+     "infobox": {
+      "id": "Q2513821",
+      "name": "Chinese funeral rituals",
+      "chinese": "中華喪禮",
+      "text": "Chinese funeral rituals comprise a set of traditions broadly associated with Chinese folk religion, with different rites depending on the age of the deceased, the cause of death, and the deceased's marital and social statuses. Different rituals are carried out in different parts of China and many contemporary Chinese people carry out funerals according to various religious faiths such as Buddhism or Christianity.",
+      "articles": [
+       {
+        "language": "English",
+        "url": "https://en.wikipedia.org/wiki/Chinese_funeral_rituals"
+       }
+      ],
+      "photo": {
+       "file": "china-commons/Q2513821.jpg",
+       "width": 500,
+       "height": 281,
+       "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_137-009055,_Leichenzug_in_Peking.jpg",
+       "year": "1900",
+       "by": "Salzmann, E.v.",
+       "license": "CC BY-SA 3.0 de",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+      }
+     }
     }
    ],
    "metadata": [
@@ -87210,6 +91198,18 @@
      "value": {
       "none": [
        "435"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Funeral procession in a crowded street, very probably the same as on BIB.GLAS.010845. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.GLAS.010671 and BIB.GLAS.010667. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat."
       ]
      }
     }

@@ -3276,7 +3276,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/canvas/13292162370009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010665.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010672.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/canvas/13292162370009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2894;
     schema:height 1448;
@@ -3391,7 +3391,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006113, :BIB.GLAS.010915.
+    schema:workExample :BIB.FOT.006113, :BIB.GLAS.010915;
+    schema:about <http://www.wikidata.org/entity/Q2513821>.
 :BIB.FOT.006113 a schema:VisualArtwork;
     schema:name "BIB.FOT.006113";
     schema:identifier "BIB.FOT.006113", "archive.ugent.be:6784904C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794464";
@@ -3402,12 +3403,21 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/canvas/13293064700009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010845, :BIB.FOT.006123, :BIB.GLAS.010844, :BIB.FOT.006115, :BIB.FOT.006048.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006048.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/canvas/13293064700009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2880;
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006113-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/canvas/13293064700009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006113-description-body-1.
+:BIB.FOT.006113-description-body-1 a oa:TextualBody;
+    rdf:value "Funeral procession in a crowded street, very probably the same as on BIB.FOT.006123. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.FOT.006108 and BIB.FOT.006122. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006114 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3424,7 +3434,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/canvas/13291522070009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006125, :BIB.FOT.006119, :BIB.GLAS.010665, :BIB.GLAS.010669.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/canvas/13291522070009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1442;
@@ -3443,7 +3453,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006115, :BIB.GLAS.010844.
+    schema:workExample :BIB.FOT.006115, :BIB.GLAS.010844;
+    schema:about <http://www.wikidata.org/entity/Q2513821>.
 :BIB.FOT.006115 a schema:VisualArtwork;
     schema:name "BIB.FOT.006115";
     schema:identifier "BIB.FOT.006115", "archive.ugent.be:642A5210-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794466";
@@ -3454,12 +3465,21 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/canvas/13292656940009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006123, :BIB.GLAS.010845, :BIB.FOT.006113, :BIB.FOT.006048, :BIB.GLAS.010915.
+    dcterms:relation :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006048.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/canvas/13292656940009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2898;
     schema:height 1452;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006115-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/canvas/13292656940009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006115-description-body-1.
+:BIB.FOT.006115-description-body-1 a oa:TextualBody;
+    rdf:value "Crowd along a street, probably waiting for the funeral procession on BIB.FOT.006123, which is taken from the same spot. Rickshaws and sedan chairs stand on the left. On the right is a long row of people with flat straw hats."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006116 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3496,7 +3516,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/canvas/13291360720009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010667, :BIB.FOT.006122.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/canvas/13291360720009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1440;
@@ -3548,7 +3568,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/canvas/13292256390009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006125, :BIB.FOT.006114, :BIB.GLAS.010669.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/canvas/13292256390009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1438;
@@ -3653,7 +3673,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/canvas/13291817160009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006117, :BIB.GLAS.010668.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/canvas/13291817160009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2898;
     schema:height 1436;
@@ -3684,7 +3704,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/canvas/13292104890009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006115, :BIB.GLAS.010844, :BIB.FOT.006113, :BIB.GLAS.010915, :BIB.FOT.006048.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006048.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/canvas/13292104890009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2898;
     schema:height 1456;
@@ -3696,7 +3716,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/canvas/13292104890009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006123-description-body-1.
 :BIB.FOT.006123-description-body-1 a oa:TextualBody;
-    rdf:value "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."@en;
+    rdf:value "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory. The funeral on BIB.FOT.006108 looks similar: the bearers wear the same white jackets and flat white caps."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006124 a schema:Photograph;
@@ -3715,7 +3735,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/canvas/13291533990009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006118, :BIB.GLAS.010882.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006118, :BIB.GLAS.010882.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/canvas/13291533990009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2888;
     schema:height 1442;
@@ -3746,7 +3766,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/canvas/13291981780009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006119, :BIB.GLAS.010665, :BIB.FOT.006114, :BIB.GLAS.010666.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/canvas/13291981780009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2894;
     schema:height 1440;
@@ -3817,7 +3837,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/canvas/13293151870009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010673, :BIB.GLAS.010882.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010673, :BIB.GLAS.010882.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/canvas/13293151870009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2900;
     schema:height 1438;
@@ -17530,7 +17550,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/canvas/13291283690009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010669, :BIB.FOT.006125, :BIB.GLAS.010671, :BIB.GLAS.010666, :BIB.FOT.006114.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 :BIB.GLAS.010665-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 469.
@@ -17573,7 +17593,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/canvas/13292239010009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010669, :BIB.GLAS.010665, :BIB.FOT.006125.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 :BIB.GLAS.010666-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 470.
@@ -17601,7 +17621,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/canvas/13291375940009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010668, :BIB.FOT.006117, :BIB.GLAS.010665.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 :BIB.GLAS.010667-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 471.
@@ -17629,7 +17649,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/canvas/13292018800009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010667, :BIB.FOT.006122.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 :BIB.GLAS.010668-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 472.
@@ -17657,7 +17677,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/canvas/13292418920009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.FOT.006119, :BIB.FOT.006114.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 :BIB.GLAS.010669-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 473.
@@ -17685,7 +17705,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/canvas/13292099680009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006118, :BIB.GLAS.010882.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006118, :BIB.GLAS.010882.
 :BIB.GLAS.010670-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 474.
@@ -17713,7 +17733,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/canvas/13292554820009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010665.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010672.
 :BIB.GLAS.010671-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 475.
@@ -17756,7 +17776,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/canvas/13292909950009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010673, :BIB.GLAS.010882.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010673, :BIB.GLAS.010882.
 :BIB.GLAS.010672-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 476.
@@ -23658,7 +23678,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/canvas/13290631440009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006123, :BIB.GLAS.010845, :BIB.FOT.006113, :BIB.GLAS.010915, :BIB.FOT.006048.
+    dcterms:relation :BIB.FOT.006123, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006048.
 :BIB.GLAS.010844-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 364.
@@ -23667,6 +23687,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010844-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/canvas/13290631440009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010844-description-body-1.
+:BIB.GLAS.010844-description-body-1 a oa:TextualBody;
+    rdf:value "Crowd along a street, probably waiting for the funeral procession on BIB.GLAS.010845, which is taken from the same spot. Rickshaws and sedan chairs stand on the left. On the right is a long row of people with flat straw hats."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010845 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010845";
     schema:identifier "BIB.GLAS.010845", "archive.ugent.be:CA08231A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794834", :BIB.GLAS.010845-number;
@@ -23677,7 +23706,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/canvas/13293154820009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010844, :BIB.FOT.006115, :BIB.FOT.006113, :BIB.GLAS.010915.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006113, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010915, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 :BIB.GLAS.010845-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 365.
@@ -23692,7 +23721,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/canvas/13293154820009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010845-description-body-1.
 :BIB.GLAS.010845-description-body-1 a oa:TextualBody;
-    rdf:value "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."@en;
+    rdf:value "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory. The funeral on BIB.GLAS.010671 looks similar: the bearers wear the same white jackets and flat white caps."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010846 a schema:VisualArtwork;
@@ -25638,7 +25667,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/canvas/13291308980009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010845, :BIB.GLAS.010844, :BIB.FOT.006123, :BIB.FOT.006115.
+    dcterms:relation :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672.
 :BIB.GLAS.010915-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 435.
@@ -25647,6 +25676,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010915-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/canvas/13291308980009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010915-description-body-1.
+:BIB.GLAS.010915-description-body-1 a oa:TextualBody;
+    rdf:value "Funeral procession in a crowded street, very probably the same as on BIB.GLAS.010845. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.GLAS.010671 and BIB.GLAS.010667. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010916 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;

@@ -443,8 +443,14 @@
    }
   ]
  },
+ "BIB.FOT.006113": {
+  "description": "Funeral procession in a crowded street, very probably the same as on BIB.FOT.006123. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.FOT.006108 and BIB.FOT.006122. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat."
+ },
  "BIB.FOT.006114": {
   "description": "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs."
+ },
+ "BIB.FOT.006115": {
+  "description": "Crowd along a street, probably waiting for the funeral procession on BIB.FOT.006123, which is taken from the same spot. Rickshaws and sedan chairs stand on the left. On the right is a long row of people with flat straw hats."
  },
  "BIB.FOT.006117": {
   "description": "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow."
@@ -472,7 +478,7 @@
   "description": "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor."
  },
  "BIB.FOT.006123": {
-  "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
+  "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory. The funeral on BIB.FOT.006108 looks similar: the bearers wear the same white jackets and flat white caps."
  },
  "BIB.FOT.006124": {
   "description": "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along."
@@ -5523,8 +5529,11 @@
    }
   ]
  },
+ "BIB.GLAS.010844": {
+  "description": "Crowd along a street, probably waiting for the funeral procession on BIB.GLAS.010845, which is taken from the same spot. Rickshaws and sedan chairs stand on the left. On the right is a long row of people with flat straw hats."
+ },
  "BIB.GLAS.010845": {
-  "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory."
+  "description": "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory. The funeral on BIB.GLAS.010671 looks similar: the bearers wear the same white jackets and flat white caps."
  },
  "BIB.GLAS.010846": {
   "description": "Rider in uniform with a striped turban on a white horse, on a road along a white fence. Probably a Sikh of the police of a foreign concession in Hankou."
@@ -5944,6 +5953,9 @@
  },
  "BIB.GLAS.010913": {
   "description": "Theatre in the open air, seen from a distance and from above. The stage and the stands of poles and planks are under cloths, with a crowd and food stalls around them. Long warehouses stand behind."
+ },
+ "BIB.GLAS.010915": {
+  "description": "Funeral procession in a crowded street, very probably the same as on BIB.GLAS.010845. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.GLAS.010671 and BIB.GLAS.010667. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat."
  },
  "BIB.GLAS.010919": {
   "description": "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right.",
