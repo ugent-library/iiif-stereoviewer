@@ -1243,8 +1243,97 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291254250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010760"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Four Chinese people with a large camera on a tripod, on a sandbank beside the railway bridge over the Yellow River. One holds an umbrella above the camera, another bends over a case with equipment. They are probably the assistants of the photographer. BIB.GLAS.010760 shows the same bridge."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292935970009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292935970009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Yellow River bridge, near Zhengzhou"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q85879466",
+        "name": "Ping-Han Railway Zhengzhou Yellow River Bridge",
+        "chinese": "平汉铁路郑州黄河桥",
+        "text": "First railway bridge over the Yellow River, 3015 m long with 102 spans. Built by a Belgian company from 1903 to 1905, opened in 1906 and taken down in 1988.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E9%83%91%E5%B7%9E%E9%BB%84%E6%B2%B3%E6%A1%A5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q85879466.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20070818_Remains_of_Peking-Hankow_Railway_Zhengzhou_Bridge_05.jpg",
+         "year": "2007",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. BIB.GLAS.010760 shows it from downstream, after the note on the original plate, very probably from the south bank. Five spans remain on that side."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E9%83%91%E5%B7%9E%E9%BB%84%E6%B2%B3%E6%A1%A5",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Yellow River bridge on Wikipedia (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.5138,
+        34.9527
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293105770009161/manifest?iiifVersion=3",
@@ -72432,6 +72521,16 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292935970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006043"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "metadata": [
@@ -72447,6 +72546,18 @@
       ],
       "en": [
        "Beijing-Hankou railway. Bridge over the Yellow River, taken from downstream"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Railway bridge over the Yellow River, with a train on it. People sit and stand on the stony bank. BIB.FOT.006043 shows the same bridge, with a large camera in front of it."
       ]
      }
     }
@@ -72490,7 +72601,7 @@
        },
        "summary": {
         "en": [
-         "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. Seen from downstream, after the note on the original plate, very probably from the south bank. Five spans remain there."
+         "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. BIB.GLAS.010760 shows it from downstream, after the note on the original plate, very probably from the south bank. Five spans remain on that side."
         ]
        },
        "homepage": [

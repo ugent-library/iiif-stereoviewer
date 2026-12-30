@@ -130,7 +130,7 @@
     schema:longitude 114.292.
 :place-yellow-river-bridge-near-zhengzhou a schema:Place;
     schema:name "Yellow River bridge, near Zhengzhou"@en;
-    schema:description "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. Seen from downstream, after the note on the original plate, very probably from the south bank. Five spans remain there."@en;
+    schema:description "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. BIB.GLAS.010760 shows it from downstream, after the note on the original plate, very probably from the south bank. Five spans remain on that side."@en;
     schema:geo :place-yellow-river-bridge-near-zhengzhou-point;
     schema:sameAs <http://www.wikidata.org/entity/Q85879466>;
     rdfs:seeAlso <https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E9%83%91%E5%B7%9E%E9%BB%84%E6%B2%B3%E6%A1%A5>.
@@ -969,7 +969,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-yellow-river-bridge-near-zhengzhou;
     schema:workExample :BIB.FOT.006043, :BIB.GLAS.010385.
+:photograph-BIB.FOT.006043-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006043;
+    oa:hasBody :place-yellow-river-bridge-near-zhengzhou;
+    :certainty :supported.
 :BIB.FOT.006043 a schema:VisualArtwork;
     schema:name "BIB.FOT.006043";
     schema:identifier "BIB.FOT.006043", "archive.ugent.be:3087CFBE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794394";
@@ -979,12 +986,22 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794394>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292935970009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292935970009161/canvas/13292951070009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010760.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292935970009161/canvas/13292951070009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2900;
     schema:height 1446;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006043-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292935970009161/canvas/13292951070009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006043-description-body-1.
+:BIB.FOT.006043-description-body-1 a oa:TextualBody;
+    rdf:value "Four Chinese people with a large camera on a tripod, on a sandbank beside the railway bridge over the Yellow River. One holds an umbrella above the camera, another bends over a case with equipment. They are probably the assistants of the photographer. BIB.GLAS.010760 shows the same bridge."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006044 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -20900,11 +20917,21 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794356>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291254250009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291254250009161/canvas/13291266800009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006043.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291254250009161/canvas/13291266800009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010760-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291254250009161/canvas/13291266800009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010760-description-body-1.
+:BIB.GLAS.010760-description-body-1 a oa:TextualBody;
+    rdf:value "Railway bridge over the Yellow River, with a train on it. People sit and stand on the stony bank. BIB.FOT.006043 shows the same bridge, with a large camera in front of it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010761 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010761";
     schema:identifier "BIB.GLAS.010761", "archive.ugent.be:B93FF864-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794357";

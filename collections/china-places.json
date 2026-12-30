@@ -254,14 +254,15 @@
   "name": "Yellow River bridge, near Zhengzhou",
   "wikidata": "Q85879466",
   "about": "First railway bridge over the Yellow River, 3015 m long with 102 spans. Built by a Belgian company from 1903 to 1905, opened in 1906 and taken down in 1988.",
-  "note": "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. Seen from downstream, after the note on the original plate, very probably from the south bank. Five spans remain there.",
+  "note": "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. BIB.GLAS.010760 shows it from downstream, after the note on the original plate, very probably from the south bank. Five spans remain on that side.",
   "point": [
    113.5138,
    34.9527
   ],
   "area": "Elsewhere in China",
   "images": [
-   "BIB.GLAS.010760"
+   "BIB.GLAS.010760",
+   "BIB.FOT.006043"
   ],
   "links": [
    {
@@ -272,6 +273,9 @@
   "certainty": {
    "proven": [
     "BIB.GLAS.010760"
+   ],
+   "supported": [
+    "BIB.FOT.006043"
    ]
   }
  },
