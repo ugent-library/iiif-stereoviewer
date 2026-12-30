@@ -14089,7 +14089,8 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794215>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751590009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751590009161/canvas/13291740110009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010626, :BIB.GLAS.010701.
 :BIB.GLAS.010619-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 263.
@@ -14098,6 +14099,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010619-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751590009161/canvas/13291740110009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010619-description-body-1.
+:BIB.GLAS.010619-description-body-1 a oa:TextualBody;
+    rdf:value "A woman with flowers in her hand on a rock by a mountain stream, a man with a straw hat and a walking stick, and a third person who looks away. The woman is perhaps Mania Spruyt, by her likeness to BIB.GLAS.010701."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010620 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -14333,7 +14343,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751240009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751240009161/canvas/13291751170009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006288, :BIB.GLAS.010627, :BIB.GLAS.010770, :BIB.GLAS.010701.
+    dcterms:relation :BIB.FOT.006288, :BIB.GLAS.010627, :BIB.GLAS.010770, :BIB.GLAS.010619, :BIB.GLAS.010701.
 :BIB.GLAS.010626-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 270.
@@ -17334,7 +17344,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/canvas/13291405220009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010626.
+    dcterms:relation :BIB.GLAS.010619, :BIB.GLAS.010626.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/canvas/13291405220009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;

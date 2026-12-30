@@ -39040,6 +39040,26 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751240009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010626"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010701"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "metadata": [
@@ -39052,6 +39072,18 @@
      "value": {
       "none": [
        "263"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A woman with flowers in her hand on a rock by a mountain stream, a man with a straw hat and a walking stick, and a third person who looks away. The woman is perhaps Mania Spruyt, by her likeness to BIB.GLAS.010701."
       ]
      }
     }
@@ -39845,6 +39877,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010770"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010619"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -48974,6 +49016,16 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010619"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751240009161/manifest?iiifVersion=3",
