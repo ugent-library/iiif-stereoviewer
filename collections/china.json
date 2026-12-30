@@ -15294,7 +15294,7 @@
      },
      "value": {
       "en": [
-       "Crowd on benches and standing, probably in Hankou, in winter clothes. Some look at the camera, others hide their faces behind their hands or sleeves. Posters hang on the building at the right, some probably for cigarettes."
+       "Crowd on benches and standing, probably in Hankou, in winter clothes. Some look at the camera, others hide their faces behind their hands or sleeves. Among the posters on the building at the right are those for Rooster and Drumhead cigarettes, which can be read on BIB.FOT.006359."
       ]
      }
     }
@@ -28880,6 +28880,20 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Prisoner with a cangue, a heavy wooden board locked around the neck as a punishment. The prisoner lies on the ground beside a white brick building with barred windows. Paper strips with writing are pasted along the edges of the board. Such strips usually named the prisoner, the crime and the length of the punishment, but these are too small to read. Another person sits near the fence."
+      ]
+     }
+    }
    ]
   },
   {
@@ -28909,7 +28923,245 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Food stall in front of the gate of the old Gaogong bridge in Hanyang. Children and a young person eat from small bowls. The wall is covered with advertisements for cigarettes and medicine. Posters for the same two brands of cigarettes hang on the Oishi house in BIB.FOT.006203."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the gate, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "古高公橋",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Old Gaogong bridge",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#xywh=pct:12.46,15.87,8.22,3.86"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "日月水",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Sun and Moon Water, eye drops made in Japan. The small text beside it is about eyes",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#xywh=pct:4.78,15.71,2.8,9.18"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster with a drum"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Drumhead 鼓牌香煙 …煙公司製",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Drumhead cigarettes, made by the ... Tobacco Company. The second character of the brand is damaged",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#xywh=pct:23.46,24.94,3.18,8.75"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster with a rooster, also at the far left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "ROOSTER CIGARETTES",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "A brand of the British-American Tobacco Company",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#xywh=pct:29.91,24.94,3.16,8.75"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark poster above, with a shield"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…活",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Probably 胃活 (Ikatsu), a Japanese stomach medicine. The top is cut off",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#xywh=pct:24.06,15.6,3.99,9.07"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#text-6",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark poster next to it, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…湯",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Probably 中將湯 (Chujoto), a Japanese medicine for women. The top is cut off",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#xywh=pct:28.1,15.6,4.1,9.12"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#text-7",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Hanging sign behind the gate"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…茶油",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Tea seed oil. The first characters are not clear",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#xywh=pct:16.26,37.07,0.62,4.56"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Gaogong bridge, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Bridge on the Gaogong dike, the way from Hanyang to the ferry to Hankou. The dike was at today's Nan'anzui. No longer standing, the place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://hbwh.wenming.cn/sense_wh/202310/t20231019_8291529.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article with this photograph (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.282,
+        30.563
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290898710009161/manifest?iiifVersion=3",
@@ -29102,6 +29354,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Long rows of lacquered statues of arhats, disciples of the Buddha, each with a different pose and face, with incense burners in front. Probably the hall of the five hundred arhats of the Guiyuan temple in Hanyang. The pond of that temple is on BIB.FOT.006360."
+      ]
+     }
+    }
    ]
   },
   {
@@ -29170,6 +29436,103 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Busy street in front of a gate with a tower on top. A porter with a tub on a carrying pole walks to the gate, a shop at the right sells jars and pots. Cigarette advertisements hang around the gate. The place is not known."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster above the arch, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "中國人",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Chinese people! Perhaps a call to smoke Chinese cigarettes. The line in the arc below begins with 請 (please) and has 中國 (China)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/manifest?iiifVersion=3#xywh=pct:20.44,44.76,1.51,3.27"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Under the posters, right to left, twice"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "三星公司",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Three Stars company, probably the maker of the cigarettes",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/manifest?iiifVersion=3#xywh=pct:23.36,47.49,1.29,0.8"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign of the shop at the right, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "江萬興",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Jiang Wanxing, probably the name of the shop. The last character is uncertain",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/manifest?iiifVersion=3#xywh=pct:36.67,39.66,3.07,5.58"
+      }
+     ]
     }
    ]
   },
@@ -29488,7 +29851,7 @@
      },
      "value": {
       "en": [
-       "Stone gate at a landing on the river."
+       "Stone gate of the Xiangxiang landing in Hanyang, seen from the river side."
       ]
      }
     }
@@ -29600,7 +29963,48 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Xiangxiang landing, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://blog.sina.com.cn/s/blog_4945b4f80102vjdb.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the gate, with old maps (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2805,
+        30.5602
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202000009161/manifest?iiifVersion=3",
@@ -29688,6 +30092,53 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Weathered wooden memorial gate with three tiers of roofs and small bells, on the steps of a landing. A porter carries a large bale down the steps. Behind the gate a painted screen wall with boats upside down on trestles, and at the right a boat under repair. The place is not known."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202000009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202000009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Left panel of the gate, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "帶厲",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Belt and whetstone, uncertain. An old wish that something may last until the Yellow River is as narrow as a belt and Mount Tai as small as a whetstone",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202000009161/manifest?iiifVersion=3#xywh=pct:13.47,49.23,4.56,4.95"
+      }
+     ]
     }
    ]
   },
@@ -29961,7 +30412,145 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Stone gate of the Xiangxiang landing in Hanyang, seen from the street toward the river, with a sailing boat behind it and people in the shade. The other side of the gate is on BIB.FOT.006366."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Stone above the gate, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "湘鄉碼頭",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Landing of Xiangxiang (a place in Hunan)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/manifest?iiifVersion=3#xywh=pct:22.2,56.78,6.96,4.43"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Side stone, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "帆轉",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "The sails turn",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/manifest?iiifVersion=3#xywh=pct:30.23,64.62,3.07,2.97"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Side stone, left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "驂停",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "The horses halt",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/manifest?iiifVersion=3#xywh=pct:17.93,64.62,3.24,2.97"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Xiangxiang landing, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://blog.sina.com.cn/s/blog_4945b4f80102vjdb.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the gate, with old maps (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2805,
+        30.5602
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292195030009161/manifest?iiifVersion=3",
@@ -48767,6 +49356,103 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Busy street in front of a gate with a tower on top. A porter with a tub on a carrying pole walks to the gate, a shop at the right sells jars and pots. Cigarette advertisements hang around the gate. The place is not known."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Poster above the arch, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "中國人",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Chinese people! Perhaps a call to smoke Chinese cigarettes. The line in the arc below begins with 請 (please) and has 中國 (China)",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/manifest?iiifVersion=3#xywh=pct:16.19,36.92,1.68,4.53"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Under the posters, right to left, twice"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "三星公司",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Three Stars company, probably the maker of the cigarettes",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/manifest?iiifVersion=3#xywh=pct:19.48,40.8,1.43,1.04"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "White sign of the shop at the right, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "江萬興",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Jiang Wanxing, probably the name of the shop. The last character is uncertain",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/manifest?iiifVersion=3#xywh=pct:34.47,29.66,3.62,8.42"
+      }
+     ]
+    }
    ]
   },
   {
@@ -49138,7 +49824,7 @@
      },
      "value": {
       "en": [
-       "Stone gate at a landing on the river."
+       "Stone gate of the Xiangxiang landing in Hanyang, seen from the river side."
       ]
      }
     }
@@ -49250,7 +49936,48 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292686130009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292686130009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Xiangxiang landing, Hanyang (Wuhan)"
+        ]
+       },
+       "summary": {
+        "en": [
+         "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://blog.sina.com.cn/s/blog_4945b4f80102vjdb.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the gate, with old maps (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2805,
+        30.5602
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/manifest?iiifVersion=3",
@@ -49338,6 +50065,53 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Weathered wooden memorial gate with three tiers of roofs and small bells, on the steps of a landing. A porter carries a large bale down the steps. Behind the gate a painted screen wall with boats upside down on trestles, and at the right a boat under repair. The place is not known."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Left panel of the gate, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "帶厲",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Belt and whetstone, uncertain. An old wish that something may last until the Yellow River is as narrow as a belt and Mount Tai as small as a whetstone",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/manifest?iiifVersion=3#xywh=pct:9.49,42.88,5.07,7.12"
+      }
+     ]
     }
    ]
   },

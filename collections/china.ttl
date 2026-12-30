@@ -360,6 +360,22 @@
 :place-open-ground-near-sandeli-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5945;
     schema:longitude 114.2946.
+:place-gaogong-bridge-hanyang-wuhan a schema:Place;
+    schema:name "Gaogong bridge, Hanyang (Wuhan)"@en;
+    schema:description "Bridge on the Gaogong dike, the way from Hanyang to the ferry to Hankou. The dike was at today's Nan'anzui. No longer standing, the place on the map is approximate."@en;
+    schema:geo :place-gaogong-bridge-hanyang-wuhan-point;
+    rdfs:seeAlso <http://hbwh.wenming.cn/sense_wh/202310/t20231019_8291529.html>.
+:place-gaogong-bridge-hanyang-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.563;
+    schema:longitude 114.282.
+:place-xiangxiang-landing-hanyang-wuhan a schema:Place;
+    schema:name "Xiangxiang landing, Hanyang (Wuhan)"@en;
+    schema:description "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate."@en;
+    schema:geo :place-xiangxiang-landing-hanyang-wuhan-point;
+    rdfs:seeAlso <https://blog.sina.com.cn/s/blog_4945b4f80102vjdb.html>.
+:place-xiangxiang-landing-hanyang-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5602;
+    schema:longitude 114.2805.
 :photograph-BIB.FOT.006029 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -5457,7 +5473,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291135020009161/canvas/13291134910009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006203-description-body-1.
 :BIB.FOT.006203-description-body-1 a oa:TextualBody;
-    rdf:value "Crowd on benches and standing, probably in Hankou, in winter clothes. Some look at the camera, others hide their faces behind their hands or sleeves. Posters hang on the building at the right, some probably for cigarettes."@en;
+    rdf:value "Crowd on benches and standing, probably in Hankou, in winter clothes. Some look at the camera, others hide their faces behind their hands or sleeves. Among the posters on the building at the right are those for Rooster and Drumhead cigarettes, which can be read on BIB.FOT.006359."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006203-text-1 a oa:Annotation;
@@ -10739,10 +10755,20 @@
     schema:height 1438;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006358-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291963810009161/canvas/13291963760009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006358-description-body-1.
+:BIB.FOT.006358-description-body-1 a oa:TextualBody;
+    rdf:value "Prisoner with a cangue, a heavy wooden board locked around the neck as a punishment. The prisoner lies on the ground beside a white brick building with barred windows. Paper strips with writing are pasted along the edges of the board. Such strips usually named the prisoner, the crime and the length of the punishment, but these are too small to read. Another person sits near the fence."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006359 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-gaogong-bridge-hanyang-wuhan;
     schema:workExample :BIB.FOT.006359.
 :BIB.FOT.006359 a schema:VisualArtwork;
     schema:name "BIB.FOT.006359";
@@ -10759,6 +10785,120 @@
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006359-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006359-description-body-1.
+:BIB.FOT.006359-description-body-1 a oa:TextualBody;
+    rdf:value "Food stall in front of the gate of the old Gaogong bridge in Hanyang. Children and a young person eat from small bowls. The wall is covered with advertisements for cigarettes and medicine. Posters for the same two brands of cigarettes hang on the Oishi house in BIB.FOT.006203."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006359-text-1 a oa:Annotation;
+    rdfs:label "Board above the gate, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=360,230,237,56>;
+    oa:hasBody :BIB.FOT.006359-text-1-body-1, :BIB.FOT.006359-text-1-body-2.
+:BIB.FOT.006359-text-1-body-1 a oa:TextualBody;
+    rdf:value "古高公橋"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006359-text-1-body-2 a oa:TextualBody;
+    rdf:value "Old Gaogong bridge"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=360,230,237,56> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3>.
+:BIB.FOT.006359-text-2 a oa:Annotation;
+    rdfs:label "Poster, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=138,228,81,133>;
+    oa:hasBody :BIB.FOT.006359-text-2-body-1, :BIB.FOT.006359-text-2-body-2.
+:BIB.FOT.006359-text-2-body-1 a oa:TextualBody;
+    rdf:value "日月水"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006359-text-2-body-2 a oa:TextualBody;
+    rdf:value "Sun and Moon Water, eye drops made in Japan. The small text beside it is about eyes"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=138,228,81,133> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3>.
+:BIB.FOT.006359-text-3 a oa:Annotation;
+    rdfs:label "Poster with a drum"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=677,362,92,127>;
+    oa:hasBody :BIB.FOT.006359-text-3-body-1, :BIB.FOT.006359-text-3-body-2.
+:BIB.FOT.006359-text-3-body-1 a oa:TextualBody;
+    rdf:value "Drumhead 鼓牌香煙 …煙公司製"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006359-text-3-body-2 a oa:TextualBody;
+    rdf:value "Drumhead cigarettes, made by the ... Tobacco Company. The second character of the brand is damaged"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=677,362,92,127> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3>.
+:BIB.FOT.006359-text-4 a oa:Annotation;
+    rdfs:label "Poster with a rooster, also at the far left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=863,362,91,127>;
+    oa:hasBody :BIB.FOT.006359-text-4-body-1, :BIB.FOT.006359-text-4-body-2.
+:BIB.FOT.006359-text-4-body-1 a oa:TextualBody;
+    rdf:value "ROOSTER CIGARETTES"@und;
+    dcterms:language "und";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006359-text-4-body-2 a oa:TextualBody;
+    rdf:value "A brand of the British-American Tobacco Company"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=863,362,91,127> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3>.
+:BIB.FOT.006359-text-5 a oa:Annotation;
+    rdfs:label "Dark poster above, with a shield"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=694,226,115,132>;
+    oa:hasBody :BIB.FOT.006359-text-5-body-1, :BIB.FOT.006359-text-5-body-2.
+:BIB.FOT.006359-text-5-body-1 a oa:TextualBody;
+    rdf:value "…活"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006359-text-5-body-2 a oa:TextualBody;
+    rdf:value "Probably 胃活 (Ikatsu), a Japanese stomach medicine. The top is cut off"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=694,226,115,132> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3>.
+:BIB.FOT.006359-text-6 a oa:Annotation;
+    rdfs:label "Dark poster next to it, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=811,226,118,132>;
+    oa:hasBody :BIB.FOT.006359-text-6-body-1, :BIB.FOT.006359-text-6-body-2.
+:BIB.FOT.006359-text-6-body-1 a oa:TextualBody;
+    rdf:value "…湯"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006359-text-6-body-2 a oa:TextualBody;
+    rdf:value "Probably 中將湯 (Chujoto), a Japanese medicine for women. The top is cut off"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=811,226,118,132> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3>.
+:BIB.FOT.006359-text-7 a oa:Annotation;
+    rdfs:label "Hanging sign behind the gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=469,538,18,66>;
+    oa:hasBody :BIB.FOT.006359-text-7-body-1, :BIB.FOT.006359-text-7-body-2.
+:BIB.FOT.006359-text-7-body-1 a oa:TextualBody;
+    rdf:value "…茶油"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006359-text-7-body-2 a oa:TextualBody;
+    rdf:value "Tea seed oil. The first characters are not clear"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3#xywh=469,538,18,66> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/canvas/13291367910009161?iiifVersion=3>.
 :photograph-BIB.FOT.006360 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -10811,6 +10951,15 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006361-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292783060009161/canvas/13292783010009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006361-description-body-1.
+:BIB.FOT.006361-description-body-1 a oa:TextualBody;
+    rdf:value "Long rows of lacquered statues of arhats, disciples of the Buddha, each with a different pose and face, with incense burners in front. Probably the hall of the five hundred arhats of the Guiyuan temple in Hanyang. The pond of that temple is on BIB.FOT.006360."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006362 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -10832,6 +10981,60 @@
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006362-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/canvas/13293191480009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006362-description-body-1.
+:BIB.FOT.006362-description-body-1 a oa:TextualBody;
+    rdf:value "Busy street in front of a gate with a tower on top. A porter with a tub on a carrying pole walks to the gate, a shop at the right sells jars and pots. Cigarette advertisements hang around the gate. The place is not known."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006362-text-1 a oa:Annotation;
+    rdfs:label "Poster above the arch, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/canvas/13293191480009161?iiifVersion=3#xywh=589,648,44,47>;
+    oa:hasBody :BIB.FOT.006362-text-1-body-1, :BIB.FOT.006362-text-1-body-2.
+:BIB.FOT.006362-text-1-body-1 a oa:TextualBody;
+    rdf:value "中國人"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006362-text-1-body-2 a oa:TextualBody;
+    rdf:value "Chinese people! Perhaps a call to smoke Chinese cigarettes. The line in the arc below begins with 請 (please) and has 中國 (China)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/canvas/13293191480009161?iiifVersion=3#xywh=589,648,44,47> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/canvas/13293191480009161?iiifVersion=3>.
+:BIB.FOT.006362-text-2 a oa:Annotation;
+    rdfs:label "Under the posters, right to left, twice"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/canvas/13293191480009161?iiifVersion=3#xywh=673,688,37,12>;
+    oa:hasBody :BIB.FOT.006362-text-2-body-1, :BIB.FOT.006362-text-2-body-2.
+:BIB.FOT.006362-text-2-body-1 a oa:TextualBody;
+    rdf:value "三星公司"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006362-text-2-body-2 a oa:TextualBody;
+    rdf:value "Three Stars company, probably the maker of the cigarettes"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/canvas/13293191480009161?iiifVersion=3#xywh=673,688,37,12> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/canvas/13293191480009161?iiifVersion=3>.
+:BIB.FOT.006362-text-3 a oa:Annotation;
+    rdfs:label "White sign of the shop at the right, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/canvas/13293191480009161?iiifVersion=3#xywh=1057,574,88,81>;
+    oa:hasBody :BIB.FOT.006362-text-3-body-1, :BIB.FOT.006362-text-3-body-2.
+:BIB.FOT.006362-text-3-body-1 a oa:TextualBody;
+    rdf:value "江萬興"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006362-text-3-body-2 a oa:TextualBody;
+    rdf:value "Jiang Wanxing, probably the name of the shop. The last character is uncertain"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/canvas/13293191480009161?iiifVersion=3#xywh=1057,574,88,81> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/canvas/13293191480009161?iiifVersion=3>.
 :photograph-BIB.FOT.006363 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -10899,6 +11102,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-xiangxiang-landing-hanyang-wuhan;
     schema:workExample :BIB.FOT.006366, :BIB.GLAS.010736.
 :BIB.FOT.006366 a schema:VisualArtwork;
     schema:name "BIB.FOT.006366";
@@ -10922,7 +11126,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292305770009161/canvas/13292305730009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006366-description-body-1.
 :BIB.FOT.006366-description-body-1 a oa:TextualBody;
-    rdf:value "Stone gate at a landing on the river."@en;
+    rdf:value "Stone gate of the Xiangxiang landing in Hanyang, seen from the river side."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006366-text-1 a oa:Annotation;
@@ -11006,6 +11210,30 @@
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006367-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202000009161/canvas/13293212730009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006367-description-body-1.
+:BIB.FOT.006367-description-body-1 a oa:TextualBody;
+    rdf:value "Weathered wooden memorial gate with three tiers of roofs and small bells, on the steps of a landing. A porter carries a large bale down the steps. Behind the gate a painted screen wall with boats upside down on trestles, and at the right a boat under repair. The place is not known."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006367-text-1 a oa:Annotation;
+    rdfs:label "Left panel of the gate, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202000009161/canvas/13293212730009161?iiifVersion=3#xywh=390,713,132,72>;
+    oa:hasBody :BIB.FOT.006367-text-1-body-1, :BIB.FOT.006367-text-1-body-2.
+:BIB.FOT.006367-text-1-body-1 a oa:TextualBody;
+    rdf:value "帶厲"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006367-text-1-body-2 a oa:TextualBody;
+    rdf:value "Belt and whetstone, uncertain. An old wish that something may last until the Yellow River is as narrow as a belt and Mount Tai as small as a whetstone"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202000009161/canvas/13293212730009161?iiifVersion=3#xywh=390,713,132,72> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202000009161/canvas/13293212730009161?iiifVersion=3>.
 :photograph-BIB.FOT.006368 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -11062,6 +11290,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-xiangxiang-landing-hanyang-wuhan;
     schema:workExample :BIB.FOT.006370.
 :BIB.FOT.006370 a schema:VisualArtwork;
     schema:name "BIB.FOT.006370";
@@ -11079,6 +11308,60 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006370-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/canvas/13293235410009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006370-description-body-1.
+:BIB.FOT.006370-description-body-1 a oa:TextualBody;
+    rdf:value "Stone gate of the Xiangxiang landing in Hanyang, seen from the street toward the river, with a sailing boat behind it and people in the shade. The other side of the gate is on BIB.FOT.006366."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006370-text-1 a oa:Annotation;
+    rdfs:label "Stone above the gate, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/canvas/13293235410009161?iiifVersion=3#xywh=642,819,201,64>;
+    oa:hasBody :BIB.FOT.006370-text-1-body-1, :BIB.FOT.006370-text-1-body-2.
+:BIB.FOT.006370-text-1-body-1 a oa:TextualBody;
+    rdf:value "湘鄉碼頭"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006370-text-1-body-2 a oa:TextualBody;
+    rdf:value "Landing of Xiangxiang (a place in Hunan)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/canvas/13293235410009161?iiifVersion=3#xywh=642,819,201,64> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/canvas/13293235410009161?iiifVersion=3>.
+:BIB.FOT.006370-text-2 a oa:Annotation;
+    rdfs:label "Side stone, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/canvas/13293235410009161?iiifVersion=3#xywh=874,932,89,43>;
+    oa:hasBody :BIB.FOT.006370-text-2-body-1, :BIB.FOT.006370-text-2-body-2.
+:BIB.FOT.006370-text-2-body-1 a oa:TextualBody;
+    rdf:value "帆轉"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006370-text-2-body-2 a oa:TextualBody;
+    rdf:value "The sails turn"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/canvas/13293235410009161?iiifVersion=3#xywh=874,932,89,43> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/canvas/13293235410009161?iiifVersion=3>.
+:BIB.FOT.006370-text-3 a oa:Annotation;
+    rdfs:label "Side stone, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/canvas/13293235410009161?iiifVersion=3#xywh=518,932,94,43>;
+    oa:hasBody :BIB.FOT.006370-text-3-body-1, :BIB.FOT.006370-text-3-body-2.
+:BIB.FOT.006370-text-3-body-1 a oa:TextualBody;
+    rdf:value "驂停"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006370-text-3-body-2 a oa:TextualBody;
+    rdf:value "The horses halt"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/canvas/13293235410009161?iiifVersion=3#xywh=518,932,94,43> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293235490009161/canvas/13293235410009161?iiifVersion=3>.
 :photograph-BIB.FOT.006371 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -17180,6 +17463,60 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010733-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/canvas/13291072290009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010733-description-body-1.
+:BIB.GLAS.010733-description-body-1 a oa:TextualBody;
+    rdf:value "Busy street in front of a gate with a tower on top. A porter with a tub on a carrying pole walks to the gate, a shop at the right sells jars and pots. Cigarette advertisements hang around the gate. The place is not known."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010733-text-1 a oa:Annotation;
+    rdfs:label "Poster above the arch, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/canvas/13291072290009161?iiifVersion=3#xywh=1128,998,117,122>;
+    oa:hasBody :BIB.GLAS.010733-text-1-body-1, :BIB.GLAS.010733-text-1-body-2.
+:BIB.GLAS.010733-text-1-body-1 a oa:TextualBody;
+    rdf:value "中國人"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010733-text-1-body-2 a oa:TextualBody;
+    rdf:value "Chinese people! Perhaps a call to smoke Chinese cigarettes. The line in the arc below begins with 請 (please) and has 中國 (China)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/canvas/13291072290009161?iiifVersion=3#xywh=1128,998,117,122> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/canvas/13291072290009161?iiifVersion=3>.
+:BIB.GLAS.010733-text-2 a oa:Annotation;
+    rdfs:label "Under the posters, right to left, twice"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/canvas/13291072290009161?iiifVersion=3#xywh=1358,1102,100,28>;
+    oa:hasBody :BIB.GLAS.010733-text-2-body-1, :BIB.GLAS.010733-text-2-body-2.
+:BIB.GLAS.010733-text-2-body-1 a oa:TextualBody;
+    rdf:value "三星公司"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010733-text-2-body-2 a oa:TextualBody;
+    rdf:value "Three Stars company, probably the maker of the cigarettes"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/canvas/13291072290009161?iiifVersion=3#xywh=1358,1102,100,28> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/canvas/13291072290009161?iiifVersion=3>.
+:BIB.GLAS.010733-text-3 a oa:Annotation;
+    rdfs:label "White sign of the shop at the right, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/canvas/13291072290009161?iiifVersion=3#xywh=2403,801,252,228>;
+    oa:hasBody :BIB.GLAS.010733-text-3-body-1, :BIB.GLAS.010733-text-3-body-2.
+:BIB.GLAS.010733-text-3-body-1 a oa:TextualBody;
+    rdf:value "江萬興"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010733-text-3-body-2 a oa:TextualBody;
+    rdf:value "Jiang Wanxing, probably the name of the shop. The last character is uncertain"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/canvas/13291072290009161?iiifVersion=3#xywh=2403,801,252,228> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291084400009161/canvas/13291072290009161?iiifVersion=3>.
 :BIB.GLAS.010734 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010734";
     schema:identifier "BIB.GLAS.010734", "archive.ugent.be:B3F24010-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794330";
@@ -17266,7 +17603,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292686130009161/canvas/13292686070009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010736-description-body-1.
 :BIB.GLAS.010736-description-body-1 a oa:TextualBody;
-    rdf:value "Stone gate at a landing on the river."@en;
+    rdf:value "Stone gate of the Xiangxiang landing in Hanyang, seen from the river side."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010736-text-1 a oa:Annotation;
@@ -17345,6 +17682,30 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010737-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010737-description-body-1.
+:BIB.GLAS.010737-description-body-1 a oa:TextualBody;
+    rdf:value "Weathered wooden memorial gate with three tiers of roofs and small bells, on the steps of a landing. A porter carries a large bale down the steps. Behind the gate a painted screen wall with boats upside down on trestles, and at the right a boat under repair. The place is not known."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010737-text-1 a oa:Annotation;
+    rdfs:label "Left panel of the gate, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3#xywh=661,1159,353,192>;
+    oa:hasBody :BIB.GLAS.010737-text-1-body-1, :BIB.GLAS.010737-text-1-body-2.
+:BIB.GLAS.010737-text-1-body-1 a oa:TextualBody;
+    rdf:value "帶厲"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010737-text-1-body-2 a oa:TextualBody;
+    rdf:value "Belt and whetstone, uncertain. An old wish that something may last until the Yellow River is as narrow as a belt and Mount Tai as small as a whetstone"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3#xywh=661,1159,353,192> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3>.
 :BIB.GLAS.010738 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010738";
     schema:identifier "BIB.GLAS.010738", "archive.ugent.be:B574552C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794334";

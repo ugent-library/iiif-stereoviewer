@@ -824,7 +824,7 @@
   ]
  },
  "BIB.FOT.006203": {
-  "description": "Crowd on benches and standing, probably in Hankou, in winter clothes. Some look at the camera, others hide their faces behind their hands or sleeves. Posters hang on the building at the right, some probably for cigarettes.",
+  "description": "Crowd on benches and standing, probably in Hankou, in winter clothes. Some look at the camera, others hide their faces behind their hands or sleeves. Among the posters on the building at the right are those for Rooster and Drumhead cigarettes, which can be read on BIB.FOT.006359.",
   "texts": [
    {
     "place": "Building at the right, right to left",
@@ -2217,11 +2217,137 @@
    }
   ]
  },
+ "BIB.FOT.006358": {
+  "description": "Prisoner with a cangue, a heavy wooden board locked around the neck as a punishment. The prisoner lies on the ground beside a white brick building with barred windows. Paper strips with writing are pasted along the edges of the board. Such strips usually named the prisoner, the crime and the length of the punishment, but these are too small to read. Another person sits near the fence."
+ },
+ "BIB.FOT.006359": {
+  "description": "Food stall in front of the gate of the old Gaogong bridge in Hanyang. Children and a young person eat from small bowls. The wall is covered with advertisements for cigarettes and medicine. Posters for the same two brands of cigarettes hang on the Oishi house in BIB.FOT.006203.",
+  "texts": [
+   {
+    "place": "Board above the gate, right to left",
+    "text": "古高公橋",
+    "meaning": "Old Gaogong bridge",
+    "region": [
+     12.46,
+     15.87,
+     8.22,
+     3.86
+    ]
+   },
+   {
+    "place": "Poster, left",
+    "text": "日月水",
+    "meaning": "Sun and Moon Water, eye drops made in Japan. The small text beside it is about eyes",
+    "region": [
+     4.78,
+     15.71,
+     2.8,
+     9.18
+    ]
+   },
+   {
+    "place": "Poster with a drum",
+    "text": "Drumhead 鼓牌香煙 …煙公司製",
+    "meaning": "Drumhead cigarettes, made by the ... Tobacco Company. The second character of the brand is damaged",
+    "region": [
+     23.46,
+     24.94,
+     3.18,
+     8.75
+    ]
+   },
+   {
+    "place": "Poster with a rooster, also at the far left",
+    "text": "ROOSTER CIGARETTES",
+    "meaning": "A brand of the British-American Tobacco Company",
+    "region": [
+     29.91,
+     24.94,
+     3.16,
+     8.75
+    ]
+   },
+   {
+    "place": "Dark poster above, with a shield",
+    "text": "…活",
+    "meaning": "Probably 胃活 (Ikatsu), a Japanese stomach medicine. The top is cut off",
+    "region": [
+     24.06,
+     15.6,
+     3.99,
+     9.07
+    ]
+   },
+   {
+    "place": "Dark poster next to it, right to left",
+    "text": "…湯",
+    "meaning": "Probably 中將湯 (Chujoto), a Japanese medicine for women. The top is cut off",
+    "region": [
+     28.1,
+     15.6,
+     4.1,
+     9.12
+    ]
+   },
+   {
+    "place": "Hanging sign behind the gate",
+    "text": "…茶油",
+    "meaning": "Tea seed oil. The first characters are not clear",
+    "region": [
+     16.26,
+     37.07,
+     0.62,
+     4.56
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006360": {
   "description": "People lean on the stone railing around the pond of the Guiyuan temple in Hanyang. The gable and the small shrine at the left are also on BIB.GLAS.010834."
  },
+ "BIB.FOT.006361": {
+  "description": "Long rows of lacquered statues of arhats, disciples of the Buddha, each with a different pose and face, with incense burners in front. Probably the hall of the five hundred arhats of the Guiyuan temple in Hanyang. The pond of that temple is on BIB.FOT.006360."
+ },
+ "BIB.FOT.006362": {
+  "description": "Busy street in front of a gate with a tower on top. A porter with a tub on a carrying pole walks to the gate, a shop at the right sells jars and pots. Cigarette advertisements hang around the gate. The place is not known.",
+  "texts": [
+   {
+    "place": "Poster above the arch, right to left",
+    "text": "中國人",
+    "meaning": "Chinese people! Perhaps a call to smoke Chinese cigarettes. The line in the arc below begins with 請 (please) and has 中國 (China)",
+    "region": [
+     20.44,
+     44.76,
+     1.51,
+     3.27
+    ]
+   },
+   {
+    "place": "Under the posters, right to left, twice",
+    "text": "三星公司",
+    "meaning": "Three Stars company, probably the maker of the cigarettes",
+    "region": [
+     23.36,
+     47.49,
+     1.29,
+     0.8
+    ]
+   },
+   {
+    "place": "White sign of the shop at the right, right to left",
+    "text": "江萬興",
+    "meaning": "Jiang Wanxing, probably the name of the shop. The last character is uncertain",
+    "region": [
+     36.67,
+     39.66,
+     3.07,
+     5.58
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006366": {
-  "description": "Stone gate at a landing on the river.",
+  "description": "Stone gate of the Xiangxiang landing in Hanyang, seen from the river side.",
   "texts": [
    {
     "place": "Stone above the gate",
@@ -2269,8 +2395,62 @@
    }
   ]
  },
+ "BIB.FOT.006367": {
+  "description": "Weathered wooden memorial gate with three tiers of roofs and small bells, on the steps of a landing. A porter carries a large bale down the steps. Behind the gate a painted screen wall with boats upside down on trestles, and at the right a boat under repair. The place is not known.",
+  "texts": [
+   {
+    "place": "Left panel of the gate, right to left",
+    "text": "帶厲",
+    "meaning": "Belt and whetstone, uncertain. An old wish that something may last until the Yellow River is as narrow as a belt and Mount Tai as small as a whetstone",
+    "region": [
+     13.47,
+     49.23,
+     4.56,
+     4.95
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006368": {
   "description": "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A child leads a person with a stick and a stringed instrument, probably a blind musician."
+ },
+ "BIB.FOT.006370": {
+  "description": "Stone gate of the Xiangxiang landing in Hanyang, seen from the street toward the river, with a sailing boat behind it and people in the shade. The other side of the gate is on BIB.FOT.006366.",
+  "texts": [
+   {
+    "place": "Stone above the gate, right to left",
+    "text": "湘鄉碼頭",
+    "meaning": "Landing of Xiangxiang (a place in Hunan)",
+    "region": [
+     22.2,
+     56.78,
+     6.96,
+     4.43
+    ]
+   },
+   {
+    "place": "Side stone, right",
+    "text": "帆轉",
+    "meaning": "The sails turn",
+    "region": [
+     30.23,
+     64.62,
+     3.07,
+     2.97
+    ]
+   },
+   {
+    "place": "Side stone, left",
+    "text": "驂停",
+    "meaning": "The horses halt",
+    "region": [
+     17.93,
+     64.62,
+     3.24,
+     2.97
+    ]
+   }
+  ]
  },
  "BIB.FOT.006371": {
   "description": "Pond of the Guiyuan temple in Hanyang, with a two-storey tower and a round gate behind a stone railing. A bamboo raft floats on the water. The same photograph as BIB.GLAS.010834.",
@@ -3515,6 +3695,44 @@
    }
   ]
  },
+ "BIB.GLAS.010733": {
+  "description": "Busy street in front of a gate with a tower on top. A porter with a tub on a carrying pole walks to the gate, a shop at the right sells jars and pots. Cigarette advertisements hang around the gate. The place is not known.",
+  "texts": [
+   {
+    "place": "Poster above the arch, right to left",
+    "text": "中國人",
+    "meaning": "Chinese people! Perhaps a call to smoke Chinese cigarettes. The line in the arc below begins with 請 (please) and has 中國 (China)",
+    "region": [
+     16.19,
+     36.92,
+     1.68,
+     4.53
+    ]
+   },
+   {
+    "place": "Under the posters, right to left, twice",
+    "text": "三星公司",
+    "meaning": "Three Stars company, probably the maker of the cigarettes",
+    "region": [
+     19.48,
+     40.8,
+     1.43,
+     1.04
+    ]
+   },
+   {
+    "place": "White sign of the shop at the right, right to left",
+    "text": "江萬興",
+    "meaning": "Jiang Wanxing, probably the name of the shop. The last character is uncertain",
+    "region": [
+     34.47,
+     29.66,
+     3.62,
+     8.42
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010734": {
   "description": "People in turbans, probably Sikhs, sit and talk in groups on the grass of a race course. Others in dark uniforms and caps sit on a white fence. Behind them stands a small raised lodge with a tiled roof, probably for the judges of the races. Several of the Sikhs in Hankou worked for the police of the foreign concessions."
  },
@@ -3535,7 +3753,7 @@
   ]
  },
  "BIB.GLAS.010736": {
-  "description": "Stone gate at a landing on the river.",
+  "description": "Stone gate of the Xiangxiang landing in Hanyang, seen from the river side.",
   "texts": [
    {
     "place": "Stone above the gate",
@@ -3579,6 +3797,22 @@
      68.44,
      2.92,
      4.26
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010737": {
+  "description": "Weathered wooden memorial gate with three tiers of roofs and small bells, on the steps of a landing. A porter carries a large bale down the steps. Behind the gate a painted screen wall with boats upside down on trestles, and at the right a boat under repair. The place is not known.",
+  "texts": [
+   {
+    "place": "Left panel of the gate, right to left",
+    "text": "帶厲",
+    "meaning": "Belt and whetstone, uncertain. An old wish that something may last until the Yellow River is as narrow as a belt and Mount Tai as small as a whetstone",
+    "region": [
+     9.49,
+     42.88,
+     5.07,
+     7.12
     ]
    }
   ]

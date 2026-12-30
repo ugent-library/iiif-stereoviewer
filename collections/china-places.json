@@ -857,5 +857,41 @@
     "url": "https://www.sohu.com/a/768284619_121123867"
    }
   ]
+ },
+ {
+  "name": "Gaogong bridge, Hanyang (Wuhan)",
+  "note": "Bridge on the Gaogong dike, the way from Hanyang to the ferry to Hankou. The dike was at today's Nan'anzui. No longer standing, the place on the map is approximate.",
+  "point": [
+   114.282,
+   30.563
+  ],
+  "images": [
+   "BIB.FOT.006359"
+  ],
+  "links": [
+   {
+    "label": "Article with this photograph (Chinese)",
+    "url": "http://hbwh.wenming.cn/sense_wh/202310/t20231019_8291529.html"
+   }
+  ]
+ },
+ {
+  "name": "Xiangxiang landing, Hanyang (Wuhan)",
+  "note": "Landing on the Yangtze near the guild hall of Xiangxiang in Hunan, north of the Qingchuan pavilion. The place on the map is approximate.",
+  "point": [
+   114.2805,
+   30.5602
+  ],
+  "images": [
+   "BIB.FOT.006366",
+   "BIB.GLAS.010736",
+   "BIB.FOT.006370"
+  ],
+  "links": [
+   {
+    "label": "Article on the gate, with old maps (Chinese)",
+    "url": "https://blog.sina.com.cn/s/blog_4945b4f80102vjdb.html"
+   }
+  ]
  }
 ]
