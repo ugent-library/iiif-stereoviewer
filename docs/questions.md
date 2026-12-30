@@ -25,7 +25,7 @@ Questions about the stereo photographs of China by Adolphe and Philippe Spruyt, 
 
 ## Orientation
 
-Glass plates can be shown in mirror image by mistake. Are these four the right way round? [BIB.GLAS.010701](https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291405300009161%2Fmanifest%3FiiifVersion%3D3), [BIB.GLAS.010730](https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293195800009161%2Fmanifest%3FiiifVersion%3D3), [BIB.GLAS.010760](https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291254250009161%2Fmanifest%3FiiifVersion%3D3), [BIB.GLAS.010765](https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290950790009161%2Fmanifest%3FiiifVersion%3D3)
+Glass plates can be shown in mirror image by mistake. Are these three the right way round? [BIB.GLAS.010701](https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291405300009161%2Fmanifest%3FiiifVersion%3D3), [BIB.GLAS.010760](https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291254250009161%2Fmanifest%3FiiifVersion%3D3), [BIB.GLAS.010765](https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290950790009161%2Fmanifest%3FiiifVersion%3D3)
 
 ## Uncertain texts
 

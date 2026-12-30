@@ -18131,7 +18131,8 @@
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293195800009161/canvas/13293195720009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
 :BIB.GLAS.010731 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010731";
     schema:identifier "BIB.GLAS.010731", "archive.ugent.be:B35EB3C2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794327";

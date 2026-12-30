@@ -55155,6 +55155,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
    "metadata": [
     {
      "label": {
