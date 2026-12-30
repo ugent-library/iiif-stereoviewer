@@ -32,6 +32,41 @@
     schema:deathDate "1908"^^xsd:gYear.
 :reader a prov:SoftwareAgent;
     rdfs:label "Claude, an AI model by Anthropic"@en.
+<http://www.wikidata.org/entity/Q225932> rdfs:label "Arhats"@en.
+<http://www.wikidata.org/entity/Q599838> rdfs:label "Budai, the laughing Buddha"@en.
+<http://www.wikidata.org/entity/Q2936360> rdfs:label "Cangue"@en.
+<http://www.wikidata.org/entity/Q506131> rdfs:label "Carrying pole"@en.
+<http://www.wikidata.org/entity/Q859039> rdfs:label "Cave dwelling"@en.
+<http://www.wikidata.org/entity/Q1899406> rdfs:label "Diyu, the Chinese hell"@en.
+<http://www.wikidata.org/entity/Q950788> rdfs:label "Door gods"@en.
+<http://www.wikidata.org/entity/Q498231> rdfs:label "Foot binding"@en.
+<http://www.wikidata.org/entity/Q123461793> rdfs:label "Fortune telling"@en.
+<http://www.wikidata.org/entity/Q1068367> rdfs:label "Four Heavenly Kings"@en.
+<http://www.wikidata.org/entity/Q2513821> rdfs:label "Funeral"@en.
+<http://www.wikidata.org/entity/Q1069772> rdfs:label "Guardian lions"@en.
+<http://www.wikidata.org/entity/Q3008463> rdfs:label "Handcar"@en.
+<http://www.wikidata.org/entity/Q205011> rdfs:label "Junk"@en.
+<http://www.wikidata.org/entity/Q711275> rdfs:label "Kui Xing, god of examinations"@en.
+<http://www.wikidata.org/entity/Q458581> rdfs:label "Lorcha"@en.
+<http://www.wikidata.org/entity/Q716488> rdfs:label "Mandarin square"@en.
+<http://www.wikidata.org/entity/Q681188> rdfs:label "Memorial arch"@en.
+<http://www.wikidata.org/entity/Q737994> rdfs:label "Opera"@en.
+<http://www.wikidata.org/entity/Q46452> rdfs:label "Opium"@en.
+<http://www.wikidata.org/entity/Q2630552> rdfs:label "Paper offerings"@en.
+<http://www.wikidata.org/entity/Q5978480> rdfs:label "Queue, the long braid"@en.
+<http://www.wikidata.org/entity/Q182634> rdfs:label "Rickshaw"@en.
+<http://www.wikidata.org/entity/Q476850> rdfs:label "Sedan chair"@en.
+<http://www.wikidata.org/entity/Q582779> rdfs:label "Sikhs"@en.
+<http://www.wikidata.org/entity/Q2600381> rdfs:label "Spirit screen"@en.
+<http://www.wikidata.org/entity/Q1072166> rdfs:label "Teahouse"@en.
+<http://www.wikidata.org/entity/Q239847> rdfs:label "Vairocana Buddha"@en.
+<http://www.wikidata.org/entity/Q42710> rdfs:label "Water buffalo"@en.
+<http://www.wikidata.org/entity/Q756952> rdfs:label "Waterwheel"@en.
+<http://www.wikidata.org/entity/Q2505911> rdfs:label "Wedding"@en.
+<http://www.wikidata.org/entity/Q175334> rdfs:label "Wheelbarrow"@en.
+<http://www.wikidata.org/entity/Q1474569> rdfs:label "Wooden fish"@en.
+<http://www.wikidata.org/entity/Q1854323> rdfs:label "Yamen"@en.
+<http://www.wikidata.org/entity/Q197344> rdfs:label "Zhang Zhidong"@en.
 :place-tianyige-tower-hankou-wuhan a schema:Place;
     schema:name "Tianyige tower, Hankou (Wuhan)"@en;
     schema:description "Wooden tower against fire, on today's Zhongshan Avenue. No longer standing. Probably photographed before 1909."@en;
@@ -1016,7 +1051,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006047.
+    schema:workExample :BIB.FOT.006047;
+    schema:about <http://www.wikidata.org/entity/Q182634>.
 :BIB.FOT.006047 a schema:VisualArtwork;
     schema:name "BIB.FOT.006047";
     schema:identifier "BIB.FOT.006047", "archive.ugent.be:3601FDB6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794398";
@@ -1280,7 +1316,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006053, :BIB.GLAS.010878, :BIB.GLAS.010131.
+    schema:workExample :BIB.FOT.006053, :BIB.GLAS.010878, :BIB.GLAS.010131;
+    schema:about <http://www.wikidata.org/entity/Q3008463>.
 :BIB.FOT.006053 a schema:VisualArtwork;
     schema:name "BIB.FOT.006053";
     schema:identifier "BIB.FOT.006053", "archive.ugent.be:3BA3A06C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794404";
@@ -1489,7 +1526,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
-    schema:workExample :BIB.FOT.006061, :BIB.GLAS.010098, :BIB.GLAS.010520.
+    schema:workExample :BIB.FOT.006061, :BIB.GLAS.010098, :BIB.GLAS.010520;
+    schema:about <http://www.wikidata.org/entity/Q2600381>.
 :photograph-BIB.FOT.006061-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -1554,7 +1592,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
-    schema:workExample :BIB.FOT.006063, :BIB.GLAS.010522.
+    schema:workExample :BIB.FOT.006063, :BIB.GLAS.010522;
+    schema:about <http://www.wikidata.org/entity/Q1069772>.
 :photograph-BIB.FOT.006063-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -1605,7 +1644,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
-    schema:workExample :BIB.FOT.006064, :BIB.GLAS.010100, :BIB.GLAS.010531.
+    schema:workExample :BIB.FOT.006064, :BIB.GLAS.010100, :BIB.GLAS.010531;
+    schema:about <http://www.wikidata.org/entity/Q711275>.
 :photograph-BIB.FOT.006064-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -1771,7 +1811,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
-    schema:workExample :BIB.FOT.006068, :BIB.GLAS.010107, :BIB.GLAS.010524.
+    schema:workExample :BIB.FOT.006068, :BIB.GLAS.010107, :BIB.GLAS.010524;
+    schema:about <http://www.wikidata.org/entity/Q737994>.
 :photograph-BIB.FOT.006068-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -1920,7 +1961,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
-    schema:workExample :BIB.FOT.006070, :BIB.GLAS.010523.
+    schema:workExample :BIB.FOT.006070, :BIB.GLAS.010523;
+    schema:about <http://www.wikidata.org/entity/Q737994>.
 :photograph-BIB.FOT.006070-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -2052,7 +2094,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006072, :BIB.GLAS.010718, :BIB.GLAS.010776, :BIB.GLAS.010359.
+    schema:workExample :BIB.FOT.006072, :BIB.GLAS.010718, :BIB.GLAS.010776, :BIB.GLAS.010359;
+    schema:about <http://www.wikidata.org/entity/Q737994>.
 :BIB.FOT.006072 a schema:VisualArtwork;
     schema:name "BIB.FOT.006072";
     schema:identifier "BIB.FOT.006072", "archive.ugent.be:49DE3BD8-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794423";
@@ -2145,7 +2188,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006076, :BIB.GLAS.010711, :BIB.GLAS.010717, :BIB.GLAS.010781, :BIB.GLAS.010137, :BIB.GLAS.010364.
+    schema:workExample :BIB.FOT.006076, :BIB.GLAS.010711, :BIB.GLAS.010717, :BIB.GLAS.010781, :BIB.GLAS.010137, :BIB.GLAS.010364;
+    schema:about <http://www.wikidata.org/entity/Q737994>, <http://www.wikidata.org/entity/Q5978480>.
 :BIB.FOT.006076 a schema:VisualArtwork;
     schema:name "BIB.FOT.006076";
     schema:identifier "BIB.FOT.006076", "archive.ugent.be:4FB07530-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794427";
@@ -2166,7 +2210,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006077, :BIB.GLAS.010714, :BIB.GLAS.010291, :BIB.GLAS.010358.
+    schema:workExample :BIB.FOT.006077, :BIB.GLAS.010714, :BIB.GLAS.010291, :BIB.GLAS.010358;
+    schema:about <http://www.wikidata.org/entity/Q737994>.
 :BIB.FOT.006077 a schema:VisualArtwork;
     schema:name "BIB.FOT.006077";
     schema:identifier "BIB.FOT.006077", "archive.ugent.be:4AA6E682-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794428";
@@ -2196,7 +2241,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006078, :BIB.GLAS.010719, :BIB.GLAS.010775, :BIB.GLAS.010360.
+    schema:workExample :BIB.FOT.006078, :BIB.GLAS.010719, :BIB.GLAS.010775, :BIB.GLAS.010360;
+    schema:about <http://www.wikidata.org/entity/Q737994>, <http://www.wikidata.org/entity/Q5978480>.
 :BIB.FOT.006078 a schema:VisualArtwork;
     schema:name "BIB.FOT.006078";
     schema:identifier "BIB.FOT.006078", "archive.ugent.be:50503340-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794429";
@@ -2267,7 +2313,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006081, :BIB.GLAS.010283, :BIB.GLAS.010361.
+    schema:workExample :BIB.FOT.006081, :BIB.GLAS.010283, :BIB.GLAS.010361;
+    schema:about <http://www.wikidata.org/entity/Q737994>.
 :BIB.FOT.006081 a schema:VisualArtwork;
     schema:name "BIB.FOT.006081";
     schema:identifier "BIB.FOT.006081", "archive.ugent.be:4CD5EFF2-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794432";
@@ -2288,7 +2335,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010284, :BIB.GLAS.010357.
+    schema:workExample :BIB.FOT.006082, :BIB.GLAS.010710, :BIB.GLAS.010284, :BIB.GLAS.010357;
+    schema:about <http://www.wikidata.org/entity/Q737994>.
 :BIB.FOT.006082 a schema:VisualArtwork;
     schema:name "BIB.FOT.006082";
     schema:identifier "BIB.FOT.006082", "archive.ugent.be:4DACC892-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794433";
@@ -2309,7 +2357,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006083, :BIB.GLAS.010913.
+    schema:workExample :BIB.FOT.006083, :BIB.GLAS.010913;
+    schema:about <http://www.wikidata.org/entity/Q737994>.
 :BIB.FOT.006083 a schema:VisualArtwork;
     schema:name "BIB.FOT.006083";
     schema:identifier "BIB.FOT.006083", "archive.ugent.be:4E5CEE5C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794434";
@@ -2826,7 +2875,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
-    schema:workExample :BIB.FOT.006098, :BIB.GLAS.010734, :BIB.GLAS.010147, :BIB.GLAS.010415.
+    schema:workExample :BIB.FOT.006098, :BIB.GLAS.010734, :BIB.GLAS.010147, :BIB.GLAS.010415;
+    schema:about <http://www.wikidata.org/entity/Q582779>.
 :photograph-BIB.FOT.006098-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -2862,7 +2912,14 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-road-to-the-race-course-hankou-wuhan;
-    schema:workExample :BIB.FOT.006099, :BIB.GLAS.010846.
+    schema:workExample :BIB.FOT.006099, :BIB.GLAS.010846;
+    schema:about <http://www.wikidata.org/entity/Q582779>.
+:photograph-BIB.FOT.006099-Q582779 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006099;
+    oa:hasBody <http://www.wikidata.org/entity/Q582779>;
+    :certainty :guess.
 :photograph-BIB.FOT.006099-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -2899,7 +2956,14 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
-    schema:workExample :BIB.FOT.006100, :BIB.GLAS.010847.
+    schema:workExample :BIB.FOT.006100, :BIB.GLAS.010847;
+    schema:about <http://www.wikidata.org/entity/Q582779>.
+:photograph-BIB.FOT.006100-Q582779 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006100;
+    oa:hasBody <http://www.wikidata.org/entity/Q582779>;
+    :certainty :guess.
 :photograph-BIB.FOT.006100-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -3149,7 +3213,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-road-to-the-race-course-hankou-wuhan;
-    schema:workExample :BIB.FOT.006107, :BIB.GLAS.010848.
+    schema:workExample :BIB.FOT.006107, :BIB.GLAS.010848;
+    schema:about <http://www.wikidata.org/entity/Q182634>, <http://www.wikidata.org/entity/Q476850>.
 :photograph-BIB.FOT.006107-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -3199,7 +3264,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006108, :BIB.GLAS.010671.
+    schema:workExample :BIB.FOT.006108, :BIB.GLAS.010671;
+    schema:about <http://www.wikidata.org/entity/Q2513821>.
 :BIB.FOT.006108 a schema:VisualArtwork;
     schema:name "BIB.FOT.006108";
     schema:identifier "BIB.FOT.006108", "archive.ugent.be:622E9AA2-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794459";
@@ -3346,7 +3412,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006114, :BIB.GLAS.010666.
+    schema:workExample :BIB.FOT.006114, :BIB.GLAS.010666;
+    schema:about <http://www.wikidata.org/entity/Q2513821>.
 :BIB.FOT.006114 a schema:VisualArtwork;
     schema:name "BIB.FOT.006114";
     schema:identifier "BIB.FOT.006114", "archive.ugent.be:6383523A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794465";
@@ -3417,7 +3484,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006117, :BIB.GLAS.010668.
+    schema:workExample :BIB.FOT.006117, :BIB.GLAS.010668;
+    schema:about <http://www.wikidata.org/entity/Q2513821>.
 :BIB.FOT.006117 a schema:VisualArtwork;
     schema:name "BIB.FOT.006117";
     schema:identifier "BIB.FOT.006117", "archive.ugent.be:681AC95E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794468";
@@ -3468,7 +3536,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006119, :BIB.GLAS.010665.
+    schema:workExample :BIB.FOT.006119, :BIB.GLAS.010665;
+    schema:about <http://www.wikidata.org/entity/Q2513821>.
 :BIB.FOT.006119 a schema:VisualArtwork;
     schema:name "BIB.FOT.006119";
     schema:identifier "BIB.FOT.006119", "archive.ugent.be:658724C6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794470";
@@ -3514,7 +3583,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-wushengmiao-wharf-hankou-wuhan;
-    schema:workExample :BIB.FOT.006120, :BIB.GLAS.010133, :BIB.GLAS.010538.
+    schema:workExample :BIB.FOT.006120, :BIB.GLAS.010133, :BIB.GLAS.010538;
+    schema:about <http://www.wikidata.org/entity/Q476850>, <http://www.wikidata.org/entity/Q2505911>.
 :photograph-BIB.FOT.006120-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -3550,7 +3620,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006121, :BIB.GLAS.010739, :BIB.GLAS.010060, :BIB.GLAS.010537.
+    schema:workExample :BIB.FOT.006121, :BIB.GLAS.010739, :BIB.GLAS.010060, :BIB.GLAS.010537;
+    schema:about <http://www.wikidata.org/entity/Q2505911>.
 :BIB.FOT.006121 a schema:VisualArtwork;
     schema:name "BIB.FOT.006121";
     schema:identifier "BIB.FOT.006121", "archive.ugent.be:69E23330-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794472";
@@ -3570,7 +3641,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006122, :BIB.GLAS.010667.
+    schema:workExample :BIB.FOT.006122, :BIB.GLAS.010667;
+    schema:about <http://www.wikidata.org/entity/Q2513821>.
 :BIB.FOT.006122 a schema:VisualArtwork;
     schema:name "BIB.FOT.006122";
     schema:identifier "BIB.FOT.006122", "archive.ugent.be:6D6078E6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794473";
@@ -3600,7 +3672,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006123, :BIB.GLAS.010845.
+    schema:workExample :BIB.FOT.006123, :BIB.GLAS.010845;
+    schema:about <http://www.wikidata.org/entity/Q2513821>, <http://www.wikidata.org/entity/Q476850>.
 :BIB.FOT.006123 a schema:VisualArtwork;
     schema:name "BIB.FOT.006123";
     schema:identifier "BIB.FOT.006123", "archive.ugent.be:68B3111E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794474";
@@ -3630,7 +3703,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006124, :BIB.GLAS.010670.
+    schema:workExample :BIB.FOT.006124, :BIB.GLAS.010670;
+    schema:about <http://www.wikidata.org/entity/Q2513821>.
 :BIB.FOT.006124 a schema:VisualArtwork;
     schema:name "BIB.FOT.006124";
     schema:identifier "BIB.FOT.006124", "archive.ugent.be:6A90445C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794475";
@@ -3660,7 +3734,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006125, :BIB.GLAS.010669.
+    schema:workExample :BIB.FOT.006125, :BIB.GLAS.010669;
+    schema:about <http://www.wikidata.org/entity/Q2513821>.
 :BIB.FOT.006125 a schema:VisualArtwork;
     schema:name "BIB.FOT.006125";
     schema:identifier "BIB.FOT.006125", "archive.ugent.be:6B29ED28-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794476";
@@ -3730,7 +3805,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006128, :BIB.GLAS.010672.
+    schema:workExample :BIB.FOT.006128, :BIB.GLAS.010672;
+    schema:about <http://www.wikidata.org/entity/Q2513821>.
 :BIB.FOT.006128 a schema:VisualArtwork;
     schema:name "BIB.FOT.006128";
     schema:identifier "BIB.FOT.006128", "archive.ugent.be:6DED43CA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794479";
@@ -4138,7 +4214,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006142, :BIB.GLAS.010795, :BIB.GLAS.010085.
+    schema:workExample :BIB.FOT.006142, :BIB.GLAS.010795, :BIB.GLAS.010085;
+    schema:about <http://www.wikidata.org/entity/Q205011>.
 :BIB.FOT.006142 a schema:VisualArtwork;
     schema:name "BIB.FOT.006142";
     schema:identifier "BIB.FOT.006142", "archive.ugent.be:79673422-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794493";
@@ -4283,7 +4360,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-river-street-german-concession-hankou-wuhan;
-    schema:workExample :BIB.FOT.006147, :BIB.GLAS.010142, :BIB.GLAS.010382.
+    schema:workExample :BIB.FOT.006147, :BIB.GLAS.010142, :BIB.GLAS.010382;
+    schema:about <http://www.wikidata.org/entity/Q182634>.
 :photograph-BIB.FOT.006147-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -4433,7 +4511,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-banque-de-l-indochine-hankou-wuhan;
-    schema:workExample :BIB.FOT.006152, :BIB.GLAS.010752, :BIB.GLAS.010379.
+    schema:workExample :BIB.FOT.006152, :BIB.GLAS.010752, :BIB.GLAS.010379;
+    schema:about <http://www.wikidata.org/entity/Q182634>.
 :photograph-BIB.FOT.006152-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -4497,7 +4576,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-river-bank-german-concession-hankou-wuhan;
-    schema:workExample :BIB.FOT.006154, :BIB.GLAS.010599, :BIB.GLAS.010704.
+    schema:workExample :BIB.FOT.006154, :BIB.GLAS.010599, :BIB.GLAS.010704;
+    schema:about <http://www.wikidata.org/entity/Q205011>.
 :photograph-BIB.FOT.006154-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -4598,7 +4678,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
-    schema:workExample :BIB.FOT.006157, :BIB.GLAS.010597.
+    schema:workExample :BIB.FOT.006157, :BIB.GLAS.010597;
+    schema:about <http://www.wikidata.org/entity/Q182634>.
 :photograph-BIB.FOT.006157-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -4774,7 +4855,15 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-french-club-hankou-wuhan;
-    schema:workExample :BIB.FOT.006162, :BIB.GLAS.010640.
+    schema:workExample :BIB.FOT.006162, :BIB.GLAS.010640;
+    schema:about <http://www.wikidata.org/entity/Q2936360>.
+:photograph-BIB.FOT.006162-Q2936360 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006162;
+    oa:hasBody <http://www.wikidata.org/entity/Q2936360>;
+    :certainty :guess.
+:photograph-BIB.FOT.006162 schema:about <http://www.wikidata.org/entity/Q182634>.
 :photograph-BIB.FOT.006162-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -4862,7 +4951,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006164, :BIB.GLAS.010868, :BIB.GLAS.010138.
+    schema:workExample :BIB.FOT.006164, :BIB.GLAS.010868, :BIB.GLAS.010138;
+    schema:about <http://www.wikidata.org/entity/Q582779>.
+:photograph-BIB.FOT.006164-Q582779 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006164;
+    oa:hasBody <http://www.wikidata.org/entity/Q582779>;
+    :certainty :guess.
 :BIB.FOT.006164 a schema:VisualArtwork;
     schema:name "BIB.FOT.006164";
     schema:identifier "BIB.FOT.006164", "archive.ugent.be:826D340E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794515";
@@ -4893,7 +4989,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-yokohama-specie-bank-hankou-wuhan;
-    schema:workExample :BIB.FOT.006165, :BIB.GLAS.010639, :BIB.GLAS.010139.
+    schema:workExample :BIB.FOT.006165, :BIB.GLAS.010639, :BIB.GLAS.010139;
+    schema:about <http://www.wikidata.org/entity/Q182634>.
 :photograph-BIB.FOT.006165-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -5083,7 +5180,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006170, :BIB.GLAS.010643, :BIB.GLAS.010272.
+    schema:workExample :BIB.FOT.006170, :BIB.GLAS.010643, :BIB.GLAS.010272;
+    schema:about <http://www.wikidata.org/entity/Q498231>.
 :BIB.FOT.006170 a schema:VisualArtwork;
     schema:name "BIB.FOT.006170";
     schema:identifier "BIB.FOT.006170", "archive.ugent.be:88D1AE24-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794521";
@@ -5124,7 +5222,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-huajing-street-hankou-wuhan;
-    schema:workExample :BIB.FOT.006172, :BIB.GLAS.010841.
+    schema:workExample :BIB.FOT.006172, :BIB.GLAS.010841;
+    schema:about <http://www.wikidata.org/entity/Q5978480>.
 :photograph-BIB.FOT.006172-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -5464,7 +5563,14 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-huajing-street-hankou-wuhan;
-    schema:workExample :BIB.FOT.006182, :BIB.GLAS.010790, :BIB.GLAS.010275.
+    schema:workExample :BIB.FOT.006182, :BIB.GLAS.010790, :BIB.GLAS.010275;
+    schema:about <http://www.wikidata.org/entity/Q582779>.
+:photograph-BIB.FOT.006182-Q582779 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006182;
+    oa:hasBody <http://www.wikidata.org/entity/Q582779>;
+    :certainty :guess.
 :photograph-BIB.FOT.006182-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -5570,7 +5676,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006185.
+    schema:workExample :BIB.FOT.006185;
+    schema:about <http://www.wikidata.org/entity/Q1072166>.
 :BIB.FOT.006185 a schema:VisualArtwork;
     schema:name "BIB.FOT.006185";
     schema:identifier "BIB.FOT.006185", "archive.ugent.be:939EE77C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794536";
@@ -5620,7 +5727,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006187.
+    schema:workExample :BIB.FOT.006187;
+    schema:about <http://www.wikidata.org/entity/Q506131>.
 :BIB.FOT.006187 a schema:VisualArtwork;
     schema:name "BIB.FOT.006187";
     schema:identifier "BIB.FOT.006187", "archive.ugent.be:921A9662-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794538";
@@ -5745,7 +5853,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006192, :BIB.GLAS.010804, :BIB.GLAS.010235.
+    schema:workExample :BIB.FOT.006192, :BIB.GLAS.010804, :BIB.GLAS.010235;
+    schema:about <http://www.wikidata.org/entity/Q2630552>.
 :BIB.FOT.006192 a schema:VisualArtwork;
     schema:name "BIB.FOT.006192";
     schema:identifier "BIB.FOT.006192", "archive.ugent.be:9B833010-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794543";
@@ -5785,7 +5894,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006194.
+    schema:workExample :BIB.FOT.006194;
+    schema:about <http://www.wikidata.org/entity/Q123461793>.
+:photograph-BIB.FOT.006194-Q123461793 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006194;
+    oa:hasBody <http://www.wikidata.org/entity/Q123461793>;
+    :certainty :guess.
 :BIB.FOT.006194 a schema:VisualArtwork;
     schema:name "BIB.FOT.006194";
     schema:identifier "BIB.FOT.006194", "archive.ugent.be:96CFBCBE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794545";
@@ -6236,7 +6352,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-shopping-street-hankou-wuhan;
-    schema:workExample :BIB.FOT.006208.
+    schema:workExample :BIB.FOT.006208;
+    schema:about <http://www.wikidata.org/entity/Q182634>.
 :photograph-BIB.FOT.006208-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -6316,7 +6433,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006209, :BIB.GLAS.010796, :BIB.GLAS.010268.
+    schema:workExample :BIB.FOT.006209, :BIB.GLAS.010796, :BIB.GLAS.010268;
+    schema:about <http://www.wikidata.org/entity/Q123461793>.
 :BIB.FOT.006209 a schema:VisualArtwork;
     schema:name "BIB.FOT.006209";
     schema:identifier "BIB.FOT.006209", "archive.ugent.be:A03C64E6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794560";
@@ -6489,7 +6607,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-open-ground-near-sandeli-hankou-wuhan;
-    schema:workExample :BIB.FOT.006213.
+    schema:workExample :BIB.FOT.006213;
+    schema:about <http://www.wikidata.org/entity/Q506131>.
 :photograph-BIB.FOT.006213-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -6993,7 +7112,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-jijiazui-wharf-hankou-wuhan;
-    schema:workExample :BIB.FOT.006222, :BIB.GLAS.010084.
+    schema:workExample :BIB.FOT.006222, :BIB.GLAS.010084;
+    schema:about <http://www.wikidata.org/entity/Q506131>.
 :photograph-BIB.FOT.006222-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -7325,7 +7445,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006228, :BIB.GLAS.010094, :BIB.GLAS.010492.
+    schema:workExample :BIB.FOT.006228, :BIB.GLAS.010094, :BIB.GLAS.010492;
+    schema:about <http://www.wikidata.org/entity/Q756952>.
 :BIB.FOT.006228 a schema:VisualArtwork;
     schema:name "BIB.FOT.006228";
     schema:identifier "BIB.FOT.006228", "archive.ugent.be:AE09CC3A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794579";
@@ -7388,7 +7509,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-longmen-grottoes-near-luoyang;
-    schema:workExample :BIB.FOT.006231, :BIB.GLAS.010930.
+    schema:workExample :BIB.FOT.006231, :BIB.GLAS.010930;
+    schema:about <http://www.wikidata.org/entity/Q239847>.
 :photograph-BIB.FOT.006231-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -7834,7 +7956,14 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-kuixing-tower-near-guanlin-luoyang;
-    schema:workExample :BIB.FOT.006246, :BIB.GLAS.010920.
+    schema:workExample :BIB.FOT.006246, :BIB.GLAS.010920;
+    schema:about <http://www.wikidata.org/entity/Q711275>.
+:photograph-BIB.FOT.006246-Q711275 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006246;
+    oa:hasBody <http://www.wikidata.org/entity/Q711275>;
+    :certainty :guess.
 :photograph-BIB.FOT.006246-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -7933,7 +8062,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
-    schema:workExample :BIB.FOT.006249, :BIB.GLAS.010253, :BIB.GLAS.010488.
+    schema:workExample :BIB.FOT.006249, :BIB.GLAS.010253, :BIB.GLAS.010488;
+    schema:about <http://www.wikidata.org/entity/Q2505911>.
 :photograph-BIB.FOT.006249-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -7961,7 +8091,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
-    schema:workExample :BIB.FOT.006250, :BIB.GLAS.010249.
+    schema:workExample :BIB.FOT.006250, :BIB.GLAS.010249;
+    schema:about <http://www.wikidata.org/entity/Q859039>.
 :photograph-BIB.FOT.006250-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -8141,7 +8272,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-longmen-grottoes-near-luoyang;
-    schema:workExample :BIB.FOT.006256, :BIB.GLAS.010931.
+    schema:workExample :BIB.FOT.006256, :BIB.GLAS.010931;
+    schema:about <http://www.wikidata.org/entity/Q1068367>.
 :photograph-BIB.FOT.006256-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -8548,7 +8680,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
-    schema:workExample :BIB.FOT.006271, :BIB.GLAS.010246, :BIB.GLAS.010455.
+    schema:workExample :BIB.FOT.006271, :BIB.GLAS.010246, :BIB.GLAS.010455;
+    schema:about <http://www.wikidata.org/entity/Q859039>.
 :photograph-BIB.FOT.006271-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -8620,7 +8753,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006273, :BIB.GLAS.010923.
+    schema:workExample :BIB.FOT.006273, :BIB.GLAS.010923;
+    schema:about <http://www.wikidata.org/entity/Q1854323>.
+:photograph-BIB.FOT.006273-Q1854323 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006273;
+    oa:hasBody <http://www.wikidata.org/entity/Q1854323>;
+    :certainty :guess.
 :BIB.FOT.006273 a schema:VisualArtwork;
     schema:name "BIB.FOT.006273";
     schema:identifier "BIB.FOT.006273", "archive.ugent.be:CC9252A8-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794624";
@@ -8695,7 +8835,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
-    schema:workExample :BIB.FOT.006274, :BIB.GLAS.010262, :BIB.GLAS.010480.
+    schema:workExample :BIB.FOT.006274, :BIB.GLAS.010262, :BIB.GLAS.010480;
+    schema:about <http://www.wikidata.org/entity/Q681188>.
 :photograph-BIB.FOT.006274-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -9126,7 +9267,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
-    schema:workExample :BIB.FOT.006290, :BIB.GLAS.010256, :BIB.GLAS.010473.
+    schema:workExample :BIB.FOT.006290, :BIB.GLAS.010256, :BIB.GLAS.010473;
+    schema:about <http://www.wikidata.org/entity/Q681188>.
 :photograph-BIB.FOT.006290-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -9182,7 +9324,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
-    schema:workExample :BIB.FOT.006292, :BIB.GLAS.010279, :BIB.GLAS.010478.
+    schema:workExample :BIB.FOT.006292, :BIB.GLAS.010279, :BIB.GLAS.010478;
+    schema:about <http://www.wikidata.org/entity/Q950788>.
 :photograph-BIB.FOT.006292-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -9231,7 +9374,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-old-city-of-gongxian-kung-gongyi;
-    schema:workExample :BIB.FOT.006294, :BIB.GLAS.010257, :BIB.GLAS.010472.
+    schema:workExample :BIB.FOT.006294, :BIB.GLAS.010257, :BIB.GLAS.010472;
+    schema:about <http://www.wikidata.org/entity/Q1854323>.
 :photograph-BIB.FOT.006294-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -9478,7 +9622,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006305, :BIB.GLAS.010893, :BIB.GLAS.010119.
+    schema:workExample :BIB.FOT.006305, :BIB.GLAS.010893, :BIB.GLAS.010119;
+    schema:about <http://www.wikidata.org/entity/Q716488>, <http://www.wikidata.org/entity/Q197344>.
+:photograph-BIB.FOT.006305-Q197344 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006305;
+    oa:hasBody <http://www.wikidata.org/entity/Q197344>;
+    :certainty :guess.
 :BIB.FOT.006305 a schema:VisualArtwork;
     schema:name "BIB.FOT.006305";
     schema:identifier "BIB.FOT.006305", "archive.ugent.be:DD4DE0C6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794656";
@@ -9596,7 +9747,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006310, :BIB.GLAS.010892, :BIB.GLAS.010117.
+    schema:workExample :BIB.FOT.006310, :BIB.GLAS.010892, :BIB.GLAS.010117;
+    schema:about <http://www.wikidata.org/entity/Q197344>.
+:photograph-BIB.FOT.006310-Q197344 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006310;
+    oa:hasBody <http://www.wikidata.org/entity/Q197344>;
+    :certainty :guess.
 :BIB.FOT.006310 a schema:VisualArtwork;
     schema:name "BIB.FOT.006310";
     schema:identifier "BIB.FOT.006310", "archive.ugent.be:E0C41BF8-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794661";
@@ -9792,7 +9950,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
-    schema:workExample :BIB.FOT.006315, :BIB.GLAS.010632, :BIB.GLAS.010110.
+    schema:workExample :BIB.FOT.006315, :BIB.GLAS.010632, :BIB.GLAS.010110;
+    schema:about <http://www.wikidata.org/entity/Q1899406>.
 :photograph-BIB.FOT.006315-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -9843,7 +10002,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006316, :BIB.GLAS.010574.
+    schema:workExample :BIB.FOT.006316, :BIB.GLAS.010574;
+    schema:about <http://www.wikidata.org/entity/Q599838>.
 :BIB.FOT.006316 a schema:VisualArtwork;
     schema:name "BIB.FOT.006316";
     schema:identifier "BIB.FOT.006316", "archive.ugent.be:E1E7E1EA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794667";
@@ -9991,7 +10151,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
-    schema:workExample :BIB.FOT.006319, :BIB.GLAS.010633, :BIB.GLAS.010106.
+    schema:workExample :BIB.FOT.006319, :BIB.GLAS.010633, :BIB.GLAS.010106;
+    schema:about <http://www.wikidata.org/entity/Q1899406>.
 :photograph-BIB.FOT.006319-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -10405,7 +10566,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006329, :BIB.GLAS.010679.
+    schema:workExample :BIB.FOT.006329, :BIB.GLAS.010679;
+    schema:about <http://www.wikidata.org/entity/Q506131>.
 :BIB.FOT.006329 a schema:VisualArtwork;
     schema:name "BIB.FOT.006329";
     schema:identifier "BIB.FOT.006329", "archive.ugent.be:EB319408-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794680";
@@ -10436,7 +10598,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-monuments-to-widows-wuchang-wuhan;
-    schema:workExample :BIB.FOT.006330, :BIB.GLAS.010051, :BIB.GLAS.010576.
+    schema:workExample :BIB.FOT.006330, :BIB.GLAS.010051, :BIB.GLAS.010576;
+    schema:about <http://www.wikidata.org/entity/Q681188>.
 :photograph-BIB.FOT.006330-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -11013,7 +11176,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006350.
+    schema:workExample :BIB.FOT.006350;
+    schema:about <http://www.wikidata.org/entity/Q123461793>.
 :BIB.FOT.006350 a schema:VisualArtwork;
     schema:name "BIB.FOT.006350";
     schema:identifier "BIB.FOT.006350", "archive.ugent.be:F545522C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794701";
@@ -11522,7 +11686,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006354, :BIB.GLAS.010656.
+    schema:workExample :BIB.FOT.006354, :BIB.GLAS.010656;
+    schema:about <http://www.wikidata.org/entity/Q46452>.
 :BIB.FOT.006354 a schema:VisualArtwork;
     schema:name "BIB.FOT.006354";
     schema:identifier "BIB.FOT.006354", "archive.ugent.be:F99E22EA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794705";
@@ -11893,7 +12058,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006358.
+    schema:workExample :BIB.FOT.006358;
+    schema:about <http://www.wikidata.org/entity/Q2936360>.
 :BIB.FOT.006358 a schema:VisualArtwork;
     schema:name "BIB.FOT.006358";
     schema:identifier "BIB.FOT.006358", "archive.ugent.be:020FA818-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794709";
@@ -12100,7 +12266,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006361.
+    schema:workExample :BIB.FOT.006361;
+    schema:about <http://www.wikidata.org/entity/Q225932>.
 :BIB.FOT.006361 a schema:VisualArtwork;
     schema:name "BIB.FOT.006361";
     schema:identifier "BIB.FOT.006361", "archive.ugent.be:004A1770-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794712";
@@ -12130,7 +12297,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006362, :BIB.GLAS.010733, :BIB.GLAS.010081, :BIB.GLAS.010542.
+    schema:workExample :BIB.FOT.006362, :BIB.GLAS.010733, :BIB.GLAS.010081, :BIB.GLAS.010542;
+    schema:about <http://www.wikidata.org/entity/Q506131>.
 :BIB.FOT.006362 a schema:VisualArtwork;
     schema:name "BIB.FOT.006362";
     schema:identifier "BIB.FOT.006362", "archive.ugent.be:FB6C1B9A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794713";
@@ -12371,7 +12539,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006367, :BIB.GLAS.010737, :BIB.GLAS.010375.
+    schema:workExample :BIB.FOT.006367, :BIB.GLAS.010737, :BIB.GLAS.010375;
+    schema:about <http://www.wikidata.org/entity/Q681188>, <http://www.wikidata.org/entity/Q2600381>.
 :BIB.FOT.006367 a schema:VisualArtwork;
     schema:name "BIB.FOT.006367";
     schema:identifier "BIB.FOT.006367", "archive.ugent.be:094193F8-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794718";
@@ -12475,7 +12644,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-xiangxiang-landing-hanyang-wuhan;
-    schema:workExample :BIB.FOT.006370, :BIB.GLAS.010045, :BIB.GLAS.010568.
+    schema:workExample :BIB.FOT.006370, :BIB.GLAS.010045, :BIB.GLAS.010568;
+    schema:about <http://www.wikidata.org/entity/Q681188>.
 :photograph-BIB.FOT.006370-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -12628,7 +12798,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006373, :BIB.GLAS.010746, :BIB.GLAS.010836.
+    schema:workExample :BIB.FOT.006373, :BIB.GLAS.010746, :BIB.GLAS.010836;
+    schema:about <http://www.wikidata.org/entity/Q1474569>.
 :BIB.FOT.006373 a schema:VisualArtwork;
     schema:name "BIB.FOT.006373";
     schema:identifier "BIB.FOT.006373", "archive.ugent.be:0B12992A-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794724";
@@ -12824,7 +12995,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006377, :BIB.GLAS.010043, :BIB.GLAS.010543.
+    schema:workExample :BIB.FOT.006377, :BIB.GLAS.010043, :BIB.GLAS.010543;
+    schema:about <http://www.wikidata.org/entity/Q476850>.
 :BIB.FOT.006377 a schema:VisualArtwork;
     schema:name "BIB.FOT.006377";
     schema:identifier "BIB.FOT.006377", "archive.ugent.be:0A76AB6E-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794728";
@@ -12972,7 +13144,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-prefecture-office-hanyang-wuhan;
-    schema:workExample :BIB.FOT.006379, :BIB.GLAS.010769, :BIB.GLAS.010831.
+    schema:workExample :BIB.FOT.006379, :BIB.GLAS.010769, :BIB.GLAS.010831;
+    schema:about <http://www.wikidata.org/entity/Q506131>, <http://www.wikidata.org/entity/Q1854323>.
 :photograph-BIB.FOT.006379-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -13154,7 +13327,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
-    schema:workExample :BIB.FOT.006384, :BIB.GLAS.010109, :BIB.GLAS.010547.
+    schema:workExample :BIB.FOT.006384, :BIB.GLAS.010109, :BIB.GLAS.010547;
+    schema:about <http://www.wikidata.org/entity/Q1072166>.
 :photograph-BIB.FOT.006384-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -13264,7 +13438,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
-    schema:workExample :BIB.FOT.006387, :BIB.GLAS.010728, :BIB.GLAS.010046, :BIB.GLAS.010544.
+    schema:workExample :BIB.FOT.006387, :BIB.GLAS.010728, :BIB.GLAS.010046, :BIB.GLAS.010544;
+    schema:about <http://www.wikidata.org/entity/Q1072166>.
 :photograph-BIB.FOT.006387-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -13300,7 +13475,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-guqin-terrace-hanyang-wuhan;
-    schema:workExample :BIB.FOT.006388, :BIB.GLAS.010651, :BIB.GLAS.010082.
+    schema:workExample :BIB.FOT.006388, :BIB.GLAS.010651, :BIB.GLAS.010082;
+    schema:about <http://www.wikidata.org/entity/Q1072166>.
 :photograph-BIB.FOT.006388-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -13396,7 +13572,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006392, :BIB.GLAS.010580, :BIB.GLAS.010160.
+    schema:workExample :BIB.FOT.006392, :BIB.GLAS.010580, :BIB.GLAS.010160;
+    schema:about <http://www.wikidata.org/entity/Q42710>.
 :BIB.FOT.006392 a schema:VisualArtwork;
     schema:name "BIB.FOT.006392";
     schema:identifier "BIB.FOT.006392", "archive.ugent.be:164E433E-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794743";
@@ -13725,7 +13902,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.FOT.006408, :BIB.GLAS.010805, :BIB.GLAS.010055.
+    schema:workExample :BIB.FOT.006408, :BIB.GLAS.010805, :BIB.GLAS.010055;
+    schema:about <http://www.wikidata.org/entity/Q175334>.
 :BIB.FOT.006408 a schema:VisualArtwork;
     schema:name "BIB.FOT.006408";
     schema:identifier "BIB.FOT.006408", "archive.ugent.be:2096B31C-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794759";
@@ -14348,7 +14526,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010589, :BIB.GLAS.010156.
+    schema:workExample :BIB.GLAS.010589, :BIB.GLAS.010156;
+    schema:about <http://www.wikidata.org/entity/Q42710>.
 :BIB.GLAS.010589 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010589";
     schema:identifier "BIB.GLAS.010589", "archive.ugent.be:986A6E08-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794185", :BIB.GLAS.010589-number;
@@ -15471,7 +15650,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
-    schema:workExample :BIB.GLAS.010628, :BIB.GLAS.010039.
+    schema:workExample :BIB.GLAS.010628, :BIB.GLAS.010039;
+    schema:about <http://www.wikidata.org/entity/Q1899406>.
 :photograph-BIB.GLAS.010628-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -15585,7 +15765,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010629.
+    schema:workExample :BIB.GLAS.010629;
+    schema:about <http://www.wikidata.org/entity/Q1899406>.
 :BIB.GLAS.010629 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010629";
     schema:identifier "BIB.GLAS.010629", "archive.ugent.be:9EF05CF6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794225", :BIB.GLAS.010629-number;
@@ -15618,7 +15799,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010630.
+    schema:workExample :BIB.GLAS.010630;
+    schema:about <http://www.wikidata.org/entity/Q1899406>.
 :BIB.GLAS.010630 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010630";
     schema:identifier "BIB.GLAS.010630", "archive.ugent.be:A123B1A8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794226", :BIB.GLAS.010630-number;
@@ -15667,7 +15849,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
-    schema:workExample :BIB.GLAS.010631, :BIB.GLAS.010040.
+    schema:workExample :BIB.GLAS.010631, :BIB.GLAS.010040;
+    schema:about <http://www.wikidata.org/entity/Q1899406>.
 :photograph-BIB.GLAS.010631-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -15792,7 +15975,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010634.
+    schema:workExample :BIB.GLAS.010634;
+    schema:about <http://www.wikidata.org/entity/Q1899406>.
 :BIB.GLAS.010634 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010634";
     schema:identifier "BIB.GLAS.010634", "archive.ugent.be:A08DB194-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794230", :BIB.GLAS.010634-number;
@@ -15825,7 +16009,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010635.
+    schema:workExample :BIB.GLAS.010635;
+    schema:about <http://www.wikidata.org/entity/Q1899406>.
 :BIB.GLAS.010635 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010635";
     schema:identifier "BIB.GLAS.010635", "archive.ugent.be:A0BF849E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794231", :BIB.GLAS.010635-number;
@@ -16116,7 +16301,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010644, :BIB.GLAS.010104.
+    schema:workExample :BIB.GLAS.010644, :BIB.GLAS.010104;
+    schema:about <http://www.wikidata.org/entity/Q458581>.
 :BIB.GLAS.010644 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010644";
     schema:identifier "BIB.GLAS.010644", "archive.ugent.be:A2DF0D58-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794240", :BIB.GLAS.010644-number;
@@ -17114,7 +17300,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010658.
+    schema:workExample :BIB.GLAS.010658;
+    schema:about <http://www.wikidata.org/entity/Q506131>.
 :BIB.GLAS.010658 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010658";
     schema:identifier "BIB.GLAS.010658", "archive.ugent.be:A55355A8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794254", :BIB.GLAS.010658-number;
@@ -18278,7 +18465,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-the-bund-british-concession-hankou-wuhan;
-    schema:workExample :BIB.GLAS.010696, :BIB.GLAS.010372.
+    schema:workExample :BIB.GLAS.010696, :BIB.GLAS.010372;
+    schema:about <http://www.wikidata.org/entity/Q182634>.
 :photograph-BIB.GLAS.010696-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -19141,7 +19329,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010730, :BIB.GLAS.010159, :BIB.GLAS.010539.
+    schema:workExample :BIB.GLAS.010730, :BIB.GLAS.010159, :BIB.GLAS.010539;
+    schema:about <http://www.wikidata.org/entity/Q476850>.
 :BIB.GLAS.010730 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010730";
     schema:identifier "BIB.GLAS.010730", "archive.ugent.be:B33304A2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794326";
@@ -19739,7 +19928,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-jingjie-tang-home-for-widows-hanyang-wuhan;
-    schema:workExample :BIB.GLAS.010745, :BIB.GLAS.010801.
+    schema:workExample :BIB.GLAS.010745, :BIB.GLAS.010801;
+    schema:about <http://www.wikidata.org/entity/Q1069772>, <http://www.wikidata.org/entity/Q681188>.
 :photograph-BIB.GLAS.010745-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -20325,7 +20515,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010754, :BIB.GLAS.010867, :BIB.GLAS.010090.
+    schema:workExample :BIB.GLAS.010754, :BIB.GLAS.010867, :BIB.GLAS.010090;
+    schema:about <http://www.wikidata.org/entity/Q2513821>.
 :BIB.GLAS.010754 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010754";
     schema:identifier "BIB.GLAS.010754", "archive.ugent.be:B7910404-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794350";
@@ -20450,7 +20641,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010757, :BIB.GLAS.010828.
+    schema:workExample :BIB.GLAS.010757, :BIB.GLAS.010828;
+    schema:about <http://www.wikidata.org/entity/Q46452>, <http://www.wikidata.org/entity/Q5978480>, <http://www.wikidata.org/entity/Q476850>.
 :BIB.GLAS.010757 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010757";
     schema:identifier "BIB.GLAS.010757", "archive.ugent.be:B8D5B990-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794353";
@@ -20743,7 +20935,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010768, :BIB.GLAS.010832.
+    schema:workExample :BIB.GLAS.010768, :BIB.GLAS.010832;
+    schema:about <http://www.wikidata.org/entity/Q950788>.
 :BIB.GLAS.010768 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010768";
     schema:identifier "BIB.GLAS.010768", "archive.ugent.be:BB884216-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794364";
@@ -22471,7 +22664,8 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-dazhimen-station-hankou-wuhan;
-    schema:workExample :BIB.GLAS.010824, :BIB.GLAS.010118.
+    schema:workExample :BIB.GLAS.010824, :BIB.GLAS.010118;
+    schema:about <http://www.wikidata.org/entity/Q476850>.
 :photograph-BIB.GLAS.010824-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -24251,7 +24445,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010871.
+    schema:workExample :BIB.GLAS.010871;
+    schema:about <http://www.wikidata.org/entity/Q46452>.
 :BIB.GLAS.010871 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010871";
     schema:identifier "BIB.GLAS.010871", "archive.ugent.be:D33353BA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794860", :BIB.GLAS.010871-number;
@@ -24389,7 +24584,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010872.
+    schema:workExample :BIB.GLAS.010872;
+    schema:about <http://www.wikidata.org/entity/Q46452>.
 :BIB.GLAS.010872 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010872";
     schema:identifier "BIB.GLAS.010872", "archive.ugent.be:D2C98372-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794861", :BIB.GLAS.010872-number;
@@ -24868,7 +25064,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010890.
+    schema:workExample :BIB.GLAS.010890;
+    schema:about <http://www.wikidata.org/entity/Q716488>.
 :BIB.GLAS.010890 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010890";
     schema:identifier "BIB.GLAS.010890", "archive.ugent.be:D93A2CB6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794879", :BIB.GLAS.010890-number;
@@ -31892,7 +32089,7 @@
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
 :certainty a rdf:Property;
     rdfs:label "certainty"@en;
-    rdfs:comment "How sure it is that the photograph shows the place."@en;
+    rdfs:comment "How sure it is that the photograph shows the place or subject."@en;
     rdfs:range skos:Concept.
 :proven a skos:Concept;
     skos:prefLabel "proven"@en;

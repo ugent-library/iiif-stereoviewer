@@ -114,19 +114,20 @@ The viewer takes only shapes, texts and `https` links from the drawing. It style
 
 ## Infoboxes
 
-A place can have an infobox, with a photograph from Wikimedia Commons and facts from Wikidata and Wikipedia. Set these in `collections/china-places.json`:
+Places and subjects can have an infobox, with a picture from Wikimedia Commons and facts from Wikidata and Wikipedia. The places are in `collections/china-places.json`. The subjects are in `collections/china-subjects.json`, with one image of each photograph under `images`, or under `probably` if it is not certain. Choose a subject in the panel to list its images. For both:
 
-- `wikidata`: number of the place in Wikidata
-- `related`: something else that tells about the place, such as a later building on the same spot: `{"wikidata": "Q11121606", "how": "The later building of the bank, on the same spot"}`
-- `about`: summary, for places without an English article
-- `photo`: name of a photograph on Commons to use instead of the one in Wikidata, or `false` for none
+- `wikidata`: number in Wikidata
+- `related`: for a place, something else that tells about the place, such as a later building on the same spot: `{"wikidata": "Q11121606", "how": "The later building of the bank, on the same spot"}`
+- `about`: summary, to use instead of the English article
+- `chinese`: name in Chinese, to use instead of the one in Wikidata
+- `photo`: name of a picture on Commons to use instead of the one in Wikidata, or `false` for none
 
 ```
 bin/make-infoboxes.js collections/china.json
 bin/make-collection.js images/china collections/china.json
 ```
 
-The facts are kept in `collections/china-infoboxes.json` and the photographs in `collections/china-commons`, so the viewer does not need the other sites. The photographs keep their own license, shown below each one. Texts from Wikipedia are CC BY-SA 4.0.
+The facts are kept in `collections/china-infoboxes.json` and the pictures in `collections/china-commons`, so the viewer does not need the other sites. The pictures keep their own license, shown below each one. Texts from Wikipedia are CC BY-SA 4.0.
 
 ## Similar scenes
 
@@ -192,6 +193,7 @@ The metadata is available as Turtle in [`collections/china.ttl`](https://ugent-l
 | Texts and descriptions | Web Annotations on the scan, with the Chinese text and a translation |
 | Handwritten notes | Web Annotations on the scan of the plate, in French with a translation |
 | Location | `schema:contentLocation` of the photograph, with coordinates and Wikidata |
+| Subjects | `schema:about` of the photograph, with Wikidata. If not certain, also an annotation with `:certainty` `:guess` |
 | Certainty of the location | `:certainty` of an annotation on the photograph: `:proven`, `:supported` or `:guess`, and `dwc:coordinateUncertaintyInMeters` of the point |
 | Orientation of the scan | `exif:orientation`: 1 is normal, 2 is mirrored |
 | Similar scenes | `dcterms:relation` |

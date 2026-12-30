@@ -577,8 +577,9 @@ function showTexts(info) {
   const warning = document.createElement('p');
   warning.append(Object.assign(document.createElement('small'), { textContent: 'Read and translated by a computer, not checked by an expert.' }));
   if (texts.length) box.append(warning);
-  $('read').textContent = texts.length ? 'Text' : 'Place';
-  $('read').hidden = $('texts').hidden = !texts.length && !(info && info.place);
+  const subjects = info && info.subjects || [];
+  $('read').textContent = texts.length ? 'Text' : info && info.place ? 'Place' : 'About';
+  $('read').hidden = $('texts').hidden = !texts.length && !(info && info.place) && !subjects.length;
   showPanel();
 }
 
@@ -613,19 +614,19 @@ const CERTAINTY = {
 };
 
 // Facts from Wikidata and Wikipedia, with a photograph from Wikimedia Commons.
-function addInfobox(parent, about) {
-  if (!about) return;
+function addInfobox(parent, about, name = about && about.name) {
+  if (!about) return null;
   const box = addText(parent, 'section', ''), link = (to, text, href) => (href ? Object.assign(addText(to, 'a', text), { href, target: '_blank', rel: 'noopener' }) : to.appendChild(new Text(text)));
   box.className = 'infobox';
   if (about.how) addText(box, 'small', about.how);
-  if (about.name) addText(box, 'strong', about.name[0].toUpperCase() + about.name.slice(1));
+  if (name) addText(box, 'strong', name[0].toUpperCase() + name.slice(1));
   if (about.chinese) addText(box, 'span', about.chinese).lang = 'zh';
   const { photo } = about;
   if (photo && photo.file) {
     const figure = addText(box, 'figure', '');
-    figure.append(Object.assign(new Image(photo.width, photo.height), { loading: 'lazy', src: photo.file, alt: about.name || about.chinese }));
+    figure.append(Object.assign(new Image(photo.width, photo.height), { loading: 'lazy', src: photo.file, alt: name || about.chinese }));
     const caption = addText(figure, 'figcaption', '');
-    link(caption, ['Photograph', photo.by && `by ${photo.by}`, photo.year && `(${photo.year})`].filter(Boolean).join(' '), photo.page);
+    link(caption, ['Picture', photo.by && `by ${photo.by}`, photo.year && `(${photo.year})`].filter(Boolean).join(' '), photo.page);
     if (photo.license) {
       caption.append(', ');
       link(caption, photo.license, photo.licenseUrl);
@@ -635,6 +636,22 @@ function addInfobox(parent, about) {
   if (about.since) addText(box, 'p', `Since ${about.since}.`);
   if (about.heritage.length) addText(box, 'p', `Listed as: ${about.heritage.join(', ')}.`);
   addLinks(box, [...about.articles.map(({ language, url }) => ({ label: `Wikipedia (${language})`, url })), { label: 'Wikidata', url: `https://www.wikidata.org/wiki/${about.id}` }]);
+  return box;
+}
+
+// What is in the photograph, each with a button to list all images of it.
+function showSubjects(subjects) {
+  if (!subjects.length) return;
+  const box = Object.assign(document.createElement('div'), { className: 'place' });
+  $('texts').append(box);
+  addText(box, 'small', 'In this photograph');
+  for (const { name, probably, infobox } of subjects) {
+    const about = addInfobox(box, infobox, name);
+    if (!about) continue;
+    if (probably) about.querySelector('strong').after(Object.assign(document.createElement('p'), { className: 'certainty', textContent: 'Probably, it is not certain.' }));
+    const count = collection.items.filter(i => i.subjects.some(s => s.name === name)).length;
+    if (count > 1) addText(about, 'button', `Show all ${count} images`).addEventListener('click', () => listSubject(name));
+  }
 }
 
 // The map appears beside the picture if there is room, else below it.
@@ -690,6 +707,7 @@ function showSource(info) {
   $('name').textContent = info ? (info.name || plain(info.title)) + (number ? ` (no.\u00a0${number.values[0].text})` : '') : '';
   showTexts(info);
   showPlace(info && info.place);
+  showSubjects(info && info.subjects || []);
   showSimilar(info);
   $('name').hidden = !$('name').textContent;
   if (!info) return;
@@ -732,7 +750,7 @@ async function loadManifest(ref, page = 1) {
     const image = await download(info.image, ticket);
     info.color = await color;
     const item = await findItem(response.url);
-    if (item) Object.assign(info, { name: item.label, metadata: item.metadata, place: item.place, reversed: item.reversed, twins: item.twins, similar: item.similar });
+    if (item) Object.assign(info, { name: item.label, metadata: item.metadata, place: item.place, subjects: item.subjects, reversed: item.reversed, twins: item.twins, similar: item.similar });
     if (image && ticket === latest) await load(image, info, ticket);
   } catch (error) {
     if (ticket !== latest) return;
@@ -823,7 +841,22 @@ function manifestLink(ref) {
 
 const WITH_TEXT = '#text';
 const hasText = item => item.metadata.some(m => m.region);
-const WITH_PLACE = '#place', WITH_INFOBOX = '#place-infobox';
+const WITH_PLACE = '#place', WITH_INFOBOX = '#infobox', SUBJECT = '#subject:';
+const hasInfobox = item => !!(item.place && item.place.infobox) || item.subjects.some(s => s.infobox);
+
+function isKind(item, kind) {
+  if (kind.startsWith(SUBJECT)) return item.subjects.some(s => s.name === kind.slice(SUBJECT.length));
+  return kind === WITH_TEXT ? hasText(item) : kind === WITH_PLACE ? !!item.place : kind === WITH_INFOBOX ? hasInfobox(item) : item.kind === kind;
+}
+
+function listSubject(name) {
+  $('kind').value = SUBJECT + name;
+  $('search').value = '';
+  filterItems();
+  showTab(false);
+  openBrowser(true);
+  $('items').scrollTop = 0;
+}
 
 // Prints of a photograph share the number of the plate, and stay together: first the plate with the number.
 function numberItems() {
@@ -859,8 +892,8 @@ function filterItems() {
   let shown = 0;
   let unnumbered = 0;
   listed.forEach(({ item, li }) => {
-    const text = [item.label, item.kind, item.number, ...item.metadata.flatMap(m => m.values.map(v => v.text)), item.place ? item.place.name : '', item.place && item.place.infobox ? item.place.infobox.chinese : ''].join(' ').toLowerCase();
-    const match = (!kind || (kind === WITH_TEXT ? hasText(item) : kind === WITH_PLACE ? !!item.place : kind === WITH_INFOBOX ? !!(item.place && item.place.infobox) : item.kind === kind)) && words.every(w => text.includes(w));
+    const text = [item.label, item.kind, item.number, ...item.metadata.flatMap(m => m.values.map(v => v.text)), item.place ? item.place.name : '', item.place && item.place.infobox ? item.place.infobox.chinese : '', ...item.subjects.map(s => s.name)].join(' ').toLowerCase();
+    const match = (!kind || isKind(item, kind)) && words.every(w => text.includes(w));
     li.hidden = !match;
     if (match) shown++;
     if (match && !item.number) unnumbered++;
@@ -885,7 +918,13 @@ async function loadCollection(url) {
   const options = kinds.length > 1 && kinds.length <= 12 ? kinds.map(k => new Option(k, k)) : [];
   if (collection.items.some(hasText)) options.push(new Option('With text', WITH_TEXT));
   if (collection.items.some(i => i.place)) options.push(new Option('With place', WITH_PLACE));
-  if (collection.items.some(i => i.place && i.place.infobox)) options.push(new Option('With infobox', WITH_INFOBOX));
+  if (collection.items.some(hasInfobox)) options.push(new Option('With infobox', WITH_INFOBOX));
+  const subjects = [...new Set(collection.items.flatMap(i => i.subjects.map(s => s.name)))].sort((a, b) => a.localeCompare(b));
+  if (subjects.length) {
+    const group = Object.assign(document.createElement('optgroup'), { label: 'Subjects' });
+    group.append(...subjects.map(s => new Option(s, SUBJECT + s)));
+    options.push(group);
+  }
   $('kind').replaceChildren(new Option('All', ''), ...options);
   $('kind').hidden = !options.length;
   listItems();

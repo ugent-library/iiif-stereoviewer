@@ -87,6 +87,12 @@ async function main() {
   add(':philippe-spruyt', { a: 'schema:Person', 'schema:name': literal('Philippe Spruyt'), 'schema:deathDate': typed(1908, 'gYear') });
   add(':reader', { a: 'prov:SoftwareAgent', 'rdfs:label': literal('Claude, an AI model by Anthropic', 'en') });
 
+  const subjectsOf = new Map();
+  for (const { name: title, wikidata, images, probably = [] } of fs.existsSync(path.join(dir, `${name}-subjects.json`)) ? JSON.parse(read('-subjects.json')) : []) {
+    add(`http://www.wikidata.org/entity/${wikidata}`, { 'rdfs:label': literal(title, 'en') });
+    for (const image of [...images, ...probably]) subjectsOf.set(image, [...subjectsOf.get(image) || [], [wikidata, probably.includes(image)]]);
+  }
+
   const placeOf = new Map(), certaintyOf = new Map();
   for (const { name: title, note, point: [longitude, latitude], within, wikidata, related: other, links, images, certainty } of places) {
     const place = `:place-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
@@ -121,6 +127,13 @@ async function main() {
         'schema:dateCreated': literal('begin 20e eeuw', 'nl'), 'schema:isPartOf': ':collection',
         'schema:contentLocation': located.map(p => placeOf.get(p)), 'schema:workExample': [...prints, ...(variantsOf.get(image) || []).map(([plate]) => plate)].map(p => `:${p}`),
       });
+      for (const [subject, probably] of prints.flatMap(p => subjectsOf.get(p) || [])) {
+        add(photograph, { 'schema:about': `http://www.wikidata.org/entity/${subject}` });
+        if (probably) add(`${photograph}-${subject}`, {
+          a: 'oa:Annotation', 'oa:motivatedBy': 'oa:identifying', 'dcterms:creator': ':reader', 'oa:hasTarget': photograph,
+          'oa:hasBody': `http://www.wikidata.org/entity/${subject}`, ':certainty': ':guess',
+        });
+      }
       for (const p of located) {
         add(`${photograph}-place`, {
           a: 'oa:Annotation', 'oa:motivatedBy': 'oa:identifying', 'dcterms:creator': ':reader', 'oa:hasTarget': photograph, 'oa:hasBody': placeOf.get(p),
@@ -163,7 +176,7 @@ async function main() {
     const [note, translation] = captions.get(plate) || [];
     if (note) annotate(`:${plate}-note`, 'http://iiif.io/api/presentation/3#supplementing', scan, [[note, 'fr', ':transcribing'], [translation, 'en', ':translating']], 'Handwritten note');
   }
-  add(':certainty', { a: 'rdf:Property', 'rdfs:label': literal('certainty', 'en'), 'rdfs:comment': literal('How sure it is that the photograph shows the place.', 'en'), 'rdfs:range': 'skos:Concept' });
+  add(':certainty', { a: 'rdf:Property', 'rdfs:label': literal('certainty', 'en'), 'rdfs:comment': literal('How sure it is that the photograph shows the place or subject.', 'en'), 'rdfs:range': 'skos:Concept' });
   for (const level in CERTAINTY) add(`:${level}`, { a: 'skos:Concept', 'skos:prefLabel': literal(level, 'en'), 'skos:definition': literal(CERTAINTY[level], 'en') });
   for (const [purpose, title] of [[':transcribing', 'transcribing'], [':translating', 'translating']]) add(purpose, { a: 'oa:Motivation', 'rdfs:label': literal(title, 'en') });
 

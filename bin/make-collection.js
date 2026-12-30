@@ -22,7 +22,9 @@ Optional files next to the collection add to the images:
                              point is [longitude, latitude], map is [x, y] on the map
                              below, within its error in meters, area a heading for the list,
                              certainty the images that are proven, supported or a guess
-  <collection>-infoboxes.json  facts about the places, written by make-infoboxes
+  <collection>-subjects.json what is in the photographs, with an image of each photograph
+                             and its number in Wikidata
+  <collection>-infoboxes.json  facts about the places and subjects, written by make-infoboxes
   <collection>-map.svg       map on which the viewer shows the places
   <collection>-similar.json  similar scenes per image, written by make-similar
   <collection>-related.json  lists of images that belong together, added by hand
@@ -115,6 +117,19 @@ async function main() {
   };
   const twins = groups('-twins.json'), related = groups('-related.json');
 
+  // A subject is on all prints of a photograph.
+  const subjects = new Map();
+  for (const { name: title, wikidata, images, probably = [] } of readOptional(beside('-subjects.json'), JSON.parse, [])) {
+    for (const image of [...images, ...probably]) {
+      for (const print of [image, ...twins.get(image) || []]) {
+        subjects.set(print, [...subjects.get(print) || [], {
+          id: `http://www.wikidata.org/entity/${wikidata}`, type: 'Dataset', label: { en: [title] }, profile: 'https://github.com/ugent-library/iiif-stereoviewer#subject',
+          ...probably.includes(image) && { probably: true }, infobox: infoboxes[wikidata],
+        }]);
+      }
+    }
+  }
+
   const rows = s => s.split('\n').filter(Boolean).map(line => line.split('\t'));
   const photograph = new Map(readOptional(beside('-variants.tsv'), rows, []));
   const captions = Map.groupBy(readOptional(beside('-captions.tsv'), rows, []), ([plate]) => photograph.get(plate));
@@ -142,6 +157,7 @@ async function main() {
         id: ids.get(name), type: 'Manifest', label: { none: [name] }, profile: `https://github.com/ugent-library/iiif-stereoviewer#${profile}`,
       }))];
     }
+    if (subjects.has(label)) item.seeAlso = [...item.seeAlso || [], ...subjects.get(label)];
     if (reversed.has(label)) item.service = [{ id: 'https://github.com/ugent-library/iiif-stereoviewer', type: 'Service', profile: 'https://github.com/ugent-library/iiif-stereoviewer#reversed' }];
     const metadata = makeMetadata(numbers.get(label), [label, ...same].flatMap(name => captions.get(name) || []), texts[label]);
     if (metadata.length) item.metadata = metadata;

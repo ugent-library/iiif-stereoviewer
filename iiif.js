@@ -5,6 +5,7 @@
   const UGENT = id => `https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/${id}/manifest?iiifVersion=3`;
   const COLOR_LAYER = 'https://github.com/ugent-library/iiif-stereoviewer#color-layer';
   const SIMILAR = 'https://github.com/ugent-library/iiif-stereoviewer#similar';
+  const SUBJECT = 'https://github.com/ugent-library/iiif-stereoviewer#subject';
   const REVERSED = 'https://github.com/ugent-library/iiif-stereoviewer#reversed';
   const TWIN = 'https://github.com/ugent-library/iiif-stereoviewer#twin';
   const MAP = 'https://github.com/ugent-library/iiif-stereoviewer#map';
@@ -129,6 +130,7 @@
         reversed: list(i.service).some(s => s.profile === REVERSED),
         twins: list(i.seeAlso).filter(s => s.profile === TWIN).map(idOf),
         similar: list(i.seeAlso).filter(s => s.profile === SIMILAR).map(idOf),
+        subjects: list(i.seeAlso).filter(s => s.profile === SUBJECT).map(s => ({ name: text(s.label).trim(), probably: !!s.probably, infobox: parseInfobox(s.infobox, url) })),
         thumbnail: i.thumbnail ? webLink(new URL(idOf(list(i.thumbnail)[0]), url).href) : null,
       })),
     };
