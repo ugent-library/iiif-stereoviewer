@@ -8200,7 +8200,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290934260009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290934260009161/canvas/13290934200009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010626, :BIB.FOT.006289, :BIB.FOT.006258, :BIB.FOT.006306, :BIB.FOT.006282, :BIB.FOT.006235, :BIB.FOT.006256.
+    dcterms:relation :BIB.GLAS.010626, :BIB.GLAS.010627, :BIB.GLAS.010770, :BIB.FOT.006289, :BIB.FOT.006258, :BIB.FOT.006306, :BIB.FOT.006282, :BIB.FOT.006235, :BIB.FOT.006256.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290934260009161/canvas/13290934200009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1462;
@@ -14200,7 +14200,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751240009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751240009161/canvas/13291751170009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006288, :BIB.GLAS.010701.
+    dcterms:relation :BIB.FOT.006288, :BIB.GLAS.010627, :BIB.GLAS.010770, :BIB.GLAS.010701.
 :BIB.GLAS.010626-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 270.
@@ -14232,7 +14232,8 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794223>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292970360009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292970360009161/canvas/13292954430009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006288, :BIB.GLAS.010626, :BIB.GLAS.010770.
 :BIB.GLAS.010627-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 271.
@@ -19559,7 +19560,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/canvas/13292297020009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010771.
+    dcterms:relation :BIB.FOT.006288, :BIB.GLAS.010626, :BIB.GLAS.010627, :BIB.GLAS.010771.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/canvas/13292297020009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
