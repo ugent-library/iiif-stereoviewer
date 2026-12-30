@@ -97,7 +97,7 @@ The search also covers numbers, texts and places. They come from three files nex
 
 ## Similar scenes
 
-The Similar button shows links to similar scenes: other prints of the photograph, and images of the same place or subject. They are found by comparing the thumbnails with the [DINOv2](https://github.com/facebookresearch/dinov2) model, not by hand. The result is kept in `collections/china-similar.json`. Prints of the same photograph come first, with the number on the plate. They are listed in `collections/china-twins.json`, which can be edited by hand. To compute the similar scenes again, after adding images:
+The Similar button shows links to similar scenes: other prints of the photograph, and images of the same place or subject. They are found by comparing the thumbnails with the [DINOv2](https://github.com/facebookresearch/dinov2) model, not by hand. The result is kept in `collections/china-similar.json`. Prints of the same photograph come first, with the number on the plate. They are listed in `collections/china-twins.json`, which can be edited by hand. Add other links by hand in `collections/china-related.json`. To compute the similar scenes again, after adding images:
 
 ```
 bin/make-similar.js collections/china.json

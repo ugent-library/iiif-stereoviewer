@@ -19,6 +19,7 @@ Six optional files next to the collection add to the images:
   <collection>-places.json   places with their images and reference links,
                              point is [longitude, latitude]
   <collection>-similar.json  similar scenes per image, written by make-similar
+  <collection>-related.json  lists of images that belong together, added by hand
   <collection>-twins.json    lists of images that are prints of the same photograph
   <collection>-reversed.txt  images to show the other way round: plates that must not be
                              mirrored, and cards that must. Remove their thumbnails
@@ -96,7 +97,8 @@ async function main() {
 
   const reversed = new Set(readOptional(beside('-reversed.txt'), s => s.split('\n').filter(Boolean), []));
   const similar = readOptional(beside('-similar.json'), JSON.parse, {});
-  const twins = new Map(readOptional(beside('-twins.json'), JSON.parse, []).flatMap(group => group.map(name => [name, group.filter(n => n !== name)])));
+  const groups = suffix => new Map(readOptional(beside(suffix), JSON.parse, []).flatMap(group => group.map(name => [name, group.filter(n => n !== name)])));
+  const twins = groups('-twins.json'), related = groups('-related.json');
 
   const lines = fs.readFileSync(path.join(directory, 'list.tsv'), 'utf8').split('\n').filter(Boolean).map(line => line.split('\t'));
   const ids = new Map(lines.map(([file, id]) => [path.parse(file).name, id]));
@@ -114,7 +116,7 @@ async function main() {
     if (fs.existsSync(path.join(path.dirname(output), color))) {
       item.seeAlso = [{ id: color, type: 'Image', format: 'image/jpeg', profile: 'https://github.com/ugent-library/iiif-stereoviewer#color-layer' }];
     }
-    const same = twins.get(label) || [], alike = (similar[label] || []).filter(name => !same.includes(name));
+    const same = twins.get(label) || [], alike = [...new Set([...related.get(label) || [], ...similar[label] || []])].filter(name => !same.includes(name));
     const links = [...same.map(name => [name, 'twin']), ...alike.map(name => [name, 'similar'])].filter(([name]) => ids.has(name));
     if (links.length) {
       item.seeAlso = [...item.seeAlso || [], ...links.map(([name, profile]) => ({

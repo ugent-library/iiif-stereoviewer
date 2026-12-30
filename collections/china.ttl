@@ -17506,7 +17506,8 @@
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292655440009161/canvas/13292655390009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
 :BIB.GLAS.010716 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010716";
     schema:identifier "BIB.GLAS.010716", "archive.ugent.be:B08D5E1E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794312";
@@ -19546,11 +19547,21 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794366>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/canvas/13292297020009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010771.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/canvas/13292297020009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010770-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/canvas/13292297020009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010770-description-body-1.
+:BIB.GLAS.010770-description-body-1 a oa:TextualBody;
+    rdf:value "Two men in European clothes with bicycles beside flooded land. The bicycle on the right, with a single brake lever, is probably the same as on BIB.GLAS.010771, and so is the man with the mustache who holds it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010771 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -19565,11 +19576,22 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794367>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/canvas/13292923070009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010770.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/canvas/13292923070009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010771-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/canvas/13292923070009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010771-description-body-1.
+:BIB.GLAS.010771-description-body-1 a oa:TextualBody;
+    rdf:value "Men in European clothes with glasses in their hands beside flooded land, with a folding chair and a parasol. The bicycle at the right, with a single brake lever, is probably the same as on BIB.GLAS.010770, and so is the man with the mustache beside it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010772 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010772";
     schema:identifier "BIB.GLAS.010772", "archive.ugent.be:BB53971E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794368";

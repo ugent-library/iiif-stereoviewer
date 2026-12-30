@@ -49023,6 +49023,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
    ]
   },
   {
@@ -55463,6 +55470,30 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292923180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010771"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two men in European clothes with bicycles beside flooded land. The bicycle on the right, with a single brake lever, is probably the same as on BIB.GLAS.010771, and so is the man with the mustache who holds it."
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -55533,6 +55564,37 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010770"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Men in European clothes with glasses in their hands beside flooded land, with a folding chair and a parasol. The bicycle at the right, with a single brake lever, is probably the same as on BIB.GLAS.010770, and so is the man with the mustache beside it."
+      ]
+     }
     }
    ]
   },
