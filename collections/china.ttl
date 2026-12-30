@@ -210,7 +210,7 @@
     schema:name "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"@en;
     schema:description "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."@en;
     schema:geo :place-shanxi-shaanxi-guild-hall-hankou-wuhan-point;
-    rdfs:seeAlso <http://www.hb.chinanews.com.cn/news/2023/0924/397214.html>, <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>, <https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html>.
+    rdfs:seeAlso <https://www.sohu.com/a/715784655_121123867>, <http://www.hb.chinanews.com.cn/news/2023/0924/397214.html>, <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>, <https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html>.
 :place-shanxi-shaanxi-guild-hall-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.573;
     schema:longitude 114.275;
@@ -1570,7 +1570,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006069, :BIB.FOT.006068, :BIB.FOT.006316, :BIB.GLAS.010745.
+    dcterms:relation :BIB.FOT.006063, :BIB.FOT.006069, :BIB.FOT.006068, :BIB.FOT.006316, :BIB.GLAS.010745.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1444;
@@ -1582,7 +1582,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006061-description-body-1.
 :BIB.FOT.006061-description-body-1 a oa:TextualBody;
-    rdf:value "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two people in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. The four characters on the board above the middle relief and the couplet beside it are not readable."@en;
+    rdf:value "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063, where the one at the left is perhaps Philippe Spruyt. The man at the right, with the stick, would then be Bernard. The four characters on the board above the middle relief and the couplet beside it are not readable."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006062 a schema:Photograph;
@@ -1635,7 +1635,8 @@
     schema:sameAs <https://lib.ugent.be/catalog/rug01:002794414>;
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006289, :BIB.GLAS.010683, :BIB.FOT.006297, :BIB.FOT.006061.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2894;
     schema:height 1456;
@@ -1647,7 +1648,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006063-description-body-1.
 :BIB.FOT.006063-description-body-1 a oa:TextualBody;
-    rdf:value "Two people in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou."@en;
+    rdf:value "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061, whom a book calls Philippe Spruyt and his friend Bernard. The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which the book names so. The man with the mustache at the right would then be Bernard."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006063-text-1 a oa:Annotation;
@@ -9293,7 +9294,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/canvas/13291095880009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010683, :BIB.FOT.006297, :BIB.FOT.006288, :BIB.FOT.006258, :BIB.FOT.006282, :BIB.FOT.006292, :BIB.FOT.006235.
+    dcterms:relation :BIB.GLAS.010683, :BIB.FOT.006297, :BIB.FOT.006063, :BIB.FOT.006288, :BIB.FOT.006258, :BIB.FOT.006282, :BIB.FOT.006292, :BIB.FOT.006235.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/canvas/13291095880009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1450;
@@ -9305,7 +9306,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/canvas/13291095880009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006289-description-body-1.
 :BIB.FOT.006289-description-body-1 a oa:TextualBody;
-    rdf:value "Temple statues: a winged figure with claws, a guardian in armor with a raised fist, an official with a tablet and an attendant behind an altar. A European with a beard, a cap and gloves sits in front: Philippe Spruyt, according to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023). BIB.FOT.006288 was probably taken in the same temple, with a person in other clothes in front. Perhaps the same man as on BIB.GLAS.010683, by likeness."@en;
+    rdf:value "Temple statues: a winged figure with claws, a guardian in armor with a raised fist, an official with a tablet and an attendant behind an altar. A European with a beard, a cap and gloves sits in front: Philippe Spruyt, according to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023). BIB.FOT.006288 was probably taken in the same temple, with a person in other clothes in front. Perhaps the same man as on BIB.GLAS.010683 and at the left on BIB.FOT.006063, by likeness."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006290 a schema:Photograph;
@@ -9498,7 +9499,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/canvas/13290916130009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010682, :BIB.FOT.006302, :BIB.FOT.006289.
+    dcterms:relation :BIB.GLAS.010682, :BIB.FOT.006302, :BIB.FOT.006289, :BIB.FOT.006063.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/canvas/13290916130009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1430;
@@ -18200,7 +18201,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740890009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740890009161/canvas/13292740800009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010682, :BIB.FOT.006302, :BIB.FOT.006289.
+    dcterms:relation :BIB.GLAS.010682, :BIB.FOT.006302, :BIB.FOT.006289, :BIB.FOT.006063.
 :BIB.GLAS.010683-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 488.

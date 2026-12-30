@@ -2891,6 +2891,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006063"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -2981,7 +2991,7 @@
      },
      "value": {
       "en": [
-       "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two people in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. The four characters on the board above the middle relief and the couplet beside it are not readable."
+       "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063, where the one at the left is perhaps Philippe Spruyt. The man at the right, with the stick, would then be Bernard. The four characters on the board above the middle relief and the couplet beside it are not readable."
       ]
      }
     }
@@ -3012,6 +3022,16 @@
         ]
        },
        "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
         {
          "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
          "type": "Text",
@@ -3157,6 +3177,16 @@
        },
        "homepage": [
         {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
          "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
          "type": "Text",
          "label": {
@@ -3227,6 +3257,46 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006289"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740890009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010683"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006297"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006061"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q1069772",
      "type": "Dataset",
      "label": {
@@ -3272,7 +3342,7 @@
      },
      "value": {
       "en": [
-       "Two people in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou."
+       "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061, whom a book calls Philippe Spruyt and his friend Bernard. The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which the book names so. The man with the mustache at the right would then be Bernard."
       ]
      }
     }
@@ -3336,6 +3406,16 @@
         ]
        },
        "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
         {
          "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
          "type": "Text",
@@ -3617,6 +3697,16 @@
        },
        "homepage": [
         {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
          "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
          "type": "Text",
          "label": {
@@ -3836,6 +3926,16 @@
        },
        "homepage": [
         {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
          "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
          "type": "Text",
          "label": {
@@ -3932,6 +4032,16 @@
         ]
        },
        "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
         {
          "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
          "type": "Text",
@@ -4282,6 +4392,16 @@
        },
        "homepage": [
         {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
          "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
          "type": "Text",
          "label": {
@@ -4500,6 +4620,16 @@
         ]
        },
        "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
         {
          "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
          "type": "Text",
@@ -4830,6 +4960,16 @@
         ]
        },
        "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
         {
          "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
          "type": "Text",
@@ -31232,6 +31372,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006063"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290934260009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -31291,7 +31441,7 @@
      },
      "value": {
       "en": [
-       "Temple statues: a winged figure with claws, a guardian in armor with a raised fist, an official with a tablet and an attendant behind an altar. A European with a beard, a cap and gloves sits in front: Philippe Spruyt, according to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023). BIB.FOT.006288 was probably taken in the same temple, with a person in other clothes in front. Perhaps the same man as on BIB.GLAS.010683, by likeness."
+       "Temple statues: a winged figure with claws, a guardian in armor with a raised fist, an official with a tablet and an attendant behind an altar. A European with a beard, a cap and gloves sits in front: Philippe Spruyt, according to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023). BIB.FOT.006288 was probably taken in the same temple, with a person in other clothes in front. Perhaps the same man as on BIB.GLAS.010683 and at the left on BIB.FOT.006063, by likeness."
       ]
      }
     }
@@ -32095,6 +32245,16 @@
      "label": {
       "none": [
        "BIB.FOT.006289"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006063"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -62051,6 +62211,16 @@
      "label": {
       "none": [
        "BIB.FOT.006289"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006063"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
