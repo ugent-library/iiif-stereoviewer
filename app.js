@@ -860,7 +860,9 @@ function isKind(item, kind) {
   return kind === WITH_TEXT ? hasText(item) : kind === WITH_PLACE ? !!item.place : kind === WITH_INFOBOX ? hasInfobox(item) : item.kind === kind;
 }
 
+// The list is not part of the full screen.
 function listSubject(name) {
+  if (document.fullscreenElement) document.exitFullscreen();
   $('kind').value = SUBJECT + name;
   $('search').value = '';
   filterItems();
