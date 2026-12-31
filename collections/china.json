@@ -2901,21 +2901,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006069"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006068"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006069"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -2991,7 +2991,7 @@
      },
      "value": {
       "en": [
-       "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063, where the one at the left is perhaps Philippe Spruyt. The man at the right, with the stick, would then be Bernard. The four characters on the board above the middle relief and the couplet beside it are not readable."
+       "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. This is Charles Bernard, a Belgian pharmacist who opened the first European pharmacy in Hankou (A Belgian Passage to China, p. 102 and 105). The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063 and BIB.FOT.006068. The one at the left is perhaps Philippe Spruyt. The man at the right, with the stick, would then be Charles Bernard. The four characters on the board above the middle relief and the couplet beside it are not readable."
       ]
      }
     }
@@ -3048,6 +3048,16 @@
          "label": {
           "en": [
            "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 102-104"
           ]
          },
          "format": "text/html"
@@ -3207,6 +3217,16 @@
          "format": "text/html"
         },
         {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 102-104"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
          "id": "https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html",
          "type": "Text",
          "label": {
@@ -3297,6 +3317,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006068"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q1069772",
      "type": "Dataset",
      "label": {
@@ -3342,7 +3372,7 @@
      },
      "value": {
       "en": [
-       "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061, whom a book calls Philippe Spruyt and his friend Bernard. The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which the book names so. The man with the mustache at the right would then be Bernard."
+       "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which Wuhan wanqing yingxiang (2023) names so. The man with the mustache at the right would then be Charles Bernard."
       ]
      }
     }
@@ -3432,6 +3462,16 @@
          "label": {
           "en": [
            "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 102-104"
           ]
          },
          "format": "text/html"
@@ -3727,6 +3767,16 @@
          "format": "text/html"
         },
         {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 102-104"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
          "id": "https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html",
          "type": "Text",
          "label": {
@@ -3956,6 +4006,16 @@
          "format": "text/html"
         },
         {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 102-104"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
          "id": "https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html",
          "type": "Text",
          "label": {
@@ -4063,6 +4123,16 @@
          "format": "text/html"
         },
         {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 102-104"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
          "id": "https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html",
          "type": "Text",
          "label": {
@@ -4140,6 +4210,26 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006061"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006063"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3",
@@ -4252,7 +4342,7 @@
      },
      "value": {
       "en": [
-       "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. The couplet half on the pillar at the far left is not readable."
+       "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. A Belgian Passage to China prints this photograph in mirror image (p. 103) and calls them Philippe Spruyt and \"his friend and alter ego, the pharmacist Charles Bernard\", in the courtyard of the Temple of Confucius. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063: the man with the beard is perhaps Philippe Spruyt, the man at the right, with the stick, would then be Charles Bernard. The couplet half on the pillar at the far left is not readable."
       ]
      }
     }
@@ -4417,6 +4507,16 @@
          "label": {
           "en": [
            "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 102-104"
           ]
          },
          "format": "text/html"
@@ -4646,6 +4746,16 @@
          "label": {
           "en": [
            "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 102-104"
           ]
          },
          "format": "text/html"
@@ -4986,6 +5096,16 @@
          "label": {
           "en": [
            "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 102-104"
           ]
          },
          "format": "text/html"

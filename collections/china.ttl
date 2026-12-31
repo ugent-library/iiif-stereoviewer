@@ -210,7 +210,7 @@
     schema:name "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"@en;
     schema:description "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."@en;
     schema:geo :place-shanxi-shaanxi-guild-hall-hankou-wuhan-point;
-    rdfs:seeAlso <https://www.sohu.com/a/715784655_121123867>, <http://www.hb.chinanews.com.cn/news/2023/0924/397214.html>, <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>, <https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html>.
+    rdfs:seeAlso <https://www.sohu.com/a/715784655_121123867>, <http://www.hb.chinanews.com.cn/news/2023/0924/397214.html>, <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>, <https://biblio.ugent.be/publication/8687556>, <https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html>.
 :place-shanxi-shaanxi-guild-hall-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.573;
     schema:longitude 114.275;
@@ -1570,7 +1570,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006063, :BIB.FOT.006069, :BIB.FOT.006068, :BIB.FOT.006316, :BIB.GLAS.010745.
+    dcterms:relation :BIB.FOT.006063, :BIB.FOT.006068, :BIB.FOT.006069, :BIB.FOT.006316, :BIB.GLAS.010745.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1444;
@@ -1582,7 +1582,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006061-description-body-1.
 :BIB.FOT.006061-description-body-1 a oa:TextualBody;
-    rdf:value "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063, where the one at the left is perhaps Philippe Spruyt. The man at the right, with the stick, would then be Bernard. The four characters on the board above the middle relief and the couplet beside it are not readable."@en;
+    rdf:value "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. This is Charles Bernard, a Belgian pharmacist who opened the first European pharmacy in Hankou (A Belgian Passage to China, p. 102 and 105). The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063 and BIB.FOT.006068. The one at the left is perhaps Philippe Spruyt. The man at the right, with the stick, would then be Charles Bernard. The four characters on the board above the middle relief and the couplet beside it are not readable."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006062 a schema:Photograph;
@@ -1636,7 +1636,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006289, :BIB.GLAS.010683, :BIB.FOT.006297, :BIB.FOT.006061.
+    dcterms:relation :BIB.FOT.006289, :BIB.GLAS.010683, :BIB.FOT.006297, :BIB.FOT.006061, :BIB.FOT.006068.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2894;
     schema:height 1456;
@@ -1648,7 +1648,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006063-description-body-1.
 :BIB.FOT.006063-description-body-1 a oa:TextualBody;
-    rdf:value "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061, whom a book calls Philippe Spruyt and his friend Bernard. The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which the book names so. The man with the mustache at the right would then be Bernard."@en;
+    rdf:value "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which Wuhan wanqing yingxiang (2023) names so. The man with the mustache at the right would then be Charles Bernard."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006063-text-1 a oa:Annotation;
@@ -1856,7 +1856,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006064, :BIB.GLAS.010747, :BIB.GLAS.010736, :BIB.FOT.006371.
+    dcterms:relation :BIB.FOT.006061, :BIB.FOT.006063, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006064, :BIB.GLAS.010747, :BIB.GLAS.010736, :BIB.FOT.006371.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2900;
     schema:height 1440;
@@ -1868,7 +1868,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006068-description-body-1.
 :BIB.FOT.006068-description-body-1 a oa:TextualBody;
-    rdf:value "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. The couplet half on the pillar at the far left is not readable."@en;
+    rdf:value "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. A Belgian Passage to China prints this photograph in mirror image (p. 103) and calls them Philippe Spruyt and \"his friend and alter ego, the pharmacist Charles Bernard\", in the courtyard of the Temple of Confucius. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063: the man with the beard is perhaps Philippe Spruyt, the man at the right, with the stick, would then be Charles Bernard. The couplet half on the pillar at the far left is not readable."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006068-text-1 a oa:Annotation;
