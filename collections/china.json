@@ -4365,13 +4365,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "…觀",
+         "value": "[鑒]觀",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "... view. The first character is not readable",
+         "value": "About: to look and reflect. The first character is uncertain",
          "language": "en"
         }
        ],
@@ -4929,13 +4929,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "…觀",
+         "value": "[鑒]觀",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "... view. The first character is not readable",
+         "value": "About: to look and reflect. The first character is uncertain",
          "language": "en"
         }
        ],
@@ -10837,6 +10837,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291659870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006126"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292951390009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -11412,6 +11422,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010672"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291659870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006126"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -13008,6 +13028,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291659870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006126"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292951390009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -13707,8 +13737,200 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010844"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006115"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010845"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006123"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010915"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006113"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q2513821",
+     "type": "Dataset",
+     "label": {
+      "en": [
+       "Funeral"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#subject",
+     "infobox": {
+      "id": "Q2513821",
+      "name": "Chinese funeral rituals",
+      "chinese": "中華喪禮",
+      "text": "Chinese funeral rituals comprise a set of traditions broadly associated with Chinese folk religion, with different rites depending on the age of the deceased, the cause of death, and the deceased's marital and social statuses. Different rituals are carried out in different parts of China and many contemporary Chinese people carry out funerals according to various religious faiths such as Buddhism or Christianity.",
+      "articles": [
+       {
+        "language": "English",
+        "url": "https://en.wikipedia.org/wiki/Chinese_funeral_rituals"
+       }
+      ],
+      "photo": {
+       "file": "china-commons/Q2513821.jpg",
+       "width": 500,
+       "height": 281,
+       "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_137-009055,_Leichenzug_in_Peking.jpg",
+       "year": "1900",
+       "by": "Salzmann, E.v.",
+       "license": "CC BY-SA 3.0 de",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+      }
+     }
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Crowd on the platform of a railway station, probably for a funeral. Bearers in white caps and jackets stand together beside a train with a steam engine, its carriage draped with light cloth. At the right is a heavy pole wrapped in rope, perhaps the beam for carrying the coffin. Soldiers with rifles stand in front, and flags, parasols and straw hats rise above the crowd. Probably the same funeral as on BIB.GLAS.010845: the bearers, the straw hats and the pointed white hats look the same. Perhaps Dazhimen station: the lamp looks like the one beside the station sign on BIB.GLAS.010824."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291659870009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291659870009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Dazhimen station, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        855,
+        403
+       ],
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q10935672",
+        "name": "Dazhimen railway station",
+        "chinese": "大智门火车站",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Dazhimen or Ta-chih-men railway station in Wuhan, China, was the southern terminus of the Beijing–Hankou railway. It is located at the intersection of Jinghan Road and Chezhan Road in Jiang'an District, part of the former city of Hankou.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Dazhimen_railway_station"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%99%BA%E9%97%A8%E7%81%AB%E8%BD%A6%E7%AB%99"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10935672.jpg",
+         "width": 500,
+         "height": 281,
+         "page": "https://commons.wikimedia.org/wiki/File:20240512-%E6%B1%89%E5%8F%A3%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99-%E5%85%A8%E8%A7%88%E4%BF%AF%E7%9E%B0.png",
+         "year": "2024",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Dazhimen_railway_station",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Dazhimen station on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.sohu.com/a/121393684_556544",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the two buildings, with a postcard of the first (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.292,
+        30.5966
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291742580009161/manifest?iiifVersion=3",
@@ -36064,13 +36286,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "那件事…",
+         "value": "那件事[你單莫行]",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "That matter... (rest uncertain)",
+         "value": "About: that matter, you alone must not do it. The last four characters are uncertain",
          "language": "en"
         }
        ],
@@ -38033,13 +38255,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "…五星",
+         "value": "…[天官]五星",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Probably \"the five planets\", used for telling fortunes",
+         "value": "Probably \"heavenly officials\" and \"the five planets\", used for telling fortunes",
          "language": "en"
         }
        ],
@@ -76677,13 +76899,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "…昌…",
+         "value": "…昌[祥]",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Only this character is readable, it is common in the names of shops",
+         "value": "Probably part of the name of a shop. The first characters are not readable",
          "language": "en"
         }
        ],
@@ -84468,6 +84690,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291659870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006126"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292951390009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -84770,6 +85002,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010672"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291659870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006126"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -86488,13 +86730,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "那件事…",
+         "value": "那件事[你單莫行]",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "That matter... (rest uncertain)",
+         "value": "About: that matter, you alone must not do it. The last four characters are uncertain",
          "language": "en"
         }
        ],
@@ -92461,6 +92703,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010672"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291659870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006126"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"

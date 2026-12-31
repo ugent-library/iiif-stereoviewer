@@ -186,8 +186,8 @@
   "texts": [
    {
     "place": "Board above the stage, right to left",
-    "text": "…觀",
-    "meaning": "... view. The first character is not readable",
+    "text": "[鑒]觀",
+    "meaning": "About: to look and reflect. The first character is uncertain",
     "region": [
      70.2,
      47.78,
@@ -251,8 +251,8 @@
   "texts": [
    {
     "place": "Board above the stage, right to left",
-    "text": "…觀",
-    "meaning": "... view. The first character is not readable",
+    "text": "[鑒]觀",
+    "meaning": "About: to look and reflect. The first character is uncertain",
     "region": [
      72.36,
      46.13,
@@ -488,6 +488,9 @@
  },
  "BIB.FOT.006125": {
   "description": "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs."
+ },
+ "BIB.FOT.006126": {
+  "description": "Crowd on the platform of a railway station, probably for a funeral. Bearers in white caps and jackets stand together beside a train with a steam engine, its carriage draped with light cloth. At the right is a heavy pole wrapped in rope, perhaps the beam for carrying the coffin. Soldiers with rifles stand in front, and flags, parasols and straw hats rise above the crowd. Probably the same funeral as on BIB.GLAS.010845: the bearers, the straw hats and the pointed white hats look the same. Perhaps Dazhimen station: the lamp looks like the one beside the station sign on BIB.GLAS.010824."
  },
  "BIB.FOT.006128": {
   "description": "Mourners in white in front of a brick building, probably the same funeral procession as on BIB.GLAS.010665. A bent person with a white headdress and a staff, probably a son of the deceased, is supported by two others. They walk between long white ropes or cloths, probably tied to the bier."
@@ -1766,8 +1769,8 @@
    },
    {
     "place": "Narrow strip, left door",
-    "text": "那件事…",
-    "meaning": "That matter... (rest uncertain)",
+    "text": "那件事[你單莫行]",
+    "meaning": "About: that matter, you alone must not do it. The last four characters are uncertain",
     "region": [
      63.93,
      40.37,
@@ -1895,8 +1898,8 @@
    },
    {
     "place": "Banner, right column (uncertain)",
-    "text": "…五星",
-    "meaning": "Probably \"the five planets\", used for telling fortunes",
+    "text": "…[天官]五星",
+    "meaning": "Probably \"heavenly officials\" and \"the five planets\", used for telling fortunes",
     "region": [
      29.83,
      38.63,
@@ -4899,8 +4902,8 @@
    },
    {
     "place": "Paper sign on the doors (uncertain)",
-    "text": "…昌…",
-    "meaning": "Only this character is readable, it is common in the names of shops",
+    "text": "…昌[祥]",
+    "meaning": "Probably part of the name of a shop. The first characters are not readable",
     "region": [
      11.52,
      46.45,
@@ -5738,8 +5741,8 @@
    },
    {
     "place": "Narrow strip, left door",
-    "text": "那件事…",
-    "meaning": "That matter... (rest uncertain)",
+    "text": "那件事[你單莫行]",
+    "meaning": "About: that matter, you alone must not do it. The last four characters are uncertain",
     "region": [
      90.54,
      30.04,

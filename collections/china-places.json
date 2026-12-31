@@ -227,7 +227,8 @@
    "BIB.FOT.006050",
    "BIB.GLAS.010693",
    "BIB.GLAS.010824",
-   "BIB.GLAS.010596"
+   "BIB.GLAS.010596",
+   "BIB.FOT.006126"
   ],
   "links": [
    {
@@ -247,6 +248,9 @@
    ],
    "supported": [
     "BIB.GLAS.010596"
+   ],
+   "guess": [
+    "BIB.FOT.006126"
    ]
   }
  },
