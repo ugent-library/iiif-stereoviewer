@@ -190,6 +190,7 @@ The metadata is available as Turtle in [`collections/china.ttl`](https://ugent-l
 |---|---|
 | Photograph and its prints | `schema:Photograph`, with a `schema:workExample` for each plate or card |
 | Number on the plate | `schema:identifier` of the plate |
+| Page in the viewer | `schema:mainEntityOfPage` of the plate or card. Plates without it are only at the library |
 | Texts and descriptions | Web Annotations on the scan, with the Chinese text and a translation |
 | Handwritten notes | Web Annotations on the scan of the plate, in French with a translation |
 | Corrections of the catalogue | Web Annotations on the note of the plate and on the words in the record, with `:difference` `:meaning` or `:spelling` |

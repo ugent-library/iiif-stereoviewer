@@ -38,6 +38,23 @@ ORDER BY ?plate`],
 }
 ORDER BY ?print
 LIMIT 100`],
+  ['Images without a description', `# Only images in the viewer have a page.
+SELECT ?image WHERE {
+  ?image schema:mainEntityOfPage ?page ; schema:image ?scan .
+  FILTER NOT EXISTS { ?annotation oa:hasTarget ?scan ; oa:motivatedBy oa:describing }
+}
+ORDER BY ?image`],
+  ['Images that are not on the map', `# Without a place, or with a place outside Wuhan.
+SELECT ?image ?place WHERE {
+  ?image schema:mainEntityOfPage ?page ; schema:exampleOfWork ?photograph .
+  OPTIONAL {
+    ?photograph schema:contentLocation ?location .
+    ?location schema:name ?place ; schema:geo ?point .
+    ?point schema:latitude ?latitude ; schema:longitude ?longitude .
+  }
+  FILTER (!BOUND(?place) || ?latitude < 30.5 || ?latitude > 30.7 || ?longitude < 114.2 || ?longitude > 114.4)
+}
+ORDER BY ?image`],
   ['Photographs with a rickshaw', `SELECT ?photograph ?place WHERE {
   ?photograph schema:about ?subject .
   ?subject rdfs:label "Rickshaw"@en .

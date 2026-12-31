@@ -160,6 +160,7 @@ async function main() {
       a: 'schema:VisualArtwork', 'schema:name': literal(image), 'schema:identifier': [literal(image), literal(archive), literal(catalogue), number && `:${image}-number`],
       'schema:exampleOfWork': photograph, 'schema:material': literal(plate ? 'glass' : 'paper', 'en'), 'schema:artform': literal(plate ? 'stereo glass plate' : 'stereo photograph on card', 'en'),
       'schema:sameAs': `https://lib.ugent.be/catalog/${catalogue}`, 'schema:subjectOf': id, 'schema:image': scan,
+      'schema:mainEntityOfPage': `${SITE}?manifest=${encodeURIComponent(id)}`,
       'skos:note': notes.split(' | ').map(n => literal(n, 'nl')), 'dcterms:relation': [...new Set([...related.filter(g => g.includes(image)).flat(), ...similar[image] || []])].filter(s => s !== image && !prints.includes(s)).map(s => `:${s}`),
     });
     if (number) add(`:${image}-number`, { a: 'schema:PropertyValue', 'schema:propertyID': literal('number on the plate', 'en'), 'schema:value': typed(number, 'integer') });
