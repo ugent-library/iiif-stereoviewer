@@ -1619,7 +1619,7 @@
      },
      "value": {
       "en": [
-       "Dozens of rickshaws wait in front of a brick building of the Chinese railway company, probably a station. It is the same building as on BIB.GLAS.010596. In front walks someone with an umbrella and others with baskets."
+       "Dozens of rickshaws wait in front of a brick building of the Chinese railway company, probably the first Dazhimen station in Hankou. It is the same building as on BIB.GLAS.010596. In front walks someone with an umbrella and others with baskets."
       ]
      }
     }
@@ -1706,7 +1706,103 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Dazhimen station, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        855,
+        403
+       ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q10935672",
+        "name": "Dazhimen railway station",
+        "chinese": "大智门火车站",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Dazhimen or Ta-chih-men railway station in Wuhan, China, was the southern terminus of the Beijing–Hankou railway. It is located at the intersection of Jinghan Road and Chezhan Road in Jiang'an District, part of the former city of Hankou.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Dazhimen_railway_station"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%99%BA%E9%97%A8%E7%81%AB%E8%BD%A6%E7%AB%99"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10935672.jpg",
+         "width": 500,
+         "height": 281,
+         "page": "https://commons.wikimedia.org/wiki/File:20240512-%E6%B1%89%E5%8F%A3%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99-%E5%85%A8%E8%A7%88%E4%BF%AF%E7%9E%B0.png",
+         "year": "2024",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Dazhimen_railway_station",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Dazhimen station on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.sohu.com/a/121393684_556544",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the two buildings, with a postcard of the first (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The first building from the platform, 1911"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.292,
+        30.5966
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292951390009161/manifest?iiifVersion=3",
@@ -2026,7 +2122,7 @@
        },
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -2046,6 +2142,16 @@
          "label": {
           "en": [
            "Article on the two buildings, with a postcard of the first (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The first building from the platform, 1911"
           ]
          },
          "format": "text/html"
@@ -10394,7 +10500,7 @@
      },
      "value": {
       "en": [
-       "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is not known."
+       "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
       ]
      }
     }
@@ -10431,7 +10537,78 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291495220009161/manifest?iiifVersion=3",
@@ -11183,11 +11360,82 @@
      },
      "value": {
       "en": [
-       "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is not known."
+       "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/manifest?iiifVersion=3",
@@ -11571,6 +11819,46 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006157"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292635550009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010597"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -11606,16 +11894,6 @@
      "label": {
       "none": [
        "BIB.FOT.006125"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006124"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -11676,16 +11954,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010669"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010670"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -11812,11 +12080,82 @@
      },
      "value": {
       "en": [
-       "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow. Taken from the same spot as BIB.FOT.006119. At the right edge the house with the veranda begins that is on BIB.FOT.006124, where the camera is turned to the right. The street is not known."
+       "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow. Taken from the same spot as BIB.FOT.006119. At the right edge the house with the veranda begins that is on BIB.FOT.006124, where the camera is turned to the right. The street is probably that of the railway office in the French concession."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291245550009161/manifest?iiifVersion=3",
@@ -12156,7 +12495,7 @@
      },
      "value": {
       "en": [
-       "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671. The telegraph pole with a slanting support and the pale house with the hipped roof are also on the next photographs, taken from the same spot: BIB.FOT.006114, BIB.FOT.006122, BIB.FOT.006117, BIB.FOT.006125 and BIB.FOT.006108. The street is not known."
+       "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671. The telegraph pole with a slanting support and the pale house with the hipped roof are also on the next photographs, taken from the same spot: BIB.FOT.006114, BIB.FOT.006122, BIB.FOT.006117, BIB.FOT.006125 and BIB.FOT.006108. The street is probably that of the railway office in the French concession."
       ]
      }
     }
@@ -12193,7 +12532,78 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293401110009161/manifest?iiifVersion=3",
@@ -12784,11 +13194,82 @@
      },
      "value": {
       "en": [
-       "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is not known."
+       "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/manifest?iiifVersion=3",
@@ -13159,6 +13640,46 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006157"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292635550009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010597"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -13184,16 +13705,6 @@
      "label": {
       "none": [
        "BIB.FOT.006122"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006117"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -13254,16 +13765,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010667"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010668"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -13420,11 +13921,82 @@
      },
      "value": {
       "en": [
-       "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along. Taken from about the same spot as BIB.FOT.006117, with the camera turned to the right: the house with the veranda and the white wall at the right edge of that photograph continue here. The street is not known."
+       "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along. Taken from about the same spot as BIB.FOT.006117, with the camera turned to the right: the house with the veranda and the white wall at the right edge of that photograph continue here. The houses look like those on BIB.FOT.006157, the office of the railway in the French concession, seen from the other end."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3",
@@ -13705,11 +14277,82 @@
      },
      "value": {
       "en": [
-       "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is not known."
+       "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291659870009161/manifest?iiifVersion=3",
@@ -13895,7 +14538,7 @@
        },
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -13915,6 +14558,16 @@
          "label": {
           "en": [
            "Article on the two buildings, with a postcard of the first (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The first building from the platform, 1911"
           ]
          },
          "format": "text/html"
@@ -17500,6 +18153,46 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291044330009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -17605,7 +18298,7 @@
        },
        "summary": {
         "en": [
-         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
         ]
        },
        "homepage": [
@@ -48237,7 +48930,7 @@
      },
      "value": {
       "en": [
-       "Brick building of the Chinese railway company, probably a station, with arcades, a slate roof and round windows. Food stalls stand under awnings at both sides of the square. Someone with a cloth over the head walks towards the camera."
+       "Brick building of the Chinese railway company, probably the first Dazhimen station in Hankou, with arcades, a slate roof and round windows. Food stalls stand under awnings at both sides of the square. Someone with a cloth over the head walks towards the camera."
       ]
      }
     }
@@ -48375,7 +49068,7 @@
        },
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -48395,6 +49088,16 @@
          "label": {
           "en": [
            "Article on the two buildings, with a postcard of the first (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The first building from the platform, 1911"
           ]
          },
          "format": "text/html"
@@ -48448,6 +49151,46 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290987840009161/manifest?iiifVersion=3",
@@ -48557,7 +49300,7 @@
        },
        "summary": {
         "en": [
-         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
         ]
        },
        "homepage": [
@@ -58974,7 +59717,7 @@
      },
      "value": {
       "en": [
-       "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671. The telegraph pole with a slanting support and the pale house with the hipped roof are also on the next photographs, taken from the same spot: BIB.GLAS.010666, BIB.GLAS.010667, BIB.GLAS.010668, BIB.GLAS.010669 and BIB.GLAS.010671. The street is not known."
+       "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671. The telegraph pole with a slanting support and the pale house with the hipped roof are also on the next photographs, taken from the same spot: BIB.GLAS.010666, BIB.GLAS.010667, BIB.GLAS.010668, BIB.GLAS.010669 and BIB.GLAS.010671. The street is probably that of the railway office in the French concession."
       ]
      }
     }
@@ -59011,7 +59754,78 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3",
@@ -59304,11 +60118,82 @@
      },
      "value": {
       "en": [
-       "Funeral procession in a street with Western style houses, the same as on BIB.GLAS.010665. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is not known."
+       "Funeral procession in a street with Western style houses, the same as on BIB.GLAS.010665. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3",
@@ -59601,11 +60486,82 @@
      },
      "value": {
       "en": [
-       "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is not known."
+       "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
@@ -59645,6 +60601,46 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006157"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292635550009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010597"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006124"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010670"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -59680,16 +60676,6 @@
      "label": {
       "none": [
        "BIB.FOT.006125"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006124"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -59750,16 +60736,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010669"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010670"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -59898,11 +60874,82 @@
      },
      "value": {
       "en": [
-       "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow. Taken from the same spot as BIB.GLAS.010665. At the right edge the house with the veranda begins that is on BIB.GLAS.010670, where the camera is turned to the right. The street is not known."
+       "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow. Taken from the same spot as BIB.GLAS.010665. At the right edge the house with the veranda begins that is on BIB.GLAS.010670, where the camera is turned to the right. The street is probably that of the railway office in the French concession."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3",
@@ -60195,11 +61242,82 @@
      },
      "value": {
       "en": [
-       "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is not known."
+       "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3",
@@ -60239,6 +61357,46 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006157"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292635550009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010597"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006117"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010668"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -60264,16 +61422,6 @@
      "label": {
       "none": [
        "BIB.FOT.006122"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006117"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -60334,16 +61482,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010667"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010668"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -60512,11 +61650,82 @@
      },
      "value": {
       "en": [
-       "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along. Taken from about the same spot as BIB.GLAS.010668, with the camera turned to the right: the house with the veranda and the white wall at the right edge of that photograph continue here. The street is not known."
+       "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along. Taken from about the same spot as BIB.GLAS.010668, with the camera turned to the right: the house with the veranda and the white wall at the right edge of that photograph continue here. The houses look like those on BIB.GLAS.010597, the office of the railway in the French concession, seen from the other end."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3",
@@ -60809,7 +62018,7 @@
      },
      "value": {
       "en": [
-       "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is not known."
+       "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
       ]
      }
     }
@@ -60846,7 +62055,78 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Office of the Beijing-Hankou railway, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        911,
+        480
+       ],
+       "within": 150,
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q127433655",
+        "name": "",
+        "chinese": "汉口平汉铁路局旧址",
+        "how": "The later building of the railway office, in the same street",
+        "text": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%B1%80%E6%97%A7%E5%9D%80"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q127433655.jpg",
+         "width": 500,
+         "height": 370,
+         "page": "https://commons.wikimedia.org/wiki/File:20231201-%E6%B1%89%E5%8F%A3%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E5%8D%97%E5%B1%80-%E6%AD%A3%E9%9D%A2.jpg",
+         "year": "2023",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/768284619_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Old photographs of Hankou with captions (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2954,
+        30.5925
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893970009161/manifest?iiifVersion=3",
@@ -63552,7 +64832,7 @@
        },
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -63572,6 +64852,16 @@
          "label": {
           "en": [
            "Article on the two buildings, with a postcard of the first (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The first building from the platform, 1911"
           ]
          },
          "format": "text/html"
@@ -81060,7 +82350,7 @@
        },
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -81080,6 +82370,16 @@
          "label": {
           "en": [
            "Article on the two buildings, with a postcard of the first (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The first building from the platform, 1911"
           ]
          },
          "format": "text/html"

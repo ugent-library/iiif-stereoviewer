@@ -213,7 +213,7 @@
  {
   "name": "Dazhimen station, Hankou (Wuhan)",
   "wikidata": "Q10935672",
-  "note": "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917.",
+  "note": "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The building with four towers that still stands replaced it in 1917.",
   "point": [
    114.292,
    30.5966
@@ -228,7 +228,8 @@
    "BIB.GLAS.010693",
    "BIB.GLAS.010824",
    "BIB.GLAS.010596",
-   "BIB.FOT.006126"
+   "BIB.FOT.006126",
+   "BIB.FOT.006047"
   ],
   "links": [
    {
@@ -238,6 +239,10 @@
    {
     "label": "Article on the two buildings, with a postcard of the first (Chinese)",
     "url": "https://www.sohu.com/a/121393684_556544"
+   },
+   {
+    "label": "The first building from the platform, 1911",
+    "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg"
    }
   ],
   "certainty": {
@@ -247,7 +252,8 @@
     "BIB.GLAS.010824"
    ],
    "supported": [
-    "BIB.GLAS.010596"
+    "BIB.GLAS.010596",
+    "BIB.FOT.006047"
    ],
    "guess": [
     "BIB.FOT.006126"
@@ -1767,7 +1773,7 @@
    "how": "The later building of the railway office, in the same street"
   },
   "about": "The railway had its office in this street from the end of the empire. The present building dates from 1920 to 1925.",
-  "note": "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate.",
+  "note": "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671.",
   "point": [
    114.2954,
    30.5925
@@ -1780,7 +1786,21 @@
   "within": 150,
   "images": [
    "BIB.FOT.006157",
-   "BIB.GLAS.010597"
+   "BIB.GLAS.010597",
+   "BIB.FOT.006119",
+   "BIB.GLAS.010665",
+   "BIB.FOT.006114",
+   "BIB.GLAS.010666",
+   "BIB.FOT.006122",
+   "BIB.GLAS.010667",
+   "BIB.FOT.006117",
+   "BIB.GLAS.010668",
+   "BIB.FOT.006125",
+   "BIB.GLAS.010669",
+   "BIB.FOT.006124",
+   "BIB.GLAS.010670",
+   "BIB.FOT.006108",
+   "BIB.GLAS.010671"
   ],
   "links": [
    {
@@ -1791,7 +1811,21 @@
   "certainty": {
    "supported": [
     "BIB.FOT.006157",
-    "BIB.GLAS.010597"
+    "BIB.GLAS.010597",
+    "BIB.FOT.006119",
+    "BIB.GLAS.010665",
+    "BIB.FOT.006114",
+    "BIB.GLAS.010666",
+    "BIB.FOT.006122",
+    "BIB.GLAS.010667",
+    "BIB.FOT.006117",
+    "BIB.GLAS.010668",
+    "BIB.FOT.006125",
+    "BIB.GLAS.010669",
+    "BIB.FOT.006124",
+    "BIB.GLAS.010670",
+    "BIB.FOT.006108",
+    "BIB.GLAS.010671"
    ]
   }
  },

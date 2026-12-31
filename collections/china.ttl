@@ -121,10 +121,10 @@
     schema:longitude 114.299.
 :place-dazhimen-station-hankou-wuhan a schema:Place;
     schema:name "Dazhimen station, Hankou (Wuhan)"@en;
-    schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 shows the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."@en;
+    schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."@en;
     schema:geo :place-dazhimen-station-hankou-wuhan-point;
     schema:sameAs <http://www.wikidata.org/entity/Q10935672>;
-    rdfs:seeAlso <https://en.wikipedia.org/wiki/Dazhimen_railway_station>, <https://www.sohu.com/a/121393684_556544>.
+    rdfs:seeAlso <https://en.wikipedia.org/wiki/Dazhimen_railway_station>, <https://www.sohu.com/a/121393684_556544>, <https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg>.
 :place-dazhimen-station-hankou-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5966;
     schema:longitude 114.292.
@@ -501,7 +501,7 @@
     dwc:coordinateUncertaintyInMeters 150.
 :place-office-of-the-beijing-hankou-railway-hankou-wuhan a schema:Place;
     schema:name "Office of the Beijing-Hankou railway, Hankou (Wuhan)"@en;
-    schema:description "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate."@en;
+    schema:description "In the French concession, on today's Shengli Street, beside the French Club. The Chinese book supposes that Spruyt lived or worked here. The place on the map is approximate. A large funeral probably passes the same houses on BIB.GLAS.010665 to BIB.GLAS.010671."@en;
     schema:geo :place-office-of-the-beijing-hankou-railway-hankou-wuhan-point;
     rdfs:seeAlso <https://www.sohu.com/a/768284619_121123867>, <http://www.wikidata.org/entity/Q127433655>.
 :place-office-of-the-beijing-hankou-railway-hankou-wuhan-point a schema:GeoCoordinates;
@@ -1095,8 +1095,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-dazhimen-station-hankou-wuhan;
     schema:workExample :BIB.FOT.006047;
     schema:about <http://www.wikidata.org/entity/Q182634>.
+:photograph-BIB.FOT.006047-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006047;
+    oa:hasBody :place-dazhimen-station-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006047 a schema:VisualArtwork;
     schema:name "BIB.FOT.006047";
     schema:identifier "BIB.FOT.006047", "archive.ugent.be:3601FDB6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794398";
@@ -1120,7 +1127,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006047-description-body-1.
 :BIB.FOT.006047-description-body-1 a oa:TextualBody;
-    rdf:value "Dozens of rickshaws wait in front of a brick building of the Chinese railway company, probably a station. It is the same building as on BIB.GLAS.010596. In front walks someone with an umbrella and others with baskets."@en;
+    rdf:value "Dozens of rickshaws wait in front of a brick building of the Chinese railway company, probably the first Dazhimen station in Hankou. It is the same building as on BIB.GLAS.010596. In front walks someone with an umbrella and others with baskets."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006047-text-1 a oa:Annotation;
@@ -3370,8 +3377,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
     schema:workExample :BIB.FOT.006108, :BIB.GLAS.010671;
     schema:about <http://www.wikidata.org/entity/Q2513821>.
+:photograph-BIB.FOT.006108-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006108;
+    oa:hasBody :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006108 a schema:VisualArtwork;
     schema:name "BIB.FOT.006108";
     schema:identifier "BIB.FOT.006108", "archive.ugent.be:622E9AA2-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794459";
@@ -3395,7 +3409,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292162430009161/canvas/13292162370009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006108-description-body-1.
 :BIB.FOT.006108-description-body-1 a oa:TextualBody;
-    rdf:value "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is not known."@en;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006108-text-1 a oa:Annotation;
@@ -3534,8 +3548,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
     schema:workExample :BIB.FOT.006114, :BIB.GLAS.010666;
     schema:about <http://www.wikidata.org/entity/Q2513821>.
+:photograph-BIB.FOT.006114-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006114;
+    oa:hasBody :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006114 a schema:VisualArtwork;
     schema:name "BIB.FOT.006114";
     schema:identifier "BIB.FOT.006114", "archive.ugent.be:6383523A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794465";
@@ -3559,7 +3580,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/canvas/13291522070009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006114-description-body-1.
 :BIB.FOT.006114-description-body-1 a oa:TextualBody;
-    rdf:value "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is not known."@en;
+    rdf:value "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006115 a schema:Photograph;
@@ -3619,8 +3640,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
     schema:workExample :BIB.FOT.006117, :BIB.GLAS.010668;
     schema:about <http://www.wikidata.org/entity/Q2513821>.
+:photograph-BIB.FOT.006117-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006117;
+    oa:hasBody :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006117 a schema:VisualArtwork;
     schema:name "BIB.FOT.006117";
     schema:identifier "BIB.FOT.006117", "archive.ugent.be:681AC95E-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794468";
@@ -3632,7 +3660,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/canvas/13291360720009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291360750009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915.
+    dcterms:relation :BIB.FOT.006157, :BIB.GLAS.010597, :BIB.FOT.006124, :BIB.GLAS.010670, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006125, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010669, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/canvas/13291360720009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1440;
@@ -3644,7 +3672,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291360750009161/canvas/13291360720009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006117-description-body-1.
 :BIB.FOT.006117-description-body-1 a oa:TextualBody;
-    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow. Taken from the same spot as BIB.FOT.006119. At the right edge the house with the veranda begins that is on BIB.FOT.006124, where the camera is turned to the right. The street is not known."@en;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow. Taken from the same spot as BIB.FOT.006119. At the right edge the house with the veranda begins that is on BIB.FOT.006124, where the camera is turned to the right. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006118 a schema:Photograph;
@@ -3673,8 +3701,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
     schema:workExample :BIB.FOT.006119, :BIB.GLAS.010665;
     schema:about <http://www.wikidata.org/entity/Q2513821>.
+:photograph-BIB.FOT.006119-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006119;
+    oa:hasBody :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006119 a schema:VisualArtwork;
     schema:name "BIB.FOT.006119";
     schema:identifier "BIB.FOT.006119", "archive.ugent.be:658724C6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794470";
@@ -3698,7 +3733,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292256440009161/canvas/13292256390009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006119-description-body-1.
 :BIB.FOT.006119-description-body-1 a oa:TextualBody;
-    rdf:value "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671. The telegraph pole with a slanting support and the pale house with the hipped roof are also on the next photographs, taken from the same spot: BIB.FOT.006114, BIB.FOT.006122, BIB.FOT.006117, BIB.FOT.006125 and BIB.FOT.006108. The street is not known."@en;
+    rdf:value "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671. The telegraph pole with a slanting support and the pale house with the hipped roof are also on the next photographs, taken from the same spot: BIB.FOT.006114, BIB.FOT.006122, BIB.FOT.006117, BIB.FOT.006125 and BIB.FOT.006108. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006119-text-1 a oa:Annotation;
@@ -3781,8 +3816,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
     schema:workExample :BIB.FOT.006122, :BIB.GLAS.010667;
     schema:about <http://www.wikidata.org/entity/Q2513821>.
+:photograph-BIB.FOT.006122-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006122;
+    oa:hasBody :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006122 a schema:VisualArtwork;
     schema:name "BIB.FOT.006122";
     schema:identifier "BIB.FOT.006122", "archive.ugent.be:6D6078E6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794473";
@@ -3806,7 +3848,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291828610009161/canvas/13291817160009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006122-description-body-1.
 :BIB.FOT.006122-description-body-1 a oa:TextualBody;
-    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is not known."@en;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006123 a schema:Photograph;
@@ -3845,8 +3887,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
     schema:workExample :BIB.FOT.006124, :BIB.GLAS.010670;
     schema:about <http://www.wikidata.org/entity/Q2513821>.
+:photograph-BIB.FOT.006124-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006124;
+    oa:hasBody :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006124 a schema:VisualArtwork;
     schema:name "BIB.FOT.006124";
     schema:identifier "BIB.FOT.006124", "archive.ugent.be:6A90445C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794475";
@@ -3858,7 +3907,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/canvas/13291533990009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291534150009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.FOT.006118, :BIB.GLAS.010882.
+    dcterms:relation :BIB.FOT.006157, :BIB.GLAS.010597, :BIB.FOT.006117, :BIB.GLAS.010668, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006125, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010669, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.FOT.006118, :BIB.GLAS.010882.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/canvas/13291533990009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2888;
     schema:height 1442;
@@ -3870,15 +3919,22 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291534150009161/canvas/13291533990009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006124-description-body-1.
 :BIB.FOT.006124-description-body-1 a oa:TextualBody;
-    rdf:value "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along. Taken from about the same spot as BIB.FOT.006117, with the camera turned to the right: the house with the veranda and the white wall at the right edge of that photograph continue here. The street is not known."@en;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along. Taken from about the same spot as BIB.FOT.006117, with the camera turned to the right: the house with the veranda and the white wall at the right edge of that photograph continue here. The houses look like those on BIB.FOT.006157, the office of the railway in the French concession, seen from the other end."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006125 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
     schema:workExample :BIB.FOT.006125, :BIB.GLAS.010669;
     schema:about <http://www.wikidata.org/entity/Q2513821>.
+:photograph-BIB.FOT.006125-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006125;
+    oa:hasBody :place-office-of-the-beijing-hankou-railway-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006125 a schema:VisualArtwork;
     schema:name "BIB.FOT.006125";
     schema:identifier "BIB.FOT.006125", "archive.ugent.be:6B29ED28-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794476";
@@ -3902,7 +3958,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291981880009161/canvas/13291981780009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006125-description-body-1.
 :BIB.FOT.006125-description-body-1 a oa:TextualBody;
-    rdf:value "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is not known."@en;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006126 a schema:Photograph;
@@ -4890,7 +4946,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/canvas/13292560660009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292544860009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010638, :BIB.GLAS.010640.
+    dcterms:relation :BIB.FOT.006124, :BIB.GLAS.010670, :BIB.FOT.006117, :BIB.GLAS.010668, :BIB.GLAS.010638, :BIB.GLAS.010640.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/canvas/13292560660009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2922;
     schema:height 1444;
@@ -15254,7 +15310,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357490009161/canvas/13292371510009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010596-description-body-1.
 :BIB.GLAS.010596-description-body-1 a oa:TextualBody;
-    rdf:value "Brick building of the Chinese railway company, probably a station, with arcades, a slate roof and round windows. Food stalls stand under awnings at both sides of the square. Someone with a cloth over the head walks towards the camera."@en;
+    rdf:value "Brick building of the Chinese railway company, probably the first Dazhimen station in Hankou, with arcades, a slate roof and round windows. Food stalls stand under awnings at both sides of the square. Someone with a cloth over the head walks towards the camera."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010596-text-1 a oa:Annotation;
@@ -15313,7 +15369,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292635550009161/canvas/13292647870009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292635550009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010640.
+    dcterms:relation :BIB.FOT.006124, :BIB.GLAS.010670, :BIB.FOT.006117, :BIB.GLAS.010668, :BIB.GLAS.010640.
 :BIB.GLAS.010597-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 241.
@@ -18139,7 +18195,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301870009161/canvas/13291283690009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010665-description-body-1.
 :BIB.GLAS.010665-description-body-1 a oa:TextualBody;
-    rdf:value "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671. The telegraph pole with a slanting support and the pale house with the hipped roof are also on the next photographs, taken from the same spot: BIB.GLAS.010666, BIB.GLAS.010667, BIB.GLAS.010668, BIB.GLAS.010669 and BIB.GLAS.010671. The street is not known."@en;
+    rdf:value "Funeral procession in a street with Western style houses. People in white, the color of mourning, walk with a banner, two children in white are carried on the shoulders. The same procession is on BIB.GLAS.010666 to BIB.GLAS.010671. The telegraph pole with a slanting support and the pale house with the hipped roof are also on the next photographs, taken from the same spot: BIB.GLAS.010666, BIB.GLAS.010667, BIB.GLAS.010668, BIB.GLAS.010669 and BIB.GLAS.010671. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010665-text-1 a oa:Annotation;
@@ -18183,7 +18239,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/canvas/13292239010009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010666-description-body-1.
 :BIB.GLAS.010666-description-body-1 a oa:TextualBody;
-    rdf:value "Funeral procession in a street with Western style houses, the same as on BIB.GLAS.010665. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is not known."@en;
+    rdf:value "Funeral procession in a street with Western style houses, the same as on BIB.GLAS.010665. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010667 a schema:VisualArtwork;
@@ -18212,7 +18268,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291376040009161/canvas/13291375940009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010667-description-body-1.
 :BIB.GLAS.010667-description-body-1 a oa:TextualBody;
-    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is not known."@en;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010668 a schema:VisualArtwork;
@@ -18226,7 +18282,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/canvas/13292018800009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292018900009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915.
+    dcterms:relation :BIB.FOT.006157, :BIB.GLAS.010597, :BIB.FOT.006124, :BIB.GLAS.010670, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006125, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010669, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915.
 :BIB.GLAS.010668-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 472.
@@ -18241,7 +18297,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292018900009161/canvas/13292018800009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010668-description-body-1.
 :BIB.GLAS.010668-description-body-1 a oa:TextualBody;
-    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow. Taken from the same spot as BIB.GLAS.010665. At the right edge the house with the veranda begins that is on BIB.GLAS.010670, where the camera is turned to the right. The street is not known."@en;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Bearers in white caps carry a small tower with two roofs. People in white, the color of mourning, walk beside it, and people in long dark robes follow. Taken from the same spot as BIB.GLAS.010665. At the right edge the house with the veranda begins that is on BIB.GLAS.010670, where the camera is turned to the right. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010669 a schema:VisualArtwork;
@@ -18270,7 +18326,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292402950009161/canvas/13292418920009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010669-description-body-1.
 :BIB.GLAS.010669-description-body-1 a oa:TextualBody;
-    rdf:value "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is not known."@en;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. People in wide embroidered robes, probably Daoist priests, walk in front of a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010670 a schema:VisualArtwork;
@@ -18284,7 +18340,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/canvas/13292099680009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292111850009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.FOT.006118, :BIB.GLAS.010882.
+    dcterms:relation :BIB.FOT.006157, :BIB.GLAS.010597, :BIB.FOT.006117, :BIB.GLAS.010668, :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006125, :BIB.FOT.006108, :BIB.FOT.006128, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010669, :BIB.GLAS.010671, :BIB.GLAS.010672, :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.FOT.006118, :BIB.GLAS.010882.
 :BIB.GLAS.010670-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 474.
@@ -18299,7 +18355,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292111850009161/canvas/13292099680009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010670-description-body-1.
 :BIB.GLAS.010670-description-body-1 a oa:TextualBody;
-    rdf:value "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along. Taken from about the same spot as BIB.GLAS.010668, with the camera turned to the right: the house with the veranda and the white wall at the right edge of that photograph continue here. The street is not known."@en;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Buddhist monks with shaved heads, in robes draped over one shoulder, follow a small tower with two roofs and a large umbrella past houses with verandas. A dog walks along. Taken from about the same spot as BIB.GLAS.010668, with the camera turned to the right: the house with the veranda and the white wall at the right edge of that photograph continue here. The houses look like those on BIB.GLAS.010597, the office of the railway in the French concession, seen from the other end."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010671 a schema:VisualArtwork;
@@ -18328,7 +18384,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292554880009161/canvas/13292554820009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010671-description-body-1.
 :BIB.GLAS.010671-description-body-1 a oa:TextualBody;
-    rdf:value "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is not known."@en;
+    rdf:value "The same funeral procession as on BIB.GLAS.010665. Many bearers in white caps carry the bier with the coffin. It hangs under a beam that ends in a carved dragon's head, and is covered with a cloth full of the character for long life. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010671-text-1 a oa:Annotation;
