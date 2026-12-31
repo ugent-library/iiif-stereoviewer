@@ -121,7 +121,7 @@
     schema:longitude 114.299.
 :place-dazhimen-station-hankou-wuhan a schema:Place;
     schema:name "Dazhimen station, Hankou (Wuhan)"@en;
-    schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The building with four towers that still stands replaced it in 1917."@en;
+    schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints the second as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."@en;
     schema:geo :place-dazhimen-station-hankou-wuhan-point;
     schema:sameAs <http://www.wikidata.org/entity/Q10935672>;
     rdfs:seeAlso <https://en.wikipedia.org/wiki/Dazhimen_railway_station>, <https://www.sohu.com/a/121393684_556544>, <https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg>.
@@ -1033,7 +1033,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293105770009161/canvas/13293117820009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293105770009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006071.
+    dcterms:relation :BIB.GLAS.010695, :BIB.FOT.006071.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293105770009161/canvas/13293117820009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2922;
     schema:height 1452;
@@ -1045,9 +1045,24 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293105770009161/canvas/13293117820009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006044-description-body-1.
 :BIB.FOT.006044-description-body-1 a oa:TextualBody;
-    rdf:value "Food sellers with portable kitchens and tables beside a train at a station, on a winter day. A person in a white jacket with a dark cloud pattern, probably a uniform, stands among them. A row of characters and two larger ones below it are on the back of the jacket, but they are too small to read. The sign on the carriage gives the class, as on BIB.GLAS.010694, but which class is not readable. The station is unknown."@en;
+    rdf:value "Food sellers with portable kitchens and tables beside a train at a station, on a winter day. A person in a white jacket with a dark cloud pattern, probably a uniform, stands among them. A row of about six characters and two larger ones below it are on the back of the jacket, but they are too small to read. The building is of the same type as Huayuan station on BIB.GLAS.010695, so this is probably a small station on the line from Beijing to Hankou. Which one is not known."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.FOT.006044-text-1 a oa:Annotation;
+    rdfs:label "Sign on the carriage, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293105770009161/canvas/13293117820009161?iiifVersion=3#xywh=1034,661,38,26>;
+    oa:hasBody :BIB.FOT.006044-text-1-body-1, :BIB.FOT.006044-text-1-body-2.
+:BIB.FOT.006044-text-1-body-1 a oa:TextualBody;
+    rdf:value "[頭]等客座 … CLASSE"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006044-text-1-body-2 a oa:TextualBody;
+    rdf:value "First class, perhaps second class. Read by comparing the shapes with the signs on BIB.GLAS.010694"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293105770009161/canvas/13293117820009161?iiifVersion=3#xywh=1034,661,38,26> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293105770009161/canvas/13293117820009161?iiifVersion=3>.
 :photograph-BIB.FOT.006045 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1127,7 +1142,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006047-description-body-1.
 :BIB.FOT.006047-description-body-1 a oa:TextualBody;
-    rdf:value "Dozens of rickshaws wait in front of a brick building of the Chinese railway company, probably the first Dazhimen station in Hankou. It is the same building as on BIB.GLAS.010596. In front walks someone with an umbrella and others with baskets."@en;
+    rdf:value "Dozens of rickshaws wait in front of a brick building of the Chinese railway company, probably the first Dazhimen station in Hankou. It is the same building as on BIB.GLAS.010596. The book A Belgian Passage to China (2020, p. 231) shows this photograph as the railway station of the city of Hankow. In front walks someone with an umbrella and others with baskets."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006047-text-1 a oa:Annotation;
@@ -1527,7 +1542,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290960980009161/canvas/13290960930009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290960980009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006095, :BIB.FOT.006057, :BIB.FOT.006164, :BIB.FOT.006213, :BIB.GLAS.010868.
+    dcterms:relation :BIB.GLAS.010660, :BIB.FOT.006095, :BIB.FOT.006057, :BIB.FOT.006164, :BIB.FOT.006213, :BIB.GLAS.010868.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290960980009161/canvas/13290960930009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2938;
     schema:height 1432;
@@ -1539,7 +1554,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290960980009161/canvas/13290960930009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006058-description-body-1.
 :BIB.FOT.006058-description-body-1 a oa:TextualBody;
-    rdf:value "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword."@en;
+    rdf:value "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword. Probably the same unit is on BIB.GLAS.010660."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006059 a schema:Photograph;
@@ -17970,7 +17985,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291209150009161/canvas/13291209030009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010658-description-body-1.
 :BIB.GLAS.010658-description-body-1 a oa:TextualBody;
-    rdf:value "Porters with baskets on carrying poles walk along a railway track. At the right a simple eating house of wood and mats, with signs for wine, pastries and small dishes. A fourth sign is hidden behind the lamp."@en;
+    rdf:value "Porters with baskets on carrying poles walk along a railway track. At the right a simple eating house of wood and mats, with signs for wine, pastries and small dishes. A fourth sign is hidden behind the lamp. Perhaps at the edge of Hankou."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010658-text-1 a oa:Annotation;
@@ -18029,7 +18044,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292129390009161/canvas/13292117760009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292129390009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006095.
+    dcterms:relation :BIB.GLAS.010660, :BIB.FOT.006095.
 :BIB.GLAS.010659-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 463.
@@ -18044,7 +18059,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292129390009161/canvas/13292117760009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010659-description-body-1.
 :BIB.GLAS.010659-description-body-1 a oa:TextualBody;
-    rdf:value "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword."@en;
+    rdf:value "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword. Probably the same unit is on BIB.GLAS.010660."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010660 a schema:VisualArtwork;
@@ -18058,7 +18073,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291940050009161/canvas/13291939960009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291940050009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006213, :BIB.FOT.006058.
+    dcterms:relation :BIB.GLAS.010659, :BIB.FOT.006058, :BIB.FOT.006213.
 :BIB.GLAS.010660-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 464.
@@ -18073,7 +18088,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291940050009161/canvas/13291939960009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010660-description-body-1.
 :BIB.GLAS.010660-description-body-1 a oa:TextualBody;
-    rdf:value "Soldiers in dark uniforms and white leggings march across a field with rifles on the shoulder."@en;
+    rdf:value "Soldiers in dark uniforms and white leggings march across a field with rifles on the shoulder. Probably the same unit is on BIB.GLAS.010659."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010661 a schema:Photograph;
@@ -19157,7 +19172,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292290060009161/canvas/13292279160009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292290060009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006046, :BIB.GLAS.010823, :BIB.FOT.006049, :BIB.GLAS.010824.
+    dcterms:relation :BIB.FOT.006044, :BIB.FOT.006046, :BIB.GLAS.010823, :BIB.FOT.006049, :BIB.GLAS.010824.
 :BIB.GLAS.010695-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 507.
@@ -19417,7 +19432,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/canvas/13291405220009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010701-description-body-1.
 :BIB.GLAS.010701-description-body-1 a oa:TextualBody;
-    rdf:value "Mania Spruyt, the wife of Adolphe Spruyt, in a white dress and a large hat in front of a brick wall. Named in the book A Belgian Passage to China (2020), which shows this photograph."@en;
+    rdf:value "Mania Spruyt, the wife of Adolphe Spruyt, in a white dress and a large hat in front of a brick wall. Named in the book A Belgian Passage to China (2020, p. 110), which shows this photograph."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010702 a schema:VisualArtwork;

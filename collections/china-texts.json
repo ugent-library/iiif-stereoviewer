@@ -3,10 +3,23 @@
   "description": "Four Chinese people with a large camera on a tripod, on a sandbank beside the railway bridge over the Yellow River. One holds an umbrella above the camera, another bends over a case with equipment. They are probably the assistants of the photographer. BIB.GLAS.010760 shows the same bridge."
  },
  "BIB.FOT.006044": {
-  "description": "Food sellers with portable kitchens and tables beside a train at a station, on a winter day. A person in a white jacket with a dark cloud pattern, probably a uniform, stands among them. A row of characters and two larger ones below it are on the back of the jacket, but they are too small to read. The sign on the carriage gives the class, as on BIB.GLAS.010694, but which class is not readable. The station is unknown."
+  "description": "Food sellers with portable kitchens and tables beside a train at a station, on a winter day. A person in a white jacket with a dark cloud pattern, probably a uniform, stands among them. A row of about six characters and two larger ones below it are on the back of the jacket, but they are too small to read. The building is of the same type as Huayuan station on BIB.GLAS.010695, so this is probably a small station on the line from Beijing to Hankou. Which one is not known.",
+  "texts": [
+   {
+    "place": "Sign on the carriage, right to left (uncertain)",
+    "text": "[頭]等客座 … CLASSE",
+    "meaning": "First class, perhaps second class. Read by comparing the shapes with the signs on BIB.GLAS.010694",
+    "region": [
+     35.4,
+     45.5,
+     1.3,
+     1.8
+    ]
+   }
+  ]
  },
  "BIB.FOT.006047": {
-  "description": "Dozens of rickshaws wait in front of a brick building of the Chinese railway company, probably the first Dazhimen station in Hankou. It is the same building as on BIB.GLAS.010596. In front walks someone with an umbrella and others with baskets.",
+  "description": "Dozens of rickshaws wait in front of a brick building of the Chinese railway company, probably the first Dazhimen station in Hankou. It is the same building as on BIB.GLAS.010596. The book A Belgian Passage to China (2020, p. 231) shows this photograph as the railway station of the city of Hankow. In front walks someone with an umbrella and others with baskets.",
   "texts": [
    {
     "place": "Sign on the roof, French",
@@ -117,7 +130,7 @@
   "description": "Soldiers in dark uniforms and white leggings march across a field with rifles on the shoulder."
  },
  "BIB.FOT.006058": {
-  "description": "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword."
+  "description": "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword. Probably the same unit is on BIB.GLAS.010660."
  },
  "BIB.FOT.006061": {
   "description": "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. This is Charles Bernard, a Belgian pharmacist who opened the first European pharmacy in Hankou (A Belgian Passage to China, p. 102 and 105). The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063 and BIB.FOT.006068. The one at the left is perhaps Philippe Spruyt. The man at the right, with the stick, would then be Charles Bernard. The four characters on the board above the middle relief and the couplet beside it are not readable."
@@ -3705,7 +3718,7 @@
   ]
  },
  "BIB.GLAS.010658": {
-  "description": "Porters with baskets on carrying poles walk along a railway track. At the right a simple eating house of wood and mats, with signs for wine, pastries and small dishes. A fourth sign is hidden behind the lamp.",
+  "description": "Porters with baskets on carrying poles walk along a railway track. At the right a simple eating house of wood and mats, with signs for wine, pastries and small dishes. A fourth sign is hidden behind the lamp. Perhaps at the edge of Hankou.",
   "texts": [
    {
     "place": "White sign, right",
@@ -3743,10 +3756,10 @@
   ]
  },
  "BIB.GLAS.010659": {
-  "description": "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword."
+  "description": "Line of soldiers with rifles beside a railway. An officer in a fur hat walks in front, with braided shoulder straps, high boots and a sword. Probably the same unit is on BIB.GLAS.010660."
  },
  "BIB.GLAS.010660": {
-  "description": "Soldiers in dark uniforms and white leggings march across a field with rifles on the shoulder."
+  "description": "Soldiers in dark uniforms and white leggings march across a field with rifles on the shoulder. Probably the same unit is on BIB.GLAS.010659."
  },
  "BIB.GLAS.010661": {
   "description": "Young girl in a white dress and a sun hat on a donkey with a string of bells, a person in a white jacket stands behind it. The girl is perhaps Nadine, the daughter of Adolphe Spruyt, who lived in China with her parents from 1905."
@@ -4005,7 +4018,7 @@
   ]
  },
  "BIB.GLAS.010701": {
-  "description": "Mania Spruyt, the wife of Adolphe Spruyt, in a white dress and a large hat in front of a brick wall. Named in the book A Belgian Passage to China (2020), which shows this photograph."
+  "description": "Mania Spruyt, the wife of Adolphe Spruyt, in a white dress and a large hat in front of a brick wall. Named in the book A Belgian Passage to China (2020, p. 110), which shows this photograph."
  },
  "BIB.GLAS.010702": {
   "description": "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."
