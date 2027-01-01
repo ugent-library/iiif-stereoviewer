@@ -11000,7 +11000,7 @@
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006328-text-4-body-2 a oa:TextualBody;
-    rdf:value "Once you arrive here, it is the border of yin and yang (last character partly hidden)"@en;
+    rdf:value "Once you arrive here, it is the border of yin and yang. The last character, 限, is hidden here, see BIB.GLAS.010105"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=2194,578,20,145> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>.
@@ -11041,11 +11041,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=1846,583,11,108>;
     oa:hasBody :BIB.FOT.006328-text-7-body-1, :BIB.FOT.006328-text-7-body-2.
 :BIB.FOT.006328-text-7-body-1 a oa:TextualBody;
-    rdf:value "那件事[你單莫行]"@zh-hant;
+    rdf:value "那件事[你且]莫行"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006328-text-7-body-2 a oa:TextualBody;
-    rdf:value "About: that matter, you alone must not do it. The last four characters are uncertain"@en;
+    rdf:value "That deed, you had better not do it. Clearer on BIB.GLAS.010105"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=1846,583,11,108> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>.
@@ -15635,7 +15635,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293431940009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Handgeschreven notitie op afbeelding : \"Entrée du temple de l'enfer\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
-    dcterms:relation :BIB.GLAS.010858, :BIB.FOT.006328, :BIB.FOT.006065, :BIB.GLAS.010649, :BIB.GLAS.010528, :BIB.GLAS.010747.
+    dcterms:relation :BIB.GLAS.010628, :BIB.GLAS.010629, :BIB.GLAS.010630, :BIB.GLAS.010631, :BIB.GLAS.010632, :BIB.GLAS.010633, :BIB.GLAS.010634, :BIB.GLAS.010635, :BIB.GLAS.010858, :BIB.FOT.006328, :BIB.FOT.006065, :BIB.GLAS.010649, :BIB.GLAS.010528, :BIB.GLAS.010747.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6746;
     schema:height 2720;
@@ -15661,9 +15661,144 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010105-description-body-1.
 :BIB.GLAS.010105-description-body-1 a oa:TextualBody;
-    rdf:value "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328."@en;
+    rdf:value "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328. The scenes of the Chinese hell on BIB.GLAS.010628 to BIB.GLAS.010635 are probably from this temple."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.GLAS.010105-text-1 a oa:Annotation;
+    rdfs:label "Board, middle, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=5351,786,466,218>;
+    oa:hasBody :BIB.GLAS.010105-text-1-body-1, :BIB.GLAS.010105-text-1-body-2.
+:BIB.GLAS.010105-text-1-body-1 a oa:TextualBody;
+    rdf:value "東嶽天齊行宮"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010105-text-1-body-2 a oa:TextualBody;
+    rdf:value "Temporary palace of the Eastern Peak, Equal to Heaven"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=5351,786,466,218> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>.
+:BIB.GLAS.010105-text-2 a oa:Annotation;
+    rdfs:label "Board, left, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=4837,740,473,228>;
+    oa:hasBody :BIB.GLAS.010105-text-2-body-1, :BIB.GLAS.010105-text-2-body-2.
+:BIB.GLAS.010105-text-2-body-1 a oa:TextualBody;
+    rdf:value "功高無量"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010105-text-2-body-2 a oa:TextualBody;
+    rdf:value "Merit high beyond measure"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=4837,740,473,228> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>.
+:BIB.GLAS.010105-text-3 a oa:Annotation;
+    rdfs:label "Board, right, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=5812,891,349,165>;
+    oa:hasBody :BIB.GLAS.010105-text-3-body-1, :BIB.GLAS.010105-text-3-body-2.
+:BIB.GLAS.010105-text-3-body-1 a oa:TextualBody;
+    rdf:value "福與天齊"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010105-text-3-body-2 a oa:TextualBody;
+    rdf:value "Blessings equal to Heaven"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=5812,891,349,165> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>.
+:BIB.GLAS.010105-text-4 a oa:Annotation;
+    rdfs:label "Couplet, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=5757,1007,53,463>;
+    oa:hasBody :BIB.GLAS.010105-text-4-body-1, :BIB.GLAS.010105-text-4-body-2.
+:BIB.GLAS.010105-text-4-body-1 a oa:TextualBody;
+    rdf:value "到這裏即是陰陽界限"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010105-text-4-body-2 a oa:TextualBody;
+    rdf:value "Once you arrive here, it is the border of yin and yang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=5757,1007,53,463> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>.
+:BIB.GLAS.010105-text-5 a oa:Annotation;
+    rdfs:label "Couplet, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=5261,953,49,517>;
+    oa:hasBody :BIB.GLAS.010105-text-5-body-1, :BIB.GLAS.010105-text-5-body-2.
+:BIB.GLAS.010105-text-5-body-1 a oa:TextualBody;
+    rdf:value "向那個逃脫善惡機關"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010105-text-5-body-2 a oa:TextualBody;
+    rdf:value "To whom could you turn to escape the workings of good and evil?"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=5261,953,49,517> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>.
+:BIB.GLAS.010105-text-6 a oa:Annotation;
+    rdfs:label "Narrow strip, right door"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=6079,1128,35,233>;
+    oa:hasBody :BIB.GLAS.010105-text-6-body-1, :BIB.GLAS.010105-text-6-body-2.
+:BIB.GLAS.010105-text-6-body-1 a oa:TextualBody;
+    rdf:value "這條路誰人不走"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010105-text-6-body-2 a oa:TextualBody;
+    rdf:value "This road, who does not walk it?"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=6079,1128,35,233> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>.
+:BIB.GLAS.010105-text-7 a oa:Annotation;
+    rdfs:label "Narrow strip, left door, partly hidden"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=4821,1019,38,294>;
+    oa:hasBody :BIB.GLAS.010105-text-7-body-1, :BIB.GLAS.010105-text-7-body-2.
+:BIB.GLAS.010105-text-7-body-1 a oa:TextualBody;
+    rdf:value "那件事[你且]莫行"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010105-text-7-body-2 a oa:TextualBody;
+    rdf:value "That deed, you had better not do it"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=4821,1019,38,294> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>.
+:BIB.GLAS.010105-text-8 a oa:Annotation;
+    rdfs:label "Pillar, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=4361,968,64,454>;
+    oa:hasBody :BIB.GLAS.010105-text-8-body-1, :BIB.GLAS.010105-text-8-body-2.
+:BIB.GLAS.010105-text-8-body-1 a oa:TextualBody;
+    rdf:value "吾察爾彰善癉惡輪廻上可見報施來"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010105-text-8-body-2 a oa:TextualBody;
+    rdf:value "I watch you, honor the good and punish the evil; on the wheel of rebirth one sees the reward come"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=4361,968,64,454> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>.
+:BIB.GLAS.010105-text-9 a oa:Annotation;
+    rdfs:label "Pillar, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=6377,1157,42,327>;
+    oa:hasBody :BIB.GLAS.010105-text-9-body-1, :BIB.GLAS.010105-text-9-body-2.
+:BIB.GLAS.010105-text-9-body-1 a oa:TextualBody;
+    rdf:value "…"@und;
+    dcterms:language "und";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010105-text-9-body-2 a oa:TextualBody;
+    rdf:value "The other half of this couplet, not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=6377,1157,42,327> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010108 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -18367,7 +18502,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292899910009161/canvas/13292899860009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292899910009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010632, :BIB.GLAS.010629, :BIB.FOT.006319, :BIB.GLAS.010633, :BIB.GLAS.010634, :BIB.GLAS.010630.
+    dcterms:relation :BIB.GLAS.010105, :BIB.GLAS.010629, :BIB.GLAS.010630, :BIB.GLAS.010631, :BIB.GLAS.010632, :BIB.GLAS.010633, :BIB.GLAS.010634, :BIB.GLAS.010635, :BIB.FOT.006319.
 :BIB.GLAS.010628-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 272.
@@ -18464,8 +18599,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010629;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
+:photograph-BIB.GLAS.010629-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010629;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :guess.
 :BIB.GLAS.010629 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010629";
     schema:identifier "BIB.GLAS.010629", "archive.ugent.be:9EF05CF6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794225", :BIB.GLAS.010629-number;
@@ -18477,7 +18619,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293363000009161/canvas/13293372660009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293363000009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010634, :BIB.GLAS.010630, :BIB.GLAS.010631, :BIB.GLAS.010633, :BIB.GLAS.010628, :BIB.GLAS.010632.
+    dcterms:relation :BIB.GLAS.010105, :BIB.GLAS.010628, :BIB.GLAS.010630, :BIB.GLAS.010631, :BIB.GLAS.010632, :BIB.GLAS.010633, :BIB.GLAS.010634, :BIB.GLAS.010635.
 :BIB.GLAS.010629-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 273.
@@ -18499,8 +18641,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010630;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
+:photograph-BIB.GLAS.010630-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010630;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :guess.
 :BIB.GLAS.010630 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010630";
     schema:identifier "BIB.GLAS.010630", "archive.ugent.be:A123B1A8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794226", :BIB.GLAS.010630-number;
@@ -18512,7 +18661,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291495670009161/canvas/13291495560009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291495670009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010633, :BIB.GLAS.010629, :BIB.GLAS.010634, :BIB.GLAS.010631, :BIB.GLAS.010632, :BIB.FOT.006315.
+    dcterms:relation :BIB.GLAS.010105, :BIB.GLAS.010628, :BIB.GLAS.010629, :BIB.GLAS.010631, :BIB.GLAS.010632, :BIB.GLAS.010633, :BIB.GLAS.010634, :BIB.GLAS.010635, :BIB.FOT.006315.
 :BIB.GLAS.010630-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 274.
@@ -18569,7 +18718,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292468300009161/canvas/13292468220009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292468300009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010634, :BIB.GLAS.010629, :BIB.GLAS.010630, :BIB.GLAS.010633, :BIB.GLAS.010632, :BIB.FOT.006315.
+    dcterms:relation :BIB.GLAS.010105, :BIB.GLAS.010628, :BIB.GLAS.010629, :BIB.GLAS.010630, :BIB.GLAS.010632, :BIB.GLAS.010633, :BIB.GLAS.010634, :BIB.GLAS.010635, :BIB.FOT.006315.
 :BIB.GLAS.010631-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 275.
@@ -18613,7 +18762,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291621670009161/canvas/13291602890009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291621670009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010633, :BIB.FOT.006319, :BIB.GLAS.010630, :BIB.GLAS.010631, :BIB.GLAS.010628.
+    dcterms:relation :BIB.GLAS.010105, :BIB.GLAS.010628, :BIB.GLAS.010629, :BIB.GLAS.010630, :BIB.GLAS.010631, :BIB.GLAS.010633, :BIB.GLAS.010634, :BIB.GLAS.010635, :BIB.FOT.006319.
 :BIB.GLAS.010632-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 276.
@@ -18657,7 +18806,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292902680009161/canvas/13292916930009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292902680009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010632, :BIB.GLAS.010630, :BIB.GLAS.010634, :BIB.GLAS.010629, :BIB.GLAS.010631.
+    dcterms:relation :BIB.GLAS.010105, :BIB.GLAS.010628, :BIB.GLAS.010629, :BIB.GLAS.010630, :BIB.GLAS.010631, :BIB.GLAS.010632, :BIB.GLAS.010634, :BIB.GLAS.010635.
 :BIB.GLAS.010633-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 277.
@@ -18679,8 +18828,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010634;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
+:photograph-BIB.GLAS.010634-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010634;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :guess.
 :BIB.GLAS.010634 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010634";
     schema:identifier "BIB.GLAS.010634", "archive.ugent.be:A08DB194-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794230", :BIB.GLAS.010634-number;
@@ -18692,7 +18848,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293161890009161/canvas/13293150750009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293161890009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010629, :BIB.GLAS.010631, :BIB.GLAS.010630, :BIB.GLAS.010633, :BIB.GLAS.010632, :BIB.FOT.006315.
+    dcterms:relation :BIB.GLAS.010105, :BIB.GLAS.010628, :BIB.GLAS.010629, :BIB.GLAS.010630, :BIB.GLAS.010631, :BIB.GLAS.010632, :BIB.GLAS.010633, :BIB.GLAS.010635, :BIB.FOT.006315.
 :BIB.GLAS.010634-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 278.
@@ -18714,8 +18870,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010635;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
+:photograph-BIB.GLAS.010635-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010635;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :guess.
 :BIB.GLAS.010635 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010635";
     schema:identifier "BIB.GLAS.010635", "archive.ugent.be:A0BF849E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794231", :BIB.GLAS.010635-number;
@@ -18726,7 +18889,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290874400009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290874400009161/canvas/13290887990009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290874400009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010105, :BIB.GLAS.010628, :BIB.GLAS.010629, :BIB.GLAS.010630, :BIB.GLAS.010631, :BIB.GLAS.010632, :BIB.GLAS.010633, :BIB.GLAS.010634.
 :BIB.GLAS.010635-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 281.
@@ -27151,7 +27315,7 @@
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.GLAS.010858-text-4-body-2 a oa:TextualBody;
-    rdf:value "Once you arrive here, it is the border of yin and yang (last character partly hidden)"@en;
+    rdf:value "Once you arrive here, it is the border of yin and yang. The last character, 限, is hidden here, see BIB.GLAS.010105"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291471870009161/canvas/13291458800009161?iiifVersion=3#xywh=5346,796,54,390> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291471870009161/canvas/13291458800009161?iiifVersion=3>.
@@ -27192,11 +27356,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291471870009161/canvas/13291458800009161?iiifVersion=3#xywh=6308,808,30,290>;
     oa:hasBody :BIB.GLAS.010858-text-7-body-1, :BIB.GLAS.010858-text-7-body-2.
 :BIB.GLAS.010858-text-7-body-1 a oa:TextualBody;
-    rdf:value "那件事[你單莫行]"@zh-hant;
+    rdf:value "那件事[你且]莫行"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.GLAS.010858-text-7-body-2 a oa:TextualBody;
-    rdf:value "About: that matter, you alone must not do it. The last four characters are uncertain"@en;
+    rdf:value "That deed, you had better not do it. Clearer on BIB.GLAS.010105"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291471870009161/canvas/13291458800009161?iiifVersion=3#xywh=6308,808,30,290> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291471870009161/canvas/13291458800009161?iiifVersion=3>.

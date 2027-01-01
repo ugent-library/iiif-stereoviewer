@@ -838,7 +838,11 @@
    "BIB.GLAS.010632",
    "BIB.FOT.006319",
    "BIB.GLAS.010633",
-   "BIB.GLAS.010105"
+   "BIB.GLAS.010105",
+   "BIB.GLAS.010629",
+   "BIB.GLAS.010630",
+   "BIB.GLAS.010634",
+   "BIB.GLAS.010635"
   ],
   "links": [
    {
@@ -866,7 +870,11 @@
     "BIB.FOT.006315",
     "BIB.GLAS.010632",
     "BIB.FOT.006319",
-    "BIB.GLAS.010633"
+    "BIB.GLAS.010633",
+    "BIB.GLAS.010629",
+    "BIB.GLAS.010630",
+    "BIB.GLAS.010634",
+    "BIB.GLAS.010635"
    ]
   }
  },
