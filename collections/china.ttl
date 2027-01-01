@@ -45,11 +45,13 @@
 <http://www.wikidata.org/entity/Q2513821> rdfs:label "Funeral"@en.
 <http://www.wikidata.org/entity/Q1069772> rdfs:label "Guardian lions"@en.
 <http://www.wikidata.org/entity/Q3008463> rdfs:label "Handcar"@en.
+<http://www.wikidata.org/entity/Q17507561> rdfs:label "HMS Thistle"@en.
 <http://www.wikidata.org/entity/Q205011> rdfs:label "Junk"@en.
 <http://www.wikidata.org/entity/Q711275> rdfs:label "Kui Xing, god of examinations"@en.
 <http://www.wikidata.org/entity/Q458581> rdfs:label "Lorcha"@en.
 <http://www.wikidata.org/entity/Q716488> rdfs:label "Mandarin square"@en.
 <http://www.wikidata.org/entity/Q681188> rdfs:label "Memorial arch"@en.
+<http://www.wikidata.org/entity/Q1187105> rdfs:label "Nisshin Kisen"@en.
 <http://www.wikidata.org/entity/Q737994> rdfs:label "Opera"@en.
 <http://www.wikidata.org/entity/Q46452> rdfs:label "Opium"@en.
 <http://www.wikidata.org/entity/Q2630552> rdfs:label "Paper offerings"@en.
@@ -14905,7 +14907,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010053.
+    schema:workExample :BIB.GLAS.010053;
+    schema:about <http://www.wikidata.org/entity/Q17507561>.
+:photograph-BIB.GLAS.010053-Q17507561 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010053;
+    oa:hasBody <http://www.wikidata.org/entity/Q17507561>;
+    :certainty :guess.
 :BIB.GLAS.010053 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010053";
     schema:identifier "BIB.GLAS.010053", "archive.ugent.be:41729FDA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793649";
@@ -14943,7 +14952,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291210210009161/canvas/13291210180009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010053-description-body-1.
 :BIB.GLAS.010053-description-body-1 a oa:TextualBody;
-    rdf:value "White gunboat with two masts and a funnel, at anchor on a wide river."@en;
+    rdf:value "White gunboat with two masts and a funnel, at anchor on a wide river. The handwritten note calls it English. It is a ship of the Bramble class, of which only four were built, and probably HMS Thistle: in 1909 she was the one of them that was permanently on the Yangtze."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010054 a schema:Photograph;
@@ -15557,7 +15566,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010102.
+    schema:workExample :BIB.GLAS.010102;
+    schema:about <http://www.wikidata.org/entity/Q1187105>.
 :BIB.GLAS.010102 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010102";
     schema:identifier "BIB.GLAS.010102", "archive.ugent.be:4B2E2850-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793698";
@@ -15880,7 +15890,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:workExample :BIB.GLAS.010113.
+    schema:workExample :BIB.GLAS.010113;
+    schema:about <http://www.wikidata.org/entity/Q1187105>.
 :BIB.GLAS.010113 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010113";
     schema:identifier "BIB.GLAS.010113", "archive.ugent.be:4C1F7BF6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793709";

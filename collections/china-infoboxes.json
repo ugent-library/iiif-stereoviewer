@@ -795,6 +795,28 @@
    }
   ]
  },
+ "Q17507561": {
+  "id": "Q17507561",
+  "name": "HMS Thistle",
+  "chinese": "",
+  "text": "British gunboat of the Bramble class, launched in 1899. In 1909 she was one of the eight British gunboats that were permanently on the Yangtze. Her sisters Bramble and Britomart came there now and then.",
+  "articles": [
+   {
+    "language": "English",
+    "url": "https://en.wikipedia.org/wiki/HMS_Thistle_(1899)"
+   }
+  ],
+  "photo": {
+   "file": "china-commons/Q17507561.jpg",
+   "width": 500,
+   "height": 375,
+   "page": "https://commons.wikimedia.org/wiki/File:HMS_Thistle,_1st_Class_Gunboat_at_the_China_Station_1910_-_1912_Q114767.jpg",
+   "year": "1910",
+   "by": "",
+   "license": "Public domain",
+   "licenseUrl": ""
+  }
+ },
  "Q205011": {
   "id": "Q205011",
   "name": "junk",
@@ -902,6 +924,18 @@
    {
     "language": "Chinese",
     "url": "https://zh.wikipedia.org/wiki/%E7%89%8C%E5%9D%8A"
+   }
+  ]
+ },
+ "Q1187105": {
+  "id": "Q1187105",
+  "name": "",
+  "chinese": "日清汽船株式会社",
+  "text": "Japanese shipping company on the Yangtze, founded in March 1907 by a merger of the river services of four companies. Its mark was a dark funnel with four white bands. The Tayuen Maru was one of its steamers.",
+  "articles": [
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%B1%BD%E8%88%B9"
    }
   ]
  },
