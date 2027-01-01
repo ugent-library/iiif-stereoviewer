@@ -812,7 +812,7 @@
  },
  {
   "name": "Temple of the Eastern Peak, Wuhan",
-  "note": "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple.",
+  "note": "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here.",
   "point": [
    114.31,
    30.55
@@ -832,17 +832,7 @@
    "BIB.FOT.006328",
    "BIB.FOT.006332",
    "BIB.GLAS.010648",
-   "BIB.GLAS.010628",
-   "BIB.GLAS.010631",
-   "BIB.FOT.006315",
-   "BIB.GLAS.010632",
-   "BIB.FOT.006319",
-   "BIB.GLAS.010633",
-   "BIB.GLAS.010105",
-   "BIB.GLAS.010629",
-   "BIB.GLAS.010630",
-   "BIB.GLAS.010634",
-   "BIB.GLAS.010635"
+   "BIB.GLAS.010105"
   ],
   "links": [
    {
@@ -863,18 +853,6 @@
     "BIB.GLAS.010860",
     "BIB.FOT.006318",
     "BIB.FOT.006332"
-   ],
-   "guess": [
-    "BIB.GLAS.010628",
-    "BIB.GLAS.010631",
-    "BIB.FOT.006315",
-    "BIB.GLAS.010632",
-    "BIB.FOT.006319",
-    "BIB.GLAS.010633",
-    "BIB.GLAS.010629",
-    "BIB.GLAS.010630",
-    "BIB.GLAS.010634",
-    "BIB.GLAS.010635"
    ]
   }
  },

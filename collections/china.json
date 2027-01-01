@@ -35499,55 +35499,7 @@
       }
      ]
     }
-   ],
-   "navPlace": {
-    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/manifest?iiifVersion=3#places",
-    "type": "FeatureCollection",
-    "features": [
-     {
-      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/manifest?iiifVersion=3#place",
-      "type": "Feature",
-      "properties": {
-       "label": {
-        "en": [
-         "Temple of the Eastern Peak, Wuhan"
-        ]
-       },
-       "area": "Wuchang",
-       "map": [
-        1110,
-        1260
-       ],
-       "within": 400,
-       "certainty": "guess",
-       "summary": {
-        "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
-        ]
-       },
-       "homepage": [
-        {
-         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
-         "type": "Text",
-         "label": {
-          "en": [
-           "Article on the book of these photographs (Chinese)"
-          ]
-         },
-         "format": "text/html"
-        }
-       ]
-      },
-      "geometry": {
-       "type": "Point",
-       "coordinates": [
-        114.31,
-        30.55
-       ]
-      }
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/manifest?iiifVersion=3",
@@ -35927,7 +35879,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here."
         ]
        },
        "homepage": [
@@ -36106,55 +36058,7 @@
       ]
      }
     }
-   ],
-   "navPlace": {
-    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291383790009161/manifest?iiifVersion=3#places",
-    "type": "FeatureCollection",
-    "features": [
-     {
-      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291383790009161/manifest?iiifVersion=3#place",
-      "type": "Feature",
-      "properties": {
-       "label": {
-        "en": [
-         "Temple of the Eastern Peak, Wuhan"
-        ]
-       },
-       "area": "Wuchang",
-       "map": [
-        1110,
-        1260
-       ],
-       "within": 400,
-       "certainty": "guess",
-       "summary": {
-        "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
-        ]
-       },
-       "homepage": [
-        {
-         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
-         "type": "Text",
-         "label": {
-          "en": [
-           "Article on the book of these photographs (Chinese)"
-          ]
-         },
-         "format": "text/html"
-        }
-       ]
-      },
-      "geometry": {
-       "type": "Point",
-       "coordinates": [
-        114.31,
-        30.55
-       ]
-      }
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292501870009161/manifest?iiifVersion=3",
@@ -37219,13 +37123,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "那件事[你且]莫行",
+         "value": "那件事[你…]莫行",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "That deed, you had better not do it. Clearer on BIB.GLAS.010105",
+         "value": "That deed ... do not do it. The fifth character is not readable. Clearer on BIB.GLAS.010105",
          "language": "en"
         }
        ],
@@ -37256,7 +37160,7 @@
        "certainty": "proven",
        "summary": {
         "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here."
         ]
        },
        "homepage": [
@@ -37712,7 +37616,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here."
         ]
        },
        "homepage": [
@@ -49303,7 +49207,7 @@
      },
      "value": {
       "en": [
-       "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328. The scenes of the Chinese hell on BIB.GLAS.010628 to BIB.GLAS.010635 are probably from this temple."
+       "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328. For scenes of the Chinese hell, probably photographed elsewhere, see BIB.GLAS.010628 to BIB.GLAS.010635."
       ]
      }
     }
@@ -49476,13 +49380,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "那件事[你且]莫行",
+         "value": "那件事[你…]莫行",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "That deed, you had better not do it",
+         "value": "That deed ... do not do it. The fifth character is not readable",
          "language": "en"
         }
        ],
@@ -49563,7 +49467,7 @@
        "certainty": "proven",
        "summary": {
         "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here."
         ]
        },
        "homepage": [
@@ -59148,7 +59052,7 @@
      },
      "value": {
       "en": [
-       "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the top sits a figure with a crown, probably the bodhisattva Dizang, with an old man and a monk with a staff beside him. Below are a judge at a table, officials, jailers and the dead. At the right is the mirror that shows the deeds of the dead."
+       "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the top sits a figure with a crown, probably the bodhisattva Dizang, with an old man and a monk with a staff beside him. Below are a judge at a table, officials, jailers and the dead. At the right is the mirror that shows the deeds of the dead. The wooden gallery, the louvered shutters and the garden pavilion look like those of a European house, where the figures were probably set up for the camera. The place is not known."
       ]
      }
     }
@@ -59285,55 +59189,7 @@
       }
      ]
     }
-   ],
-   "navPlace": {
-    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292899910009161/manifest?iiifVersion=3#places",
-    "type": "FeatureCollection",
-    "features": [
-     {
-      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292899910009161/manifest?iiifVersion=3#place",
-      "type": "Feature",
-      "properties": {
-       "label": {
-        "en": [
-         "Temple of the Eastern Peak, Wuhan"
-        ]
-       },
-       "area": "Wuchang",
-       "map": [
-        1110,
-        1260
-       ],
-       "within": 400,
-       "certainty": "guess",
-       "summary": {
-        "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
-        ]
-       },
-       "homepage": [
-        {
-         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
-         "type": "Text",
-         "label": {
-          "en": [
-           "Article on the book of these photographs (Chinese)"
-          ]
-         },
-         "format": "text/html"
-        }
-       ]
-      },
-      "geometry": {
-       "type": "Point",
-       "coordinates": [
-        114.31,
-        30.55
-       ]
-      }
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293363000009161/manifest?iiifVersion=3",
@@ -59504,55 +59360,7 @@
       ]
      }
     }
-   ],
-   "navPlace": {
-    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293363000009161/manifest?iiifVersion=3#places",
-    "type": "FeatureCollection",
-    "features": [
-     {
-      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293363000009161/manifest?iiifVersion=3#place",
-      "type": "Feature",
-      "properties": {
-       "label": {
-        "en": [
-         "Temple of the Eastern Peak, Wuhan"
-        ]
-       },
-       "area": "Wuchang",
-       "map": [
-        1110,
-        1260
-       ],
-       "within": 400,
-       "certainty": "guess",
-       "summary": {
-        "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
-        ]
-       },
-       "homepage": [
-        {
-         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
-         "type": "Text",
-         "label": {
-          "en": [
-           "Article on the book of these photographs (Chinese)"
-          ]
-         },
-         "format": "text/html"
-        }
-       ]
-      },
-      "geometry": {
-       "type": "Point",
-       "coordinates": [
-        114.31,
-        30.55
-       ]
-      }
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291495670009161/manifest?iiifVersion=3",
@@ -59766,55 +59574,7 @@
       }
      ]
     }
-   ],
-   "navPlace": {
-    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291495670009161/manifest?iiifVersion=3#places",
-    "type": "FeatureCollection",
-    "features": [
-     {
-      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291495670009161/manifest?iiifVersion=3#place",
-      "type": "Feature",
-      "properties": {
-       "label": {
-        "en": [
-         "Temple of the Eastern Peak, Wuhan"
-        ]
-       },
-       "area": "Wuchang",
-       "map": [
-        1110,
-        1260
-       ],
-       "within": 400,
-       "certainty": "guess",
-       "summary": {
-        "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
-        ]
-       },
-       "homepage": [
-        {
-         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
-         "type": "Text",
-         "label": {
-          "en": [
-           "Article on the book of these photographs (Chinese)"
-          ]
-         },
-         "format": "text/html"
-        }
-       ]
-      },
-      "geometry": {
-       "type": "Point",
-       "coordinates": [
-        114.31,
-        30.55
-       ]
-      }
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292468300009161/manifest?iiifVersion=3",
@@ -60043,55 +59803,7 @@
       }
      ]
     }
-   ],
-   "navPlace": {
-    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292468300009161/manifest?iiifVersion=3#places",
-    "type": "FeatureCollection",
-    "features": [
-     {
-      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292468300009161/manifest?iiifVersion=3#place",
-      "type": "Feature",
-      "properties": {
-       "label": {
-        "en": [
-         "Temple of the Eastern Peak, Wuhan"
-        ]
-       },
-       "area": "Wuchang",
-       "map": [
-        1110,
-        1260
-       ],
-       "within": 400,
-       "certainty": "guess",
-       "summary": {
-        "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
-        ]
-       },
-       "homepage": [
-        {
-         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
-         "type": "Text",
-         "label": {
-          "en": [
-           "Article on the book of these photographs (Chinese)"
-          ]
-         },
-         "format": "text/html"
-        }
-       ]
-      },
-      "geometry": {
-       "type": "Point",
-       "coordinates": [
-        114.31,
-        30.55
-       ]
-      }
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291621670009161/manifest?iiifVersion=3",
@@ -60330,55 +60042,7 @@
       }
      ]
     }
-   ],
-   "navPlace": {
-    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291621670009161/manifest?iiifVersion=3#places",
-    "type": "FeatureCollection",
-    "features": [
-     {
-      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291621670009161/manifest?iiifVersion=3#place",
-      "type": "Feature",
-      "properties": {
-       "label": {
-        "en": [
-         "Temple of the Eastern Peak, Wuhan"
-        ]
-       },
-       "area": "Wuchang",
-       "map": [
-        1110,
-        1260
-       ],
-       "within": 400,
-       "certainty": "guess",
-       "summary": {
-        "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
-        ]
-       },
-       "homepage": [
-        {
-         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
-         "type": "Text",
-         "label": {
-          "en": [
-           "Article on the book of these photographs (Chinese)"
-          ]
-         },
-         "format": "text/html"
-        }
-       ]
-      },
-      "geometry": {
-       "type": "Point",
-       "coordinates": [
-        114.31,
-        30.55
-       ]
-      }
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292902680009161/manifest?iiifVersion=3",
@@ -60574,55 +60238,7 @@
       ]
      }
     }
-   ],
-   "navPlace": {
-    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292902680009161/manifest?iiifVersion=3#places",
-    "type": "FeatureCollection",
-    "features": [
-     {
-      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292902680009161/manifest?iiifVersion=3#place",
-      "type": "Feature",
-      "properties": {
-       "label": {
-        "en": [
-         "Temple of the Eastern Peak, Wuhan"
-        ]
-       },
-       "area": "Wuchang",
-       "map": [
-        1110,
-        1260
-       ],
-       "within": 400,
-       "certainty": "guess",
-       "summary": {
-        "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
-        ]
-       },
-       "homepage": [
-        {
-         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
-         "type": "Text",
-         "label": {
-          "en": [
-           "Article on the book of these photographs (Chinese)"
-          ]
-         },
-         "format": "text/html"
-        }
-       ]
-      },
-      "geometry": {
-       "type": "Point",
-       "coordinates": [
-        114.31,
-        30.55
-       ]
-      }
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293161890009161/manifest?iiifVersion=3",
@@ -60803,55 +60419,7 @@
       ]
      }
     }
-   ],
-   "navPlace": {
-    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293161890009161/manifest?iiifVersion=3#places",
-    "type": "FeatureCollection",
-    "features": [
-     {
-      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293161890009161/manifest?iiifVersion=3#place",
-      "type": "Feature",
-      "properties": {
-       "label": {
-        "en": [
-         "Temple of the Eastern Peak, Wuhan"
-        ]
-       },
-       "area": "Wuchang",
-       "map": [
-        1110,
-        1260
-       ],
-       "within": 400,
-       "certainty": "guess",
-       "summary": {
-        "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
-        ]
-       },
-       "homepage": [
-        {
-         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
-         "type": "Text",
-         "label": {
-          "en": [
-           "Article on the book of these photographs (Chinese)"
-          ]
-         },
-         "format": "text/html"
-        }
-       ]
-      },
-      "geometry": {
-       "type": "Point",
-       "coordinates": [
-        114.31,
-        30.55
-       ]
-      }
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290874400009161/manifest?iiifVersion=3",
@@ -61055,55 +60623,7 @@
       }
      ]
     }
-   ],
-   "navPlace": {
-    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290874400009161/manifest?iiifVersion=3#places",
-    "type": "FeatureCollection",
-    "features": [
-     {
-      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290874400009161/manifest?iiifVersion=3#place",
-      "type": "Feature",
-      "properties": {
-       "label": {
-        "en": [
-         "Temple of the Eastern Peak, Wuhan"
-        ]
-       },
-       "area": "Wuchang",
-       "map": [
-        1110,
-        1260
-       ],
-       "within": 400,
-       "certainty": "guess",
-       "summary": {
-        "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
-        ]
-       },
-       "homepage": [
-        {
-         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
-         "type": "Text",
-         "label": {
-          "en": [
-           "Article on the book of these photographs (Chinese)"
-          ]
-         },
-         "format": "text/html"
-        }
-       ]
-      },
-      "geometry": {
-       "type": "Point",
-       "coordinates": [
-        114.31,
-        30.55
-       ]
-      }
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291532250009161/manifest?iiifVersion=3",
@@ -63048,7 +62568,7 @@
        "certainty": "proven",
        "summary": {
         "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here."
         ]
        },
        "homepage": [
@@ -63339,7 +62859,7 @@
        "certainty": "proven",
        "summary": {
         "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here."
         ]
        },
        "homepage": [
@@ -94702,13 +94222,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "那件事[你且]莫行",
+         "value": "那件事[你…]莫行",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "That deed, you had better not do it. Clearer on BIB.GLAS.010105",
+         "value": "That deed ... do not do it. The fifth character is not readable. Clearer on BIB.GLAS.010105",
          "language": "en"
         }
        ],
@@ -94739,7 +94259,7 @@
        "certainty": "proven",
        "summary": {
         "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here."
         ]
        },
        "homepage": [
@@ -94840,7 +94360,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here."
         ]
        },
        "homepage": [
@@ -94986,7 +94506,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."
+         "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here."
         ]
        },
        "homepage": [

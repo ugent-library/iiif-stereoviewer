@@ -265,7 +265,7 @@
     dwc:coordinateUncertaintyInMeters 400.
 :place-temple-of-the-eastern-peak-wuhan a schema:Place;
     schema:name "Temple of the Eastern Peak, Wuhan"@en;
-    schema:description "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here. The scenes of the Chinese hell are probably from this temple."@en;
+    schema:description "The name is above the door. The notes on the original plates call it the \"temple de l'Enfer\" (Temple of Hell) in Wuchang, the exact spot is not known here."@en;
     schema:geo :place-temple-of-the-eastern-peak-wuhan-point;
     rdfs:seeAlso <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>.
 :place-temple-of-the-eastern-peak-wuhan-point a schema:GeoCoordinates;
@@ -10422,15 +10422,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.FOT.006315, :BIB.GLAS.010632, :BIB.GLAS.010110;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
-:photograph-BIB.FOT.006315-place a oa:Annotation;
-    oa:motivatedBy oa:identifying;
-    dcterms:creator :reader;
-    oa:hasTarget :photograph-BIB.FOT.006315;
-    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
-    :certainty :guess.
 :BIB.FOT.006315 a schema:VisualArtwork;
     schema:name "BIB.FOT.006315";
     schema:identifier "BIB.FOT.006315", "archive.ugent.be:DF91EEEA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794666";
@@ -10627,15 +10620,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.FOT.006319, :BIB.GLAS.010633, :BIB.GLAS.010106;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
-:photograph-BIB.FOT.006319-place a oa:Annotation;
-    oa:motivatedBy oa:identifying;
-    dcterms:creator :reader;
-    oa:hasTarget :photograph-BIB.FOT.006319;
-    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
-    :certainty :guess.
 :BIB.FOT.006319 a schema:VisualArtwork;
     schema:name "BIB.FOT.006319";
     schema:identifier "BIB.FOT.006319", "archive.ugent.be:E6DFFFDE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794670";
@@ -11041,11 +11027,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=1846,583,11,108>;
     oa:hasBody :BIB.FOT.006328-text-7-body-1, :BIB.FOT.006328-text-7-body-2.
 :BIB.FOT.006328-text-7-body-1 a oa:TextualBody;
-    rdf:value "那件事[你且]莫行"@zh-hant;
+    rdf:value "那件事[你…]莫行"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006328-text-7-body-2 a oa:TextualBody;
-    rdf:value "That deed, you had better not do it. Clearer on BIB.GLAS.010105"@en;
+    rdf:value "That deed ... do not do it. The fifth character is not readable. Clearer on BIB.GLAS.010105"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3#xywh=1846,583,11,108> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>.
@@ -15661,7 +15647,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010105-description-body-1.
 :BIB.GLAS.010105-description-body-1 a oa:TextualBody;
-    rdf:value "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328. The scenes of the Chinese hell on BIB.GLAS.010628 to BIB.GLAS.010635 are probably from this temple."@en;
+    rdf:value "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328. For scenes of the Chinese hell, probably photographed elsewhere, see BIB.GLAS.010628 to BIB.GLAS.010635."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010105-text-1 a oa:Annotation;
@@ -15761,11 +15747,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=4821,1019,38,294>;
     oa:hasBody :BIB.GLAS.010105-text-7-body-1, :BIB.GLAS.010105-text-7-body-2.
 :BIB.GLAS.010105-text-7-body-1 a oa:TextualBody;
-    rdf:value "那件事[你且]莫行"@zh-hant;
+    rdf:value "那件事[你…]莫行"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.GLAS.010105-text-7-body-2 a oa:TextualBody;
-    rdf:value "That deed, you had better not do it"@en;
+    rdf:value "That deed ... do not do it. The fifth character is not readable"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=4821,1019,38,294> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>.
@@ -18482,15 +18468,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010628, :BIB.GLAS.010039;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
-:photograph-BIB.GLAS.010628-place a oa:Annotation;
-    oa:motivatedBy oa:identifying;
-    dcterms:creator :reader;
-    oa:hasTarget :photograph-BIB.GLAS.010628;
-    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
-    :certainty :guess.
 :BIB.GLAS.010628 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010628";
     schema:identifier "BIB.GLAS.010628", "archive.ugent.be:9F56559C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794224", :BIB.GLAS.010628-number;
@@ -18517,7 +18496,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292899910009161/canvas/13292899860009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010628-description-body-1.
 :BIB.GLAS.010628-description-body-1 a oa:TextualBody;
-    rdf:value "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the top sits a figure with a crown, probably the bodhisattva Dizang, with an old man and a monk with a staff beside him. Below are a judge at a table, officials, jailers and the dead. At the right is the mirror that shows the deeds of the dead."@en;
+    rdf:value "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the top sits a figure with a crown, probably the bodhisattva Dizang, with an old man and a monk with a staff beside him. Below are a judge at a table, officials, jailers and the dead. At the right is the mirror that shows the deeds of the dead. The wooden gallery, the louvered shutters and the garden pavilion look like those of a European house, where the figures were probably set up for the camera. The place is not known."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010628-text-1 a oa:Annotation;
@@ -18599,15 +18578,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010629;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
-:photograph-BIB.GLAS.010629-place a oa:Annotation;
-    oa:motivatedBy oa:identifying;
-    dcterms:creator :reader;
-    oa:hasTarget :photograph-BIB.GLAS.010629;
-    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
-    :certainty :guess.
 :BIB.GLAS.010629 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010629";
     schema:identifier "BIB.GLAS.010629", "archive.ugent.be:9EF05CF6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794225", :BIB.GLAS.010629-number;
@@ -18641,15 +18613,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010630;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
-:photograph-BIB.GLAS.010630-place a oa:Annotation;
-    oa:motivatedBy oa:identifying;
-    dcterms:creator :reader;
-    oa:hasTarget :photograph-BIB.GLAS.010630;
-    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
-    :certainty :guess.
 :BIB.GLAS.010630 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010630";
     schema:identifier "BIB.GLAS.010630", "archive.ugent.be:A123B1A8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794226", :BIB.GLAS.010630-number;
@@ -18698,15 +18663,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010631, :BIB.GLAS.010040;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
-:photograph-BIB.GLAS.010631-place a oa:Annotation;
-    oa:motivatedBy oa:identifying;
-    dcterms:creator :reader;
-    oa:hasTarget :photograph-BIB.GLAS.010631;
-    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
-    :certainty :guess.
 :BIB.GLAS.010631 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010631";
     schema:identifier "BIB.GLAS.010631", "archive.ugent.be:A05F6A28-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794227", :BIB.GLAS.010631-number;
@@ -18828,15 +18786,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010634;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
-:photograph-BIB.GLAS.010634-place a oa:Annotation;
-    oa:motivatedBy oa:identifying;
-    dcterms:creator :reader;
-    oa:hasTarget :photograph-BIB.GLAS.010634;
-    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
-    :certainty :guess.
 :BIB.GLAS.010634 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010634";
     schema:identifier "BIB.GLAS.010634", "archive.ugent.be:A08DB194-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794230", :BIB.GLAS.010634-number;
@@ -18870,15 +18821,8 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
     schema:workExample :BIB.GLAS.010635;
     schema:about <http://www.wikidata.org/entity/Q1899406>.
-:photograph-BIB.GLAS.010635-place a oa:Annotation;
-    oa:motivatedBy oa:identifying;
-    dcterms:creator :reader;
-    oa:hasTarget :photograph-BIB.GLAS.010635;
-    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
-    :certainty :guess.
 :BIB.GLAS.010635 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010635";
     schema:identifier "BIB.GLAS.010635", "archive.ugent.be:A0BF849E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794231", :BIB.GLAS.010635-number;
@@ -27356,11 +27300,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291471870009161/canvas/13291458800009161?iiifVersion=3#xywh=6308,808,30,290>;
     oa:hasBody :BIB.GLAS.010858-text-7-body-1, :BIB.GLAS.010858-text-7-body-2.
 :BIB.GLAS.010858-text-7-body-1 a oa:TextualBody;
-    rdf:value "那件事[你且]莫行"@zh-hant;
+    rdf:value "那件事[你…]莫行"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.GLAS.010858-text-7-body-2 a oa:TextualBody;
-    rdf:value "That deed, you had better not do it. Clearer on BIB.GLAS.010105"@en;
+    rdf:value "That deed ... do not do it. The fifth character is not readable. Clearer on BIB.GLAS.010105"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291471870009161/canvas/13291458800009161?iiifVersion=3#xywh=6308,808,30,290> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291471870009161/canvas/13291458800009161?iiifVersion=3>.

@@ -1798,8 +1798,8 @@
    },
    {
     "place": "Narrow strip, left door",
-    "text": "那件事[你且]莫行",
-    "meaning": "That deed, you had better not do it. Clearer on BIB.GLAS.010105",
+    "text": "那件事[你…]莫行",
+    "meaning": "That deed ... do not do it. The fifth character is not readable. Clearer on BIB.GLAS.010105",
     "region": [
      63.93,
      40.37,
@@ -3280,7 +3280,7 @@
   "description": "Two river steamers with striped funnels, and loaded boats along the bank."
  },
  "BIB.GLAS.010105": {
-  "description": "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328. The scenes of the Chinese hell on BIB.GLAS.010628 to BIB.GLAS.010635 are probably from this temple.",
+  "description": "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328. For scenes of the Chinese hell, probably photographed elsewhere, see BIB.GLAS.010628 to BIB.GLAS.010635.",
   "texts": [
    {
     "place": "Board, middle, right to left",
@@ -3350,8 +3350,8 @@
    },
    {
     "place": "Narrow strip, left door, partly hidden",
-    "text": "那件事[你且]莫行",
-    "meaning": "That deed, you had better not do it",
+    "text": "那件事[你…]莫行",
+    "meaning": "That deed ... do not do it. The fifth character is not readable",
     "region": [
      71.47,
      37.46,
@@ -3790,7 +3790,7 @@
   "description": "Blast furnace plant of the Hanyang Iron and Steel Works, with four hot blast stoves behind a bridge for the ore. At the left the hall of the steel works, partly an open frame. A man with a bowler hat and a watch chain stands in front, among heaps of broken stone."
  },
  "BIB.GLAS.010628": {
-  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the top sits a figure with a crown, probably the bodhisattva Dizang, with an old man and a monk with a staff beside him. Below are a judge at a table, officials, jailers and the dead. At the right is the mirror that shows the deeds of the dead.",
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the top sits a figure with a crown, probably the bodhisattva Dizang, with an old man and a monk with a staff beside him. Below are a judge at a table, officials, jailers and the dead. At the right is the mirror that shows the deeds of the dead. The wooden gallery, the louvered shutters and the garden pavilion look like those of a European house, where the figures were probably set up for the camera. The place is not known.",
   "texts": [
    {
     "place": "Sign on the brick gate, right to left",
@@ -6495,8 +6495,8 @@
    },
    {
     "place": "Narrow strip, left door",
-    "text": "那件事[你且]莫行",
-    "meaning": "That deed, you had better not do it. Clearer on BIB.GLAS.010105",
+    "text": "那件事[你…]莫行",
+    "meaning": "That deed ... do not do it. The fifth character is not readable. Clearer on BIB.GLAS.010105",
     "region": [
      90.54,
      30.04,
