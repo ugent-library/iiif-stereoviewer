@@ -183,8 +183,8 @@
   "texts": [
    {
     "place": "Board at the left edge, right to left",
-    "text": "陟降…",
-    "meaning": "Ascending and descending ...: words from the Book of Songs, said of the spirit of King Wen. The rest is outside the photograph",
+    "text": "陟降(在)…",
+    "meaning": "Ascending and descending, at ...: words from the Book of Songs, said of the spirit of King Wen. The third character is read on BIB.GLAS.010528, the rest is outside the photograph",
     "region": [
      6.18,
      46.63,
@@ -3742,10 +3742,58 @@
   ]
  },
  "BIB.GLAS.010528": {
-  "description": "Courtyard of the guild hall with a small tower with two roofs, a round relief in the wall and a gate."
+  "description": "Corner of the courtyard of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006065 from a slightly different place: a small tower with two roofs, a round relief in the wall, a stone railing with gates and a gallery at the right. At the left is the front of a hall with boards, couplets and an awning. The upper board, two of the couplet boards and the paper scrolls in the gallery are not readable.",
+  "texts": [
+   {
+    "place": "Lower board, right to left (end outside the photograph)",
+    "text": "陟降在…",
+    "meaning": "Ascending and descending, at ...: words from the Book of Songs, said of the spirit of King Wen",
+    "region": [
+     38.48,
+     22.02,
+     7.12,
+     11.05
+    ]
+   },
+   {
+    "place": "Outer pillar, right (partly readable)",
+    "text": "山…[緬]故國流風不…江[漢]",
+    "meaning": "... mountain ... think of the old country far away: its customs handed down are not ... the Yangtze and the Han. Hankou lies where these two rivers meet",
+    "region": [
+     32.0,
+     43.88,
+     1.35,
+     20.9
+    ]
+   },
+   {
+    "place": "Inner board, left (partly readable)",
+    "text": "…聖乃神…大[漢]…山…",
+    "meaning": "... holy and divine ... great Han ... mountain ... The first words follow the Book of Documents",
+    "region": [
+     40.33,
+     44.33,
+     1.11,
+     20.0
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010535": {
-  "description": "Large house with pointed gables and arches on two floors, with a garden. In the French concession of Hankou, according to the catalogue."
+  "description": "Large house with pointed gables and arches on two floors, with a garden, a striped flagpole in front of the house next to it, and a name board on the gate post. In the French concession of Hankou, according to the catalogue, which calls it an official residence. The board rather points to a trading company.",
+  "texts": [
+   {
+    "place": "Board on the gate post",
+    "text": "[寶]…[洋行]",
+    "meaning": "Probably the name of a foreign trading company: 洋行 is the usual ending of such names. The second character is not readable. Western letters in an arc above it are not readable either",
+    "region": [
+     13.54,
+     81.05,
+     0.82,
+     5.67
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010586": {
   "description": "Garden pavilion with upturned roof corners and a railing of curved bars, probably at the Guqin Terrace in Hanyang. People sit inside."

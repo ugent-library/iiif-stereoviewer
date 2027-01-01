@@ -1841,11 +1841,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/canvas/13292671660009161?iiifVersion=3#xywh=179,680,155,116>;
     oa:hasBody :BIB.FOT.006065-text-1-body-1, :BIB.FOT.006065-text-1-body-2.
 :BIB.FOT.006065-text-1-body-1 a oa:TextualBody;
-    rdf:value "陟降…"@zh-hant;
+    rdf:value "陟降(在)…"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006065-text-1-body-2 a oa:TextualBody;
-    rdf:value "Ascending and descending ...: words from the Book of Songs, said of the spirit of King Wen. The rest is outside the photograph"@en;
+    rdf:value "Ascending and descending, at ...: words from the Book of Songs, said of the spirit of King Wen. The third character is read on BIB.GLAS.010528, the rest is outside the photograph"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/canvas/13292671660009161?iiifVersion=3#xywh=179,680,155,116> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/canvas/13292671660009161?iiifVersion=3>.
@@ -17197,9 +17197,54 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010528-description-body-1.
 :BIB.GLAS.010528-description-body-1 a oa:TextualBody;
-    rdf:value "Courtyard of the guild hall with a small tower with two roofs, a round relief in the wall and a gate."@en;
+    rdf:value "Corner of the courtyard of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006065 from a slightly different place: a small tower with two roofs, a round relief in the wall, a stone railing with gates and a gallery at the right. At the left is the front of a hall with boards, couplets and an awning. The upper board, two of the couplet boards and the paper scrolls in the gallery are not readable."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.GLAS.010528-text-1 a oa:Annotation;
+    rdfs:label "Lower board, right to left (end outside the photograph)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3#xywh=2683,603,496,303>;
+    oa:hasBody :BIB.GLAS.010528-text-1-body-1, :BIB.GLAS.010528-text-1-body-2.
+:BIB.GLAS.010528-text-1-body-1 a oa:TextualBody;
+    rdf:value "陟降在…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010528-text-1-body-2 a oa:TextualBody;
+    rdf:value "Ascending and descending, at ...: words from the Book of Songs, said of the spirit of King Wen"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3#xywh=2683,603,496,303> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3>.
+:BIB.GLAS.010528-text-2 a oa:Annotation;
+    rdfs:label "Outer pillar, right (partly readable)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3#xywh=2231,1201,94,572>;
+    oa:hasBody :BIB.GLAS.010528-text-2-body-1, :BIB.GLAS.010528-text-2-body-2.
+:BIB.GLAS.010528-text-2-body-1 a oa:TextualBody;
+    rdf:value "山…[緬]故國流風不…江[漢]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010528-text-2-body-2 a oa:TextualBody;
+    rdf:value "... mountain ... think of the old country far away: its customs handed down are not ... the Yangtze and the Han. Hankou lies where these two rivers meet"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3#xywh=2231,1201,94,572> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3>.
+:BIB.GLAS.010528-text-3 a oa:Annotation;
+    rdfs:label "Inner board, left (partly readable)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3#xywh=2812,1214,77,548>;
+    oa:hasBody :BIB.GLAS.010528-text-3-body-1, :BIB.GLAS.010528-text-3-body-2.
+:BIB.GLAS.010528-text-3-body-1 a oa:TextualBody;
+    rdf:value "…聖乃神…大[漢]…山…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010528-text-3-body-2 a oa:TextualBody;
+    rdf:value "... holy and divine ... great Han ... mountain ... The first words follow the Book of Documents"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3#xywh=2812,1214,77,548> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010535 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -17231,9 +17276,24 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293314540009161/canvas/13293314420009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010535-description-body-1.
 :BIB.GLAS.010535-description-body-1 a oa:TextualBody;
-    rdf:value "Large house with pointed gables and arches on two floors, with a garden. In the French concession of Hankou, according to the catalogue."@en;
+    rdf:value "Large house with pointed gables and arches on two floors, with a garden, a striped flagpole in front of the house next to it, and a name board on the gate post. In the French concession of Hankou, according to the catalogue, which calls it an official residence. The board rather points to a trading company."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.GLAS.010535-text-1 a oa:Annotation;
+    rdfs:label "Board on the gate post"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293314540009161/canvas/13293314420009161?iiifVersion=3#xywh=944,2219,57,155>;
+    oa:hasBody :BIB.GLAS.010535-text-1-body-1, :BIB.GLAS.010535-text-1-body-2.
+:BIB.GLAS.010535-text-1-body-1 a oa:TextualBody;
+    rdf:value "[寶]…[洋行]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010535-text-1-body-2 a oa:TextualBody;
+    rdf:value "Probably the name of a foreign trading company: 洋行 is the usual ending of such names. The second character is not readable. Western letters in an arc above it are not readable either"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293314540009161/canvas/13293314420009161?iiifVersion=3#xywh=944,2219,57,155> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293314540009161/canvas/13293314420009161?iiifVersion=3>.
 :BIB.GLAS.010578 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010578";
     schema:identifier "BIB.GLAS.010578", "archive.ugent.be:9502181A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794174", :BIB.GLAS.010578-number;
