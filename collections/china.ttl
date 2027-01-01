@@ -1130,7 +1130,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293248210009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010596, :BIB.FOT.006156, :BIB.FOT.006162, :BIB.FOT.006147, :BIB.FOT.006152, :BIB.GLAS.010439.
+    dcterms:relation :BIB.GLAS.010596, :BIB.FOT.006156, :BIB.FOT.006162, :BIB.FOT.006147, :BIB.FOT.006152, :BIB.FOT.006151.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2896;
     schema:height 1444;
@@ -4261,11 +4261,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3#xywh=2461,575,31,18>;
     oa:hasBody :BIB.FOT.006133-text-4-body-1, :BIB.FOT.006133-text-4-body-2.
 :BIB.FOT.006133-text-4-body-1 a oa:TextualBody;
-    rdf:value "裕商"@zh-hant;
+    rdf:value "德商"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006133-text-4-body-2 a oa:TextualBody;
-    rdf:value "Prosperous trade (name on the building)"@en;
+    rdf:value "German merchant (on the building)"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3#xywh=2461,575,31,18> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3>.
@@ -5536,7 +5536,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293280780009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006174, :BIB.GLAS.010753, :BIB.GLAS.010788, :BIB.FOT.006198, :BIB.FOT.006185.
+    dcterms:relation :BIB.FOT.006174, :BIB.GLAS.010753, :BIB.GLAS.010788, :BIB.FOT.006198, :BIB.FOT.006201.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2924;
     schema:height 1436;
@@ -7075,17 +7075,17 @@
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2013,775,24,130> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
 :BIB.FOT.006214-text-5 a oa:Annotation;
-    rdfs:label "Tall white sign, middle (partly uncertain)"@en;
+    rdfs:label "Tall white sign, middle"@en;
     oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
     dcterms:creator :reader;
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2052,733,17,131>;
     oa:hasBody :BIB.FOT.006214-text-5-body-1, :BIB.FOT.006214-text-5-body-2.
 :BIB.FOT.006214-text-5-body-1 a oa:TextualBody;
-    rdf:value "…裕寧波木器"@zh-hant;
+    rdf:value "森裕寧波木器"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006214-text-5-body-2 a oa:TextualBody;
-    rdf:value "Ningbo furniture. The first character of the shop name is uncertain"@en;
+    rdf:value "Senyu, furniture from Ningbo. The name is clearer on BIB.GLAS.010083"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2052,733,17,131> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
@@ -7096,11 +7096,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2232,706,34,120>;
     oa:hasBody :BIB.FOT.006214-text-6-body-1, :BIB.FOT.006214-text-6-body-2.
 :BIB.FOT.006214-text-6-body-1 a oa:TextualBody;
-    rdf:value "劉天保…"@zh-hant;
+    rdf:value "劉天保藥[局]"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006214-text-6-body-2 a oa:TextualBody;
-    rdf:value "Liu Tianbao, name of a shop. The rest is not readable"@en;
+    rdf:value "Liu Tianbao, pharmacy. The sign is clearer on BIB.GLAS.010083"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3#xywh=2232,706,34,120> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291056100009161/canvas/13291056020009161?iiifVersion=3>.
@@ -9708,7 +9708,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292362640009161/canvas/13292379490009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292362640009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006366, :BIB.GLAS.010736, :BIB.GLAS.010648, :BIB.FOT.006326, :BIB.FOT.006367, :BIB.GLAS.010747.
+    dcterms:relation :BIB.FOT.006366, :BIB.GLAS.010736, :BIB.GLAS.010648, :BIB.FOT.006326, :BIB.GLAS.010747, :BIB.FOT.006367.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292362640009161/canvas/13292379490009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2916;
     schema:height 1450;
@@ -14193,7 +14193,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292658900009161/canvas/13292670680009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292658900009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006389.
+    dcterms:relation :BIB.FOT.006389, :BIB.FOT.006417.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292658900009161/canvas/13292670680009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1446;
@@ -14561,7 +14561,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292027230009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292027230009161/canvas/13292016310009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292027230009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010749.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292027230009161/canvas/13292016310009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2884;
     schema:height 1444;
@@ -14713,7 +14714,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293182120009161/canvas/13293192420009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293182120009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010852, :BIB.FOT.006398.
+    dcterms:relation :BIB.GLAS.010852, :BIB.FOT.006398, :BIB.FOT.006393.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293182120009161/canvas/13293192420009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1440;
@@ -15255,7 +15256,7 @@
     dcterms:creator :reader;
     oa:hasTarget :photograph-BIB.GLAS.010083;
     oa:hasBody :place-jijiazui-wharf-hankou-wuhan;
-    :certainty :supported.
+    :certainty :proven.
 :BIB.GLAS.010083 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010083";
     schema:identifier "BIB.GLAS.010083", "archive.ugent.be:4777A920-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793679";
@@ -15293,9 +15294,279 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010083-description-body-1.
 :BIB.GLAS.010083-description-body-1 a oa:TextualBody;
-    rdf:value "Landing on the river Han with boats, porters and a wide stairway. Signs of shops hang on a wooden frame in front of the houses. The same stairway as on BIB.FOT.006133: the house with the pillars is on both."@en;
+    rdf:value "Landing on the river Han with boats, porters and a wide stairway. Signs of shops hang on a wooden frame in front of the houses. The same stairway as on BIB.FOT.006133: the house with the pillars is on both. Most of these shops also have a sign on BIB.FOT.006214."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.GLAS.010083-text-1 a oa:Annotation;
+    rdfs:label "Tall sign at the left edge"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4051,977,44,361>;
+    oa:hasBody :BIB.GLAS.010083-text-1-body-1, :BIB.GLAS.010083-text-1-body-2.
+:BIB.GLAS.010083-text-1-body-1 a oa:TextualBody;
+    rdf:value "漢[鎮] 朱復昌寧波木器號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-1-body-2 a oa:TextualBody;
+    rdf:value "Zhu Fuchang of Hankou, furniture from Ningbo"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4051,977,44,361> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-2 a oa:Annotation;
+    rdfs:label "White sign, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4256,968,67,269>;
+    oa:hasBody :BIB.GLAS.010083-text-2-body-1, :BIB.GLAS.010083-text-2-body-2.
+:BIB.GLAS.010083-text-2-body-1 a oa:TextualBody;
+    rdf:value "浙江 慶和銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-2-body-2 a oa:TextualBody;
+    rdf:value "Qinghe, gold and silver shop, Zhejiang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4256,968,67,269> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-3 a oa:Annotation;
+    rdfs:label "Next to it"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4320,965,62,173>;
+    oa:hasBody :BIB.GLAS.010083-text-3-body-1, :BIB.GLAS.010083-text-3-body-2.
+:BIB.GLAS.010083-text-3-body-1 a oa:TextualBody;
+    rdf:value "姚太和煙袋[號]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-3-body-2 a oa:TextualBody;
+    rdf:value "Yao Taihe, tobacco pipes"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4320,965,62,173> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-4 a oa:Annotation;
+    rdfs:label "Small sign, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4293,856,53,102>;
+    oa:hasBody :BIB.GLAS.010083-text-4-body-1, :BIB.GLAS.010083-text-4-body-2.
+:BIB.GLAS.010083-text-4-body-1 a oa:TextualBody;
+    rdf:value "[整]容"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-4-body-2 a oa:TextualBody;
+    rdf:value "Barber"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4293,856,53,102> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-5 a oa:Annotation;
+    rdfs:label "Narrow sign on the left gate, twice"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4689,809,54,215>;
+    oa:hasBody :BIB.GLAS.010083-text-5-body-1, :BIB.GLAS.010083-text-5-body-2.
+:BIB.GLAS.010083-text-5-body-1 a oa:TextualBody;
+    rdf:value "鎰泰鮮魚老行"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-5-body-2 a oa:TextualBody;
+    rdf:value "Yitai, old established dealer in fresh fish"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4689,809,54,215> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-6 a oa:Annotation;
+    rdfs:label "Board on the left gate, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4461,866,228,88>;
+    oa:hasBody :BIB.GLAS.010083-text-6-body-1, :BIB.GLAS.010083-text-6-body-2.
+:BIB.GLAS.010083-text-6-body-1 a oa:TextualBody;
+    rdf:value "通[…]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-6-body-2 a oa:TextualBody;
+    rdf:value "Begins with \"passage\". The second character is not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4461,866,228,88> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-7 a oa:Annotation;
+    rdfs:label "White sign, left of the middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4746,816,68,277>;
+    oa:hasBody :BIB.GLAS.010083-text-7-body-1, :BIB.GLAS.010083-text-7-body-2.
+:BIB.GLAS.010083-text-7-body-1 a oa:TextualBody;
+    rdf:value "同春銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-7-body-2 a oa:TextualBody;
+    rdf:value "Tongchun, gold and silver shop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4746,816,68,277> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-8 a oa:Annotation;
+    rdfs:label "Next to it"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4818,813,72,279>;
+    oa:hasBody :BIB.GLAS.010083-text-8-body-1, :BIB.GLAS.010083-text-8-body-2.
+:BIB.GLAS.010083-text-8-body-1 a oa:TextualBody;
+    rdf:value "浙江 丹鳳銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-8-body-2 a oa:TextualBody;
+    rdf:value "Danfeng, gold and silver shop, Zhejiang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4818,813,72,279> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-9 a oa:Annotation;
+    rdfs:label "White sign at the middle gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4938,797,64,292>;
+    oa:hasBody :BIB.GLAS.010083-text-9-body-1, :BIB.GLAS.010083-text-9-body-2.
+:BIB.GLAS.010083-text-9-body-1 a oa:TextualBody;
+    rdf:value "蔡同泰參號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-9-body-2 a oa:TextualBody;
+    rdf:value "Cai Tongtai, ginseng"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=4938,797,64,292> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-10 a oa:Annotation;
+    rdfs:label "High narrow sign at the middle gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=5069,746,44,266>;
+    oa:hasBody :BIB.GLAS.010083-text-10-body-1, :BIB.GLAS.010083-text-10-body-2.
+:BIB.GLAS.010083-text-10-body-1 a oa:TextualBody;
+    rdf:value "森裕寧波木器"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-10-body-2 a oa:TextualBody;
+    rdf:value "Senyu, furniture from Ningbo"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=5069,746,44,266> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-11 a oa:Annotation;
+    rdfs:label "Tall sign, right of the middle gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=5537,790,64,373>;
+    oa:hasBody :BIB.GLAS.010083-text-11-body-1, :BIB.GLAS.010083-text-11-body-2.
+:BIB.GLAS.010083-text-11-body-1 a oa:TextualBody;
+    rdf:value "劉天保藥[局]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-11-body-2 a oa:TextualBody;
+    rdf:value "Liu Tianbao, pharmacy"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=5537,790,64,373> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-12 a oa:Annotation;
+    rdfs:label "White sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=5698,907,56,260>;
+    oa:hasBody :BIB.GLAS.010083-text-12-body-1, :BIB.GLAS.010083-text-12-body-2.
+:BIB.GLAS.010083-text-12-body-1 a oa:TextualBody;
+    rdf:value "浙江 益康參號"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-12-body-2 a oa:TextualBody;
+    rdf:value "Yikang, ginseng, Zhejiang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=5698,907,56,260> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-13 a oa:Annotation;
+    rdfs:label "Small sign on the right gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=5784,870,39,127>;
+    oa:hasBody :BIB.GLAS.010083-text-13-body-1, :BIB.GLAS.010083-text-13-body-2.
+:BIB.GLAS.010083-text-13-body-1 a oa:TextualBody;
+    rdf:value "義[盛]客棧"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-13-body-2 a oa:TextualBody;
+    rdf:value "Yisheng, inn"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=5784,870,39,127> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-14 a oa:Annotation;
+    rdfs:label "Board on the right gate, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=5821,924,199,82>;
+    oa:hasBody :BIB.GLAS.010083-text-14-body-1, :BIB.GLAS.010083-text-14-body-2.
+:BIB.GLAS.010083-text-14-body-1 a oa:TextualBody;
+    rdf:value "[…]楚"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-14-body-2 a oa:TextualBody;
+    rdf:value "Chu, the old name of the region of Hubei"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=5821,924,199,82> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-15 a oa:Annotation;
+    rdfs:label "White sign, right of that gate"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=6096,885,44,151>;
+    oa:hasBody :BIB.GLAS.010083-text-15-body-1, :BIB.GLAS.010083-text-15-body-2.
+:BIB.GLAS.010083-text-15-body-1 a oa:TextualBody;
+    rdf:value "義合老棧"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-15-body-2 a oa:TextualBody;
+    rdf:value "Yihe, old established inn or warehouse"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=6096,885,44,151> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-16 a oa:Annotation;
+    rdfs:label "Sign below it"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=6087,1039,56,108>;
+    oa:hasBody :BIB.GLAS.010083-text-16-body-1, :BIB.GLAS.010083-text-16-body-2.
+:BIB.GLAS.010083-text-16-body-1 a oa:TextualBody;
+    rdf:value "眼科"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-16-body-2 a oa:TextualBody;
+    rdf:value "Eye doctor"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=6087,1039,56,108> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-17 a oa:Annotation;
+    rdfs:label "Tall white sign, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=6143,885,56,336>;
+    oa:hasBody :BIB.GLAS.010083-text-17-body-1, :BIB.GLAS.010083-text-17-body-2.
+:BIB.GLAS.010083-text-17-body-1 a oa:TextualBody;
+    rdf:value "泰記洋行"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-17-body-2 a oa:TextualBody;
+    rdf:value "Taiji, foreign goods"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=6143,885,56,336> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
+:BIB.GLAS.010083-text-18 a oa:Annotation;
+    rdfs:label "House with the pillars, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=6176,731,113,80>;
+    oa:hasBody :BIB.GLAS.010083-text-18-body-1, :BIB.GLAS.010083-text-18-body-2.
+:BIB.GLAS.010083-text-18-body-1 a oa:TextualBody;
+    rdf:value "德商"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-text-18-body-2 a oa:TextualBody;
+    rdf:value "German merchant"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=6176,731,113,80> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010102 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -16127,6 +16398,396 @@
     rdf:value "Visitors with turbans and men in uniform sit on the grass and on the rail of the race course, with a small tower behind them."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010419 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010419.
+:BIB.GLAS.010419 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010419";
+    schema:identifier "BIB.GLAS.010419", "archive.ugent.be:6C86F252-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794015", :BIB.GLAS.010419-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010419;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794015>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275040009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275040009161/canvas/13292274990009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292275040009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+:BIB.GLAS.010419-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 63.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275040009161/canvas/13292274990009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6973;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010419-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275040009161/canvas/13292274990009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010419-description-body-1.
+:BIB.GLAS.010419-description-body-1 a oa:TextualBody;
+    rdf:value "Street of low houses with roofs of thatch and tiles. Passers-by walk towards the camera, one holds a folded paper. White food or paste lies on long boards on a table at the right, and laundry hangs behind it. A street lamp and a small spire stand in the distance."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010419-text-1 a oa:Annotation;
+    rdfs:label "Sign at the left, first line right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275040009161/canvas/13292274990009161?iiifVersion=3#xywh=2445,1387,132,295>;
+    oa:hasBody :BIB.GLAS.010419-text-1-body-1, :BIB.GLAS.010419-text-1-body-2.
+:BIB.GLAS.010419-text-1-body-1 a oa:TextualBody;
+    rdf:value "金仙[閣] 雲煙局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010419-text-1-body-2 a oa:TextualBody;
+    rdf:value "Jinxian, \"golden immortal\", the name of the house. \"Yunnan smoke\" is probably opium"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275040009161/canvas/13292274990009161?iiifVersion=3#xywh=2445,1387,132,295> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275040009161/canvas/13292274990009161?iiifVersion=3>.
+:BIB.GLAS.010419-text-2 a oa:Annotation;
+    rdfs:label "Small sign further back (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275040009161/canvas/13292274990009161?iiifVersion=3#xywh=1768,1408,42,75>;
+    oa:hasBody :BIB.GLAS.010419-text-2-body-1, :BIB.GLAS.010419-text-2-body-2.
+:BIB.GLAS.010419-text-2-body-1 a oa:TextualBody;
+    rdf:value "…[整容]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010419-text-2-body-2 a oa:TextualBody;
+    rdf:value "Barber"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275040009161/canvas/13292274990009161?iiifVersion=3#xywh=1768,1408,42,75> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275040009161/canvas/13292274990009161?iiifVersion=3>.
+:photograph-BIB.GLAS.010434 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010434.
+:BIB.GLAS.010434 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010434";
+    schema:identifier "BIB.GLAS.010434", "archive.ugent.be:7061A19C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794030", :BIB.GLAS.010434-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010434;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794030>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291018780009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010872, :BIB.GLAS.010080, :BIB.GLAS.010435, :BIB.FOT.006352, :BIB.GLAS.010871, :BIB.GLAS.010873.
+:BIB.GLAS.010434-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 78.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6949;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010434-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010434-description-body-1.
+:BIB.GLAS.010434-description-body-1 a oa:TextualBody;
+    rdf:value "Narrow shopping street with stone slabs, and signs across the street. Large characters of a dye works stand on the wall at the left. People look at something behind the fence at the right, next to a wall with torn posters. One poster shows a face with a dark beard."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010434-text-1 a oa:Annotation;
+    rdfs:label "Wall at the left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=2750,120,307,1005>;
+    oa:hasBody :BIB.GLAS.010434-text-1-body-1, :BIB.GLAS.010434-text-1-body-2.
+:BIB.GLAS.010434-text-1-body-1 a oa:TextualBody;
+    rdf:value "…老號 …[染]坊"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010434-text-1-body-2 a oa:TextualBody;
+    rdf:value "Old established dye works"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=2750,120,307,1005> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3>.
+:BIB.GLAS.010434-text-2 a oa:Annotation;
+    rdfs:label "Small vertical sign at the left edge"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=3088,506,105,565>;
+    oa:hasBody :BIB.GLAS.010434-text-2-body-1, :BIB.GLAS.010434-text-2-body-2.
+:BIB.GLAS.010434-text-2-body-1 a oa:TextualBody;
+    rdf:value "湖北[籤]捐[票]零星批發"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010434-text-2-body-2 a oa:TextualBody;
+    rdf:value "Tickets of the Hubei lottery, in small numbers and wholesale"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=3088,506,105,565> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3>.
+:BIB.GLAS.010434-text-3 a oa:Annotation;
+    rdfs:label "Above the door at the left, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=2466,292,225,187>;
+    oa:hasBody :BIB.GLAS.010434-text-3-body-1, :BIB.GLAS.010434-text-3-body-2.
+:BIB.GLAS.010434-text-3-body-1 a oa:TextualBody;
+    rdf:value "…公聚[棧]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010434-text-3-body-2 a oa:TextualBody;
+    rdf:value "Gongju, a warehouse or inn"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=2466,292,225,187> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3>.
+:BIB.GLAS.010434-text-4 a oa:Annotation;
+    rdfs:label "Banner across the street, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=1432,846,402,114>;
+    oa:hasBody :BIB.GLAS.010434-text-4-body-1, :BIB.GLAS.010434-text-4-body-2.
+:BIB.GLAS.010434-text-4-body-1 a oa:TextualBody;
+    rdf:value "源利彩票分局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010434-text-4-body-2 a oa:TextualBody;
+    rdf:value "Yuanli, branch office for lottery tickets"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=1432,846,402,114> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3>.
+:BIB.GLAS.010434-text-5 a oa:Annotation;
+    rdfs:label "Vertical sign, right of the middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=1276,927,72,246>;
+    oa:hasBody :BIB.GLAS.010434-text-5-body-1, :BIB.GLAS.010434-text-5-body-2.
+:BIB.GLAS.010434-text-5-body-1 a oa:TextualBody;
+    rdf:value "…燈籠老店"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010434-text-5-body-2 a oa:TextualBody;
+    rdf:value "Old established lantern shop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=1276,927,72,246> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3>.
+:BIB.GLAS.010434-text-6 a oa:Annotation;
+    rdfs:label "Small sign at the back"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=1435,1122,60,126>;
+    oa:hasBody :BIB.GLAS.010434-text-6-body-1, :BIB.GLAS.010434-text-6-body-2.
+:BIB.GLAS.010434-text-6-body-1 a oa:TextualBody;
+    rdf:value "刻字"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010434-text-6-body-2 a oa:TextualBody;
+    rdf:value "Engraver of characters, for seals and printing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=1435,1122,60,126> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3>.
+:BIB.GLAS.010434-text-7 a oa:Annotation;
+    rdfs:label "Poster with a face, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=1033,900,180,292>;
+    oa:hasBody :BIB.GLAS.010434-text-7-body-1, :BIB.GLAS.010434-text-7-body-2.
+:BIB.GLAS.010434-text-7-body-1 a oa:TextualBody;
+    rdf:value "調劑老舖 … 參天堂大藥房"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010434-text-7-body-2 a oa:TextualBody;
+    rdf:value "Santendo, large pharmacy, an old house for prescriptions. This firm from Osaka, now Santen, sold eye drops"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=1033,900,180,292> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3>.
+:BIB.GLAS.010434-text-8 a oa:Annotation;
+    rdfs:label "Strip below the poster, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=1033,1192,186,61>;
+    oa:hasBody :BIB.GLAS.010434-text-8-body-1, :BIB.GLAS.010434-text-8-body-2.
+:BIB.GLAS.010434-text-8-body-1 a oa:TextualBody;
+    rdf:value "中國各處藥房及雜貨舖等處均經售之"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010434-text-8-body-2 a oa:TextualBody;
+    rdf:value "Sold by pharmacies and general stores everywhere in China"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3#xywh=1033,1192,186,61> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291018780009161/canvas/13291018720009161?iiifVersion=3>.
+:photograph-BIB.GLAS.010435 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010435.
+:BIB.GLAS.010435 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010435";
+    schema:identifier "BIB.GLAS.010435", "archive.ugent.be:702AB3E4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794031", :BIB.GLAS.010435-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010435;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794031>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291783880009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010871, :BIB.GLAS.010872, :BIB.GLAS.010436, :BIB.GLAS.010434, :BIB.GLAS.010657, :BIB.FOT.006354.
+:BIB.GLAS.010435-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 79.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6949;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010435-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010435-description-body-1.
+:BIB.GLAS.010435-description-body-1 a oa:TextualBody;
+    rdf:value "Narrow, crowded shopping street. Vases, pots and plates stand in a shop at the left. Signs hang above the street, and a pole with a hook sticks out above the people."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010435-text-1 a oa:Annotation;
+    rdfs:label "Dark banner across the street, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3#xywh=856,1002,672,186>;
+    oa:hasBody :BIB.GLAS.010435-text-1-body-1, :BIB.GLAS.010435-text-1-body-2.
+:BIB.GLAS.010435-text-1-body-1 a oa:TextualBody;
+    rdf:value "浙杭蔣廣昌綢緞莊"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010435-text-1-body-2 a oa:TextualBody;
+    rdf:value "Jiang Guangchang of Hangzhou in Zhejiang, silks and satins"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3#xywh=856,1002,672,186> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3>.
+:BIB.GLAS.010435-text-2 a oa:Annotation;
+    rdfs:label "Hanging sign at the right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3#xywh=366,202,225,790>;
+    oa:hasBody :BIB.GLAS.010435-text-2-body-1, :BIB.GLAS.010435-text-2-body-2.
+:BIB.GLAS.010435-text-2-body-1 a oa:TextualBody;
+    rdf:value "金銀庫緞"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010435-text-2-body-2 a oa:TextualBody;
+    rdf:value "Satin with gold and silver"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3#xywh=366,202,225,790> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3>.
+:BIB.GLAS.010435-text-3 a oa:Annotation;
+    rdfs:label "Sign at the top, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3#xywh=1022,111,309,144>;
+    oa:hasBody :BIB.GLAS.010435-text-3-body-1, :BIB.GLAS.010435-text-3-body-2.
+:BIB.GLAS.010435-text-3-body-1 a oa:TextualBody;
+    rdf:value "…[華]銀樓"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010435-text-3-body-2 a oa:TextualBody;
+    rdf:value "Shop for silver and gold jewelry"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3#xywh=1022,111,309,144> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291783880009161/canvas/13291773550009161?iiifVersion=3>.
+:photograph-BIB.GLAS.010436 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010436.
+:BIB.GLAS.010436 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010436";
+    schema:identifier "BIB.GLAS.010436", "archive.ugent.be:709929B4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794032", :BIB.GLAS.010436-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010436;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794032>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293098470009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010871, :BIB.GLAS.010435, :BIB.GLAS.010080, :BIB.GLAS.010872, :BIB.FOT.006352, :BIB.FOT.006354.
+:BIB.GLAS.010436-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 80.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6949;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010436-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010436-description-body-1.
+:BIB.GLAS.010436-description-body-1 a oa:TextualBody;
+    rdf:value "Busy shopping street with signs on both sides. A large banner of a restaurant hangs across the street, and a vendor sits with goods on a rack at the left."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010436-text-1 a oa:Annotation;
+    rdfs:label "Banner across the street, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3#xywh=681,577,1057,330>;
+    oa:hasBody :BIB.GLAS.010436-text-1-body-1, :BIB.GLAS.010436-text-1-body-2.
+:BIB.GLAS.010436-text-1-body-1 a oa:TextualBody;
+    rdf:value "豐華酒樓 代辦筵席"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010436-text-1-body-2 a oa:TextualBody;
+    rdf:value "Restaurant Fenghua, also caters for banquets"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3#xywh=681,577,1057,330> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3>.
+:BIB.GLAS.010436-text-2 a oa:Annotation;
+    rdfs:label "Vertical sign at the right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3#xywh=265,487,210,712>;
+    oa:hasBody :BIB.GLAS.010436-text-2-body-1, :BIB.GLAS.010436-text-2-body-2.
+:BIB.GLAS.010436-text-2-body-1 a oa:TextualBody;
+    rdf:value "潤生福號…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010436-text-2-body-2 a oa:TextualBody;
+    rdf:value "Runshengfu, the name of a shop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3#xywh=265,487,210,712> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3>.
+:BIB.GLAS.010436-text-3 a oa:Annotation;
+    rdfs:label "Vertical sign, left of the middle"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3#xywh=1756,1023,90,627>;
+    oa:hasBody :BIB.GLAS.010436-text-3-body-1, :BIB.GLAS.010436-text-3-body-2.
+:BIB.GLAS.010436-text-3-body-1 a oa:TextualBody;
+    rdf:value "[江]… 天成福號泥金[屏聯]…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010436-text-3-body-2 a oa:TextualBody;
+    rdf:value "Tianchengfu, probably gilded screens and couplets"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3#xywh=1756,1023,90,627> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3>.
+:BIB.GLAS.010436-text-4 a oa:Annotation;
+    rdfs:label "Sign further back"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3#xywh=1573,1335,72,225>;
+    oa:hasBody :BIB.GLAS.010436-text-4-body-1, :BIB.GLAS.010436-text-4-body-2.
+:BIB.GLAS.010436-text-4-body-1 a oa:TextualBody;
+    rdf:value "…眼鏡"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010436-text-4-body-2 a oa:TextualBody;
+    rdf:value "Glasses"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3#xywh=1573,1335,72,225> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293098470009161/canvas/13293098350009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010439 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -16557,8 +17218,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293331250009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293331250009161/canvas/13293331200009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293331250009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010591.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
 :BIB.GLAS.010590-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 234.
@@ -16578,7 +17238,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291263060009161/canvas/13291280850009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291263060009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010592, :BIB.GLAS.010590.
+    dcterms:relation :BIB.GLAS.010592.
 :BIB.GLAS.010591-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 235.
@@ -21425,7 +22085,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/canvas/13291023560009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291023660009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006203, :BIB.FOT.006075, :BIB.FOT.006081, :BIB.GLAS.010862, :BIB.FOT.006217.
+    dcterms:relation :BIB.FOT.006203, :BIB.FOT.006075, :BIB.GLAS.010862, :BIB.FOT.006081, :BIB.FOT.006217.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/canvas/13291023560009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -22542,7 +23202,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292793540009161/canvas/13292793420009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292793540009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010816.
+    dcterms:relation :BIB.GLAS.010816, :BIB.FOT.006410.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292793540009161/canvas/13292793420009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -24146,11 +24806,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291151090009161/canvas/13291151060009161?iiifVersion=3#xywh=4581,824,83,50>;
     oa:hasBody :BIB.GLAS.010797-text-4-body-1, :BIB.GLAS.010797-text-4-body-2.
 :BIB.GLAS.010797-text-4-body-1 a oa:TextualBody;
-    rdf:value "裕商"@zh-hant;
+    rdf:value "德商"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.GLAS.010797-text-4-body-2 a oa:TextualBody;
-    rdf:value "Prosperous trade (name on the building)"@en;
+    rdf:value "German merchant (on the building)"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291151090009161/canvas/13291151060009161?iiifVersion=3#xywh=4581,824,83,50> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291151090009161/canvas/13291151060009161?iiifVersion=3>.

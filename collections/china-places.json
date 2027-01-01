@@ -477,12 +477,12 @@
   "certainty": {
    "proven": [
     "BIB.GLAS.010797",
-    "BIB.FOT.006133"
+    "BIB.FOT.006133",
+    "BIB.GLAS.010083"
    ],
    "supported": [
     "BIB.FOT.006214",
-    "BIB.FOT.006222",
-    "BIB.GLAS.010083"
+    "BIB.FOT.006222"
    ]
   }
  },

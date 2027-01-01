@@ -559,8 +559,8 @@
    },
    {
     "place": "Building, right",
-    "text": "裕商",
-    "meaning": "Prosperous trade (name on the building)",
+    "text": "德商",
+    "meaning": "German merchant (on the building)",
     "region": [
      85.15,
      39.88,
@@ -1056,9 +1056,9 @@
     ]
    },
    {
-    "place": "Tall white sign, middle (partly uncertain)",
-    "text": "…裕寧波木器",
-    "meaning": "Ningbo furniture. The first character of the shop name is uncertain",
+    "place": "Tall white sign, middle",
+    "text": "森裕寧波木器",
+    "meaning": "Senyu, furniture from Ningbo. The name is clearer on BIB.GLAS.010083",
     "region": [
      70.36,
      51.12,
@@ -1068,8 +1068,8 @@
    },
    {
     "place": "Tall white sign, right of the middle",
-    "text": "劉天保…",
-    "meaning": "Liu Tianbao, name of a shop. The rest is not readable",
+    "text": "劉天保藥[局]",
+    "meaning": "Liu Tianbao, pharmacy. The sign is clearer on BIB.GLAS.010083",
     "region": [
      76.55,
      49.26,
@@ -3074,7 +3074,207 @@
   ]
  },
  "BIB.GLAS.010083": {
-  "description": "Landing on the river Han with boats, porters and a wide stairway. Signs of shops hang on a wooden frame in front of the houses. The same stairway as on BIB.FOT.006133: the house with the pillars is on both."
+  "description": "Landing on the river Han with boats, porters and a wide stairway. Signs of shops hang on a wooden frame in front of the houses. The same stairway as on BIB.FOT.006133: the house with the pillars is on both. Most of these shops also have a sign on BIB.FOT.006214.",
+  "texts": [
+   {
+    "place": "Tall sign at the left edge",
+    "text": "漢[鎮] 朱復昌寧波木器號",
+    "meaning": "Zhu Fuchang of Hankou, furniture from Ningbo",
+    "region": [
+     59.77,
+     35.58,
+     0.65,
+     13.16
+    ]
+   },
+   {
+    "place": "White sign, left",
+    "text": "浙江 慶和銀樓",
+    "meaning": "Qinghe, gold and silver shop, Zhejiang",
+    "region": [
+     62.79,
+     35.26,
+     0.99,
+     9.8
+    ]
+   },
+   {
+    "place": "Next to it",
+    "text": "姚太和煙袋[號]",
+    "meaning": "Yao Taihe, tobacco pipes",
+    "region": [
+     63.74,
+     35.15,
+     0.91,
+     6.29
+    ]
+   },
+   {
+    "place": "Small sign, left",
+    "text": "[整]容",
+    "meaning": "Barber",
+    "region": [
+     63.33,
+     31.16,
+     0.78,
+     3.73
+    ]
+   },
+   {
+    "place": "Narrow sign on the left gate, twice",
+    "text": "鎰泰鮮魚老行",
+    "meaning": "Yitai, old established dealer in fresh fish",
+    "region": [
+     69.18,
+     29.45,
+     0.8,
+     7.83
+    ]
+   },
+   {
+    "place": "Board on the left gate, right to left",
+    "text": "通[…]",
+    "meaning": "Begins with \"passage\". The second character is not readable",
+    "region": [
+     65.81,
+     31.53,
+     3.37,
+     3.2
+    ]
+   },
+   {
+    "place": "White sign, left of the middle",
+    "text": "同春銀樓",
+    "meaning": "Tongchun, gold and silver shop",
+    "region": [
+     70.02,
+     29.72,
+     1.01,
+     10.07
+    ]
+   },
+   {
+    "place": "Next to it",
+    "text": "浙江 丹鳳銀樓",
+    "meaning": "Danfeng, gold and silver shop, Zhejiang",
+    "region": [
+     71.08,
+     29.61,
+     1.06,
+     10.17
+    ]
+   },
+   {
+    "place": "White sign at the middle gate",
+    "text": "蔡同泰參號",
+    "meaning": "Cai Tongtai, ginseng",
+    "region": [
+     72.85,
+     29.03,
+     0.95,
+     10.65
+    ]
+   },
+   {
+    "place": "High narrow sign at the middle gate",
+    "text": "森裕寧波木器",
+    "meaning": "Senyu, furniture from Ningbo",
+    "region": [
+     74.79,
+     27.16,
+     0.65,
+     9.69
+    ]
+   },
+   {
+    "place": "Tall sign, right of the middle gate",
+    "text": "劉天保藥[局]",
+    "meaning": "Liu Tianbao, pharmacy",
+    "region": [
+     81.69,
+     28.76,
+     0.95,
+     13.58
+    ]
+   },
+   {
+    "place": "White sign, right",
+    "text": "浙江 益康參號",
+    "meaning": "Yikang, ginseng, Zhejiang",
+    "region": [
+     84.07,
+     33.02,
+     0.82,
+     9.48
+    ]
+   },
+   {
+    "place": "Small sign on the right gate",
+    "text": "義[盛]客棧",
+    "meaning": "Yisheng, inn",
+    "region": [
+     85.34,
+     31.69,
+     0.58,
+     4.63
+    ]
+   },
+   {
+    "place": "Board on the right gate, right to left",
+    "text": "[…]楚",
+    "meaning": "Chu, the old name of the region of Hubei",
+    "region": [
+     85.88,
+     33.66,
+     2.93,
+     2.98
+    ]
+   },
+   {
+    "place": "White sign, right of that gate",
+    "text": "義合老棧",
+    "meaning": "Yihe, old established inn or warehouse",
+    "region": [
+     89.94,
+     32.22,
+     0.65,
+     5.49
+    ]
+   },
+   {
+    "place": "Sign below it",
+    "text": "眼科",
+    "meaning": "Eye doctor",
+    "region": [
+     89.81,
+     37.82,
+     0.82,
+     3.94
+    ]
+   },
+   {
+    "place": "Tall white sign, right",
+    "text": "泰記洋行",
+    "meaning": "Taiji, foreign goods",
+    "region": [
+     90.63,
+     32.22,
+     0.82,
+     12.25
+    ]
+   },
+   {
+    "place": "House with the pillars, right to left",
+    "text": "德商",
+    "meaning": "German merchant",
+    "region": [
+     91.12,
+     26.63,
+     1.66,
+     2.93
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010102": {
   "description": "Two river steamers with striped funnels, and loaded boats along the bank."
@@ -3129,6 +3329,213 @@
  },
  "BIB.GLAS.010416": {
   "description": "Visitors with turbans and men in uniform sit on the grass and on the rail of the race course, with a small tower behind them."
+ },
+ "BIB.GLAS.010419": {
+  "description": "Street of low houses with roofs of thatch and tiles. Passers-by walk towards the camera, one holds a folded paper. White food or paste lies on long boards on a table at the right, and laundry hangs behind it. A street lamp and a small spire stand in the distance.",
+  "texts": [
+   {
+    "place": "Sign at the left, first line right to left",
+    "text": "金仙[閣] 雲煙局",
+    "meaning": "Jinxian, \"golden immortal\", the name of the house. \"Yunnan smoke\" is probably opium",
+    "region": [
+     35.07,
+     51.0,
+     1.9,
+     10.84
+    ]
+   },
+   {
+    "place": "Small sign further back (uncertain)",
+    "text": "…[整容]",
+    "meaning": "Barber",
+    "region": [
+     25.36,
+     51.77,
+     0.6,
+     2.77
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010434": {
+  "description": "Narrow shopping street with stone slabs, and signs across the street. Large characters of a dye works stand on the wall at the left. People look at something behind the fence at the right, next to a wall with torn posters. One poster shows a face with a dark beard.",
+  "texts": [
+   {
+    "place": "Wall at the left",
+    "text": "…老號 …[染]坊",
+    "meaning": "Old established dye works",
+    "region": [
+     39.58,
+     4.41,
+     4.42,
+     36.94
+    ]
+   },
+   {
+    "place": "Small vertical sign at the left edge",
+    "text": "湖北[籤]捐[票]零星批發",
+    "meaning": "Tickets of the Hubei lottery, in small numbers and wholesale",
+    "region": [
+     44.44,
+     18.62,
+     1.51,
+     20.78
+    ]
+   },
+   {
+    "place": "Above the door at the left, right to left",
+    "text": "…公聚[棧]",
+    "meaning": "Gongju, a warehouse or inn",
+    "region": [
+     35.48,
+     10.75,
+     3.24,
+     6.89
+    ]
+   },
+   {
+    "place": "Banner across the street, right to left",
+    "text": "源利彩票分局",
+    "meaning": "Yuanli, branch office for lottery tickets",
+    "region": [
+     20.61,
+     31.09,
+     5.78,
+     4.19
+    ]
+   },
+   {
+    "place": "Vertical sign, right of the middle",
+    "text": "…燈籠老店",
+    "meaning": "Old established lantern shop",
+    "region": [
+     18.36,
+     34.07,
+     1.04,
+     9.04
+    ]
+   },
+   {
+    "place": "Small sign at the back",
+    "text": "刻字",
+    "meaning": "Engraver of characters, for seals and printing",
+    "region": [
+     20.65,
+     41.24,
+     0.86,
+     4.63
+    ]
+   },
+   {
+    "place": "Poster with a face, right to left",
+    "text": "調劑老舖 … 參天堂大藥房",
+    "meaning": "Santendo, large pharmacy, an old house for prescriptions. This firm from Osaka, now Santen, sold eye drops",
+    "region": [
+     14.87,
+     33.08,
+     2.59,
+     10.75
+    ]
+   },
+   {
+    "place": "Strip below the poster, right to left",
+    "text": "中國各處藥房及雜貨舖等處均經售之",
+    "meaning": "Sold by pharmacies and general stores everywhere in China",
+    "region": [
+     14.87,
+     43.83,
+     2.68,
+     2.26
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010435": {
+  "description": "Narrow, crowded shopping street. Vases, pots and plates stand in a shop at the left. Signs hang above the street, and a pole with a hook sticks out above the people.",
+  "texts": [
+   {
+    "place": "Dark banner across the street, right to left",
+    "text": "浙杭蔣廣昌綢緞莊",
+    "meaning": "Jiang Guangchang of Hangzhou in Zhejiang, silks and satins",
+    "region": [
+     12.32,
+     36.83,
+     9.67,
+     6.84
+    ]
+   },
+   {
+    "place": "Hanging sign at the right",
+    "text": "金銀庫緞",
+    "meaning": "Satin with gold and silver",
+    "region": [
+     5.27,
+     7.44,
+     3.24,
+     29.05
+    ]
+   },
+   {
+    "place": "Sign at the top, right to left (uncertain)",
+    "text": "…[華]銀樓",
+    "meaning": "Shop for silver and gold jewelry",
+    "region": [
+     14.7,
+     4.08,
+     4.45,
+     5.29
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010436": {
+  "description": "Busy shopping street with signs on both sides. A large banner of a restaurant hangs across the street, and a vendor sits with goods on a rack at the left.",
+  "texts": [
+   {
+    "place": "Banner across the street, right to left",
+    "text": "豐華酒樓 代辦筵席",
+    "meaning": "Restaurant Fenghua, also caters for banquets",
+    "region": [
+     9.8,
+     21.23,
+     15.21,
+     12.13
+    ]
+   },
+   {
+    "place": "Vertical sign at the right",
+    "text": "潤生福號…",
+    "meaning": "Runshengfu, the name of a shop",
+    "region": [
+     3.82,
+     17.92,
+     3.02,
+     26.19
+    ]
+   },
+   {
+    "place": "Vertical sign, left of the middle",
+    "text": "[江]… 天成福號泥金[屏聯]…",
+    "meaning": "Tianchengfu, probably gilded screens and couplets",
+    "region": [
+     25.27,
+     37.6,
+     1.29,
+     23.04
+    ]
+   },
+   {
+    "place": "Sign further back",
+    "text": "…眼鏡",
+    "meaning": "Glasses",
+    "region": [
+     22.64,
+     49.07,
+     1.04,
+     8.27
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010439": {
   "description": "French Club, a brick house with arches on two floors and many chimneys, with a garden and a long trellis in front. The plate is damaged."
@@ -5213,8 +5620,8 @@
    },
    {
     "place": "Building, right",
-    "text": "裕商",
-    "meaning": "Prosperous trade (name on the building)",
+    "text": "德商",
+    "meaning": "German merchant (on the building)",
     "region": [
      65.76,
      30.66,
