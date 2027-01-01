@@ -1014,7 +1014,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292935970009161/canvas/13292951070009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006043-description-body-1.
 :BIB.FOT.006043-description-body-1 a oa:TextualBody;
-    rdf:value "Four Chinese people with a large camera on a tripod, on a sandbank beside the railway bridge over the Yellow River. One holds an umbrella above the camera, another bends over a case with equipment. They are probably the assistants of the photographer. BIB.GLAS.010760 shows the same bridge."@en;
+    rdf:value "Four Chinese people with a large camera on a tripod, on a sandbank beside the railway bridge over the Yellow River. One holds an umbrella above the camera, another bends over a case with equipment. According to the book A Belgian Passage to China (2020, p. 95), which shows this photograph, they are the assistants of Dr. Spruyt with his camera in 1905, photographed by Philippe Spruyt. BIB.GLAS.010760 shows the same bridge."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006044 a schema:Photograph;
@@ -4805,7 +4805,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/canvas/13291197090009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291197140009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006145, :BIB.FOT.006159, :BIB.GLAS.010378, :BIB.FOT.006162, :BIB.GLAS.010759.
+    dcterms:relation :BIB.FOT.006159, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.FOT.006145, :BIB.FOT.006162, :BIB.GLAS.010759.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/canvas/13291197090009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1444;
@@ -5053,7 +5053,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/canvas/13290888830009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290888840009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006145, :BIB.FOT.006162, :BIB.FOT.006152, :BIB.GLAS.010752, :BIB.GLAS.010607.
+    dcterms:relation :BIB.FOT.006152, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.FOT.006145, :BIB.FOT.006162, :BIB.GLAS.010752, :BIB.GLAS.010607.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/canvas/13290888830009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2880;
     schema:height 1440;
@@ -15829,7 +15829,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/canvas/13291844910009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291845000009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006145, :BIB.FOT.006152, :BIB.GLAS.010752, :BIB.GLAS.010607, :BIB.FOT.006165, :BIB.GLAS.010639.
+    dcterms:relation :BIB.FOT.006152, :BIB.FOT.006159, :BIB.GLAS.010380, :BIB.GLAS.010752, :BIB.GLAS.010759, :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.FOT.006165, :BIB.GLAS.010639.
 :BIB.GLAS.010378-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 22.
@@ -15844,7 +15844,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/canvas/13291844910009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010378-description-body-1.
 :BIB.GLAS.010378-description-body-1 a oa:TextualBody;
-    rdf:value "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. A person in a dark vest stands in front with a small white dog, as on BIB.FOT.006152. The catalogue only names the bank."@en;
+    rdf:value "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010380 a schema:Photograph;
@@ -15870,7 +15870,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/canvas/13293213670009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293203060009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006161, :BIB.GLAS.010637, :BIB.FOT.006158, :BIB.GLAS.010759, :BIB.FOT.006165, :BIB.GLAS.010752.
+    dcterms:relation :BIB.FOT.006152, :BIB.FOT.006159, :BIB.GLAS.010378, :BIB.GLAS.010752, :BIB.GLAS.010759, :BIB.FOT.006161, :BIB.GLAS.010637, :BIB.FOT.006158, :BIB.FOT.006165.
 :BIB.GLAS.010380-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 24.
@@ -15885,7 +15885,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/canvas/13293213670009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010380-description-body-1.
 :BIB.GLAS.010380-description-body-1 a oa:TextualBody;
-    rdf:value "German consulate with two domed towers and an eagle on the roof. A person in a dark vest stands in front with a small white dog, as on BIB.FOT.006152."@en;
+    rdf:value "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010409 a schema:Photograph;
@@ -22535,7 +22535,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/canvas/13291466690009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291453650009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006145, :BIB.GLAS.010759, :BIB.GLAS.010607, :BIB.FOT.006162, :BIB.FOT.006159.
+    dcterms:relation :BIB.GLAS.010759, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.FOT.006162, :BIB.FOT.006159.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/canvas/13291466690009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -22823,7 +22823,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/canvas/13291716640009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291716690009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010752, :BIB.FOT.006162, :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.FOT.006152.
+    dcterms:relation :BIB.GLAS.010752, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.FOT.006162, :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.FOT.006152.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/canvas/13291716640009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;

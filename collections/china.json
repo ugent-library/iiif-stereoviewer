@@ -1264,7 +1264,7 @@
      },
      "value": {
       "en": [
-       "Four Chinese people with a large camera on a tripod, on a sandbank beside the railway bridge over the Yellow River. One holds an umbrella above the camera, another bends over a case with equipment. They are probably the assistants of the photographer. BIB.GLAS.010760 shows the same bridge."
+       "Four Chinese people with a large camera on a tripod, on a sandbank beside the railway bridge over the Yellow River. One holds an umbrella above the camera, another bends over a case with equipment. According to the book A Belgian Passage to China (2020, p. 95), which shows this photograph, they are the assistants of Dr. Spruyt with his camera in 1905, photographed by Philippe Spruyt. BIB.GLAS.010760 shows the same bridge."
       ]
      }
     }
@@ -17622,16 +17622,6 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006145"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -17647,6 +17637,26 @@
      "label": {
       "none": [
        "BIB.GLAS.010378"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010380"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006145"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -18690,6 +18700,36 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006152"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010378"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010380"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -18705,16 +18745,6 @@
      "label": {
       "none": [
        "BIB.FOT.006162"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006152"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -50058,16 +50088,6 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006145"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -50078,11 +50098,51 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006159"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010380"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010752"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010759"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006145"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -50139,7 +50199,7 @@
      },
      "value": {
       "en": [
-       "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. A person in a dark vest stands in front with a small white dog, as on BIB.FOT.006152. The catalogue only names the bank."
+       "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank."
       ]
      }
     }
@@ -50231,6 +50291,56 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006152"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006159"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010378"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010752"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010759"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293181630009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -50261,31 +50371,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010759"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290975910009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006165"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010752"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -50312,7 +50402,7 @@
      },
      "value": {
       "en": [
-       "German consulate with two domed towers and an eagle on the roof. A person in a dark vest stands in front with a small white dog, as on BIB.FOT.006152."
+       "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer."
       ]
      }
     }
@@ -77286,21 +77376,41 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006145"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010759"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010378"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010380"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006145"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -78314,6 +78424,26 @@
      "label": {
       "none": [
        "BIB.GLAS.010752"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010378"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010380"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
