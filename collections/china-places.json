@@ -465,7 +465,8 @@
    "BIB.GLAS.010797",
    "BIB.FOT.006133",
    "BIB.FOT.006214",
-   "BIB.FOT.006222"
+   "BIB.FOT.006222",
+   "BIB.GLAS.010083"
   ],
   "links": [
    {
@@ -480,7 +481,8 @@
    ],
    "supported": [
     "BIB.FOT.006214",
-    "BIB.FOT.006222"
+    "BIB.FOT.006222",
+    "BIB.GLAS.010083"
    ]
   }
  },
@@ -578,7 +580,9 @@
    "BIB.FOT.006066",
    "BIB.FOT.006068",
    "BIB.FOT.006069",
-   "BIB.FOT.006070"
+   "BIB.FOT.006070",
+   "BIB.GLAS.010525",
+   "BIB.GLAS.010528"
   ],
   "links": [
    {
@@ -612,7 +616,9 @@
     "BIB.FOT.006066",
     "BIB.FOT.006068",
     "BIB.FOT.006069",
-    "BIB.FOT.006070"
+    "BIB.FOT.006070",
+    "BIB.GLAS.010525",
+    "BIB.GLAS.010528"
    ]
   }
  },
@@ -778,7 +784,8 @@
    "BIB.FOT.006314",
    "BIB.FOT.006324",
    "BIB.FOT.006334",
-   "BIB.FOT.006336"
+   "BIB.FOT.006336",
+   "BIB.GLAS.010132"
   ],
   "links": [
    {
@@ -792,7 +799,8 @@
   ],
   "certainty": {
    "proven": [
-    "BIB.FOT.006334"
+    "BIB.FOT.006334",
+    "BIB.GLAS.010132"
    ],
    "supported": [
     "BIB.GLAS.010780",
@@ -829,7 +837,8 @@
    "BIB.FOT.006315",
    "BIB.GLAS.010632",
    "BIB.FOT.006319",
-   "BIB.GLAS.010633"
+   "BIB.GLAS.010633",
+   "BIB.GLAS.010105"
   ],
   "links": [
    {
@@ -842,7 +851,8 @@
     "BIB.GLAS.010649",
     "BIB.GLAS.010858",
     "BIB.FOT.006328",
-    "BIB.GLAS.010648"
+    "BIB.GLAS.010648",
+    "BIB.GLAS.010105"
    ],
    "supported": [
     "BIB.GLAS.010859",
@@ -876,7 +886,8 @@
   ],
   "images": [
    "BIB.GLAS.010637",
-   "BIB.FOT.006161"
+   "BIB.FOT.006161",
+   "BIB.GLAS.010380"
   ],
   "links": [
    {
@@ -887,7 +898,8 @@
   "certainty": {
    "supported": [
     "BIB.GLAS.010637",
-    "BIB.FOT.006161"
+    "BIB.FOT.006161",
+    "BIB.GLAS.010380"
    ]
   }
  },
@@ -1230,7 +1242,11 @@
    "BIB.FOT.006098",
    "BIB.GLAS.010734",
    "BIB.FOT.006105",
-   "BIB.FOT.006106"
+   "BIB.FOT.006106",
+   "BIB.GLAS.010144",
+   "BIB.GLAS.010146",
+   "BIB.GLAS.010409",
+   "BIB.GLAS.010416"
   ],
   "links": [
    {
@@ -1248,7 +1264,9 @@
     "BIB.GLAS.010735",
     "BIB.FOT.006103",
     "BIB.FOT.006104",
-    "BIB.GLAS.010743"
+    "BIB.GLAS.010743",
+    "BIB.GLAS.010409",
+    "BIB.GLAS.010416"
    ],
    "guess": [
     "BIB.FOT.006097",
@@ -1259,6 +1277,10 @@
     "BIB.GLAS.010734",
     "BIB.FOT.006105",
     "BIB.FOT.006106"
+   ],
+   "proven": [
+    "BIB.GLAS.010144",
+    "BIB.GLAS.010146"
    ]
   }
  },
@@ -1350,7 +1372,8 @@
   "within": 150,
   "images": [
    "BIB.FOT.006145",
-   "BIB.GLAS.010607"
+   "BIB.GLAS.010607",
+   "BIB.GLAS.010378"
   ],
   "links": [
    {
@@ -1366,6 +1389,9 @@
    "proven": [
     "BIB.FOT.006145",
     "BIB.GLAS.010607"
+   ],
+   "supported": [
+    "BIB.GLAS.010378"
    ]
   }
  },
@@ -1751,7 +1777,8 @@
   "within": 150,
   "images": [
    "BIB.FOT.006162",
-   "BIB.GLAS.010640"
+   "BIB.GLAS.010640",
+   "BIB.GLAS.010439"
   ],
   "links": [
    {
@@ -1762,7 +1789,8 @@
   "certainty": {
    "supported": [
     "BIB.FOT.006162",
-    "BIB.GLAS.010640"
+    "BIB.GLAS.010640",
+    "BIB.GLAS.010439"
    ]
   }
  },

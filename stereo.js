@@ -107,7 +107,10 @@
       return size > 0.07 && size < 0.3 && Math.abs(a + b - w) < w * 0.1 ? [a, b] : null;
     };
     // The tightest tolerance wins, as dark subjects may touch a dark strip.
-    const strip = stripWithin(5) || stripWithin(8) || stripWithin(12) || stripWithin(18) || stripWithin(26);
+    let strip = stripWithin(5) || stripWithin(8) || stripWithin(12) || stripWithin(18) || stripWithin(26);
+    // White paper with notes and shadows on it gives a strip that is too narrow or off center.
+    const isPart = ([a, b]) => b - a < w * 0.14 || Math.abs(a + b - w) > w * 0.028;
+    if (strip && isPart(strip) && median(tone.slice(top, bottom)) > 150) strip = stripWithin(40) || strip;
     if (!strip) return null;
     const [a, b] = strip;
 

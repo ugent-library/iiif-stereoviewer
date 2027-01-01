@@ -844,7 +844,7 @@ function showSimilar(info) {
 
 function manifestLink(ref) {
   const query = new URLSearchParams(location.search);
-  for (const key of ['src', 'page', 'place']) query.delete(key);
+  for (const key of ['src', 'page', 'place', 'kind']) query.delete(key);
   query.set('manifest', Iiif.shortRef(ref));
   return `?${query}`;
 }
@@ -953,6 +953,8 @@ async function loadCollection(url) {
   }
   $('kind').replaceChildren(new Option('All', ''), ...options);
   $('kind').hidden = !options.length;
+  const kind = new URLSearchParams(location.search).get('kind');
+  if (kinds.includes(kind)) $('kind').value = kind;
   listItems();
   $('tabs').hidden = !collection.map;
   if (collection.map) listPlaces();
@@ -1086,7 +1088,7 @@ function showTab(map) {
 // An address without a manifest shows the map.
 function mapLink(place) {
   const query = new URLSearchParams(location.search);
-  for (const key of ['src', 'page', 'manifest', 'place']) query.delete(key);
+  for (const key of ['src', 'page', 'manifest', 'place', 'kind']) query.delete(key);
   if (place) query.set('place', place.name);
   return `?${query}`;
 }

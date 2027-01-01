@@ -17,7 +17,8 @@ Optional files next to the collection add to the images:
   <collection>-texts.json    descriptions and texts that can be read in the image,
                              region is [left, top, width, height] in percent of the scan
   <collection>-variants.tsv  other plates of the photographs: plate, first image of the photograph
-  <collection>-captions.tsv  French notes written on those plates: plate, note, translation
+  <collection>-captions.tsv  French notes written on the plates: plate, note, translation
+  <collection>-kinds.tsv     image, kind to show and filter on, instead of the usual one
   <collection>-places.json   places with their images and reference links,
                              point is [longitude, latitude], map is [x, y] on the map
                              below, within its error in meters, area a heading for the list,
@@ -132,14 +133,15 @@ async function main() {
 
   const rows = s => s.split('\n').filter(Boolean).map(line => line.split('\t'));
   const photograph = new Map(readOptional(beside('-variants.tsv'), rows, []));
-  const captions = Map.groupBy(readOptional(beside('-captions.tsv'), rows, []), ([plate]) => photograph.get(plate));
+  const captions = Map.groupBy(readOptional(beside('-captions.tsv'), rows, []), ([plate]) => photograph.get(plate) || plate);
+  const kinds = new Map(readOptional(beside('-kinds.tsv'), rows, []));
 
   const lines = fs.readFileSync(path.join(directory, 'list.tsv'), 'utf8').split('\n').filter(Boolean).map(line => line.split('\t'));
   const ids = new Map(lines.map(([file, id]) => [path.parse(file).name, id]));
   const items = [];
   let missing = 0;
   for (const [file, id] of lines) {
-    const label = path.parse(file).name, kind = KINDS[label.split('.')[1]];
+    const label = path.parse(file).name, kind = kinds.get(label) || KINDS[label.split('.')[1]];
     const input = path.join(directory, file), thumbnail = path.join(thumbnails, `${label}.jpg`);
     if (!fs.existsSync(thumbnail) && fs.existsSync(input)) await makeThumbnail(sharp, input, thumbnail, reversed.has(label));
     const item = { id, type: 'Manifest', label: { none: [label] } };

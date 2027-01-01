@@ -729,7 +729,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291895550009161/canvas/13291907760009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291895550009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010707, :BIB.FOT.006144.
+    dcterms:relation :BIB.GLAS.010707, :BIB.GLAS.010108.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291895550009161/canvas/13291907760009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2924;
     schema:height 1450;
@@ -1130,7 +1130,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293248210009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010596, :BIB.FOT.006156, :BIB.FOT.006162, :BIB.FOT.006147, :BIB.FOT.006152, :BIB.FOT.006151.
+    dcterms:relation :BIB.GLAS.010596, :BIB.FOT.006156, :BIB.FOT.006162, :BIB.FOT.006147, :BIB.FOT.006152, :BIB.GLAS.010439.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2896;
     schema:height 1444;
@@ -1542,7 +1542,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290960980009161/canvas/13290960930009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290960980009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010660, :BIB.FOT.006095, :BIB.FOT.006057, :BIB.FOT.006164, :BIB.FOT.006213, :BIB.GLAS.010868.
+    dcterms:relation :BIB.GLAS.010660, :BIB.FOT.006095, :BIB.FOT.006057, :BIB.FOT.006164, :BIB.FOT.006213.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290960980009161/canvas/13290960930009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2938;
     schema:height 1432;
@@ -1625,7 +1625,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293352280009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006063, :BIB.FOT.006068, :BIB.FOT.006069, :BIB.FOT.006316, :BIB.GLAS.010745.
+    dcterms:relation :BIB.FOT.006063, :BIB.FOT.006068, :BIB.FOT.006069, :BIB.GLAS.010525, :BIB.FOT.006316, :BIB.GLAS.010745.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1444;
@@ -1747,7 +1747,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292425390009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.GLAS.010747, :BIB.GLAS.010834, :BIB.FOT.006371.
+    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.GLAS.010528, :BIB.FOT.006068, :BIB.GLAS.010747, :BIB.GLAS.010525.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1450;
@@ -1815,7 +1815,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/canvas/13292671660009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292659760009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006070, :BIB.FOT.006068, :BIB.FOT.006064, :BIB.GLAS.010747, :BIB.FOT.006371, :BIB.FOT.006325.
+    dcterms:relation :BIB.FOT.006070, :BIB.GLAS.010528, :BIB.FOT.006068, :BIB.FOT.006064, :BIB.GLAS.010747, :BIB.FOT.006371.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/canvas/13292671660009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2892;
     schema:height 1458;
@@ -1918,7 +1918,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292692390009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006061, :BIB.FOT.006063, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006064, :BIB.GLAS.010747, :BIB.GLAS.010736, :BIB.FOT.006371.
+    dcterms:relation :BIB.FOT.006061, :BIB.FOT.006063, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.GLAS.010528, :BIB.FOT.006064, :BIB.GLAS.010747, :BIB.GLAS.010525.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2900;
     schema:height 1440;
@@ -2016,7 +2016,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/canvas/13290852700009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290852810009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006316, :BIB.GLAS.010928, :BIB.GLAS.010934, :BIB.FOT.006272, :BIB.FOT.006234, :BIB.FOT.006225.
+    dcterms:relation :BIB.FOT.006316, :BIB.GLAS.010525, :BIB.GLAS.010928, :BIB.GLAS.010934, :BIB.FOT.006272, :BIB.FOT.006234.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/canvas/13290852700009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1440;
@@ -2070,7 +2070,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293136230009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006068, :BIB.FOT.006064, :BIB.GLAS.010747, :BIB.FOT.006371, :BIB.GLAS.010737.
+    dcterms:relation :BIB.FOT.006065, :BIB.GLAS.010528, :BIB.FOT.006068, :BIB.FOT.006064, :BIB.GLAS.010747, :BIB.FOT.006371.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1446;
@@ -2913,7 +2913,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292021420009161/canvas/13292002650009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292021420009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006058, :BIB.GLAS.010659.
+    dcterms:relation :BIB.FOT.006058, :BIB.GLAS.010659, :BIB.FOT.006213.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292021420009161/canvas/13292002650009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2926;
     schema:height 1440;
@@ -3011,7 +3011,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293100960009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293100960009161/canvas/13293100950009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293100960009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010416.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293100960009161/canvas/13293100950009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2928;
     schema:height 1440;
@@ -3056,7 +3057,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292624570009161/canvas/13292641190009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292624570009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010661.
+    dcterms:relation :BIB.GLAS.010146, :BIB.GLAS.010661.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292624570009161/canvas/13292641190009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2898;
     schema:height 1452;
@@ -3721,7 +3722,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291245550009161/canvas/13291232680009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291245550009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006124, :BIB.GLAS.010670.
+    dcterms:relation :BIB.FOT.006124, :BIB.GLAS.010670, :BIB.FOT.006128.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291245550009161/canvas/13291232680009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1442;
@@ -3805,7 +3806,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293401110009161/canvas/13293390540009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293401110009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010706, :BIB.FOT.006129, :BIB.FOT.006141, :BIB.FOT.006143, :BIB.GLAS.010901, :BIB.GLAS.010900.
+    dcterms:relation :BIB.GLAS.010058, :BIB.GLAS.010706, :BIB.FOT.006129, :BIB.FOT.006141, :BIB.FOT.006143, :BIB.GLAS.010901.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293401110009161/canvas/13293390540009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2926;
     schema:height 1442;
@@ -4068,7 +4069,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/canvas/13293151870009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293132880009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010673, :BIB.GLAS.010882.
+    dcterms:relation :BIB.FOT.006119, :BIB.FOT.006114, :BIB.FOT.006122, :BIB.FOT.006117, :BIB.FOT.006125, :BIB.FOT.006124, :BIB.FOT.006108, :BIB.GLAS.010665, :BIB.GLAS.010666, :BIB.GLAS.010667, :BIB.GLAS.010668, :BIB.GLAS.010669, :BIB.GLAS.010670, :BIB.GLAS.010671, :BIB.FOT.006115, :BIB.FOT.006123, :BIB.FOT.006113, :BIB.GLAS.010844, :BIB.GLAS.010845, :BIB.GLAS.010915, :BIB.GLAS.010673, :BIB.GLAS.010882, :BIB.FOT.006118.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293132880009161/canvas/13293151870009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2900;
     schema:height 1438;
@@ -4121,7 +4122,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293212980009161/canvas/13293212950009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293212980009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010712, :BIB.GLAS.010709, :BIB.FOT.006139, :BIB.FOT.006135, :BIB.GLAS.010800, :BIB.FOT.006137.
+    dcterms:relation :BIB.GLAS.010712, :BIB.FOT.006139, :BIB.GLAS.010709, :BIB.FOT.006135, :BIB.GLAS.010800, :BIB.FOT.006137.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293212980009161/canvas/13293212950009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1432;
@@ -4193,7 +4194,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291898290009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006141, :BIB.GLAS.010721.
+    dcterms:relation :BIB.GLAS.010083, :BIB.FOT.006141, :BIB.GLAS.010721.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291898290009161/canvas/13291898200009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1442;
@@ -4349,7 +4350,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291198200009161/canvas/13291198080009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291198200009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006139, :BIB.GLAS.010800, :BIB.FOT.006130, :BIB.GLAS.010792.
+    dcterms:relation :BIB.FOT.006139, :BIB.GLAS.010800, :BIB.FOT.006130, :BIB.GLAS.010058.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291198200009161/canvas/13291198080009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1448;
@@ -4371,7 +4372,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292679780009161/canvas/13292679700009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292679780009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010712, :BIB.FOT.006139, :BIB.FOT.006135, :BIB.GLAS.010800, :BIB.FOT.006130, :BIB.FOT.006137.
+    dcterms:relation :BIB.GLAS.010712, :BIB.FOT.006139, :BIB.FOT.006135, :BIB.GLAS.010121, :BIB.GLAS.010800, :BIB.FOT.006130.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292679780009161/canvas/13292679700009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2924;
     schema:height 1442;
@@ -4415,7 +4416,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291022800009161/canvas/13291040150009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291022800009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010644, :BIB.GLAS.010647, :BIB.GLAS.010646, :BIB.FOT.006142, :BIB.FOT.006144, :BIB.GLAS.010608.
+    dcterms:relation :BIB.GLAS.010644, :BIB.GLAS.010647, :BIB.GLAS.010646, :BIB.FOT.006142, :BIB.FOT.006144, :BIB.GLAS.010122.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291022800009161/canvas/13291040150009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1446;
@@ -4444,7 +4445,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290612550009161/canvas/13290617790009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290612550009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010797, :BIB.FOT.006120, :BIB.FOT.006133, :BIB.GLAS.010676, :BIB.GLAS.010900.
+    dcterms:relation :BIB.GLAS.010797, :BIB.GLAS.010083, :BIB.FOT.006120, :BIB.FOT.006133, :BIB.GLAS.010058.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290612550009161/canvas/13290617790009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1462;
@@ -4513,7 +4514,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292368420009161/canvas/13292368300009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292368420009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006129, :BIB.GLAS.010901, :BIB.GLAS.010706, :BIB.FOT.006120, :BIB.GLAS.010811.
+    dcterms:relation :BIB.FOT.006129, :BIB.GLAS.010901, :BIB.GLAS.010706, :BIB.FOT.006120, :BIB.GLAS.010058.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292368420009161/canvas/13292368300009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2922;
     schema:height 1442;
@@ -4542,7 +4543,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293170720009161/canvas/13293170640009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293170720009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010646, :BIB.GLAS.010647, :BIB.GLAS.010676, :BIB.FOT.006140, :BIB.FOT.006142.
+    dcterms:relation :BIB.GLAS.010646, :BIB.GLAS.010647, :BIB.GLAS.010676, :BIB.FOT.006140, :BIB.GLAS.010058.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293170720009161/canvas/13293170640009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2878;
     schema:height 1450;
@@ -4648,7 +4649,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290894010009161/canvas/13290893960009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290894010009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006047.
+    dcterms:relation :BIB.GLAS.010378, :BIB.FOT.006047.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290894010009161/canvas/13290893960009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2900;
     schema:height 1458;
@@ -4804,7 +4805,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/canvas/13291197090009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291197140009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006145, :BIB.FOT.006159, :BIB.FOT.006162, :BIB.GLAS.010759, :BIB.GLAS.010607.
+    dcterms:relation :BIB.FOT.006145, :BIB.FOT.006159, :BIB.GLAS.010378, :BIB.FOT.006162, :BIB.GLAS.010759.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/canvas/13291197090009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1444;
@@ -4908,7 +4909,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292232000009161/canvas/13292261930009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292232000009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010608, :BIB.FOT.006144, :BIB.GLAS.010606, :BIB.FOT.006129.
+    dcterms:relation :BIB.GLAS.010608, :BIB.FOT.006144, :BIB.GLAS.010112, :BIB.GLAS.010606, :BIB.GLAS.010122.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292232000009161/canvas/13292261930009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1430;
@@ -5014,7 +5015,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292896970009161/canvas/13292896890009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292896970009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006145, :BIB.FOT.006161, :BIB.FOT.006159, :BIB.FOT.006162, :BIB.FOT.006165, :BIB.FOT.006152.
+    dcterms:relation :BIB.GLAS.010380, :BIB.FOT.006145, :BIB.FOT.006161, :BIB.FOT.006159, :BIB.FOT.006162, :BIB.FOT.006165.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292896970009161/canvas/13292896890009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2926;
     schema:height 1432;
@@ -5128,7 +5129,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293181630009161/canvas/13293170780009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293181630009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006165, :BIB.GLAS.010639, :BIB.FOT.006151, :BIB.FOT.006145, :BIB.GLAS.010607.
+    dcterms:relation :BIB.GLAS.010380, :BIB.FOT.006165, :BIB.GLAS.010639, :BIB.FOT.006151, :BIB.FOT.006145.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293181630009161/canvas/13293170780009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1446;
@@ -5295,7 +5296,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290975910009161/canvas/13290990810009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290975910009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006161, :BIB.GLAS.010637, :BIB.GLAS.010752, :BIB.FOT.006151, :BIB.FOT.006152.
+    dcterms:relation :BIB.FOT.006161, :BIB.GLAS.010637, :BIB.GLAS.010535, :BIB.GLAS.010752, :BIB.FOT.006151.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290975910009161/canvas/13290990810009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2896;
     schema:height 1440;
@@ -6961,7 +6962,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293296010009161/canvas/13293285820009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293296010009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006057, :BIB.GLAS.010660, :BIB.FOT.006058.
+    dcterms:relation :BIB.FOT.006057, :BIB.GLAS.010660, :BIB.FOT.006058, :BIB.FOT.006095.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293296010009161/canvas/13293285820009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2904;
     schema:height 1446;
@@ -8482,7 +8483,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291157090009161/canvas/13291167670009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291157090009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006291, :BIB.FOT.006271, :BIB.FOT.006232, :BIB.GLAS.010929.
+    dcterms:relation :BIB.FOT.006271, :BIB.FOT.006291, :BIB.FOT.006232, :BIB.GLAS.010929.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291157090009161/canvas/13291167670009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2892;
     schema:height 1452;
@@ -8564,7 +8565,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291968190009161/canvas/13291968130009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291968190009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006257.
+    dcterms:relation :BIB.FOT.006257, :BIB.GLAS.010151.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291968190009161/canvas/13291968130009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2912;
     schema:height 1446;
@@ -8630,7 +8631,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292271720009161/canvas/13292260790009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292271720009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006197.
+    dcterms:relation :BIB.GLAS.010700, :BIB.FOT.006197.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292271720009161/canvas/13292260790009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2888;
     schema:height 1444;
@@ -8801,7 +8802,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291102520009161/canvas/13291102390009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291102520009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006265, :BIB.FOT.006268, :BIB.FOT.006262.
+    dcterms:relation :BIB.FOT.006265, :BIB.FOT.006268, :BIB.FOT.006262, :BIB.FOT.006270.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291102520009161/canvas/13291102390009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1438;
@@ -9062,7 +9063,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292662410009161/canvas/13292680460009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292662410009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006265, :BIB.FOT.006269.
+    dcterms:relation :BIB.FOT.006265, :BIB.FOT.006269, :BIB.FOT.006261.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292662410009161/canvas/13292680460009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2914;
     schema:height 1442;
@@ -9259,7 +9260,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461360009161/canvas/13291461290009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291461360009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010747, :BIB.FOT.006371, :BIB.GLAS.010834.
+    dcterms:relation :BIB.GLAS.010747.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461360009161/canvas/13291461290009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1440;
@@ -9312,7 +9313,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293018960009161/canvas/13293004810009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293018960009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006312, :BIB.GLAS.010886, :BIB.FOT.006324, :BIB.FOT.006314, :BIB.FOT.006334.
+    dcterms:relation :BIB.FOT.006312, :BIB.GLAS.010886, :BIB.GLAS.010132, :BIB.FOT.006324, :BIB.FOT.006314.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293018960009161/canvas/13293004810009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2924;
     schema:height 1450;
@@ -9707,7 +9708,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292362640009161/canvas/13292379490009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292362640009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006366, :BIB.GLAS.010736, :BIB.GLAS.010648, :BIB.FOT.006326, :BIB.GLAS.010747, :BIB.FOT.006367.
+    dcterms:relation :BIB.FOT.006366, :BIB.GLAS.010736, :BIB.GLAS.010648, :BIB.FOT.006326, :BIB.FOT.006367, :BIB.GLAS.010747.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292362640009161/canvas/13292379490009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2916;
     schema:height 1450;
@@ -10361,7 +10362,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292373400009161/canvas/13292373360009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292373400009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006275, :BIB.GLAS.010918, :BIB.FOT.006324, :BIB.FOT.006314, :BIB.FOT.006334.
+    dcterms:relation :BIB.FOT.006275, :BIB.GLAS.010918, :BIB.FOT.006324, :BIB.FOT.006314, :BIB.GLAS.010132.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292373400009161/canvas/13292373360009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1444;
@@ -10411,7 +10412,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290910980009161/canvas/13290910930009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290910980009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006334, :BIB.FOT.006324, :BIB.FOT.006312, :BIB.GLAS.010886, :BIB.FOT.006275, :BIB.GLAS.010918.
+    dcterms:relation :BIB.FOT.006334, :BIB.FOT.006324, :BIB.GLAS.010132, :BIB.FOT.006312, :BIB.GLAS.010886, :BIB.FOT.006275.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290910980009161/canvas/13290910930009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2922;
     schema:height 1448;
@@ -10810,7 +10811,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292630470009161/canvas/13292616870009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292630470009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006334, :BIB.FOT.006314, :BIB.FOT.006336, :BIB.GLAS.010780, :BIB.GLAS.010886, :BIB.FOT.006312.
+    dcterms:relation :BIB.FOT.006334, :BIB.FOT.006314, :BIB.GLAS.010132, :BIB.FOT.006336, :BIB.GLAS.010780, :BIB.GLAS.010886.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292630470009161/canvas/13292616870009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2892;
     schema:height 1444;
@@ -10832,7 +10833,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292779230009161/canvas/13292779160009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292779230009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.FOT.006328, :BIB.FOT.006368, :BIB.FOT.006367.
+    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.GLAS.010528, :BIB.FOT.006328, :BIB.FOT.006368.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292779230009161/canvas/13292779160009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2900;
     schema:height 1446;
@@ -10928,7 +10929,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291649980009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.GLAS.010747, :BIB.FOT.006068, :BIB.FOT.006064.
+    dcterms:relation :BIB.GLAS.010105, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.GLAS.010747, :BIB.GLAS.010528.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291649980009161/canvas/13291638180009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2888;
     schema:height 1444;
@@ -11225,7 +11226,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292151600009161/canvas/13292140390009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292151600009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006324, :BIB.FOT.006314, :BIB.FOT.006312, :BIB.GLAS.010886, :BIB.FOT.006336, :BIB.FOT.006275.
+    dcterms:relation :BIB.FOT.006324, :BIB.FOT.006314, :BIB.GLAS.010132, :BIB.FOT.006312, :BIB.GLAS.010886, :BIB.FOT.006336.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292151600009161/canvas/13292140390009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2908;
     schema:height 1462;
@@ -11275,7 +11276,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291600200009161/canvas/13291611880009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291600200009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006324, :BIB.GLAS.010886, :BIB.FOT.006312, :BIB.FOT.006334, :BIB.GLAS.010918.
+    dcterms:relation :BIB.FOT.006324, :BIB.GLAS.010886, :BIB.FOT.006312, :BIB.FOT.006334, :BIB.GLAS.010132.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291600200009161/canvas/13291611880009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2908;
     schema:height 1450;
@@ -11808,7 +11809,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293374630009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006354, :BIB.GLAS.010656, :BIB.FOT.006353, :BIB.GLAS.010655, :BIB.FOT.006355.
+    dcterms:relation :BIB.FOT.006354, :BIB.GLAS.010080, :BIB.GLAS.010656, :BIB.FOT.006353, :BIB.GLAS.010655.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2878;
     schema:height 1436;
@@ -12080,7 +12081,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293429930009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006355, :BIB.FOT.006352, :BIB.GLAS.010655, :BIB.GLAS.010654, :BIB.GLAS.010657.
+    dcterms:relation :BIB.FOT.006355, :BIB.FOT.006352, :BIB.GLAS.010080, :BIB.GLAS.010655, :BIB.GLAS.010654.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293429930009161/canvas/13293440590009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2904;
     schema:height 1466;
@@ -12368,7 +12369,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/canvas/13290619550009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290628050009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010873, :BIB.GLAS.010654, :BIB.FOT.006353, :BIB.GLAS.010657, :BIB.GLAS.010653.
+    dcterms:relation :BIB.GLAS.010080, :BIB.GLAS.010873, :BIB.GLAS.010654, :BIB.FOT.006353, :BIB.GLAS.010657.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290628050009161/canvas/13290619550009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1452;
@@ -13113,7 +13114,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202000009161/canvas/13293212730009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293202000009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010736, :BIB.FOT.006366, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006064.
+    dcterms:relation :BIB.GLAS.010736, :BIB.FOT.006366, :BIB.GLAS.010528, :BIB.FOT.006065, :BIB.FOT.006070.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202000009161/canvas/13293212730009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2892;
     schema:height 1448;
@@ -13197,7 +13198,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291467300009161/canvas/13291467190009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291467300009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006234, :BIB.GLAS.010928, :BIB.FOT.006292, :BIB.FOT.006361, :BIB.GLAS.010700.
+    dcterms:relation :BIB.FOT.006234, :BIB.GLAS.010928, :BIB.FOT.006292, :BIB.FOT.006361.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291467300009161/canvas/13291467190009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1442;
@@ -13736,7 +13737,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/canvas/13291053950009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291065720009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010768, :BIB.GLAS.010832, :BIB.GLAS.010700, :BIB.GLAS.010746.
+    dcterms:relation :BIB.GLAS.010768, :BIB.GLAS.010700, :BIB.GLAS.010832, :BIB.GLAS.010746.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291065720009161/canvas/13291053950009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1448;
@@ -14494,7 +14495,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291599820009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291599820009161/canvas/13291611450009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291599820009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010151, :BIB.GLAS.010150.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291599820009161/canvas/13291611450009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1442;
@@ -14912,6 +14914,1226 @@
     schema:height 1446;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:photograph-BIB.GLAS.010053 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010053.
+:BIB.GLAS.010053 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010053";
+    schema:identifier "BIB.GLAS.010053", "archive.ugent.be:41729FDA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793649";
+    schema:exampleOfWork :photograph-BIB.GLAS.010053;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793649>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291210210009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291210210009161/canvas/13291210180009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291210210009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Cannonière anglaise sur les Youngtzé, Hankow\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010644, :BIB.FOT.006140, :BIB.GLAS.010114, :BIB.GLAS.010647, :BIB.GLAS.010112, :BIB.GLAS.010646.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291210210009161/canvas/13291210180009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2694;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010053-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291210210009161/canvas/13291210180009161?iiifVersion=3#xywh=2626,0,1481,2694>;
+    oa:hasBody :BIB.GLAS.010053-note-body-1, :BIB.GLAS.010053-note-body-2.
+:BIB.GLAS.010053-note-body-1 a oa:TextualBody;
+    rdf:value "Canonnière anglaise sur le Yangtzé - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010053-note-body-2 a oa:TextualBody;
+    rdf:value "English gunboat on the Yangtze, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010053-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291210210009161/canvas/13291210180009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010053-description-body-1.
+:BIB.GLAS.010053-description-body-1 a oa:TextualBody;
+    rdf:value "White gunboat with two masts and a funnel, at anchor on a wide river."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010054 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010054.
+:BIB.GLAS.010054 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010054";
+    schema:identifier "BIB.GLAS.010054", "archive.ugent.be:427462A6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793650";
+    schema:exampleOfWork :photograph-BIB.GLAS.010054;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793650>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291936800009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291936800009161/canvas/13291949220009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291936800009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Radeause sur les Youngtzé à Hankow\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010108.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291936800009161/canvas/13291949220009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2694;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010054-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291936800009161/canvas/13291949220009161?iiifVersion=3#xywh=2626,0,1481,2694>;
+    oa:hasBody :BIB.GLAS.010054-note-body-1, :BIB.GLAS.010054-note-body-2.
+:BIB.GLAS.010054-note-body-1 a oa:TextualBody;
+    rdf:value "Radeaux sur le Yangtzé à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010054-note-body-2 a oa:TextualBody;
+    rdf:value "Rafts on the Yangtze in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010054-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291936800009161/canvas/13291949220009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010054-description-body-1.
+:BIB.GLAS.010054-description-body-1 a oa:TextualBody;
+    rdf:value "Large timber raft on the river with wooden houses on it. Behind it a junk under sail."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010058 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010058, :BIB.GLAS.010430.
+:BIB.GLAS.010058 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010058";
+    schema:identifier "BIB.GLAS.010058", "archive.ugent.be:420DDE78-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793654";
+    schema:exampleOfWork :photograph-BIB.GLAS.010058;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793654>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292911230009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292911230009161/canvas/13292911150009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292911230009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Sur le Han à Hankow\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.FOT.006137, :BIB.FOT.006142, :BIB.GLAS.010706, :BIB.GLAS.010800, :BIB.GLAS.010795, :BIB.GLAS.010709.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292911230009161/canvas/13292911150009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6692;
+    schema:height 2693;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010058-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292911230009161/canvas/13292911150009161?iiifVersion=3#xywh=2610,0,1472,2693>;
+    oa:hasBody :BIB.GLAS.010058-note-body-1, :BIB.GLAS.010058-note-body-2.
+:BIB.GLAS.010058-note-body-1 a oa:TextualBody;
+    rdf:value "Sur le Han à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010058-note-body-2 a oa:TextualBody;
+    rdf:value "On the Han in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010058-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292911230009161/canvas/13292911150009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010058-description-body-1.
+:BIB.GLAS.010058-description-body-1 a oa:TextualBody;
+    rdf:value "Small sailing boat with passengers on the river Han. Behind it a passenger boat and a long row of masts."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010080 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010080, :BIB.GLAS.010566.
+:BIB.GLAS.010080 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010080";
+    schema:identifier "BIB.GLAS.010080", "archive.ugent.be:47D5D004-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793676";
+    schema:exampleOfWork :photograph-BIB.GLAS.010080;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793676>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292871350009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Rue de la ville de Hanyang\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.FOT.006355, :BIB.GLAS.010655, :BIB.GLAS.010657, :BIB.GLAS.010872, :BIB.FOT.006353, :BIB.FOT.006351.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6759;
+    schema:height 2694;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010080-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=2636,0,1487,2694>;
+    oa:hasBody :BIB.GLAS.010080-note-body-1, :BIB.GLAS.010080-note-body-2.
+:BIB.GLAS.010080-note-body-1 a oa:TextualBody;
+    rdf:value "Rue de la ville de Hanyang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010080-note-body-2 a oa:TextualBody;
+    rdf:value "Street in the city of Hanyang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010080-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010080-description-body-1.
+:BIB.GLAS.010080-description-body-1 a oa:TextualBody;
+    rdf:value "Busy shopping street with stone slabs, and signs on both sides and above the street. A porter with a large bundle walks away from the camera."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010083 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-jijiazui-wharf-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010083, :BIB.GLAS.010432.
+:photograph-BIB.GLAS.010083-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010083;
+    oa:hasBody :place-jijiazui-wharf-hankou-wuhan;
+    :certainty :supported.
+:BIB.GLAS.010083 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010083";
+    schema:identifier "BIB.GLAS.010083", "archive.ugent.be:4777A920-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793679";
+    schema:exampleOfWork :photograph-BIB.GLAS.010083;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793679>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291346910009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Porte de la ville chinoise de Hankou sur le Han\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.FOT.006133, :BIB.FOT.006141, :BIB.GLAS.010797, :BIB.GLAS.010721, :BIB.FOT.006120.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6778;
+    schema:height 2746;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010083-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3#xywh=2643,0,1491,2746>;
+    oa:hasBody :BIB.GLAS.010083-note-body-1, :BIB.GLAS.010083-note-body-2.
+:BIB.GLAS.010083-note-body-1 a oa:TextualBody;
+    rdf:value "Porte de la ville chinoise de Hankow sur le Han"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010083-note-body-2 a oa:TextualBody;
+    rdf:value "Gate of the Chinese city of Hankou on the Han"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010083-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291346910009161/canvas/13291335380009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010083-description-body-1.
+:BIB.GLAS.010083-description-body-1 a oa:TextualBody;
+    rdf:value "Landing on the river Han with boats, porters and a wide stairway. Signs of shops hang on a wooden frame in front of the houses. The same stairway as on BIB.FOT.006133: the house with the pillars is on both."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010102 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010102.
+:BIB.GLAS.010102 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010102";
+    schema:identifier "BIB.GLAS.010102", "archive.ugent.be:4B2E2850-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793698";
+    schema:exampleOfWork :photograph-BIB.GLAS.010102;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793698>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/canvas/13292064610009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292064680009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Steamers fluviaux à Hankow sur le Youngtzé\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010112, :BIB.GLAS.010122, :BIB.GLAS.010114, :BIB.FOT.006140, :BIB.GLAS.010604, :BIB.GLAS.010053.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/canvas/13292064610009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010102-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/canvas/13292064610009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010102-note-body-1, :BIB.GLAS.010102-note-body-2.
+:BIB.GLAS.010102-note-body-1 a oa:TextualBody;
+    rdf:value "Steamers fluviaux à Hankow sur le Yangtzé"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010102-note-body-2 a oa:TextualBody;
+    rdf:value "River steamers in Hankou on the Yangtze"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010102-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/canvas/13292064610009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010102-description-body-1.
+:BIB.GLAS.010102-description-body-1 a oa:TextualBody;
+    rdf:value "Two river steamers with striped funnels, and loaded boats along the bank."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010105 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-eastern-peak-wuhan;
+    schema:workExample :BIB.GLAS.010105, :BIB.GLAS.010577.
+:photograph-BIB.GLAS.010105-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010105;
+    oa:hasBody :place-temple-of-the-eastern-peak-wuhan;
+    :certainty :proven.
+:BIB.GLAS.010105 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010105";
+    schema:identifier "BIB.GLAS.010105", "archive.ugent.be:4ACDC4B0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793701";
+    schema:exampleOfWork :photograph-BIB.GLAS.010105;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793701>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293431940009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Entrée du temple de l'enfer\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010858, :BIB.FOT.006328, :BIB.FOT.006065, :BIB.GLAS.010649, :BIB.GLAS.010528, :BIB.GLAS.010747.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6746;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010105-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3#xywh=2631,0,1484,2720>;
+    oa:hasBody :BIB.GLAS.010105-note-body-1, :BIB.GLAS.010105-note-body-2.
+:BIB.GLAS.010105-note-body-1 a oa:TextualBody;
+    rdf:value "Entrée du temple de l'enfer"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010105-note-body-2 a oa:TextualBody;
+    rdf:value "Entrance of the Temple of Hell"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010105-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/canvas/13293451660009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010105-description-body-1.
+:BIB.GLAS.010105-description-body-1 a oa:TextualBody;
+    rdf:value "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010108 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010108;
+    schema:about <http://www.wikidata.org/entity/Q205011>.
+:BIB.GLAS.010108 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010108";
+    schema:identifier "BIB.GLAS.010108", "archive.ugent.be:4BB390F8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793704";
+    schema:exampleOfWork :photograph-BIB.GLAS.010108;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793704>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016910009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016910009161/canvas/13291016830009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291016910009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Jouque et radeaux sur le Yangtzé - Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010054, :BIB.FOT.006139, :BIB.FOT.006137, :BIB.GLAS.010712, :BIB.FOT.006130, :BIB.FOT.006135.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016910009161/canvas/13291016830009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010108-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016910009161/canvas/13291016830009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010108-note-body-1, :BIB.GLAS.010108-note-body-2.
+:BIB.GLAS.010108-note-body-1 a oa:TextualBody;
+    rdf:value "Jonque et radeaux sur le Yangtzé - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010108-note-body-2 a oa:TextualBody;
+    rdf:value "Junk and rafts on the Yangtze, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010108-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016910009161/canvas/13291016830009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010108-description-body-1.
+:BIB.GLAS.010108-description-body-1 a oa:TextualBody;
+    rdf:value "Junk under sail on a calm river, seen from behind, with timber rafts on the right."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010112 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010112.
+:BIB.GLAS.010112 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010112";
+    schema:identifier "BIB.GLAS.010112", "archive.ugent.be:4D34D1BC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793708";
+    schema:exampleOfWork :photograph-BIB.GLAS.010112;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793708>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291699760009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291699760009161/canvas/13291699720009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291699760009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Devant les quais de Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010102, :BIB.GLAS.010122, :BIB.GLAS.010114, :BIB.FOT.006140, :BIB.GLAS.010053, :BIB.FOT.006144.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291699760009161/canvas/13291699720009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010112-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291699760009161/canvas/13291699720009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010112-note-body-1, :BIB.GLAS.010112-note-body-2.
+:BIB.GLAS.010112-note-body-1 a oa:TextualBody;
+    rdf:value "Devant les quais de Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010112-note-body-2 a oa:TextualBody;
+    rdf:value "In front of the quays of Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010112-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291699760009161/canvas/13291699720009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010112-description-body-1.
+:BIB.GLAS.010112-description-body-1 a oa:TextualBody;
+    rdf:value "Loaded boats, a small passenger boat and landing stages on the river."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010113 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010113.
+:BIB.GLAS.010113 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010113";
+    schema:identifier "BIB.GLAS.010113", "archive.ugent.be:4C1F7BF6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793709";
+    schema:exampleOfWork :photograph-BIB.GLAS.010113;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793709>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/canvas/13292941470009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292926700009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Steamer de rivière devant les quais de Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/canvas/13292941470009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6772;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010113-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/canvas/13292941470009161?iiifVersion=3#xywh=2641,0,1490,2720>;
+    oa:hasBody :BIB.GLAS.010113-note-body-1, :BIB.GLAS.010113-note-body-2.
+:BIB.GLAS.010113-note-body-1 a oa:TextualBody;
+    rdf:value "Steamer de rivière devant les quais de Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010113-note-body-2 a oa:TextualBody;
+    rdf:value "River steamer in front of the quays of Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010113-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/canvas/13292941470009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010113-description-body-1.
+:BIB.GLAS.010113-description-body-1 a oa:TextualBody;
+    rdf:value "River steamer with a striped funnel at a landing stage. A crowd of porters with bales and mats crosses the footbridge."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010114 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010114.
+:BIB.GLAS.010114 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010114";
+    schema:identifier "BIB.GLAS.010114", "archive.ugent.be:4D06D0E6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793710";
+    schema:exampleOfWork :photograph-BIB.GLAS.010114;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793710>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292674780009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292674780009161/canvas/13292686280009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292674780009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Steamer de haute mer amarré en face de Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010112, :BIB.GLAS.010102, :BIB.FOT.006140, :BIB.GLAS.010122, :BIB.GLAS.010053, :BIB.GLAS.010644.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292674780009161/canvas/13292686280009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6751;
+    schema:height 2739;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010114-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292674780009161/canvas/13292686280009161?iiifVersion=3#xywh=2633,0,1485,2739>;
+    oa:hasBody :BIB.GLAS.010114-note-body-1, :BIB.GLAS.010114-note-body-2.
+:BIB.GLAS.010114-note-body-1 a oa:TextualBody;
+    rdf:value "Steamer de haute mer ancré en face de Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010114-note-body-2 a oa:TextualBody;
+    rdf:value "Seagoing steamer at anchor opposite Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010114-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292674780009161/canvas/13292686280009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010114-description-body-1.
+:BIB.GLAS.010114-description-body-1 a oa:TextualBody;
+    rdf:value "Small boat with a dark sail on the river, and a seagoing steamer with two masts behind it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010121 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010121.
+:BIB.GLAS.010121 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010121";
+    schema:identifier "BIB.GLAS.010121", "archive.ugent.be:1BE97A40-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793717";
+    schema:exampleOfWork :photograph-BIB.GLAS.010121;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793717>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292755870009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292755870009161/canvas/13292755840009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292755870009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"canotage à la voile à Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.FOT.006130, :BIB.GLAS.010712, :BIB.FOT.006139, :BIB.FOT.006138, :BIB.GLAS.010800, :BIB.FOT.006135.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292755870009161/canvas/13292755840009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 7028;
+    schema:height 2792;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010121-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292755870009161/canvas/13292755840009161?iiifVersion=3#xywh=2741,0,1546,2792>;
+    oa:hasBody :BIB.GLAS.010121-note-body-1, :BIB.GLAS.010121-note-body-2.
+:BIB.GLAS.010121-note-body-1 a oa:TextualBody;
+    rdf:value "Canotage à la voile à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010121-note-body-2 a oa:TextualBody;
+    rdf:value "Sailing in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010121-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292755870009161/canvas/13292755840009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010121-description-body-1.
+:BIB.GLAS.010121-description-body-1 a oa:TextualBody;
+    rdf:value "Person in white with a beard in a small sailing boat on the river."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010122 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010122.
+:BIB.GLAS.010122 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010122";
+    schema:identifier "BIB.GLAS.010122", "archive.ugent.be:1C1AAE9E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793718";
+    schema:exampleOfWork :photograph-BIB.GLAS.010122;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793718>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292220180009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292220180009161/canvas/13292230420009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292220180009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Alliges chargées de tourteaux de haricots\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010112, :BIB.GLAS.010644, :BIB.GLAS.010676, :BIB.GLAS.010102, :BIB.GLAS.010646, :BIB.FOT.006140.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292220180009161/canvas/13292230420009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 7028;
+    schema:height 2792;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010122-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292220180009161/canvas/13292230420009161?iiifVersion=3#xywh=2741,0,1546,2792>;
+    oa:hasBody :BIB.GLAS.010122-note-body-1, :BIB.GLAS.010122-note-body-2.
+:BIB.GLAS.010122-note-body-1 a oa:TextualBody;
+    rdf:value "Allèges chargées de tourteaux de haricots - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010122-note-body-2 a oa:TextualBody;
+    rdf:value "Lighters loaded with bean cakes, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010122-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292220180009161/canvas/13292230420009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010122-description-body-1.
+:BIB.GLAS.010122-description-body-1 a oa:TextualBody;
+    rdf:value "Lighter on the river bank with stacks of round bean cakes, the rest of soybeans after the oil is pressed out, used as fertilizer and fodder."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010126 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010126, :BIB.GLAS.010558.
+:BIB.GLAS.010126 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010126";
+    schema:identifier "BIB.GLAS.010126", "archive.ugent.be:4D663A36-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793722";
+    schema:exampleOfWork :photograph-BIB.GLAS.010126;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793722>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291671860009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291671860009161/canvas/13291671770009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291671860009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Un incendie à Hankow / sauvatage de mobilier\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010781.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291671860009161/canvas/13291671770009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 7028;
+    schema:height 2792;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010126-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291671860009161/canvas/13291671770009161?iiifVersion=3#xywh=2741,0,1546,2792>;
+    oa:hasBody :BIB.GLAS.010126-note-body-1, :BIB.GLAS.010126-note-body-2.
+:BIB.GLAS.010126-note-body-1 a oa:TextualBody;
+    rdf:value "Un incendie à Hankow - Sauvetage de mobilier"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010126-note-body-2 a oa:TextualBody;
+    rdf:value "A fire in Hankou. Rescue of furniture"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010126-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291671860009161/canvas/13291671770009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010126-description-body-1.
+:BIB.GLAS.010126-description-body-1 a oa:TextualBody;
+    rdf:value "People with furniture, baskets and chests on an open ground, saved from a fire."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010132 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-hongshan-pagoda-wuchang-wuhan;
+    schema:workExample :BIB.GLAS.010132, :BIB.GLAS.010570.
+:photograph-BIB.GLAS.010132-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010132;
+    oa:hasBody :place-hongshan-pagoda-wuchang-wuhan;
+    :certainty :proven.
+:BIB.GLAS.010132 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010132";
+    schema:identifier "BIB.GLAS.010132", "archive.ugent.be:4E399822-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793728";
+    schema:exampleOfWork :photograph-BIB.GLAS.010132;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793728>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293088300009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293088300009161/canvas/13293100750009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293088300009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Pagode de Hongshan - Wuchang\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.FOT.006324, :BIB.FOT.006314, :BIB.FOT.006334, :BIB.FOT.006312, :BIB.GLAS.010886, :BIB.FOT.006275.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293088300009161/canvas/13293100750009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 7041;
+    schema:height 2772;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010132-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293088300009161/canvas/13293100750009161?iiifVersion=3#xywh=2746,0,1549,2772>;
+    oa:hasBody :BIB.GLAS.010132-note-body-1, :BIB.GLAS.010132-note-body-2.
+:BIB.GLAS.010132-note-body-1 a oa:TextualBody;
+    rdf:value "Pagode de Houng San - Wuchang"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010132-note-body-2 a oa:TextualBody;
+    rdf:value "Hongshan pagoda, Wuchang"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010132-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293088300009161/canvas/13293100750009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010132-description-body-1.
+:BIB.GLAS.010132-description-body-1 a oa:TextualBody;
+    rdf:value "Seven-storey pagoda between the trees on a slope, with the plain behind it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010144 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010144, :BIB.GLAS.010408.
+:photograph-BIB.GLAS.010144-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010144;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :proven.
+:BIB.GLAS.010144 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010144";
+    schema:identifier "BIB.GLAS.010144", "archive.ugent.be:50A353F0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793740";
+    schema:exampleOfWork :photograph-BIB.GLAS.010144;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793740>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293182650009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293182650009161/canvas/13293192800009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293182650009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Tribune du champ de courses à Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010409.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293182650009161/canvas/13293192800009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6772;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010144-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293182650009161/canvas/13293192800009161?iiifVersion=3#xywh=2641,0,1490,2720>;
+    oa:hasBody :BIB.GLAS.010144-note-body-1, :BIB.GLAS.010144-note-body-2.
+:BIB.GLAS.010144-note-body-1 a oa:TextualBody;
+    rdf:value "Tribune du champ de courses à Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010144-note-body-2 a oa:TextualBody;
+    rdf:value "Grandstand of the race course in Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010144-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293182650009161/canvas/13293192800009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010144-description-body-1.
+:BIB.GLAS.010144-description-body-1 a oa:TextualBody;
+    rdf:value "Clubhouse and grandstand of the race course with a pointed tower and a veranda, with visitors on the steps."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010146 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010146, :BIB.GLAS.010413.
+:photograph-BIB.GLAS.010146-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010146;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :proven.
+:BIB.GLAS.010146 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010146";
+    schema:identifier "BIB.GLAS.010146", "archive.ugent.be:500317FA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793742";
+    schema:exampleOfWork :photograph-BIB.GLAS.010146;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793742>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291791100009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291791100009161/canvas/13291791060009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291791100009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Au champ de courses de Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.FOT.006099, :BIB.GLAS.010846.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291791100009161/canvas/13291791060009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010146-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291791100009161/canvas/13291791060009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010146-note-body-1, :BIB.GLAS.010146-note-body-2.
+:BIB.GLAS.010146-note-body-1 a oa:TextualBody;
+    rdf:value "Au champ de courses de Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010146-note-body-2 a oa:TextualBody;
+    rdf:value "At the race course of Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010146-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291791100009161/canvas/13291791060009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010146-description-body-1.
+:BIB.GLAS.010146-description-body-1 a oa:TextualBody;
+    rdf:value "Jockeys on horseback behind a wooden rail."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010150 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010150, :BIB.GLAS.010427;
+    schema:about <http://www.wikidata.org/entity/Q175334>.
+:BIB.GLAS.010150 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010150";
+    schema:identifier "BIB.GLAS.010150", "archive.ugent.be:4F368EB0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793746";
+    schema:exampleOfWork :photograph-BIB.GLAS.010150;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793746>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292350170009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292350170009161/canvas/13292350100009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292350170009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Transport en brouette / Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010903, :BIB.FOT.006407.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292350170009161/canvas/13292350100009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010150-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292350170009161/canvas/13292350100009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010150-note-body-1, :BIB.GLAS.010150-note-body-2.
+:BIB.GLAS.010150-note-body-1 a oa:TextualBody;
+    rdf:value "Transport en brouette - Hankow"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010150-note-body-2 a oa:TextualBody;
+    rdf:value "Transport by wheelbarrow, Hankou"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010150-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292350170009161/canvas/13292350100009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010150-description-body-1.
+:BIB.GLAS.010150-description-body-1 a oa:TextualBody;
+    rdf:value "Man pushing a loaded wheelbarrow with a large wheel, along a stone wall."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010151 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010151;
+    schema:about <http://www.wikidata.org/entity/Q175334>.
+:BIB.GLAS.010151 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010151";
+    schema:identifier "BIB.GLAS.010151", "archive.ugent.be:511706BA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793747";
+    schema:exampleOfWork :photograph-BIB.GLAS.010151;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793747>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291868430009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291868430009161/canvas/13291868340009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291868430009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Transports par brouettes\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.FOT.006407, :BIB.FOT.006252.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291868430009161/canvas/13291868340009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010151-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291868430009161/canvas/13291868340009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010151-note-body-1, :BIB.GLAS.010151-note-body-2.
+:BIB.GLAS.010151-note-body-1 a oa:TextualBody;
+    rdf:value "Transports par brouettes"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010151-note-body-2 a oa:TextualBody;
+    rdf:value "Transport by wheelbarrows"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010151-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291868430009161/canvas/13291868340009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010151-description-body-1.
+:BIB.GLAS.010151-description-body-1 a oa:TextualBody;
+    rdf:value "Row of wheelbarrows with large bales, and people with a basket of fruit at the side of the road."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010378 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-house-of-panoff-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010378.
+:photograph-BIB.GLAS.010378-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010378;
+    oa:hasBody :place-house-of-panoff-hankou-wuhan;
+    :certainty :supported.
+:BIB.GLAS.010378 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010378";
+    schema:identifier "BIB.GLAS.010378", "archive.ugent.be:35954DC0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793974", :BIB.GLAS.010378-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010378;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793974>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/canvas/13291844910009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291845000009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006145, :BIB.FOT.006152, :BIB.GLAS.010752, :BIB.GLAS.010607, :BIB.FOT.006165, :BIB.GLAS.010639.
+:BIB.GLAS.010378-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 22.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/canvas/13291844910009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6973;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010378-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/canvas/13291844910009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010378-description-body-1.
+:BIB.GLAS.010378-description-body-1 a oa:TextualBody;
+    rdf:value "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. A person in a dark vest stands in front with a small white dog, as on BIB.FOT.006152. The catalogue only names the bank."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010380 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-german-consulate-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010380.
+:photograph-BIB.GLAS.010380-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010380;
+    oa:hasBody :place-german-consulate-hankou-wuhan;
+    :certainty :supported.
+:BIB.GLAS.010380 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010380";
+    schema:identifier "BIB.GLAS.010380", "archive.ugent.be:35EFC3C2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793976", :BIB.GLAS.010380-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010380;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793976>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/canvas/13293213670009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293203060009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006161, :BIB.GLAS.010637, :BIB.FOT.006158, :BIB.GLAS.010759, :BIB.FOT.006165, :BIB.GLAS.010752.
+:BIB.GLAS.010380-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 24.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/canvas/13293213670009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6973;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010380-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/canvas/13293213670009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010380-description-body-1.
+:BIB.GLAS.010380-description-body-1 a oa:TextualBody;
+    rdf:value "German consulate with two domed towers and an eagle on the roof. A person in a dark vest stands in front with a small white dog, as on BIB.FOT.006152."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010409 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010409.
+:photograph-BIB.GLAS.010409-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010409;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :supported.
+:BIB.GLAS.010409 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010409";
+    schema:identifier "BIB.GLAS.010409", "archive.ugent.be:6A7B0930-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794005", :BIB.GLAS.010409-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010409;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794005>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292916640009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292916640009161/canvas/13292916570009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292916640009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010144.
+:BIB.GLAS.010409-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 53.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292916640009161/canvas/13292916570009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6973;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010409-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292916640009161/canvas/13292916570009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010409-description-body-1.
+:BIB.GLAS.010409-description-body-1 a oa:TextualBody;
+    rdf:value "Clubhouse of the race course seen from the front, with visitors in white and dark clothes on the veranda and the steps."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010416 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-race-course-hankow-race-club-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010416;
+    schema:about <http://www.wikidata.org/entity/Q582779>.
+:photograph-BIB.GLAS.010416-Q582779 a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010416;
+    oa:hasBody <http://www.wikidata.org/entity/Q582779>;
+    :certainty :guess.
+:photograph-BIB.GLAS.010416-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010416;
+    oa:hasBody :place-race-course-hankow-race-club-hankou-wuhan;
+    :certainty :supported.
+:BIB.GLAS.010416 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010416";
+    schema:identifier "BIB.GLAS.010416", "archive.ugent.be:6DD01562-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794012", :BIB.GLAS.010416-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010416;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794012>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291615230009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291615230009161/canvas/13291626950009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291615230009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010734, :BIB.FOT.006098.
+:BIB.GLAS.010416-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 60.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291615230009161/canvas/13291626950009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6973;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010416-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291615230009161/canvas/13291626950009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010416-description-body-1.
+:BIB.GLAS.010416-description-body-1 a oa:TextualBody;
+    rdf:value "Visitors with turbans and men in uniform sit on the grass and on the rail of the race course, with a small tower behind them."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010439 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-french-club-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010439.
+:photograph-BIB.GLAS.010439-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010439;
+    oa:hasBody :place-french-club-hankou-wuhan;
+    :certainty :supported.
+:BIB.GLAS.010439 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010439";
+    schema:identifier "BIB.GLAS.010439", "archive.ugent.be:715EB774-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794035", :BIB.GLAS.010439-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010439;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794035>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291805100009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291805100009161/canvas/13291795230009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291805100009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010535, :BIB.FOT.006162, :BIB.FOT.006145, :BIB.GLAS.010759, :BIB.GLAS.010752, :BIB.FOT.006152.
+:BIB.GLAS.010439-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 83.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291805100009161/canvas/13291795230009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6949;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010439-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291805100009161/canvas/13291795230009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010439-description-body-1.
+:BIB.GLAS.010439-description-body-1 a oa:TextualBody;
+    rdf:value "French Club, a brick house with arches on two floors and many chimneys, with a garden and a long trellis in front. The plate is damaged."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010525 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010525.
+:photograph-BIB.GLAS.010525-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010525;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
+:BIB.GLAS.010525 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010525";
+    schema:identifier "BIB.GLAS.010525", "archive.ugent.be:82D1587C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794121", :BIB.GLAS.010525-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010525;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794121>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291996830009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006069, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.FOT.006064, :BIB.FOT.006065, :BIB.GLAS.010528.
+:BIB.GLAS.010525-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 169.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010525-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010525-description-body-1.
+:BIB.GLAS.010525-description-body-1 a oa:TextualBody;
+    rdf:value "Gate or stage of the guild hall with richly carved beams, and two long boards with verses. Three people stand under it. According to the catalogue one of them is Philippe Spruyt."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010528 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010528.
+:photograph-BIB.GLAS.010528-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010528;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
+:BIB.GLAS.010528 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010528";
+    schema:identifier "BIB.GLAS.010528", "archive.ugent.be:82FFAE20-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794124", :BIB.GLAS.010528-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010528;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794124>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292608170009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.FOT.006064, :BIB.GLAS.010737, :BIB.GLAS.010747.
+:BIB.GLAS.010528-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 172.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010528-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010528-description-body-1.
+:BIB.GLAS.010528-description-body-1 a oa:TextualBody;
+    rdf:value "Courtyard of the guild hall with a small tower with two roofs, a round relief in the wall and a gate."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010535 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010535.
+:BIB.GLAS.010535 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010535";
+    schema:identifier "BIB.GLAS.010535", "archive.ugent.be:83988438-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794131", :BIB.GLAS.010535-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010535;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794131>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293314540009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293314540009161/canvas/13293314420009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293314540009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.GLAS.010439, :BIB.GLAS.010637, :BIB.FOT.006165, :BIB.GLAS.010639.
+:BIB.GLAS.010535-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 179.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293314540009161/canvas/13293314420009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010535-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293314540009161/canvas/13293314420009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010535-description-body-1.
+:BIB.GLAS.010535-description-body-1 a oa:TextualBody;
+    rdf:value "Large house with pointed gables and arches on two floors, with a garden. In the French concession of Hankou, according to the catalogue."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010578 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010578";
     schema:identifier "BIB.GLAS.010578", "archive.ugent.be:9502181A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794174", :BIB.GLAS.010578-number;
@@ -15121,7 +16343,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290945670009161/canvas/13290959790009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290945670009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010811, :BIB.GLAS.010706, :BIB.GLAS.010795, :BIB.GLAS.010800, :BIB.FOT.006137, :BIB.GLAS.010722.
+    dcterms:relation :BIB.GLAS.010811, :BIB.GLAS.010706, :BIB.GLAS.010795, :BIB.GLAS.010800, :BIB.GLAS.010709, :BIB.FOT.006137.
 :BIB.GLAS.010587-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 231.
@@ -15632,7 +16854,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293077800009161/canvas/13293064340009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293077800009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010608, :BIB.FOT.006144, :BIB.GLAS.010606, :BIB.GLAS.010880, :BIB.GLAS.010604.
+    dcterms:relation :BIB.GLAS.010608, :BIB.FOT.006144, :BIB.GLAS.010606, :BIB.GLAS.010122, :BIB.GLAS.010112.
 :BIB.GLAS.010605-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 249.
@@ -15681,7 +16903,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291827750009161/canvas/13291816360009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291827750009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010752, :BIB.GLAS.010759, :BIB.FOT.006152, :BIB.FOT.006159, :BIB.FOT.006162.
+    dcterms:relation :BIB.GLAS.010752, :BIB.GLAS.010759, :BIB.GLAS.010535, :BIB.FOT.006152, :BIB.FOT.006159.
 :BIB.GLAS.010607-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 251.
@@ -15710,7 +16932,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292919140009161/canvas/13292919020009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292919140009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010646, :BIB.GLAS.010676, :BIB.GLAS.010826, :BIB.GLAS.010800, :BIB.GLAS.010647.
+    dcterms:relation :BIB.GLAS.010646, :BIB.GLAS.010676, :BIB.GLAS.010826, :BIB.GLAS.010800, :BIB.GLAS.010058.
 :BIB.GLAS.010608-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 252.
@@ -15842,7 +17064,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291882090009161/canvas/13291881990009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291882090009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010681, :BIB.GLAS.010614, :BIB.GLAS.010615, :BIB.GLAS.010610, :BIB.FOT.006301, :BIB.GLAS.010612.
+    dcterms:relation :BIB.GLAS.010681, :BIB.GLAS.010614, :BIB.GLAS.010615, :BIB.GLAS.010610, :BIB.FOT.006301, :BIB.GLAS.010682.
 :BIB.GLAS.010613-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 257.
@@ -16207,7 +17429,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293355810009161/canvas/13293355710009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293355810009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006226, :BIB.GLAS.010625, :BIB.FOT.006224, :BIB.GLAS.010623, :BIB.GLAS.010621.
+    dcterms:relation :BIB.FOT.006226, :BIB.GLAS.010625, :BIB.FOT.006224, :BIB.GLAS.010623, :BIB.FOT.006223.
 :BIB.GLAS.010624-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 268.
@@ -16767,7 +17989,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291418850009161/canvas/13291431420009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291418850009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006165, :BIB.FOT.006151, :BIB.GLAS.010639, :BIB.GLAS.010607, :BIB.FOT.006145.
+    dcterms:relation :BIB.GLAS.010380, :BIB.FOT.006165, :BIB.FOT.006151, :BIB.GLAS.010535, :BIB.GLAS.010639.
 :BIB.GLAS.010637-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 283.
@@ -16828,7 +18050,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291728330009161/canvas/13291728200009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291728330009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010637, :BIB.FOT.006161, :BIB.FOT.006151, :BIB.GLAS.010752, :BIB.GLAS.010596.
+    dcterms:relation :BIB.GLAS.010637, :BIB.FOT.006161, :BIB.GLAS.010535, :BIB.FOT.006151, :BIB.GLAS.010378.
 :BIB.GLAS.010639-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 285.
@@ -16996,7 +18218,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292029410009161/canvas/13292029240009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292029410009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010646, :BIB.GLAS.010647, :BIB.FOT.006140, :BIB.FOT.006142, :BIB.FOT.006144, :BIB.GLAS.010795.
+    dcterms:relation :BIB.GLAS.010646, :BIB.GLAS.010647, :BIB.FOT.006140, :BIB.FOT.006142, :BIB.GLAS.010122, :BIB.FOT.006144.
 :BIB.GLAS.010644-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 291.
@@ -17097,7 +18319,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292365230009161/canvas/13292365170009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292365230009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006326, :BIB.GLAS.010724, :BIB.FOT.006290, :BIB.FOT.006329, :BIB.GLAS.010747, :BIB.FOT.006064.
+    dcterms:relation :BIB.FOT.006326, :BIB.GLAS.010724, :BIB.FOT.006290, :BIB.FOT.006329, :BIB.GLAS.010747, :BIB.GLAS.010679.
 :BIB.GLAS.010648-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 296.
@@ -17153,7 +18375,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292829960009161/canvas/13292816390009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292829960009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010858, :BIB.FOT.006328.
+    dcterms:relation :BIB.GLAS.010105, :BIB.GLAS.010858, :BIB.FOT.006328.
 :BIB.GLAS.010649-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 297.
@@ -17348,7 +18570,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293318070009161/canvas/13293317880009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293318070009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006355, :BIB.GLAS.010655, :BIB.GLAS.010654, :BIB.FOT.006352, :BIB.GLAS.010873.
+    dcterms:relation :BIB.FOT.006355, :BIB.GLAS.010655, :BIB.GLAS.010654, :BIB.FOT.006352, :BIB.GLAS.010080.
 :BIB.GLAS.010653-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 457.
@@ -17586,7 +18808,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291465410009161/canvas/13291465320009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291465410009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010654, :BIB.GLAS.010873, :BIB.GLAS.010657, :BIB.GLAS.010656, :BIB.GLAS.010653.
+    dcterms:relation :BIB.GLAS.010080, :BIB.GLAS.010654, :BIB.GLAS.010873, :BIB.GLAS.010657, :BIB.GLAS.010656.
 :BIB.GLAS.010655-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 459.
@@ -17824,7 +19046,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291157570009161/canvas/13291168300009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291157570009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010656, :BIB.FOT.006354, :BIB.GLAS.010655, :BIB.FOT.006355, :BIB.GLAS.010871.
+    dcterms:relation :BIB.GLAS.010656, :BIB.GLAS.010080, :BIB.FOT.006354, :BIB.GLAS.010655, :BIB.FOT.006355.
 :BIB.GLAS.010657-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 461.
@@ -19399,7 +20621,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291306780009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006307, :BIB.GLAS.010769, :BIB.FOT.006379, :BIB.FOT.006364, :BIB.GLAS.010831, :BIB.GLAS.010744.
+    dcterms:relation :BIB.FOT.006307, :BIB.GLAS.010769, :BIB.FOT.006379, :BIB.GLAS.010831, :BIB.FOT.006364, :BIB.FOT.006255.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -19601,7 +20823,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293425910009161/canvas/13293435970009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293425910009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010587, :BIB.FOT.006139, :BIB.GLAS.010800, :BIB.FOT.006137, :BIB.GLAS.010900.
+    dcterms:relation :BIB.GLAS.010587, :BIB.FOT.006139, :BIB.GLAS.010800, :BIB.GLAS.010058, :BIB.FOT.006137.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293425910009161/canvas/13293435970009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -19623,7 +20845,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291028010009161/canvas/13291015600009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291028010009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006033, :BIB.GLAS.010880, :BIB.FOT.006150, :BIB.GLAS.010604.
+    dcterms:relation :BIB.FOT.006033, :BIB.GLAS.010880, :BIB.FOT.006150, :BIB.GLAS.010604, :BIB.GLAS.010108.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291028010009161/canvas/13291015600009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -19662,7 +20884,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291283580009161/canvas/13291301710009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291283580009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006139, :BIB.GLAS.010800, :BIB.FOT.006130, :BIB.GLAS.010792.
+    dcterms:relation :BIB.GLAS.010800, :BIB.GLAS.010792, :BIB.FOT.006139, :BIB.FOT.006130.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291283580009161/canvas/13291301710009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -19713,7 +20935,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291549790009161/canvas/13291549710009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291549790009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006130, :BIB.FOT.006139, :BIB.GLAS.010800, :BIB.GLAS.010709, :BIB.FOT.006137.
+    dcterms:relation :BIB.FOT.006130, :BIB.FOT.006139, :BIB.GLAS.010800, :BIB.FOT.006137, :BIB.GLAS.010709.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291549790009161/canvas/13291549710009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -19802,7 +21024,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292655440009161/canvas/13292655390009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292655440009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010720, :BIB.GLAS.010777, :BIB.GLAS.010716, :BIB.GLAS.010778, :BIB.GLAS.010698, :BIB.FOT.006173.
+    dcterms:relation :BIB.GLAS.010720, :BIB.GLAS.010716, :BIB.GLAS.010777, :BIB.FOT.006181, :BIB.GLAS.010778, :BIB.FOT.006173.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292655440009161/canvas/13292655390009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -19922,7 +21144,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293156580009161/canvas/13293156540009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293156580009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010797, :BIB.FOT.006133, :BIB.FOT.006120.
+    dcterms:relation :BIB.GLAS.010797, :BIB.GLAS.010083, :BIB.FOT.006133, :BIB.FOT.006120.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293156580009161/canvas/13293156540009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -19996,7 +21218,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291817120009161/canvas/13291828300009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291817120009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010648, :BIB.GLAS.010679, :BIB.FOT.006329, :BIB.FOT.006290, :BIB.GLAS.010768.
+    dcterms:relation :BIB.GLAS.010648, :BIB.GLAS.010679, :BIB.FOT.006329, :BIB.FOT.006290.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291817120009161/canvas/13291828300009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -20053,7 +21275,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/canvas/13291023560009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291023660009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006203, :BIB.FOT.006075, :BIB.GLAS.010862, :BIB.FOT.006081, :BIB.FOT.006217.
+    dcterms:relation :BIB.FOT.006203, :BIB.FOT.006075, :BIB.FOT.006081, :BIB.GLAS.010862, :BIB.FOT.006217.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/canvas/13291023560009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -20316,7 +21538,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293119490009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293119490009161/canvas/13293119410009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293119490009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010416.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293119490009161/canvas/13293119410009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -20469,7 +21692,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292199480009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010736, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006366, :BIB.FOT.006064.
+    dcterms:relation :BIB.GLAS.010528, :BIB.GLAS.010736, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006366.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -20795,7 +22018,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291635550009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010736, :BIB.FOT.006366, :BIB.FOT.006069, :BIB.FOT.006064, :BIB.FOT.006068.
+    dcterms:relation :BIB.GLAS.010736, :BIB.FOT.006366, :BIB.GLAS.010525, :BIB.FOT.006069, :BIB.FOT.006064.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/canvas/13291635470009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -21087,7 +22310,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/canvas/13291196300009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291196360009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.FOT.006064.
+    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.GLAS.010528.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/canvas/13291196300009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -21128,7 +22351,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291978390009161/canvas/13291990780009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291978390009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006384, :BIB.GLAS.010747, :BIB.FOT.006371.
+    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006384, :BIB.GLAS.010747, :BIB.GLAS.010105.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291978390009161/canvas/13291990780009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -21829,7 +23052,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/canvas/13291765070009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291765170009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006379, :BIB.GLAS.010746, :BIB.GLAS.010831, :BIB.GLAS.010769, :BIB.FOT.006325.
+    dcterms:relation :BIB.FOT.006379, :BIB.GLAS.010746, :BIB.GLAS.010831, :BIB.GLAS.010105, :BIB.GLAS.010769.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/canvas/13291765070009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -21885,7 +23108,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292408060009161/canvas/13292394540009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292408060009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010768, :BIB.GLAS.010700, :BIB.GLAS.010746, :BIB.GLAS.010832.
+    dcterms:relation :BIB.GLAS.010700, :BIB.GLAS.010768, :BIB.GLAS.010746, :BIB.GLAS.010832.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292408060009161/canvas/13292394540009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -22194,7 +23417,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293349670009161/canvas/13293359970009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293349670009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006324, :BIB.GLAS.010886, :BIB.FOT.006312, :BIB.GLAS.010918, :BIB.FOT.006314.
+    dcterms:relation :BIB.FOT.006324, :BIB.GLAS.010886, :BIB.FOT.006312, :BIB.GLAS.010918, :BIB.GLAS.010132.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293349670009161/canvas/13293359970009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -22211,7 +23434,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291520500009161/canvas/13291503310009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291520500009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010778.
+    dcterms:relation :BIB.GLAS.010778, :BIB.GLAS.010126.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291520500009161/canvas/13291503310009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -22430,7 +23653,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291520280009161/canvas/13291502750009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291520280009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010789, :BIB.FOT.006200, :BIB.GLAS.010841, :BIB.FOT.006187, :BIB.FOT.006172.
+    dcterms:relation :BIB.GLAS.010789, :BIB.FOT.006200, :BIB.GLAS.010841, :BIB.FOT.006187, :BIB.GLAS.010753.
 :BIB.GLAS.010788-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 305.
@@ -22703,7 +23926,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291151090009161/canvas/13291151060009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291151090009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006141, :BIB.GLAS.010721.
+    dcterms:relation :BIB.FOT.006141, :BIB.GLAS.010083, :BIB.GLAS.010721.
 :BIB.GLAS.010797-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 314.
@@ -22831,7 +24054,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290940240009161/canvas/13290940210009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290940240009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006137, :BIB.GLAS.010722, :BIB.GLAS.010795, :BIB.GLAS.010709, :BIB.GLAS.010712.
+    dcterms:relation :BIB.FOT.006137, :BIB.GLAS.010709, :BIB.GLAS.010722, :BIB.GLAS.010795, :BIB.GLAS.010712.
 :BIB.GLAS.010800-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 317.
@@ -23876,7 +25099,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291400980009161/canvas/13291382870009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291400980009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010768, :BIB.GLAS.010832, :BIB.GLAS.010700, :BIB.GLAS.010746.
+    dcterms:relation :BIB.GLAS.010768, :BIB.GLAS.010700, :BIB.GLAS.010832, :BIB.GLAS.010746.
 :BIB.GLAS.010831-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 348.
@@ -23999,7 +25222,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291330870009161/canvas/13291330810009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291330870009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006064, :BIB.FOT.006068.
+    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006064, :BIB.GLAS.010528.
 :BIB.GLAS.010834-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 351.
@@ -24300,7 +25523,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291446010009161/canvas/13291445960009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291446010009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006384, :BIB.GLAS.010834, :BIB.GLAS.010747.
+    dcterms:relation :BIB.GLAS.010105, :BIB.FOT.006065, :BIB.FOT.006384, :BIB.GLAS.010834.
 :BIB.GLAS.010838-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 355.
@@ -24674,7 +25897,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291176150009161/canvas/13291186990009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291176150009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010661, :BIB.GLAS.010735.
+    dcterms:relation :BIB.GLAS.010146, :BIB.GLAS.010661, :BIB.GLAS.010735.
 :BIB.GLAS.010846-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 366.
@@ -25044,7 +26267,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291471870009161/canvas/13291458800009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291471870009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.GLAS.010747, :BIB.FOT.006064, :BIB.GLAS.010834.
+    dcterms:relation :BIB.GLAS.010105, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.GLAS.010528, :BIB.GLAS.010747.
 :BIB.GLAS.010858-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 378.
@@ -25451,7 +26674,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292814790009161/canvas/13292828450009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292814790009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010872, :BIB.GLAS.010657, :BIB.GLAS.010656, :BIB.FOT.006352, :BIB.FOT.006354, :BIB.GLAS.010654.
+    dcterms:relation :BIB.GLAS.010872, :BIB.GLAS.010657, :BIB.GLAS.010656, :BIB.GLAS.010080, :BIB.FOT.006352, :BIB.FOT.006354.
 :BIB.GLAS.010871-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 391.
@@ -25591,7 +26814,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291348450009161/canvas/13291336750009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291348450009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010871, :BIB.GLAS.010655, :BIB.GLAS.010657, :BIB.FOT.006355, :BIB.GLAS.010654, :BIB.FOT.006352.
+    dcterms:relation :BIB.GLAS.010871, :BIB.GLAS.010080, :BIB.GLAS.010655, :BIB.GLAS.010657, :BIB.FOT.006355, :BIB.GLAS.010654.
 :BIB.GLAS.010872-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 392.
@@ -25715,7 +26938,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291134370009161/canvas/13291146070009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291134370009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010655, :BIB.FOT.006355, :BIB.GLAS.010653, :BIB.GLAS.010654, :BIB.FOT.006352, :BIB.GLAS.010656.
+    dcterms:relation :BIB.GLAS.010655, :BIB.FOT.006355, :BIB.GLAS.010080, :BIB.GLAS.010653, :BIB.GLAS.010654, :BIB.FOT.006352.
 :BIB.GLAS.010873-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 393.
@@ -25812,7 +27035,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291500900009161/canvas/13291484400009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291500900009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010676, :BIB.GLAS.010900, :BIB.GLAS.010587, :BIB.GLAS.010826, :BIB.FOT.006143.
+    dcterms:relation :BIB.GLAS.010676, :BIB.GLAS.010900, :BIB.GLAS.010826, :BIB.GLAS.010587, :BIB.FOT.006143.
 :BIB.GLAS.010876-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 396.
@@ -26005,7 +27228,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292818770009161/canvas/13292818710009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292818770009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006324, :BIB.GLAS.010918, :BIB.FOT.006314, :BIB.FOT.006275, :BIB.GLAS.010780.
+    dcterms:relation :BIB.FOT.006324, :BIB.GLAS.010918, :BIB.FOT.006314, :BIB.FOT.006275, :BIB.GLAS.010132.
 :BIB.GLAS.010886-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 406.
@@ -26379,7 +27602,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292558990009161/canvas/13292558860009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292558990009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006408, :BIB.GLAS.010805.
+    dcterms:relation :BIB.FOT.006408, :BIB.GLAS.010805, :BIB.GLAS.010150.
 :BIB.GLAS.010903-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 423.
@@ -26755,7 +27978,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292894530009161/canvas/13292894410009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292894530009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006312, :BIB.GLAS.010886, :BIB.FOT.006324, :BIB.FOT.006314, :BIB.GLAS.010780.
+    dcterms:relation :BIB.FOT.006312, :BIB.GLAS.010886, :BIB.FOT.006324, :BIB.FOT.006314, :BIB.GLAS.010132.
 :BIB.GLAS.010918-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 438.
@@ -27170,7 +28393,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291612350009161/canvas/13291612300009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291612350009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006231, :BIB.GLAS.010930, :BIB.FOT.006235, :BIB.FOT.006288.
+    dcterms:relation :BIB.FOT.006231, :BIB.GLAS.010930, :BIB.FOT.006288, :BIB.FOT.006235.
 :BIB.GLAS.010931-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 451.
@@ -27242,7 +28465,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290927280009161/canvas/13290927180009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290927280009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006069.
+    dcterms:relation :BIB.FOT.006069, :BIB.GLAS.010525.
 :BIB.GLAS.010934-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 454.
@@ -31769,6 +32992,20 @@
     schema:width 6973;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010408 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010408";
+    schema:identifier "BIB.GLAS.010408", "archive.ugent.be:6C255EFC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794004";
+    schema:exampleOfWork :photograph-BIB.GLAS.010144;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794004>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291364450009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291364450009161/canvas/13291352620009161?iiifVersion=3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291364450009161/canvas/13291352620009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6973;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
 :BIB.GLAS.010410 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010410";
     schema:identifier "BIB.GLAS.010410", "archive.ugent.be:6AB09578-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794006";
@@ -31808,6 +33045,20 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292264820009161/canvas/13292254240009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292264820009161/canvas/13292254240009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6973;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010413 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010413";
+    schema:identifier "BIB.GLAS.010413", "archive.ugent.be:6C52C81A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794009";
+    schema:exampleOfWork :photograph-BIB.GLAS.010146;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794009>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292442820009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292442820009161/canvas/13292458730009161?iiifVersion=3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292442820009161/canvas/13292458730009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6973;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
@@ -31923,6 +33174,20 @@
     schema:width 6949;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010427 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010427";
+    schema:identifier "BIB.GLAS.010427", "archive.ugent.be:6EFC2098-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794023";
+    schema:exampleOfWork :photograph-BIB.GLAS.010150;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794023>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292597960009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292597960009161/canvas/13292597880009161?iiifVersion=3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292597960009161/canvas/13292597880009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6949;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
 :BIB.GLAS.010428 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010428";
     schema:identifier "BIB.GLAS.010428", "archive.ugent.be:6F9495BC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794024";
@@ -31937,6 +33202,20 @@
     schema:width 6949;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010430 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010430";
+    schema:identifier "BIB.GLAS.010430", "archive.ugent.be:6FCA5DE6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794026";
+    schema:exampleOfWork :photograph-BIB.GLAS.010058;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794026>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292103050009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292103050009161/canvas/13292120840009161?iiifVersion=3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292103050009161/canvas/13292120840009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6949;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
 :BIB.GLAS.010431 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010431";
     schema:identifier "BIB.GLAS.010431", "archive.ugent.be:6FF918FC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794027";
@@ -31948,6 +33227,20 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291830600009161/canvas/13291830570009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291830600009161/canvas/13291830570009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6949;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010432 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010432";
+    schema:identifier "BIB.GLAS.010432", "archive.ugent.be:710288A0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794028";
+    schema:exampleOfWork :photograph-BIB.GLAS.010083;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794028>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290970660009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290970660009161/canvas/13290970540009161?iiifVersion=3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290970660009161/canvas/13290970540009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6949;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
@@ -32987,6 +34280,20 @@
     schema:width 6979;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010558 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010558";
+    schema:identifier "BIB.GLAS.010558", "archive.ugent.be:922B28B6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794154";
+    schema:exampleOfWork :photograph-BIB.GLAS.010126;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794154>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291450120009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291450120009161/canvas/13291437130009161?iiifVersion=3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291450120009161/canvas/13291437130009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6979;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
 :BIB.GLAS.010559 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010559";
     schema:identifier "BIB.GLAS.010559", "archive.ugent.be:91A0CAEA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794155";
@@ -33057,6 +34364,20 @@
     schema:width 6979;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010566 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010566";
+    schema:identifier "BIB.GLAS.010566", "archive.ugent.be:91FE3766-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794162";
+    schema:exampleOfWork :photograph-BIB.GLAS.010080;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794162>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291779060009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291779060009161/canvas/13291789490009161?iiifVersion=3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291779060009161/canvas/13291789490009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6979;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
 :BIB.GLAS.010568 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010568";
     schema:identifier "BIB.GLAS.010568", "archive.ugent.be:934AB874-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794164";
@@ -33082,6 +34403,20 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291448010009161/canvas/13291447980009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291448010009161/canvas/13291447980009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6979;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010570 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010570";
+    schema:identifier "BIB.GLAS.010570", "archive.ugent.be:93D1E5B0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794166";
+    schema:exampleOfWork :photograph-BIB.GLAS.010132;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794166>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291852100009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291852100009161/canvas/13291852050009161?iiifVersion=3>;
+    skos:note "Afbeelding moeilijk zichtbaar"@nl, "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291852100009161/canvas/13291852050009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6979;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
@@ -33152,6 +34487,20 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291067200009161/canvas/13291067140009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291067200009161/canvas/13291067140009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6924;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010577 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010577";
+    schema:identifier "BIB.GLAS.010577", "archive.ugent.be:967CFAF2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794173";
+    schema:exampleOfWork :photograph-BIB.GLAS.010105;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794173>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290896900009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290896900009161/canvas/13290910960009161?iiifVersion=3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290896900009161/canvas/13290910960009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6924;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
@@ -33285,32 +34634,6 @@
     schema:width 6752;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010053 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010053";
-    schema:identifier "BIB.GLAS.010053", "archive.ugent.be:41729FDA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793649";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793649>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291210210009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291210210009161/canvas/13291210180009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Cannonière anglaise sur les Youngtzé, Hankow\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291210210009161/canvas/13291210180009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6733;
-    schema:height 2694;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010054 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010054";
-    schema:identifier "BIB.GLAS.010054", "archive.ugent.be:427462A6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793650";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793650>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291936800009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291936800009161/canvas/13291949220009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Radeause sur les Youngtzé à Hankow\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291936800009161/canvas/13291949220009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6733;
-    schema:height 2694;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
 :BIB.GLAS.010056 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010056";
     schema:identifier "BIB.GLAS.010056", "archive.ugent.be:42A8BA10-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793652";
@@ -33337,32 +34660,6 @@
     schema:width 7075;
     schema:height 2746;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010102 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010102";
-    schema:identifier "BIB.GLAS.010102", "archive.ugent.be:4B2E2850-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793698";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793698>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/canvas/13292064610009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Steamers fluviaux à Hankow sur le Youngtzé\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/canvas/13292064610009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6733;
-    schema:height 2720;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010108 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010108";
-    schema:identifier "BIB.GLAS.010108", "archive.ugent.be:4BB390F8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793704";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793704>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016910009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016910009161/canvas/13291016830009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Jouque et radeaux sur le Yangtzé - Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016910009161/canvas/13291016830009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6733;
-    schema:height 2720;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
 :BIB.GLAS.010111 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010111";
     schema:identifier "BIB.GLAS.010111", "archive.ugent.be:4CAD845A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793707";
@@ -33376,19 +34673,6 @@
     schema:width 6733;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010114 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010114";
-    schema:identifier "BIB.GLAS.010114", "archive.ugent.be:4D06D0E6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793710";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793710>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292674780009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292674780009161/canvas/13292686280009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Steamer de haute mer amarré en face de Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292674780009161/canvas/13292686280009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6751;
-    schema:height 2739;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
 :BIB.GLAS.010120 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010120";
     schema:identifier "BIB.GLAS.010120", "archive.ugent.be:1B0EA398-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793716";
@@ -33401,45 +34685,6 @@
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/canvas/13291732090009161?iiifVersion=3> a schema:ImageObject;
     schema:width 7028;
     schema:height 2792;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010122 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010122";
-    schema:identifier "BIB.GLAS.010122", "archive.ugent.be:1C1AAE9E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793718";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793718>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292220180009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292220180009161/canvas/13292230420009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Alliges chargées de tourteaux de haricots\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292220180009161/canvas/13292230420009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 7028;
-    schema:height 2792;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010126 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010126";
-    schema:identifier "BIB.GLAS.010126", "archive.ugent.be:4D663A36-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793722";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793722>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291671860009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291671860009161/canvas/13291671770009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Un incendie à Hankow / sauvatage de mobilier\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291671860009161/canvas/13291671770009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 7028;
-    schema:height 2792;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010132 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010132";
-    schema:identifier "BIB.GLAS.010132", "archive.ugent.be:4E399822-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793728";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793728>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293088300009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293088300009161/canvas/13293100750009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Pagode de Hongshan - Wuchang\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293088300009161/canvas/13293100750009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 7041;
-    schema:height 2772;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
 :BIB.GLAS.010158 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010158";

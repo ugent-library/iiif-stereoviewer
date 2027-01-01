@@ -14,7 +14,7 @@ reads, and:
                              height, rights and notes, all from the library
   <collection>-variants.tsv  other plates of the photographs, not in the collection: plate,
                              first image of the photograph, then as above
-  <collection>-captions.tsv  French notes written on those plates: plate, note, translation
+  <collection>-captions.tsv  French notes written on the plates: plate, note, translation
   <collection>-plates.tsv    plates of other photographs: plate, then as in the first file
   <collection>-corrections.tsv  plates with another note in the catalogue: plate, difference
                              (meaning or spelling), note in the catalogue, note on the plate
@@ -130,6 +130,13 @@ async function main() {
 
   const regionOf = (scan, region, width, height) => `${scan}#xywh=${region.map((v, k) => Math.round(v / 100 * (k % 2 ? height : width)))}`;
 
+  const noteOf = new Map();
+  const addNote = (plate, catalogue, scan, width, height, notes) => {
+    const [note, translation] = captions.get(plate) || [], strip = regionOf(scan, NOTE, width, height);
+    noteOf.set(plate, { strip, record: `https://lib.ugent.be/catalog/${catalogue}`, notes });
+    if (note) annotate(`:${plate}-note`, 'http://iiif.io/api/presentation/3#supplementing', strip, [[note, 'fr', ':transcribing'], [translation, 'en', ':translating']], 'Handwritten note');
+  };
+
   // A photograph is the work, its plates and cards are the prints.
   const printsOf = new Map(twins.flatMap(group => group.map(image => [image, group])));
   for (const { id, label: { none: [image] } } of items) {
@@ -173,6 +180,7 @@ async function main() {
       'exif:orientation': known && typed(plate !== reversed.has(image) ? MIRRORED : NORMAL, 'integer'),
     });
 
+    if (plate) addNote(image, catalogue, scan, width, height, notes);
     if (about.description) annotate(`:${image}-description`, 'oa:describing', scan, [[about.description, 'en', 'oa:describing']]);
     (about.texts || []).forEach(({ place, text, meaning, region }, i) => {
       const part = region && regionOf(scan, region, width, height);
@@ -181,7 +189,6 @@ async function main() {
       if (part) add(part, { 'dcterms:isPartOf': scan });
     });
   }
-  const noteOf = new Map();
   for (const [plate, image, catalogue, archive, scan, width, height, rights, notes] of [...variants, ...plates.map(([plate, ...rest]) => [plate, null, ...rest])]) {
     add(`:${plate}`, {
       a: 'schema:VisualArtwork', 'schema:name': literal(plate), 'schema:identifier': [literal(plate), literal(archive), literal(catalogue)],
@@ -190,10 +197,7 @@ async function main() {
       'skos:note': notes.split(' | ').map(n => literal(n, 'nl')),
     });
     add(scan, { a: 'schema:ImageObject', 'schema:width': typed(width, 'integer'), 'schema:height': typed(height, 'integer'), 'dcterms:rights': RIGHTS[rights] });
-    const [note, translation] = captions.get(plate) || [];
-    const strip = regionOf(scan, NOTE, width, height);
-    noteOf.set(plate, { strip, record: `https://lib.ugent.be/catalog/${catalogue}`, notes });
-    if (note) annotate(`:${plate}-note`, 'http://iiif.io/api/presentation/3#supplementing', strip, [[note, 'fr', ':transcribing'], [translation, 'en', ':translating']], 'Handwritten note');
+    addNote(plate, catalogue, scan, width, height, notes);
   }
 
   // A correction replaces the words in the record, and is the text on the plate.
