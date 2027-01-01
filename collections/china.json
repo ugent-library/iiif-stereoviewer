@@ -11413,9 +11413,42 @@
      },
      "value": {
       "en": [
-       "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
+       "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of characters, blurred by the movement, which probably names an expectant county magistrate. This can be the rank of the deceased or of a relative. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
       ]
      }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Front board (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "[候]補縣正堂",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Expectant county magistrate: an official with the rank for the post, who waits for a vacancy. A Chinese reader saw 侯輔縣正堂, here corrected to the usual title. The first character is very faint, 即補 (next in line for a post) is also possible",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291522180009161/manifest?iiifVersion=3#xywh=pct:34.84,49.32,1.29,8.8"
+      }
+     ]
     }
    ],
    "navPlace": {
@@ -41128,11 +41161,36 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Tea seed oil. The first characters are not clear",
+         "value": "Tea seed oil, a cooking oil pressed from the seeds of the oil camellia. The first characters are not clear",
          "language": "en"
         }
        ],
        "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#xywh=pct:16.26,37.07,0.62,4.56"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#text-8",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Torn strip over a poster, left, slanting"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…第一樓…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "First House, a common name for a teahouse or restaurant. The characters above and below are not clear",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291356270009161/manifest?iiifVersion=3#xywh=pct:8.61,27.5,1.16,3.09"
       }
      ]
     }
@@ -60205,9 +60263,42 @@
      },
      "value": {
       "en": [
-       "Funeral procession in a street with Western style houses, the same as on BIB.GLAS.010665. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
+       "Funeral procession in a street with Western style houses, the same as on BIB.GLAS.010665. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of characters, blurred by the movement, which probably names an expectant county magistrate. This can be the rank of the deceased or of a relative. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
       ]
      }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Front board (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "[候]補縣正堂",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Expectant county magistrate: an official with the rank for the post, who waits for a vacancy. A Chinese reader saw 侯輔縣正堂, here corrected to the usual title. The first character is very faint, 即補 (next in line for a post) is also possible",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292249110009161/manifest?iiifVersion=3#xywh=pct:67.1,42.7,1.5,12.8"
+      }
+     ]
     }
    ],
    "navPlace": {

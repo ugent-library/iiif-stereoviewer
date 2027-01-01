@@ -463,7 +463,20 @@
   "description": "Funeral procession in a crowded street, very probably the same as on BIB.FOT.006123. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.FOT.006108 and BIB.FOT.006122. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat."
  },
  "BIB.FOT.006114": {
-  "description": "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
+  "description": "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of characters, blurred by the movement, which probably names an expectant county magistrate. This can be the rank of the deceased or of a relative. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession.",
+  "texts": [
+   {
+    "place": "Front board (uncertain)",
+    "text": "[候]補縣正堂",
+    "meaning": "Expectant county magistrate: an official with the rank for the post, who waits for a vacancy. A Chinese reader saw 侯輔縣正堂, here corrected to the usual title. The first character is very faint, 即補 (next in line for a post) is also possible",
+    "region": [
+     34.84,
+     49.32,
+     1.29,
+     8.8
+    ]
+   }
+  ]
  },
  "BIB.FOT.006115": {
   "description": "Crowd along a street, probably waiting for the funeral procession on BIB.FOT.006123, which is taken from the same spot. Rickshaws and sedan chairs stand on the left. On the right is a long row of people with flat straw hats."
@@ -2470,12 +2483,23 @@
    {
     "place": "Hanging sign behind the gate",
     "text": "…茶油",
-    "meaning": "Tea seed oil. The first characters are not clear",
+    "meaning": "Tea seed oil, a cooking oil pressed from the seeds of the oil camellia. The first characters are not clear",
     "region": [
      16.26,
      37.07,
      0.62,
      4.56
+    ]
+   },
+   {
+    "place": "Torn strip over a poster, left, slanting",
+    "text": "…第一樓…",
+    "meaning": "First House, a common name for a teahouse or restaurant. The characters above and below are not clear",
+    "region": [
+     8.61,
+     27.5,
+     1.16,
+     3.09
     ]
    }
   ]
@@ -3784,7 +3808,20 @@
   ]
  },
  "BIB.GLAS.010666": {
-  "description": "Funeral procession in a street with Western style houses, the same as on BIB.GLAS.010665. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of about seven characters, blurred by the movement and not readable. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
+  "description": "Funeral procession in a street with Western style houses, the same as on BIB.GLAS.010665. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of characters, blurred by the movement, which probably names an expectant county magistrate. This can be the rank of the deceased or of a relative. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession.",
+  "texts": [
+   {
+    "place": "Front board (uncertain)",
+    "text": "[候]補縣正堂",
+    "meaning": "Expectant county magistrate: an official with the rank for the post, who waits for a vacancy. A Chinese reader saw 侯輔縣正堂, here corrected to the usual title. The first character is very faint, 即補 (next in line for a post) is also possible",
+    "region": [
+     67.1,
+     42.7,
+     1.5,
+     12.8
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010667": {
   "description": "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor. Taken from the same spot as BIB.GLAS.010665: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
