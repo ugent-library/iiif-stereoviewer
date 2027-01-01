@@ -644,7 +644,7 @@ function addInfobox(parent, about, name = about && about.name) {
   if (about.text) addText(box, 'p', about.text);
   if (about.since) addText(box, 'p', `Since ${about.since}.`);
   if (about.heritage.length) addText(box, 'p', `Listed as: ${about.heritage.join(', ')}.`);
-  addLinks(box, [...about.articles.map(({ language, url }) => ({ label: `Wikipedia (${language})`, url })), { label: 'Wikidata', url: `https://www.wikidata.org/wiki/${about.id}` }]);
+  addLinks(box, [...about.articles.map(({ language, url }) => ({ label: `Wikipedia (${language})`, url })), { label: 'Wikidata', url: `https://www.wikidata.org/wiki/${about.id}` }, ...about.links]);
   return box;
 }
 

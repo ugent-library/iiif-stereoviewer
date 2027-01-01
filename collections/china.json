@@ -4524,13 +4524,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "[鑒]觀",
+         "value": "鑒觀",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "About: to look and reflect. The first character is uncertain",
+         "value": "To look and reflect",
          "language": "en"
         }
        ],
@@ -4599,13 +4599,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "…天下事當作如是觀",
+         "value": "羣情畢寄天下事當作如是觀",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "... the affairs of the world should be looked at in this way. The first four characters are not readable",
+         "value": "The feelings of all find their place here: the affairs of the world should be looked at in this way. The first four characters are read on BIB.GLAS.010525",
          "language": "en"
         }
        ],
@@ -5088,13 +5088,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "[鑒]觀",
+         "value": "鑒觀",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "About: to look and reflect. The first character is uncertain",
+         "value": "To look and reflect",
          "language": "en"
         }
        ],
@@ -5163,13 +5163,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "…天下事當作如是觀",
+         "value": "羣情畢寄天下事當作如是觀",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "... the affairs of the world should be looked at in this way. The first four characters are not readable",
+         "value": "The feelings of all find their place here: the affairs of the world should be looked at in this way. The first four characters are read on BIB.GLAS.010525",
          "language": "en"
         }
        ],
@@ -47691,7 +47691,13 @@
        "by": "",
        "license": "Public domain",
        "licenseUrl": ""
-      }
+      },
+      "links": [
+       {
+        "label": "British Parliament, 1909, on the gunboats",
+        "url": "https://api.parliament.uk/historic-hansard/written-answers/1909/sep/20/yang-tse-kiang-british-and-german"
+       }
+      ]
      }
     }
    ],
@@ -49052,6 +49058,12 @@
         "language": "Chinese",
         "url": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%B1%BD%E8%88%B9"
        }
+      ],
+      "links": [
+       {
+        "label": "Fleet list by Kentwell and Dick, p. 7 on the white bands",
+        "url": "https://www.oldchinaships.com/_files/ugd/45c03c_2e686bda80d6446f8dc4bf8a8058bcf3.pdf#page=7"
+       }
       ]
      }
     }
@@ -49087,7 +49099,7 @@
      },
      "value": {
       "en": [
-       "Two river steamers with striped funnels, and loaded boats along the bank. The four white bands on the funnels are the mark of the Japanese company Nisshin Kisen, founded in March 1907, so the photograph is probably from after that date. A ship of the same company is on BIB.GLAS.010113."
+       "Two river steamers with striped funnels, and loaded boats along the bank. The four white bands on the funnels are the mark of the Japanese company Nisshin Kisen, founded in March 1907, so the photograph is probably from after that date. A ship of the same company is on BIB.GLAS.010113. Source: the fleet list of Nisshin Kisen by Kentwell and Dick, p. 7 (oldchinaships.com)."
       ]
      }
     }
@@ -49921,6 +49933,12 @@
         "language": "Chinese",
         "url": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%B1%BD%E8%88%B9"
        }
+      ],
+      "links": [
+       {
+        "label": "Fleet list by Kentwell and Dick, p. 7 on the white bands",
+        "url": "https://www.oldchinaships.com/_files/ugd/45c03c_2e686bda80d6446f8dc4bf8a8058bcf3.pdf#page=7"
+       }
       ]
      }
     }
@@ -49956,7 +49974,7 @@
      },
      "value": {
       "en": [
-       "River steamer with a striped funnel at a landing stage. A crowd of porters with bales and mats crosses the footbridge. The name on the bow is that of the Tayuen Maru (大元丸), a Japanese river steamer built in 1899 by Kawasaki in Kobe for the company Osaka Shosen. In March 1907 it went to the new company Nisshin Kisen, whose mark was the funnel with four white bands: so the photograph is probably from after that date. The ship was lost in a fire on the Yangtze above Hankou on 7 August 1926. Source: the fleet list of Nisshin Kisen by Kentwell and Dick (oldchinaships.com)."
+       "River steamer with a striped funnel at a landing stage. A crowd of porters with bales and mats crosses the footbridge. The name on the bow is that of the Tayuen Maru (大元丸), a Japanese river steamer built in 1899 by Kawasaki in Kobe for the company Osaka Shosen. In March 1907 it went to the new company Nisshin Kisen, whose mark was the funnel with four white bands: so the photograph is probably from after that date. The ship was lost in a fire on the Yangtze above Hankou on 7 August 1926. Source: the fleet list of Nisshin Kisen by Kentwell and Dick, p. 7 on the white bands (oldchinaships.com)."
       ]
      }
     }
@@ -53232,9 +53250,167 @@
      },
      "value": {
       "en": [
-       "Gate or stage of the guild hall with richly carved beams, and two long boards with verses. Three people stand under it. According to the catalogue one of them is Philippe Spruyt."
+       "Theatre stage of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006068 and BIB.FOT.006070, seen from close by. The carved beams show scenes from plays, and verses hang on the pillars. Three people stand in front of it. According to the catalogue one of them is Philippe Spruyt."
       ]
      }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board above the stage, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "鑒觀",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "To look and reflect",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#xywh=pct:76.15,29.55,8.28,6.99"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board in the stage, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "曲盡人情",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "The plays tell all of human feeling. The first character means both melody and in full detail",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#xywh=pct:74.15,67.17,11.47,11.96"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#text-3",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Inner pillar, right (end hidden)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "陳迹興懷古今人豈云不(相及)",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Traces of the past stir the heart: who says that people of old and of today cannot reach each other? The end is known from BIB.FOT.006068",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#xywh=pct:58.19,48.7,6.59,47.02"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#text-4",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Inner pillar, left (end hidden)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "羣情畢寄天下事(當作如是觀)",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "The feelings of all find their place here: the affairs of the world should be looked at in this way. The end is known from BIB.FOT.006068",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#xywh=pct:94.99,51.05,3.69,40.3"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#text-5",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark pillar inside, right (partly readable)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…南音可[還]是…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "... the music of the south, is it still ...",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#xywh=pct:64.65,71.53,2.77,23.17"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#text-6",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Dark pillar inside, left (partly readable)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…西土[權]當着師涓…晉…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "... the western land, take it for now as Shi Juan ... Jin ... Shi Juan was a musician of old who played for the duke of Jin, the later Shanxi",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3#xywh=pct:92.75,73.55,1.98,22.17"
+      }
+     ]
     }
    ],
    "navPlace": {

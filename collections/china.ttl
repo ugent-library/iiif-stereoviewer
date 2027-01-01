@@ -45,13 +45,15 @@
 <http://www.wikidata.org/entity/Q2513821> rdfs:label "Funeral"@en.
 <http://www.wikidata.org/entity/Q1069772> rdfs:label "Guardian lions"@en.
 <http://www.wikidata.org/entity/Q3008463> rdfs:label "Handcar"@en.
-<http://www.wikidata.org/entity/Q17507561> rdfs:label "HMS Thistle"@en.
+<http://www.wikidata.org/entity/Q17507561> rdfs:label "HMS Thistle"@en;
+    rdfs:seeAlso <https://api.parliament.uk/historic-hansard/written-answers/1909/sep/20/yang-tse-kiang-british-and-german>.
 <http://www.wikidata.org/entity/Q205011> rdfs:label "Junk"@en.
 <http://www.wikidata.org/entity/Q711275> rdfs:label "Kui Xing, god of examinations"@en.
 <http://www.wikidata.org/entity/Q458581> rdfs:label "Lorcha"@en.
 <http://www.wikidata.org/entity/Q716488> rdfs:label "Mandarin square"@en.
 <http://www.wikidata.org/entity/Q681188> rdfs:label "Memorial arch"@en.
-<http://www.wikidata.org/entity/Q1187105> rdfs:label "Nisshin Kisen"@en.
+<http://www.wikidata.org/entity/Q1187105> rdfs:label "Nisshin Kisen"@en;
+    rdfs:seeAlso <https://www.oldchinaships.com/_files/ugd/45c03c_2e686bda80d6446f8dc4bf8a8058bcf3.pdf#page=7>.
 <http://www.wikidata.org/entity/Q737994> rdfs:label "Opera"@en.
 <http://www.wikidata.org/entity/Q46452> rdfs:label "Opium"@en.
 <http://www.wikidata.org/entity/Q2630552> rdfs:label "Paper offerings"@en.
@@ -1942,11 +1944,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=2036,688,89,49>;
     oa:hasBody :BIB.FOT.006068-text-1-body-1, :BIB.FOT.006068-text-1-body-2.
 :BIB.FOT.006068-text-1-body-1 a oa:TextualBody;
-    rdf:value "[鑒]觀"@zh-hant;
+    rdf:value "鑒觀"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006068-text-1-body-2 a oa:TextualBody;
-    rdf:value "About: to look and reflect. The first character is uncertain"@en;
+    rdf:value "To look and reflect"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=2036,688,89,49> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>.
@@ -1987,11 +1989,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=1915,813,31,208>;
     oa:hasBody :BIB.FOT.006068-text-4-body-1, :BIB.FOT.006068-text-4-body-2.
 :BIB.FOT.006068-text-4-body-1 a oa:TextualBody;
-    rdf:value "…天下事當作如是觀"@zh-hant;
+    rdf:value "羣情畢寄天下事當作如是觀"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006068-text-4-body-2 a oa:TextualBody;
-    rdf:value "... the affairs of the world should be looked at in this way. The first four characters are not readable"@en;
+    rdf:value "The feelings of all find their place here: the affairs of the world should be looked at in this way. The first four characters are read on BIB.GLAS.010525"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3#xywh=1915,813,31,208> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>.
@@ -2094,11 +2096,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=2111,667,90,58>;
     oa:hasBody :BIB.FOT.006070-text-1-body-1, :BIB.FOT.006070-text-1-body-2.
 :BIB.FOT.006070-text-1-body-1 a oa:TextualBody;
-    rdf:value "[鑒]觀"@zh-hant;
+    rdf:value "鑒觀"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006070-text-1-body-2 a oa:TextualBody;
-    rdf:value "About: to look and reflect. The first character is uncertain"@en;
+    rdf:value "To look and reflect"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=2111,667,90,58> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3>.
@@ -2139,11 +2141,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=1995,829,41,250>;
     oa:hasBody :BIB.FOT.006070-text-4-body-1, :BIB.FOT.006070-text-4-body-2.
 :BIB.FOT.006070-text-4-body-1 a oa:TextualBody;
-    rdf:value "…天下事當作如是觀"@zh-hant;
+    rdf:value "羣情畢寄天下事當作如是觀"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006070-text-4-body-2 a oa:TextualBody;
-    rdf:value "... the affairs of the world should be looked at in this way. The first four characters are not readable"@en;
+    rdf:value "The feelings of all find their place here: the affairs of the world should be looked at in this way. The first four characters are read on BIB.GLAS.010525"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3#xywh=1995,829,41,250> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/canvas/13293136120009161?iiifVersion=3>.
@@ -15605,7 +15607,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/canvas/13292064610009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010102-description-body-1.
 :BIB.GLAS.010102-description-body-1 a oa:TextualBody;
-    rdf:value "Two river steamers with striped funnels, and loaded boats along the bank. The four white bands on the funnels are the mark of the Japanese company Nisshin Kisen, founded in March 1907, so the photograph is probably from after that date. A ship of the same company is on BIB.GLAS.010113."@en;
+    rdf:value "Two river steamers with striped funnels, and loaded boats along the bank. The four white bands on the funnels are the mark of the Japanese company Nisshin Kisen, founded in March 1907, so the photograph is probably from after that date. A ship of the same company is on BIB.GLAS.010113. Source: the fleet list of Nisshin Kisen by Kentwell and Dick, p. 7 (oldchinaships.com)."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010105 a schema:Photograph;
@@ -15929,7 +15931,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/canvas/13292941470009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010113-description-body-1.
 :BIB.GLAS.010113-description-body-1 a oa:TextualBody;
-    rdf:value "River steamer with a striped funnel at a landing stage. A crowd of porters with bales and mats crosses the footbridge. The name on the bow is that of the Tayuen Maru (大元丸), a Japanese river steamer built in 1899 by Kawasaki in Kobe for the company Osaka Shosen. In March 1907 it went to the new company Nisshin Kisen, whose mark was the funnel with four white bands: so the photograph is probably from after that date. The ship was lost in a fire on the Yangtze above Hankou on 7 August 1926. Source: the fleet list of Nisshin Kisen by Kentwell and Dick (oldchinaships.com)."@en;
+    rdf:value "River steamer with a striped funnel at a landing stage. A crowd of porters with bales and mats crosses the footbridge. The name on the bow is that of the Tayuen Maru (大元丸), a Japanese river steamer built in 1899 by Kawasaki in Kobe for the company Osaka Shosen. In March 1907 it went to the new company Nisshin Kisen, whose mark was the funnel with four white bands: so the photograph is probably from after that date. The ship was lost in a fire on the Yangtze above Hankou on 7 August 1926. Source: the fleet list of Nisshin Kisen by Kentwell and Dick, p. 7 on the white bands (oldchinaships.com)."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010113-text-1 a oa:Annotation;
@@ -17064,9 +17066,99 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010525-description-body-1.
 :BIB.GLAS.010525-description-body-1 a oa:TextualBody;
-    rdf:value "Gate or stage of the guild hall with richly carved beams, and two long boards with verses. Three people stand under it. According to the catalogue one of them is Philippe Spruyt."@en;
+    rdf:value "Theatre stage of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006068 and BIB.FOT.006070, seen from close by. The carved beams show scenes from plays, and verses hang on the pillars. Three people stand in front of it. According to the catalogue one of them is Philippe Spruyt."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.GLAS.010525-text-1 a oa:Annotation;
+    rdfs:label "Board above the stage, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=5309,809,577,191>;
+    oa:hasBody :BIB.GLAS.010525-text-1-body-1, :BIB.GLAS.010525-text-1-body-2.
+:BIB.GLAS.010525-text-1-body-1 a oa:TextualBody;
+    rdf:value "鑒觀"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010525-text-1-body-2 a oa:TextualBody;
+    rdf:value "To look and reflect"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=5309,809,577,191> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3>.
+:BIB.GLAS.010525-text-2 a oa:Annotation;
+    rdfs:label "Board in the stage, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=5170,1839,800,327>;
+    oa:hasBody :BIB.GLAS.010525-text-2-body-1, :BIB.GLAS.010525-text-2-body-2.
+:BIB.GLAS.010525-text-2-body-1 a oa:TextualBody;
+    rdf:value "曲盡人情"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010525-text-2-body-2 a oa:TextualBody;
+    rdf:value "The plays tell all of human feeling. The first character means both melody and in full detail"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=5170,1839,800,327> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3>.
+:BIB.GLAS.010525-text-3 a oa:Annotation;
+    rdfs:label "Inner pillar, right (end hidden)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=4057,1333,459,1287>;
+    oa:hasBody :BIB.GLAS.010525-text-3-body-1, :BIB.GLAS.010525-text-3-body-2.
+:BIB.GLAS.010525-text-3-body-1 a oa:TextualBody;
+    rdf:value "陳迹興懷古今人豈云不(相及)"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010525-text-3-body-2 a oa:TextualBody;
+    rdf:value "Traces of the past stir the heart: who says that people of old and of today cannot reach each other? The end is known from BIB.FOT.006068"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=4057,1333,459,1287> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3>.
+:BIB.GLAS.010525-text-4 a oa:Annotation;
+    rdfs:label "Inner pillar, left (end hidden)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=6623,1398,257,1103>;
+    oa:hasBody :BIB.GLAS.010525-text-4-body-1, :BIB.GLAS.010525-text-4-body-2.
+:BIB.GLAS.010525-text-4-body-1 a oa:TextualBody;
+    rdf:value "羣情畢寄天下事(當作如是觀)"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010525-text-4-body-2 a oa:TextualBody;
+    rdf:value "The feelings of all find their place here: the affairs of the world should be looked at in this way. The end is known from BIB.FOT.006068"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=6623,1398,257,1103> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3>.
+:BIB.GLAS.010525-text-5 a oa:Annotation;
+    rdfs:label "Dark pillar inside, right (partly readable)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=4507,1958,193,634>;
+    oa:hasBody :BIB.GLAS.010525-text-5-body-1, :BIB.GLAS.010525-text-5-body-2.
+:BIB.GLAS.010525-text-5-body-1 a oa:TextualBody;
+    rdf:value "…南音可[還]是…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010525-text-5-body-2 a oa:TextualBody;
+    rdf:value "... the music of the south, is it still ..."@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=4507,1958,193,634> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3>.
+:BIB.GLAS.010525-text-6 a oa:Annotation;
+    rdfs:label "Dark pillar inside, left (partly readable)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=6467,2014,138,607>;
+    oa:hasBody :BIB.GLAS.010525-text-6-body-1, :BIB.GLAS.010525-text-6-body-2.
+:BIB.GLAS.010525-text-6-body-1 a oa:TextualBody;
+    rdf:value "…西土[權]當着師涓…晉…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010525-text-6-body-2 a oa:TextualBody;
+    rdf:value "... the western land, take it for now as Shi Juan ... Jin ... Shi Juan was a musician of old who played for the duke of Jin, the later Shanxi"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3#xywh=6467,2014,138,607> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010528 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;

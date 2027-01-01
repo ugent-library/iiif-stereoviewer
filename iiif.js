@@ -69,7 +69,7 @@
   function parseInfobox(box, url) {
     if (!box || typeof box !== 'object') return null;
     const photo = box.photo && { ...box.photo, file: webLink(new URL(box.photo.file, url).href), page: webLink(box.photo.page), licenseUrl: webLink(box.photo.licenseUrl) };
-    return { ...box, photo, heritage: list(box.heritage), articles: list(box.articles).filter(a => webLink(a.url)) };
+    return { ...box, photo, heritage: list(box.heritage), articles: list(box.articles).filter(a => webLink(a.url)), links: list(box.links).filter(l => webLink(l.url)) };
   }
 
   function webLink(...candidates) {

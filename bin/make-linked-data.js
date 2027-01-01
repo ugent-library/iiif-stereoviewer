@@ -101,8 +101,8 @@ async function main() {
   add(':reader', { a: 'prov:SoftwareAgent', 'rdfs:label': literal('Claude, an AI model by Anthropic', 'en') });
 
   const subjectsOf = new Map();
-  for (const { name: title, wikidata, images, probably = [] } of fs.existsSync(path.join(dir, `${name}-subjects.json`)) ? JSON.parse(read('-subjects.json')) : []) {
-    add(`http://www.wikidata.org/entity/${wikidata}`, { 'rdfs:label': literal(title, 'en') });
+  for (const { name: title, wikidata, images, probably = [], links = [] } of fs.existsSync(path.join(dir, `${name}-subjects.json`)) ? JSON.parse(read('-subjects.json')) : []) {
+    add(`http://www.wikidata.org/entity/${wikidata}`, { 'rdfs:label': literal(title, 'en'), 'rdfs:seeAlso': links.map(l => l.url) });
     for (const image of [...images, ...probably]) subjectsOf.set(image, [...subjectsOf.get(image) || [], [wikidata, probably.includes(image)]]);
   }
 

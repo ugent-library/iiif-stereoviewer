@@ -120,12 +120,12 @@ async function main() {
 
   // A subject is on all prints of a photograph.
   const subjects = new Map();
-  for (const { name: title, wikidata, images, probably = [] } of readOptional(beside('-subjects.json'), JSON.parse, [])) {
+  for (const { name: title, wikidata, images, probably = [], links } of readOptional(beside('-subjects.json'), JSON.parse, [])) {
     for (const image of [...images, ...probably]) {
       for (const print of [image, ...twins.get(image) || []]) {
         subjects.set(print, [...subjects.get(print) || [], {
           id: `http://www.wikidata.org/entity/${wikidata}`, type: 'Dataset', label: { en: [title] }, profile: 'https://github.com/ugent-library/iiif-stereoviewer#subject',
-          ...probably.includes(image) && { probably: true }, infobox: infoboxes[wikidata],
+          ...probably.includes(image) && { probably: true }, infobox: infoboxes[wikidata] && { ...infoboxes[wikidata], links },
         }]);
       }
     }

@@ -121,6 +121,7 @@ Places and subjects can have an infobox, with a picture from Wikimedia Commons a
 - `about`: summary, to use instead of the English article
 - `chinese`: name in Chinese, to use instead of the one in Wikidata
 - `photo`: name of a picture on Commons to use instead of the one in Wikidata, or `false` for none
+- `links`: sources, as a list of `{"label": "...", "url": "https://..."}`
 
 ```
 bin/make-infoboxes.js collections/china.json
