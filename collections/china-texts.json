@@ -599,7 +599,7 @@
   "description": "Horse carriage with two attendants on the Bund of Hankou. The building behind it was probably the house of the German traders Melchers."
  },
  "BIB.FOT.006152": {
-  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street."
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
  },
  "BIB.FOT.006154": {
   "description": "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."
@@ -614,7 +614,7 @@
   "description": "The municipal council of the Russian concession in Hankou, with a clock tower and a flag on the smaller tower."
  },
  "BIB.FOT.006159": {
-  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou."
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
  },
  "BIB.FOT.006160": {
   "description": "The British consulate of Hankou in its garden."
@@ -3277,7 +3277,7 @@
   ]
  },
  "BIB.GLAS.010102": {
-  "description": "Two river steamers with striped funnels, and loaded boats along the bank."
+  "description": "Two river steamers with striped funnels, and loaded boats along the bank. The four white bands on the funnels are the mark of the Japanese company Nisshin Kisen, founded in March 1907, so the photograph is probably from after that date. A ship of the same company is on BIB.GLAS.010113."
  },
  "BIB.GLAS.010105": {
   "description": "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328. For scenes of the Chinese hell, probably photographed elsewhere, see BIB.GLAS.010628 to BIB.GLAS.010635.",
@@ -3390,7 +3390,20 @@
   "description": "Loaded boats, a small passenger boat and landing stages on the river."
  },
  "BIB.GLAS.010113": {
-  "description": "River steamer with a striped funnel at a landing stage. A crowd of porters with bales and mats crosses the footbridge."
+  "description": "River steamer with a striped funnel at a landing stage. A crowd of porters with bales and mats crosses the footbridge. The name on the bow is that of the Tayuen Maru (大元丸), a Japanese river steamer built in 1899 by Kawasaki in Kobe for the company Osaka Shosen. In March 1907 it went to the new company Nisshin Kisen, whose mark was the funnel with four white bands: so the photograph is probably from after that date. The ship was lost in a fire on the Yangtze above Hankou on 7 August 1926. Source: the fleet list of Nisshin Kisen by Kentwell and Dick (oldchinaships.com).",
+  "texts": [
+   {
+    "place": "Name on the bow",
+    "text": "TAYUEN",
+    "meaning": "The steamer Tayuen Maru",
+    "region": [
+     35.8,
+     47.7,
+     3.2,
+     1.9
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010114": {
   "description": "Small boat with a dark sail on the river, and a seagoing steamer with two masts behind it."
@@ -3419,11 +3432,27 @@
  "BIB.GLAS.010151": {
   "description": "Row of wheelbarrows with large bales, and people with a basket of fruit at the side of the road."
  },
+ "BIB.GLAS.010371": {
+  "description": "Front door of the house of Philippe Spruyt, a doctor in Hankou, with his name plate on the wall. On the steps, between chrysanthemums, stand Mania Spruyt, the wife of Adolphe Spruyt, in a hat with roses, their daughter Nadine, nicknamed Tchotte, in a large dark hat, and a small white dog with a dark ear. Mother and daughter were recognized by the maintainer of this collection, and so was the dog: it poses with the assistant of the photographer on BIB.GLAS.010378, BIB.GLAS.010380, BIB.GLAS.010752 and BIB.GLAS.010759. According to the book A Belgian Passage to China (2020, p. 110), which also gives the nickname, the family stayed in the house of Philippe when they came to Hankou. The plate is stained.",
+  "texts": [
+   {
+    "place": "Name plate beside the door (last line partly readable)",
+    "text": "DOCTEUR PH. SPRUYT CONSULTATIONS ...",
+    "meaning": "Doctor Ph. Spruyt, consultations. The last line probably ends with the hours",
+    "region": [
+     59.28,
+     11.65,
+     4.15,
+     8.09
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010378": {
-  "description": "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank."
+  "description": "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
  },
  "BIB.GLAS.010380": {
-  "description": "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer."
+  "description": "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
  },
  "BIB.GLAS.010409": {
   "description": "Clubhouse of the race course seen from the front, with visitors in white and dark clothes on the veranda and the steps."
@@ -4721,7 +4750,7 @@
   ]
  },
  "BIB.GLAS.010700": {
-  "description": "Stone pillar and incense burner in front of a Buddhist temple, with monks behind the railing. On the steps sit a woman with roses on her hat and a girl who turns her face away, in the same clothes as on BIB.GLAS.010703. Perhaps Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine.",
+  "description": "Stone pillar and incense burner in front of a Buddhist temple, with monks behind the railing. On the steps sit a woman with roses on her hat and a girl who turns her face away, in the same clothes as on BIB.GLAS.010703. They are Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine, recognized by the maintainer of this collection.",
   "texts": [
    {
     "place": "Pillar, right",
@@ -4765,7 +4794,7 @@
   "description": "The street along the Yangtze in the French concession of Hankou, seen from a roof. Horse carriages drive along the young trees."
  },
  "BIB.GLAS.010703": {
-  "description": "Woman in a suit with roses on her hat and a girl in a light dress among stone stupas on a hillside, probably the tombs of monks. The same clothes as on BIB.GLAS.010700. Perhaps Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine."
+  "description": "Woman in a suit with roses on her hat and a girl in a light dress among stone stupas on a hillside, probably the tombs of monks. The same clothes as on BIB.GLAS.010700. They are Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine, recognized by the maintainer of this collection."
  },
  "BIB.GLAS.010704": {
   "description": "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."
@@ -5378,7 +5407,7 @@
   "description": "Visitors in European dress on the veranda of the clubhouse at the race course of Hankou. Flowers decorate the broad steps."
  },
  "BIB.GLAS.010752": {
-  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street."
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
  },
  "BIB.GLAS.010753": {
   "description": "Shop with a row of lanterns and a butcher in front.",
@@ -5484,7 +5513,7 @@
   ]
  },
  "BIB.GLAS.010759": {
-  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou."
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
  },
  "BIB.GLAS.010760": {
   "description": "Railway bridge over the Yellow River, with a train on it. People sit and stand on the stony bank. BIB.FOT.006043 shows the same bridge, with a large camera in front of it."

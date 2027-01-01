@@ -4805,7 +4805,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/canvas/13291197090009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291197140009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006159, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.FOT.006145, :BIB.FOT.006162, :BIB.GLAS.010759.
+    dcterms:relation :BIB.FOT.006159, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.GLAS.010371, :BIB.FOT.006145, :BIB.FOT.006162, :BIB.GLAS.010759.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/canvas/13291197090009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1444;
@@ -4817,7 +4817,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/canvas/13291197090009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006152-description-body-1.
 :BIB.FOT.006152-description-body-1 a oa:TextualBody;
-    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street."@en;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006153 a schema:Photograph;
@@ -5053,7 +5053,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/canvas/13290888830009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290888840009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006152, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.FOT.006145, :BIB.FOT.006162, :BIB.GLAS.010752, :BIB.GLAS.010607.
+    dcterms:relation :BIB.FOT.006152, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.GLAS.010371, :BIB.FOT.006145, :BIB.FOT.006162, :BIB.GLAS.010752, :BIB.GLAS.010607.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/canvas/13290888830009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2880;
     schema:height 1440;
@@ -5065,7 +5065,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/canvas/13290888830009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006159-description-body-1.
 :BIB.FOT.006159-description-body-1 a oa:TextualBody;
-    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou."@en;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006160 a schema:Photograph;
@@ -5536,7 +5536,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293280780009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006174, :BIB.GLAS.010753, :BIB.GLAS.010788, :BIB.FOT.006198, :BIB.FOT.006201.
+    dcterms:relation :BIB.FOT.006174, :BIB.GLAS.010753, :BIB.GLAS.010788, :BIB.FOT.006198, :BIB.FOT.006185.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2924;
     schema:height 1436;
@@ -15569,7 +15569,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/canvas/13292064610009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292064680009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Handgeschreven notitie op afbeelding : \"Steamers fluviaux à Hankow sur le Youngtzé\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
-    dcterms:relation :BIB.GLAS.010112, :BIB.GLAS.010122, :BIB.GLAS.010114, :BIB.FOT.006140, :BIB.GLAS.010604, :BIB.GLAS.010053.
+    dcterms:relation :BIB.GLAS.010113, :BIB.GLAS.010112, :BIB.GLAS.010122, :BIB.GLAS.010114, :BIB.FOT.006140, :BIB.GLAS.010604, :BIB.GLAS.010053.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/canvas/13292064610009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6733;
     schema:height 2720;
@@ -15595,7 +15595,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292064680009161/canvas/13292064610009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010102-description-body-1.
 :BIB.GLAS.010102-description-body-1 a oa:TextualBody;
-    rdf:value "Two river steamers with striped funnels, and loaded boats along the bank."@en;
+    rdf:value "Two river steamers with striped funnels, and loaded boats along the bank. The four white bands on the funnels are the mark of the Japanese company Nisshin Kisen, founded in March 1907, so the photograph is probably from after that date. A ship of the same company is on BIB.GLAS.010113."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010105 a schema:Photograph;
@@ -15891,7 +15891,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/canvas/13292941470009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292926700009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Steamer de rivière devant les quais de Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
+    skos:note "Handgeschreven notitie op afbeelding : \"Steamer de rivière devant les quais de Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010102.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/canvas/13292941470009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6772;
     schema:height 2720;
@@ -15917,9 +15918,24 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/canvas/13292941470009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010113-description-body-1.
 :BIB.GLAS.010113-description-body-1 a oa:TextualBody;
-    rdf:value "River steamer with a striped funnel at a landing stage. A crowd of porters with bales and mats crosses the footbridge."@en;
+    rdf:value "River steamer with a striped funnel at a landing stage. A crowd of porters with bales and mats crosses the footbridge. The name on the bow is that of the Tayuen Maru (大元丸), a Japanese river steamer built in 1899 by Kawasaki in Kobe for the company Osaka Shosen. In March 1907 it went to the new company Nisshin Kisen, whose mark was the funnel with four white bands: so the photograph is probably from after that date. The ship was lost in a fire on the Yangtze above Hankou on 7 August 1926. Source: the fleet list of Nisshin Kisen by Kentwell and Dick (oldchinaships.com)."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.GLAS.010113-text-1 a oa:Annotation;
+    rdfs:label "Name on the bow"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/canvas/13292941470009161?iiifVersion=3#xywh=2424,1297,217,52>;
+    oa:hasBody :BIB.GLAS.010113-text-1-body-1, :BIB.GLAS.010113-text-1-body-2.
+:BIB.GLAS.010113-text-1-body-1 a oa:TextualBody;
+    rdf:value "TAYUEN"@und;
+    dcterms:language "und";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010113-text-1-body-2 a oa:TextualBody;
+    rdf:value "The steamer Tayuen Maru"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/canvas/13292941470009161?iiifVersion=3#xywh=2424,1297,217,52> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292926700009161/canvas/13292941470009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010114 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -16348,6 +16364,55 @@
     rdf:value "Row of wheelbarrows with large bales, and people with a basket of fruit at the side of the road."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010371 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:workExample :BIB.GLAS.010371.
+:BIB.GLAS.010371 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010371";
+    schema:identifier "BIB.GLAS.010371", "archive.ugent.be:682B9EA6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793967", :BIB.GLAS.010371-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010371;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793967>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/canvas/13291813820009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291825430009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006152, :BIB.FOT.006159, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.GLAS.010752, :BIB.GLAS.010759, :BIB.GLAS.010697, :BIB.GLAS.010700, :BIB.GLAS.010701, :BIB.GLAS.010703.
+:BIB.GLAS.010371-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 15.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/canvas/13291813820009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6973;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010371-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/canvas/13291813820009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010371-description-body-1.
+:BIB.GLAS.010371-description-body-1 a oa:TextualBody;
+    rdf:value "Front door of the house of Philippe Spruyt, a doctor in Hankou, with his name plate on the wall. On the steps, between chrysanthemums, stand Mania Spruyt, the wife of Adolphe Spruyt, in a hat with roses, their daughter Nadine, nicknamed Tchotte, in a large dark hat, and a small white dog with a dark ear. Mother and daughter were recognized by the maintainer of this collection, and so was the dog: it poses with the assistant of the photographer on BIB.GLAS.010378, BIB.GLAS.010380, BIB.GLAS.010752 and BIB.GLAS.010759. According to the book A Belgian Passage to China (2020, p. 110), which also gives the nickname, the family stayed in the house of Philippe when they came to Hankou. The plate is stained."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010371-text-1 a oa:Annotation;
+    rdfs:label "Name plate beside the door (last line partly readable)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/canvas/13291813820009161?iiifVersion=3#xywh=4134,317,289,220>;
+    oa:hasBody :BIB.GLAS.010371-text-1-body-1, :BIB.GLAS.010371-text-1-body-2.
+:BIB.GLAS.010371-text-1-body-1 a oa:TextualBody;
+    rdf:value "DOCTEUR PH. SPRUYT CONSULTATIONS ..."@und;
+    dcterms:language "und";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010371-text-1-body-2 a oa:TextualBody;
+    rdf:value "Doctor Ph. Spruyt, consultations. The last line probably ends with the hours"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/canvas/13291813820009161?iiifVersion=3#xywh=4134,317,289,220> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/canvas/13291813820009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010378 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -16371,7 +16436,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/canvas/13291844910009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291845000009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006152, :BIB.FOT.006159, :BIB.GLAS.010380, :BIB.GLAS.010752, :BIB.GLAS.010759, :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.FOT.006165, :BIB.GLAS.010639.
+    dcterms:relation :BIB.FOT.006152, :BIB.FOT.006159, :BIB.GLAS.010380, :BIB.GLAS.010371, :BIB.GLAS.010752, :BIB.GLAS.010759, :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.FOT.006165, :BIB.GLAS.010639.
 :BIB.GLAS.010378-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 22.
@@ -16386,7 +16451,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/canvas/13291844910009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010378-description-body-1.
 :BIB.GLAS.010378-description-body-1 a oa:TextualBody;
-    rdf:value "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank."@en;
+    rdf:value "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010380 a schema:Photograph;
@@ -16412,7 +16477,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/canvas/13293213670009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293203060009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006152, :BIB.FOT.006159, :BIB.GLAS.010378, :BIB.GLAS.010752, :BIB.GLAS.010759, :BIB.FOT.006161, :BIB.GLAS.010637, :BIB.FOT.006158, :BIB.FOT.006165.
+    dcterms:relation :BIB.FOT.006152, :BIB.FOT.006159, :BIB.GLAS.010378, :BIB.GLAS.010371, :BIB.GLAS.010752, :BIB.GLAS.010759, :BIB.FOT.006161, :BIB.GLAS.010637, :BIB.FOT.006158, :BIB.FOT.006165.
 :BIB.GLAS.010380-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 24.
@@ -16427,7 +16492,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/canvas/13293213670009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010380-description-body-1.
 :BIB.GLAS.010380-description-body-1 a oa:TextualBody;
-    rdf:value "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer."@en;
+    rdf:value "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010409 a schema:Photograph;
@@ -21454,7 +21519,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/canvas/13290992440009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291006880009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006224, :BIB.FOT.006225, :BIB.GLAS.010621, :BIB.GLAS.010622, :BIB.FOT.006223, :BIB.GLAS.010623.
+    dcterms:relation :BIB.GLAS.010371, :BIB.GLAS.010700, :BIB.GLAS.010701, :BIB.GLAS.010703, :BIB.FOT.006224, :BIB.FOT.006225, :BIB.GLAS.010621, :BIB.GLAS.010622, :BIB.FOT.006223, :BIB.GLAS.010623.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/canvas/13290992440009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6933;
     schema:height 2665;
@@ -21539,7 +21604,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291306780009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006307, :BIB.GLAS.010769, :BIB.FOT.006379, :BIB.GLAS.010831, :BIB.FOT.006364, :BIB.FOT.006255.
+    dcterms:relation :BIB.GLAS.010371, :BIB.GLAS.010697, :BIB.GLAS.010701, :BIB.GLAS.010703, :BIB.FOT.006307, :BIB.GLAS.010769, :BIB.FOT.006379, :BIB.GLAS.010831, :BIB.FOT.006364, :BIB.FOT.006255.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -21551,7 +21616,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/canvas/13291306700009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010700-description-body-1.
 :BIB.GLAS.010700-description-body-1 a oa:TextualBody;
-    rdf:value "Stone pillar and incense burner in front of a Buddhist temple, with monks behind the railing. On the steps sit a woman with roses on her hat and a girl who turns her face away, in the same clothes as on BIB.GLAS.010703. Perhaps Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine."@en;
+    rdf:value "Stone pillar and incense burner in front of a Buddhist temple, with monks behind the railing. On the steps sit a woman with roses on her hat and a girl who turns her face away, in the same clothes as on BIB.GLAS.010703. They are Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine, recognized by the maintainer of this collection."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010700-text-1 a oa:Annotation;
@@ -21615,7 +21680,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/canvas/13291405220009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291405300009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010619, :BIB.GLAS.010626.
+    dcterms:relation :BIB.GLAS.010619, :BIB.GLAS.010626, :BIB.GLAS.010371, :BIB.GLAS.010697, :BIB.GLAS.010700, :BIB.GLAS.010703.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/canvas/13291405220009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -21669,7 +21734,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292304680009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292304680009161/canvas/13292304580009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292304680009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010371, :BIB.GLAS.010697, :BIB.GLAS.010700, :BIB.GLAS.010701.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292304680009161/canvas/13292304580009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -21680,7 +21746,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292304680009161/canvas/13292304580009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010703-description-body-1.
 :BIB.GLAS.010703-description-body-1 a oa:TextualBody;
-    rdf:value "Woman in a suit with roses on her hat and a girl in a light dress among stone stupas on a hillside, probably the tombs of monks. The same clothes as on BIB.GLAS.010700. Perhaps Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine."@en;
+    rdf:value "Woman in a suit with roses on her hat and a girl in a light dress among stone stupas on a hillside, probably the tombs of monks. The same clothes as on BIB.GLAS.010700. They are Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine, recognized by the maintainer of this collection."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010704 a schema:VisualArtwork;
@@ -23453,7 +23519,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/canvas/13291466690009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291453650009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010759, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.FOT.006162, :BIB.FOT.006159.
+    dcterms:relation :BIB.GLAS.010759, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.GLAS.010371, :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.FOT.006162, :BIB.FOT.006159.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/canvas/13291466690009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -23465,7 +23531,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/canvas/13291466690009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010752-description-body-1.
 :BIB.GLAS.010752-description-body-1 a oa:TextualBody;
-    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street."@en;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010753 a schema:VisualArtwork;
@@ -23741,7 +23807,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/canvas/13291716640009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291716690009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010752, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.FOT.006162, :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.FOT.006152.
+    dcterms:relation :BIB.GLAS.010752, :BIB.GLAS.010378, :BIB.GLAS.010380, :BIB.GLAS.010371, :BIB.FOT.006162, :BIB.FOT.006145, :BIB.GLAS.010607, :BIB.FOT.006152.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/canvas/13291716640009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -23753,7 +23819,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/canvas/13291716640009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010759-description-body-1.
 :BIB.GLAS.010759-description-body-1 a oa:TextualBody;
-    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou."@en;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010760 a schema:Photograph;
@@ -24718,7 +24784,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291512930009161/canvas/13291512920009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291512930009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010709, :BIB.GLAS.010676, :BIB.GLAS.010722, :BIB.GLAS.010800, :BIB.GLAS.010795, :BIB.FOT.006137.
+    dcterms:relation :BIB.GLAS.010709, :BIB.GLAS.010676, :BIB.GLAS.010800, :BIB.GLAS.010722, :BIB.GLAS.010795, :BIB.FOT.006137.
 :BIB.GLAS.010792-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 309.
