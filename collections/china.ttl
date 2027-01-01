@@ -15206,11 +15206,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=1273,811,73,99>;
     oa:hasBody :BIB.GLAS.010080-text-8-body-1, :BIB.GLAS.010080-text-8-body-2.
 :BIB.GLAS.010080-text-8-body-1 a oa:TextualBody;
-    rdf:value "[憩客]"@zh-hant;
+    rdf:value "[整]容 [巷]內"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.GLAS.010080-text-8-body-2 a oa:TextualBody;
-    rdf:value "Perhaps an inn, \"rest for travelers\""@en;
+    rdf:value "Barber, in the alley"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=1273,811,73,99> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>.
