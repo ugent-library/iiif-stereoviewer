@@ -283,6 +283,30 @@
     return [m[0][3] / m[0][0], m[1][3] / m[1][1], m[2][3] / m[2][2]];
   }
 
+  // Evens out broad stains and fog: each pixel relative to the mean and contrast around it.
+  function flatten(g) {
+    const { data, w, h } = g, r = Math.max(2, Math.round(w / 50)), W = w + 1;
+    const sum = new Float64Array(W * (h + 1)), squares = new Float64Array(W * (h + 1));
+    for (let y = 0; y < h; y++) {
+      for (let x = 0; x < w; x++) {
+        const v = data[y * w + x], i = (y + 1) * W + x + 1;
+        sum[i] = v + sum[i - 1] + sum[i - W] - sum[i - W - 1];
+        squares[i] = v * v + squares[i - 1] + squares[i - W] - squares[i - W - 1];
+      }
+    }
+    const out = new Float32Array(w * h);
+    for (let y = 0; y < h; y++) {
+      const a = Math.max(0, y - r) * W, b = Math.min(h, y + r + 1) * W;
+      for (let x = 0; x < w; x++) {
+        const c = Math.max(0, x - r), d = Math.min(w, x + r + 1), n = (b - a) / W * (d - c);
+        const mean = (sum[b + d] - sum[a + d] - sum[b + c] + sum[a + c]) / n;
+        const spread = Math.sqrt(Math.max(0, (squares[b + d] - squares[a + d] - squares[b + c] + squares[a + c]) / n - mean * mean));
+        out[y * w + x] = 128 + 40 * (data[y * w + x] - mean) / (spread + 4);
+      }
+    }
+    return { data: out, w, h };
+  }
+
   // Finds the similarity transform that maps left to right coordinates:
   //   xr = x + tx + scale*x - angle*y,  yr = y + ty + angle*x + scale*y
   // Only vertical offsets drive angle and scale; horizontal ones carry the depth.
@@ -290,31 +314,47 @@
   // reversed tells that the photos seem to be in the wrong order.
   // All lengths are in units of the image width.
   function align(L, R) {
+    const found = alignWithin(L, R, { reach: 0.16, score: 0.75, fine: 10 });
+    // Stains hide what the photos share, and some plates have photos that are shifted more.
+    if (found.matches >= 12) return found;
+    const retry = alignWithin(flatten(L), flatten(R), { reach: 0.25, score: 0.55, fine: 16, loose: true });
+    return retry.matches > found.matches ? retry : found;
+  }
+
+  function alignWithin(L, R, { reach, score, fine, loose }) {
     const none = { tx: 0, ty: 0, angle: 0, scale: 0, reversed: false, near: 0.02, far: -0.02, matches: 0 };
     const factor = Math.max(1, L.w / 200);
     const Ls = shrink(L, factor), Rs = shrink(R, factor);
-    const r = 7, fine = 10;
-    const sx = Math.round(Ls.w * 0.16), sy = Math.round(Ls.h * 0.05);
+    const r = 7;
+    const sx = Math.round(Ls.w * reach), sy = Math.round(Ls.h * 0.05);
     const coarse = [];
     for (let j = 0; j < 14; j++) {
       for (let i = 0; i < 18; i++) {
         const cx = Math.round(r + (Ls.w - 2 * r - 1) * i / 17);
         const cy = Math.round(r + (Ls.h - 2 * r - 1) * j / 13);
         const m = matchPatch(Ls, Rs, cx, cy, r, 0, 0, sx, sy);
-        if (m && m.score > 0.75) coarse.push({ cx, cy, ...m });
+        if (m && m.score > score) coarse.push({ cx, cy, ...m });
       }
     }
     if (coarse.length < 8) return none;
-    const mx = median(coarse.map(p => p.dx)), my = median(coarse.map(p => p.dy));
+    let mx = median(coarse.map(p => p.dx)), my = median(coarse.map(p => p.dy));
+    if (loose) {
+      // Weak matches are often wrong: start from the shift that most of them agree on.
+      const near = p => coarse.filter(q => Math.abs(q.dx - p.dx) < Ls.w * 0.02 && Math.abs(q.dy - p.dy) < Ls.h * 0.015);
+      const group = coarse.map(near).reduce((a, b) => b.length > a.length ? b : a);
+      if (group.length < 8 || group.length < coarse.length * 0.2) return none;
+      mx = median(group.map(p => p.dx));
+      my = median(group.map(p => p.dy));
+    }
 
     const points = [];
     for (const p of coarse) {
-      if (Math.abs(p.dx - mx) > Ls.w * 0.06 || Math.abs(p.dy - my) > Ls.h * 0.03) continue;
+      if (Math.abs(p.dx - mx) > Ls.w * (loose ? 0.02 : 0.06) || Math.abs(p.dy - my) > Ls.h * 0.03) continue;
       const cx = Math.round(p.cx * factor), cy = Math.round(p.cy * factor);
       if (cx < fine || cy < fine || cx >= L.w - fine || cy >= L.h - fine) continue;
       const s = Math.ceil(factor) + 1;
       const m = matchPatch(L, R, cx, cy, fine, Math.round(p.dx * factor), Math.round(p.dy * factor), s, s);
-      if (m && m.score > 0.75) points.push({ x: cx / L.w, y: cy / L.w, dx: m.dx / L.w, dy: m.dy / L.w });
+      if (m && m.score > score) points.push({ x: cx / L.w, y: cy / L.w, dx: m.dx / L.w, dy: m.dy / L.w });
     }
     if (points.length < 8) return none;
 
