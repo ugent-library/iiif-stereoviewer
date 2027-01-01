@@ -15091,9 +15091,159 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010080-description-body-1.
 :BIB.GLAS.010080-description-body-1 a oa:TextualBody;
-    rdf:value "Busy shopping street with stone slabs, and signs on both sides and above the street. A porter with a large bundle walks away from the camera."@en;
+    rdf:value "Busy shopping street with stone slabs, and signs on both sides and above the street. A porter with a large bundle walks away from the camera. At the left someone sits at a table with what looks like an abacus, probably the counter of the money changer Xinglong, whose boards hang above it. Another plate of this photograph, BIB.GLAS.010566, shows one more sign at the left: …紅綠紙張書簡發客, red and green paper and letter paper, wholesale."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:BIB.GLAS.010080-text-1 a oa:Annotation;
+    rdfs:label "Tilted board at the top left, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=214,99,274,356>;
+    oa:hasBody :BIB.GLAS.010080-text-1-body-1, :BIB.GLAS.010080-text-1-body-2.
+:BIB.GLAS.010080-text-1-body-1 a oa:TextualBody;
+    rdf:value "興隆[…]…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010080-text-1-body-2 a oa:TextualBody;
+    rdf:value "Xinglong, \"prosperous\", the name of a shop, probably the money changer of the board with the copper coins"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=214,99,274,356> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>.
+:BIB.GLAS.010080-text-2 a oa:Annotation;
+    rdfs:label "Tall sign, left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=668,102,146,1298>;
+    oa:hasBody :BIB.GLAS.010080-text-2-body-1, :BIB.GLAS.010080-text-2-body-2.
+:BIB.GLAS.010080-text-2-body-1 a oa:TextualBody;
+    rdf:value "…保元堂…應驗膏丹[丸散]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010080-text-2-body-2 a oa:TextualBody;
+    rdf:value "Baoyuan Tang, a pharmacy: proven ointments, pills and powders"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=668,102,146,1298> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>.
+:BIB.GLAS.010080-text-3 a oa:Annotation;
+    rdfs:label "Banner across the street, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=867,630,545,182>;
+    oa:hasBody :BIB.GLAS.010080-text-3-body-1, :BIB.GLAS.010080-text-3-body-2.
+:BIB.GLAS.010080-text-3-body-1 a oa:TextualBody;
+    rdf:value "吳保元藥…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010080-text-3-body-2 a oa:TextualBody;
+    rdf:value "Wu Baoyuan, medicines"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=867,630,545,182> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>.
+:BIB.GLAS.010080-text-4 a oa:Annotation;
+    rdfs:label "Narrow sign at the end of the banner"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=855,627,62,311>;
+    oa:hasBody :BIB.GLAS.010080-text-4-body-1, :BIB.GLAS.010080-text-4-body-2.
+:BIB.GLAS.010080-text-4-body-1 a oa:TextualBody;
+    rdf:value "高[麗]野參"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010080-text-4-body-2 a oa:TextualBody;
+    rdf:value "Wild ginseng from Korea"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=855,627,62,311> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>.
+:BIB.GLAS.010080-text-5 a oa:Annotation;
+    rdfs:label "Sign below it"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=850,938,84,255>;
+    oa:hasBody :BIB.GLAS.010080-text-5-body-1, :BIB.GLAS.010080-text-5-body-2.
+:BIB.GLAS.010080-text-5-body-1 a oa:TextualBody;
+    rdf:value "…省道地[藥]…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010080-text-5-body-2 a oa:TextualBody;
+    rdf:value "Genuine medicinal herbs from the provinces. The top is hidden"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=850,938,84,255> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>.
+:BIB.GLAS.010080-text-6 a oa:Annotation;
+    rdfs:label "Small board with cut corners"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=710,445,157,343>;
+    oa:hasBody :BIB.GLAS.010080-text-6-body-1, :BIB.GLAS.010080-text-6-body-2.
+:BIB.GLAS.010080-text-6-body-1 a oa:TextualBody;
+    rdf:value "興…隆 制錢"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010080-text-6-body-2 a oa:TextualBody;
+    rdf:value "Copper coins, with the name of the shop, Xinglong, probably a money changer"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=710,445,157,343> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>.
+:BIB.GLAS.010080-text-7 a oa:Annotation;
+    rdfs:label "Second banner, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=979,807,296,80>;
+    oa:hasBody :BIB.GLAS.010080-text-7-body-1, :BIB.GLAS.010080-text-7-body-2.
+:BIB.GLAS.010080-text-7-body-1 a oa:TextualBody;
+    rdf:value "…萬泰老漆…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010080-text-7-body-2 a oa:TextualBody;
+    rdf:value "Wantai, old established lacquer shop"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=979,807,296,80> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>.
+:BIB.GLAS.010080-text-8 a oa:Annotation;
+    rdfs:label "Small sign under the banner"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=1273,811,73,99>;
+    oa:hasBody :BIB.GLAS.010080-text-8-body-1, :BIB.GLAS.010080-text-8-body-2.
+:BIB.GLAS.010080-text-8-body-1 a oa:TextualBody;
+    rdf:value "[憩客]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010080-text-8-body-2 a oa:TextualBody;
+    rdf:value "Perhaps an inn, \"rest for travelers\""@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=1273,811,73,99> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>.
+:BIB.GLAS.010080-text-9 a oa:Annotation;
+    rdfs:label "Tall sign, right, further back"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=1570,686,87,496>;
+    oa:hasBody :BIB.GLAS.010080-text-9-body-1, :BIB.GLAS.010080-text-9-body-2.
+:BIB.GLAS.010080-text-9-body-1 a oa:TextualBody;
+    rdf:value "陳興福廣鍋發客"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010080-text-9-body-2 a oa:TextualBody;
+    rdf:value "Chen Xingfu, iron pans from Guangdong, wholesale"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=1570,686,87,496> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>.
+:BIB.GLAS.010080-text-10 a oa:Annotation;
+    rdfs:label "Tall sign, right, in front"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=1876,543,126,636>;
+    oa:hasBody :BIB.GLAS.010080-text-10-body-1, :BIB.GLAS.010080-text-10-body-2.
+:BIB.GLAS.010080-text-10-body-1 a oa:TextualBody;
+    rdf:value "陳興福錢紙發…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010080-text-10-body-2 a oa:TextualBody;
+    rdf:value "Chen Xingfu, paper money for the dead, wholesale"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3#xywh=1876,543,126,636> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292871350009161/canvas/13292855210009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010083 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;

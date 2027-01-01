@@ -2959,7 +2959,119 @@
   "description": "Small sailing boat with passengers on the river Han. Behind it a passenger boat and a long row of masts."
  },
  "BIB.GLAS.010080": {
-  "description": "Busy shopping street with stone slabs, and signs on both sides and above the street. A porter with a large bundle walks away from the camera."
+  "description": "Busy shopping street with stone slabs, and signs on both sides and above the street. A porter with a large bundle walks away from the camera. At the left someone sits at a table with what looks like an abacus, probably the counter of the money changer Xinglong, whose boards hang above it. Another plate of this photograph, BIB.GLAS.010566, shows one more sign at the left: …紅綠紙張書簡發客, red and green paper and letter paper, wholesale.",
+  "texts": [
+   {
+    "place": "Tilted board at the top left, right to left (uncertain)",
+    "text": "興隆[…]…",
+    "meaning": "Xinglong, \"prosperous\", the name of a shop, probably the money changer of the board with the copper coins",
+    "region": [
+     3.16,
+     3.68,
+     4.06,
+     13.21
+    ]
+   },
+   {
+    "place": "Tall sign, left",
+    "text": "…保元堂…應驗膏丹[丸散]",
+    "meaning": "Baoyuan Tang, a pharmacy: proven ointments, pills and powders",
+    "region": [
+     9.89,
+     3.79,
+     2.16,
+     48.18
+    ]
+   },
+   {
+    "place": "Banner across the street, right to left",
+    "text": "吳保元藥…",
+    "meaning": "Wu Baoyuan, medicines",
+    "region": [
+     12.83,
+     23.39,
+     8.07,
+     6.77
+    ]
+   },
+   {
+    "place": "Narrow sign at the end of the banner",
+    "text": "高[麗]野參",
+    "meaning": "Wild ginseng from Korea",
+    "region": [
+     12.65,
+     23.28,
+     0.91,
+     11.53
+    ]
+   },
+   {
+    "place": "Sign below it",
+    "text": "…省道地[藥]…",
+    "meaning": "Genuine medicinal herbs from the provinces. The top is hidden",
+    "region": [
+     12.57,
+     34.81,
+     1.25,
+     9.47
+    ]
+   },
+   {
+    "place": "Small board with cut corners",
+    "text": "興…隆 制錢",
+    "meaning": "Copper coins, with the name of the shop, Xinglong, probably a money changer",
+    "region": [
+     10.5,
+     16.51,
+     2.33,
+     12.72
+    ]
+   },
+   {
+    "place": "Second banner, right to left",
+    "text": "…萬泰老漆…",
+    "meaning": "Wantai, old established lacquer shop",
+    "region": [
+     14.49,
+     29.94,
+     4.38,
+     2.98
+    ]
+   },
+   {
+    "place": "Small sign under the banner",
+    "text": "[憩客]",
+    "meaning": "Perhaps an inn, \"rest for travelers\"",
+    "region": [
+     18.83,
+     30.1,
+     1.08,
+     3.68
+    ]
+   },
+   {
+    "place": "Tall sign, right, further back",
+    "text": "陳興福廣鍋發客",
+    "meaning": "Chen Xingfu, iron pans from Guangdong, wholesale",
+    "region": [
+     23.23,
+     25.45,
+     1.29,
+     18.41
+    ]
+   },
+   {
+    "place": "Tall sign, right, in front",
+    "text": "陳興福錢紙發…",
+    "meaning": "Chen Xingfu, paper money for the dead, wholesale",
+    "region": [
+     27.76,
+     20.14,
+     1.86,
+     23.61
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010083": {
   "description": "Landing on the river Han with boats, porters and a wide stairway. Signs of shops hang on a wooden frame in front of the houses. The same stairway as on BIB.FOT.006133: the house with the pillars is on both."
