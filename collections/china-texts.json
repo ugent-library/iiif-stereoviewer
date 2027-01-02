@@ -1460,10 +1460,10 @@
   "description": "A ferry with people, a cart and animals crosses the river Yi at Longmen, below the east hill. The skyline of the hill fits this place."
  },
  "BIB.FOT.006244": {
-  "description": "A temple on a cliff above a wide river, very probably Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."
+  "description": "A temple on a cliff above a wide river, Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."
  },
  "BIB.FOT.006246": {
-  "description": "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.FOT.006273, probably Nadine, the daughter of Adolphe Spruyt.",
+  "description": "Damaged brick tower beside a rutted road, the Kuixing tower of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.FOT.006273, probably Nadine, the daughter of Adolphe Spruyt.",
   "texts": [
    {
     "place": "Tablet above the arch, right to left",
@@ -3782,6 +3782,9 @@
  "BIB.GLAS.010439": {
   "description": "French Club, a brick house with arches on two floors and many chimneys, with a garden and a long trellis in front. The plate is damaged."
  },
+ "BIB.GLAS.010511": {
+  "description": "Stone guardian at the foot of a large mound, one of the tombs of the Northern Song emperors. In front, the head and the curled mane of a stone lion stick out of the ground. A person in a cap with flaps stands beside the guardian, by the clothes the same as on BIB.FOT.006261. More statues stand at the left, and a smaller mound is far away."
+ },
  "BIB.GLAS.010514": {
   "description": "Picnic on the slope of a mound: two men with beards, one in a cap and one in a hat, a woman in a fur jacket and a girl in a dark coat, with a black dog. Saddled horses and people who look after them are behind, and other mounds stand on the plain. The catalogue names the men, as probable, Adolphe and Philippe Spruyt. The woman and the girl are probably Mania Spruyt, the wife of Adolphe, and their daughter Nadine: the next plate, a plate of BIB.FOT.006270, shows the same company."
  },
@@ -3790,6 +3793,9 @@
  },
  "BIB.GLAS.010517": {
   "description": "Mania Spruyt, the wife of Adolphe Spruyt, named in the catalogue, beside a large stone statue of a mythical animal with a curled snout. Statues of horses and their grooms stand in a row behind it."
+ },
+ "BIB.GLAS.010518": {
+  "description": "Stone officials, and horses with their grooms, along the road to a tomb of the Northern Song emperors. A person in a cap with flaps stands between them, by the clothes the same as on BIB.FOT.006261. A low wall and bare trees are behind. BIB.FOT.006266 shows similar statues from another place."
  },
  "BIB.GLAS.010521": {
   "description": "Two men in European coats and hats lean against the pedestal of a large stone lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. Taken from the same spot as BIB.FOT.006063. By the clothes, the man at the right with the stick is the same as on that photograph. The man at the left wears another coat and hat, so this is probably a third person, perhaps the one who took the other photograph. The catalogue contradicts itself: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063.",
@@ -7250,7 +7256,7 @@
   ]
  },
  "BIB.GLAS.010920": {
-  "description": "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.GLAS.010923, probably Nadine, the daughter of Adolphe Spruyt.",
+  "description": "Damaged brick tower beside a rutted road, the Kuixing tower of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.GLAS.010923, probably Nadine, the daughter of Adolphe Spruyt.",
   "texts": [
    {
     "place": "Tablet above the arch, right to left",
@@ -7310,7 +7316,7 @@
   "description": "A ferry with people, a cart and animals crosses the river Yi at Longmen, below the east hill. The skyline of the hill fits this place."
  },
  "BIB.GLAS.010927": {
-  "description": "A temple on a cliff above a wide river, very probably Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."
+  "description": "A temple on a cliff above a wide river, Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."
  },
  "BIB.GLAS.010929": {
   "description": "Rock face of the Longmen Grottoes with a large cave and many niches with Buddhist figures, beside an unpaved road. A stone slab with two large characters stands against the rock.",

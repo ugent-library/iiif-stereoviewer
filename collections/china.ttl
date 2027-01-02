@@ -91,9 +91,9 @@
     schema:longitude 112.4697.
 :place-view-of-xiangshan-temple-longmen-near-luoyang a schema:Place;
     schema:name "View of Xiangshan temple, Longmen, near Luoyang"@en;
-    schema:description "The place of the camera, on the west bank of the river Yi, looking east. Found by comparing the skyline with height data. The temple then stands in the direction where the map has Xiangshan temple."@en;
+    schema:description "The place of the camera, on the west bank of the river Yi, looking east. Found by comparing the skyline with height data, and confirmed by a photograph of Edouard Chavannes with nearly the same view, which names the temple."@en;
     schema:geo :place-view-of-xiangshan-temple-longmen-near-luoyang-point;
-    rdfs:seeAlso <https://registry.opendata.aws/copernicus-dem/>, <https://www.openstreetmap.org/?mlat=34.5558&mlon=112.4739#map=17/34.5558/112.4739>.
+    rdfs:seeAlso <https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-5/page/0243.html.en>, <https://registry.opendata.aws/copernicus-dem/>, <https://www.openstreetmap.org/?mlat=34.5558&mlon=112.4739#map=17/34.5558/112.4739>.
 :place-view-of-xiangshan-temple-longmen-near-luoyang-point a schema:GeoCoordinates;
     schema:latitude 34.5561;
     schema:longitude 112.4708;
@@ -114,12 +114,12 @@
     schema:latitude 34.5542;
     schema:longitude 112.4708;
     dwc:coordinateUncertaintyInMeters 150.
-:place-kuixing-tower-near-guanlin-luoyang a schema:Place;
-    schema:name "Kuixing tower near Guanlin, Luoyang"@en;
-    schema:description "Probably this tower, after the caption of a photograph of 1907 by Edouard Chavannes. The place on the map is approximate: the temple of Guanlin."@en;
-    schema:geo :place-kuixing-tower-near-guanlin-luoyang-point;
-    rdfs:seeAlso <https://www.sohu.com/a/677600471_121124575>.
-:place-kuixing-tower-near-guanlin-luoyang-point a schema:GeoCoordinates;
+:place-kuixing-tower-luoyang a schema:Place;
+    schema:name "Kuixing tower, Luoyang"@en;
+    schema:description "The same tower as on a photograph of Edouard Chavannes, named K'ouei sing leou. He only gives the city, Ho-nan fou, today Luoyang. The place on the map, the temple of Guanlin, is uncertain."@en;
+    schema:geo :place-kuixing-tower-luoyang-point;
+    rdfs:seeAlso <https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-5/page/0239.html.en>, <https://www.sohu.com/a/677600471_121124575>.
+:place-kuixing-tower-luoyang-point a schema:GeoCoordinates;
     schema:latitude 34.6097;
     schema:longitude 112.4774.
 :place-buqian-pavilion-hanyang-wuhan a schema:Place;
@@ -4531,7 +4531,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291198200009161/canvas/13291198080009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291198200009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006139, :BIB.GLAS.010800, :BIB.FOT.006130, :BIB.GLAS.010058.
+    dcterms:relation :BIB.FOT.006139, :BIB.GLAS.010800, :BIB.GLAS.010058, :BIB.FOT.006130.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291198200009161/canvas/13291198080009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1448;
@@ -8534,7 +8534,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291175960009161/canvas/13291175860009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006244-description-body-1.
 :BIB.FOT.006244-description-body-1 a oa:TextualBody;
-    rdf:value "A temple on a cliff above a wide river, very probably Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."@en;
+    rdf:value "A temple on a cliff above a wide river, Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006245 a schema:Photograph;
@@ -8569,7 +8569,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-kuixing-tower-near-guanlin-luoyang;
+    schema:contentLocation :place-kuixing-tower-luoyang;
     schema:workExample :BIB.FOT.006246, :BIB.GLAS.010920;
     schema:about <http://www.wikidata.org/entity/Q711275>.
 :photograph-BIB.FOT.006246-Q711275 a oa:Annotation;
@@ -8582,8 +8582,8 @@
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
     oa:hasTarget :photograph-BIB.FOT.006246;
-    oa:hasBody :place-kuixing-tower-near-guanlin-luoyang;
-    :certainty :guess.
+    oa:hasBody :place-kuixing-tower-luoyang;
+    :certainty :supported.
 :BIB.FOT.006246 a schema:VisualArtwork;
     schema:name "BIB.FOT.006246";
     schema:identifier "BIB.FOT.006246", "archive.ugent.be:B83004A4-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794597";
@@ -8606,7 +8606,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292962260009161/canvas/13292962200009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006246-description-body-1.
 :BIB.FOT.006246-description-body-1 a oa:TextualBody;
-    rdf:value "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.FOT.006273, probably Nadine, the daughter of Adolphe Spruyt."@en;
+    rdf:value "Damaged brick tower beside a rutted road, the Kuixing tower of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.FOT.006273, probably Nadine, the daughter of Adolphe Spruyt."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006246-text-1 a oa:Annotation;
@@ -9047,7 +9047,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291102520009161/canvas/13291102390009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291102520009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006265, :BIB.FOT.006268, :BIB.FOT.006262, :BIB.FOT.006270.
+    dcterms:relation :BIB.GLAS.010511, :BIB.FOT.006268, :BIB.FOT.006265, :BIB.FOT.006262.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291102520009161/canvas/13291102390009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1438;
@@ -9192,7 +9192,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293388350009161/canvas/13293399410009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293388350009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006264, :BIB.FOT.006265, :BIB.FOT.006267, :BIB.FOT.006268.
+    dcterms:relation :BIB.GLAS.010518, :BIB.FOT.006264, :BIB.FOT.006265, :BIB.FOT.006267, :BIB.FOT.006268.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293388350009161/canvas/13293399410009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2894;
     schema:height 1454;
@@ -9250,7 +9250,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292849650009161/canvas/13292849640009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292849650009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006261, :BIB.FOT.006265, :BIB.FOT.006262, :BIB.FOT.006266.
+    dcterms:relation :BIB.GLAS.010511, :BIB.FOT.006261, :BIB.FOT.006265, :BIB.FOT.006262, :BIB.FOT.006266.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292849650009161/canvas/13292849640009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2894;
     schema:height 1448;
@@ -9279,7 +9279,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291202600009161/canvas/13291220730009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291202600009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006270.
+    dcterms:relation :BIB.FOT.006270, :BIB.GLAS.010511.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291202600009161/canvas/13291220730009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2896;
     schema:height 1450;
@@ -9308,7 +9308,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292662410009161/canvas/13292680460009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292662410009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010514, :BIB.GLAS.010516, :BIB.GLAS.010517, :BIB.FOT.006265, :BIB.FOT.006269, :BIB.FOT.006261.
+    dcterms:relation :BIB.GLAS.010514, :BIB.GLAS.010516, :BIB.GLAS.010517, :BIB.FOT.006265, :BIB.FOT.006269.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292662410009161/canvas/13292680460009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2914;
     schema:height 1442;
@@ -17397,6 +17397,47 @@
     rdf:value "French Club, a brick house with arches on two floors and many chimneys, with a garden and a long trellis in front. The plate is damaged."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010511 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
+    schema:workExample :BIB.GLAS.010511.
+:photograph-BIB.GLAS.010511-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010511;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :supported.
+:BIB.GLAS.010511 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010511";
+    schema:identifier "BIB.GLAS.010511", "archive.ugent.be:813A6F12-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794107", :BIB.GLAS.010511-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010511;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794107>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292294600009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292294600009161/canvas/13292305760009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292294600009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006261, :BIB.FOT.006268, :BIB.FOT.006269.
+:BIB.GLAS.010511-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 155.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292294600009161/canvas/13292305760009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010511-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292294600009161/canvas/13292305760009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010511-description-body-1.
+:BIB.GLAS.010511-description-body-1 a oa:TextualBody;
+    rdf:value "Stone guardian at the foot of a large mound, one of the tombs of the Northern Song emperors. In front, the head and the curled mane of a stone lion stick out of the ground. A person in a cap with flaps stands beside the guardian, by the clothes the same as on BIB.FOT.006261. More statues stand at the left, and a smaller mound is far away."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010514 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -17518,6 +17559,47 @@
     oa:hasBody :BIB.GLAS.010517-description-body-1.
 :BIB.GLAS.010517-description-body-1 a oa:TextualBody;
     rdf:value "Mania Spruyt, the wife of Adolphe Spruyt, named in the catalogue, beside a large stone statue of a mythical animal with a curled snout. Statues of horses and their grooms stand in a row behind it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010518 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
+    schema:workExample :BIB.GLAS.010518.
+:photograph-BIB.GLAS.010518-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010518;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :supported.
+:BIB.GLAS.010518 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010518";
+    schema:identifier "BIB.GLAS.010518", "archive.ugent.be:804F0BE4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794114", :BIB.GLAS.010518-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010518;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794114>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291503580009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291503580009161/canvas/13291503550009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291503580009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006266.
+:BIB.GLAS.010518-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 162.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291503580009161/canvas/13291503550009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010518-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291503580009161/canvas/13291503550009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010518-description-body-1.
+:BIB.GLAS.010518-description-body-1 a oa:TextualBody;
+    rdf:value "Stone officials, and horses with their grooms, along the road to a tomb of the Northern Song emperors. A person in a cap with flaps stands between them, by the clothes the same as on BIB.FOT.006261. A low wall and bare trees are behind. BIB.FOT.006266 shows similar statues from another place."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010521 a schema:Photograph;
@@ -23078,7 +23160,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/canvas/13291023560009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291023660009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006203, :BIB.FOT.006075, :BIB.GLAS.010862, :BIB.FOT.006081, :BIB.FOT.006217.
+    dcterms:relation :BIB.FOT.006203, :BIB.FOT.006075, :BIB.FOT.006081, :BIB.GLAS.010862, :BIB.FOT.006217.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291023660009161/canvas/13291023560009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -30114,7 +30196,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291679930009161/canvas/13291691880009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010920-description-body-1.
 :BIB.GLAS.010920-description-body-1 a oa:TextualBody;
-    rdf:value "Damaged brick tower beside a rutted road, probably the Kuixing tower near Guanlin, south of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.GLAS.010923, probably Nadine, the daughter of Adolphe Spruyt."@en;
+    rdf:value "Damaged brick tower beside a rutted road, the Kuixing tower of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably the girl in BIB.GLAS.010923, probably Nadine, the daughter of Adolphe Spruyt."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010920-text-1 a oa:Annotation;
@@ -30347,7 +30429,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290514740009161/canvas/13290521330009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010927-description-body-1.
 :BIB.GLAS.010927-description-body-1 a oa:TextualBody;
-    rdf:value "A temple on a cliff above a wide river, very probably Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."@en;
+    rdf:value "A temple on a cliff above a wide river, Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010928 a schema:VisualArtwork;
