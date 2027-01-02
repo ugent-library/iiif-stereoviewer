@@ -96,7 +96,7 @@
   #busy { z-index: 3; }
   #busy:not([hidden]) ~ .side { z-index: 3; }
   .mapped #stage > :not(#plan, #busy) { visibility: hidden; }
-  .mapped :is(#source, #controls) { display: none; }
+  .mapped :is(#source, #dock, #controls), .folded #controls { display: none; }
   #chart { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none; font-family: system-ui, sans-serif; }
   #chart.held { cursor: grabbing; }
   #chart :is(path, rect) { fill: none; stroke: var(--dim); stroke-width: .8; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
@@ -220,7 +220,15 @@
   #source summary { cursor: pointer; }
   #source details p { margin: 4px 0 8px; text-align: left; white-space: pre-line; }
   body.over #stage { outline: 3px solid var(--accent); outline-offset: -6px; }
-  #panel { background: var(--panel); padding: 12px 16px; }
+  #panel { position: relative; background: var(--panel); padding: 12px 16px; }
+  #dock { position: absolute; top: 6px; right: 12px; min-height: 32px; padding: 4px 10px; font-size: .875rem; }
+  #dock[hidden] { display: none; }
+  #dock::after { content: ''; margin-left: 8px; border: 5px solid transparent; border-top: 0; border-bottom-color: currentColor; }
+  #dock[aria-expanded=true]::after { transform: rotate(180deg); }
+  #panel:has(#dock:not([hidden])) #source { padding: 0 100px; }
+  .folded #source { flex-wrap: nowrap; margin-bottom: 0; white-space: nowrap; }
+  .folded #source a { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .folded #source :is(.spot, details) { display: none; }
   #controls, #modes, #sliders { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 16px; }
   #modes { gap: 8px; }
   #more { position: relative; }
@@ -241,6 +249,10 @@
   #hint a { color: var(--accent); }
   #hint:empty { margin: 0; }
   @media (max-width: 600px) {
+    #dock { position: static; display: flex; margin: 0 auto 8px; }
+    .folded #dock { position: absolute; margin: 0; }
+    #panel:not(.folded):has(#dock:not([hidden])) #source { padding: 0; }
+    #panel.folded:has(#dock:not([hidden])) #source { justify-content: flex-start; padding: 0 100px 0 0; }
     #modes { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; }
     #modes button { justify-content: center; padding: 8px 4px; }
     #controls { flex-wrap: wrap; }
@@ -335,6 +347,7 @@
 <section id="panel">
   <div id="source" hidden></div>
   <p id="hint" role="status"></p>
+  <button id="dock" aria-expanded="true" aria-controls="controls" hidden>Controls</button>
   <div id="controls" hidden>
     <div id="modes">
       <button data-mode="wiggle">Wiggle</button>

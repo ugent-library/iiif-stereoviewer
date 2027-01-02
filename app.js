@@ -27,7 +27,7 @@ const SLIDERS = ['depth', 'focus', 'size', 'ghost'];
 
 // Storage may be blocked, the settings then last as long as the page.
 function saveSettings() {
-  const settings = { order: $('order').value, glasses: $('glasses').value, view: state.view, color: state.color, fill: state.fill, panel: state.panel, mapped: state.mapped, speed: state.speed };
+  const settings = { order: $('order').value, glasses: $('glasses').value, view: state.view, color: state.color, fill: state.fill, panel: state.panel, mapped: state.mapped, folded: $('panel').classList.contains('folded'), speed: state.speed };
   for (const id of SLIDERS) settings[id] = $(id).value;
   try { localStorage.setItem(STORE, JSON.stringify(settings)); } catch (error) { /* not remembered */ }
 }
@@ -43,6 +43,7 @@ function restoreSettings() {
   state.fill = settings.fill === true;
   if (PANELS[settings.panel]) state.panel = settings.panel;
   state.mapped = settings.mapped !== false;
+  foldControls(settings.folded === true);
   for (const mode in DEFAULT_SPEED) {
     const speed = settings.speed && Number(settings.speed[mode]);
     if (speed > 0) state.speed[mode] = speed;
@@ -473,7 +474,7 @@ async function load(source, info = null, ticket = ++latest) {
   hideMap();
   updateTurns();
   showSource(info);
-  $('controls').hidden = $('tools').hidden = false;
+  $('controls').hidden = $('dock').hidden = $('tools').hidden = false;
   await refresh();
 }
 
@@ -1449,6 +1450,16 @@ async function startTilt() {
   rest = null;
   window.addEventListener('deviceorientation', onTilt);
 }
+
+function foldControls(folded) {
+  $('panel').classList.toggle('folded', folded);
+  $('dock').setAttribute('aria-expanded', !folded);
+}
+
+$('dock').addEventListener('click', () => {
+  foldControls(!$('panel').classList.contains('folded'));
+  saveSettings();
+});
 
 $('controls').addEventListener('click', async e => {
   const mode = e.target.dataset.mode;

@@ -78,7 +78,7 @@ Set the port or color strength with `make serve PORT=9000` or `make color SATURA
 
 ## Options
 
-The less common ones are under More.
+The less common ones are under More. Controls folds the bar below the picture to one line with the title, and opens it again. The viewer remembers the choice.
 
 - Focus: the depth that stands still
 - Depth: the strength of the effect in Smooth and Tilt
