@@ -22436,7 +22436,43 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293211990009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293211990009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Exact spot not known, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1014,
+        1382
+       ],
+       "within": 1200,
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3059,
+        30.5434
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291555390009161/manifest?iiifVersion=3",
@@ -36116,7 +36152,43 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291817990009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291817990009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Exact spot not known, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1014,
+        1382
+       ],
+       "within": 1200,
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3059,
+        30.5434
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292266650009161/manifest?iiifVersion=3",
@@ -36307,7 +36379,7 @@
        },
        "summary": {
         "en": [
-         "White stupa on the bank of the Yangtze."
+         "White stupa on the bank of the Yangtze. The Yellow Crane Tower itself is not on the photographs: it burned down in 1884 and was rebuilt in 1985, about 1 km from here."
         ]
        },
        "homepage": [
@@ -36490,7 +36562,43 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293063500009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293063500009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Exact spot not known, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1014,
+        1382
+       ],
+       "within": 1200,
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3059,
+        30.5434
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3",
@@ -36713,7 +36821,43 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Exact spot not known, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1014,
+        1382
+       ],
+       "within": 1200,
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3059,
+        30.5434
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292373400009161/manifest?iiifVersion=3",
@@ -38072,7 +38216,43 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291293500009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291293500009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Exact spot not known, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1014,
+        1382
+       ],
+       "within": 1200,
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3059,
+        30.5434
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/manifest?iiifVersion=3",
@@ -84691,7 +84871,43 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Exact spot not known, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1014,
+        1382
+       ],
+       "within": 1200,
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3059,
+        30.5434
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/manifest?iiifVersion=3",
@@ -97141,7 +97357,43 @@
       }
      ]
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Exact spot not known, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1014,
+        1382
+       ],
+       "within": 1200,
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3059,
+        30.5434
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291148860009161/manifest?iiifVersion=3",
@@ -103241,7 +103493,7 @@
        },
        "summary": {
         "en": [
-         "White stupa on the bank of the Yangtze."
+         "White stupa on the bank of the Yangtze. The Yellow Crane Tower itself is not on the photographs: it burned down in 1884 and was rebuilt in 1985, about 1 km from here."
         ]
        },
        "homepage": [
@@ -103501,7 +103753,43 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292731870009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292731870009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Exact spot not known, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1014,
+        1382
+       ],
+       "within": 1200,
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3059,
+        30.5434
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291432880009161/manifest?iiifVersion=3",
@@ -103645,7 +103933,43 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291432880009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291432880009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Exact spot not known, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1014,
+        1382
+       ],
+       "within": 1200,
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3059,
+        30.5434
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293021200009161/manifest?iiifVersion=3",
@@ -103805,7 +104129,43 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293021200009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293021200009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Exact spot not known, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1014,
+        1382
+       ],
+       "within": 1200,
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3059,
+        30.5434
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291097840009161/manifest?iiifVersion=3",

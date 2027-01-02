@@ -108,7 +108,7 @@
     dwc:coordinateUncertaintyInMeters 400.
 :place-stupa-at-the-yellow-crane-tower-wuchang-wuhan a schema:Place;
     schema:name "Stupa at the Yellow Crane Tower, Wuchang (Wuhan)"@en;
-    schema:description "White stupa on the bank of the Yangtze."@en;
+    schema:description "White stupa on the bank of the Yangtze. The Yellow Crane Tower itself is not on the photographs: it burned down in 1884 and was rebuilt in 1985, about 1 km from here."@en;
     schema:geo :place-stupa-at-the-yellow-crane-tower-wuchang-wuhan-point;
     schema:sameAs <http://www.wikidata.org/entity/Q48929547>;
     rdfs:seeAlso <https://hpcbristol.net/visual/Wr-s030>, <https://en.wikipedia.org/wiki/Yellow_Crane_Tower>.
@@ -202,6 +202,14 @@
     schema:latitude 30.5665;
     schema:longitude 114.2625;
     dwc:coordinateUncertaintyInMeters 250.
+:place-exact-spot-not-known-wuchang-wuhan a schema:Place;
+    schema:name "Exact spot not known, Wuchang (Wuhan)"@en;
+    schema:description "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."@en;
+    schema:geo :place-exact-spot-not-known-wuchang-wuhan-point.
+:place-exact-spot-not-known-wuchang-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5434;
+    schema:longitude 114.3059;
+    dwc:coordinateUncertaintyInMeters 1200.
 :place-binyang-gate-wuchang-wuhan a schema:Place;
     schema:name "Binyang gate, Wuchang (Wuhan)"@en;
     schema:description "The great east gate (Dadongmen) of Wuchang, at today's crossing of Wuluo Road and Zhongshan Road. The name is above the gate on BIB.GLAS.010678. BIB.GLAS.010679 perhaps shows the city side: the tower looks the same."@en;
@@ -5864,7 +5872,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-exact-spot-not-known-wuchang-wuhan;
     schema:workExample :BIB.FOT.006178, :BIB.GLAS.010277.
+:photograph-BIB.FOT.006178-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006178;
+    oa:hasBody :place-exact-spot-not-known-wuchang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006178 a schema:VisualArtwork;
     schema:name "BIB.FOT.006178";
     schema:identifier "BIB.FOT.006178", "archive.ugent.be:8BDFCCAE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794529";
@@ -10188,6 +10203,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-exact-spot-not-known-wuchang-wuhan;
     schema:workExample :BIB.FOT.006305, :BIB.GLAS.010893, :BIB.GLAS.010119;
     schema:about <http://www.wikidata.org/entity/Q716488>, <http://www.wikidata.org/entity/Q197344>.
 :photograph-BIB.FOT.006305-Q197344 a oa:Annotation;
@@ -10196,6 +10212,12 @@
     oa:hasTarget :photograph-BIB.FOT.006305;
     oa:hasBody <http://www.wikidata.org/entity/Q197344>;
     :certainty :guess.
+:photograph-BIB.FOT.006305-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006305;
+    oa:hasBody :place-exact-spot-not-known-wuchang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006305 a schema:VisualArtwork;
     schema:name "BIB.FOT.006305";
     schema:identifier "BIB.FOT.006305", "archive.ugent.be:DD4DE0C6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794656";
@@ -10318,6 +10340,7 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-exact-spot-not-known-wuchang-wuhan;
     schema:workExample :BIB.FOT.006310, :BIB.GLAS.010892, :BIB.GLAS.010117;
     schema:about <http://www.wikidata.org/entity/Q197344>.
 :photograph-BIB.FOT.006310-Q197344 a oa:Annotation;
@@ -10326,6 +10349,12 @@
     oa:hasTarget :photograph-BIB.FOT.006310;
     oa:hasBody <http://www.wikidata.org/entity/Q197344>;
     :certainty :guess.
+:photograph-BIB.FOT.006310-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006310;
+    oa:hasBody :place-exact-spot-not-known-wuchang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006310 a schema:VisualArtwork;
     schema:name "BIB.FOT.006310";
     schema:identifier "BIB.FOT.006310", "archive.ugent.be:E0C41BF8-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794661";
@@ -10355,7 +10384,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-exact-spot-not-known-wuchang-wuhan;
     schema:workExample :BIB.FOT.006311, :BIB.GLAS.010756, :BIB.GLAS.010842, :BIB.GLAS.010052.
+:photograph-BIB.FOT.006311-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006311;
+    oa:hasBody :place-exact-spot-not-known-wuchang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006311 a schema:VisualArtwork;
     schema:name "BIB.FOT.006311";
     schema:identifier "BIB.FOT.006311", "archive.ugent.be:E333DACC-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794662";
@@ -10797,7 +10833,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-exact-spot-not-known-wuchang-wuhan;
     schema:workExample :BIB.FOT.006322, :BIB.GLAS.010891, :BIB.GLAS.010115.
+:photograph-BIB.FOT.006322-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006322;
+    oa:hasBody :place-exact-spot-not-known-wuchang-wuhan;
+    :certainty :proven.
 :BIB.FOT.006322 a schema:VisualArtwork;
     schema:name "BIB.FOT.006322";
     schema:identifier "BIB.FOT.006322", "archive.ugent.be:E76B67D6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794673";

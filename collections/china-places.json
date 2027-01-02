@@ -138,7 +138,7 @@
   "name": "Stupa at the Yellow Crane Tower, Wuchang (Wuhan)",
   "wikidata": "Q48929547",
   "about": "Stupa of white stone, 9.36 m high, built in 1343 and the only one of this shape in Wuhan. It stood on the river bank beside the Yellow Crane Tower. In 1955 it was moved up the hill for the Yangtze bridge.",
-  "note": "White stupa on the bank of the Yangtze.",
+  "note": "White stupa on the bank of the Yangtze. The Yellow Crane Tower itself is not on the photographs: it burned down in 1884 and was rebuilt in 1985, about 1 km from here.",
   "point": [
    114.2969,
    30.5469
@@ -515,6 +515,47 @@
   "certainty": {
    "supported": [
     "BIB.FOT.006120"
+   ]
+  }
+ },
+ {
+  "name": "Exact spot not known, Wuchang (Wuhan)",
+  "note": "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city.",
+  "point": [
+   114.3059,
+   30.5434
+  ],
+  "area": "Wuchang",
+  "map": [
+   1014,
+   1382
+  ],
+  "within": 1200,
+  "images": [
+   "BIB.FOT.006311",
+   "BIB.GLAS.010756",
+   "BIB.GLAS.010842",
+   "BIB.FOT.006305",
+   "BIB.GLAS.010893",
+   "BIB.FOT.006310",
+   "BIB.GLAS.010892",
+   "BIB.FOT.006322",
+   "BIB.GLAS.010891",
+   "BIB.FOT.006178"
+  ],
+  "links": [],
+  "certainty": {
+   "proven": [
+    "BIB.FOT.006311",
+    "BIB.GLAS.010756",
+    "BIB.GLAS.010842",
+    "BIB.FOT.006305",
+    "BIB.GLAS.010893",
+    "BIB.FOT.006310",
+    "BIB.GLAS.010892",
+    "BIB.FOT.006322",
+    "BIB.GLAS.010891",
+    "BIB.FOT.006178"
    ]
   }
  },
