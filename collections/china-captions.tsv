@@ -1,6 +1,8 @@
 BIB.GLAS.010002	489. Chih Koun San - Petite chapelle sur la route	Chih Koun San. Small chapel along the road
 BIB.GLAS.010003	30. Ligne de Pékin-Hankow - Pont du fleuve Jaune pris d'aval	Beijing-Hankou railway. Bridge over the Yellow River, taken from downstream
 BIB.GLAS.010004	Vue de Kuling	View of Kuling
+BIB.GLAS.010005	Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow	European bungalows in the mountains of Sin-tien, north of Hankou
+BIB.GLAS.010009	Mr De Vos et Vanderstichele chez Mr Bourdeau à Péking	Mr. De Vos and Vanderstichele at the home of Mr. Bourdeau in Beijing
 BIB.GLAS.010034	378. Wuchang. Fête au temple de l'Enfer	Wuchang. Festival at the Temple of Hell
 BIB.GLAS.010035	Enceinte du temple de l'enfer - Wuchang	Walls of the Temple of Hell, Wuchang
 BIB.GLAS.010036	Panorama du Yangtsé et de Wuchang vu de la montagne de la tortue - Hanyang	Panorama of the Yangtze and Wuchang, seen from Tortoise Hill, Hanyang
@@ -23,6 +25,7 @@ BIB.GLAS.010052	Rue de Wuchang	Street in Wuchang
 BIB.GLAS.010053	Canonnière anglaise sur le Yangtzé - Hankow	English gunboat on the Yangtze, Hankou
 BIB.GLAS.010054	Radeaux sur le Yangtzé à Hankow	Rafts on the Yangtze in Hankou
 BIB.GLAS.010055	Transports en brouette chinoise	Transport by Chinese wheelbarrow
+BIB.GLAS.010056	Plafond du théâtre - Temple de Confucius	Ceiling of the theatre. Temple of Confucius
 BIB.GLAS.010057	Vue du Han - Hankow	View of the Han, Hankou
 BIB.GLAS.010058	Sur le Han à Hankow	On the Han in Hankou
 BIB.GLAS.010059	Pêcheurs sur les terrains inondés - Hankow	Fishermen on the flooded land, Hankou
@@ -48,6 +51,7 @@ BIB.GLAS.010093	Sur la muraille de la ville chinoise de Hankow	On the wall of th
 BIB.GLAS.010094	Noria chinoise mise en mouvement par une vache	Chinese waterwheel driven by a cow
 BIB.GLAS.010095	Campement de soldats chinois - Hankow	Camp of Chinese soldiers, Hankou
 BIB.GLAS.010096	Autel de Confucius	Altar of Confucius
+BIB.GLAS.010097	Lion de pierre dans le temple de Confucius	Stone lion in the temple of Confucius
 BIB.GLAS.010098	Cour d'entrée du temple de Confucius à Hankow	Entrance court of the temple of Confucius in Hankou
 BIB.GLAS.010099	Temple de Confucius - Médaillon en céramique	Temple of Confucius. Ceramic medallion
 BIB.GLAS.010100	Temple de Confucius - tour du dieu des lettrés	Temple of Confucius. Tower of the god of scholars
@@ -60,6 +64,7 @@ BIB.GLAS.010107	Théatre dans le temple de Confucius	Theater in the temple of Co
 BIB.GLAS.010108	Jonque et radeaux sur le Yangtzé - Hankow	Junk and rafts on the Yangtze, Hankou
 BIB.GLAS.010109	Dans le jardin de la maison de thé - Hanyang	In the garden of the tea house, Hanyang
 BIB.GLAS.010110	Scène de l'enfer chinois	Scene of the Chinese hell
+BIB.GLAS.010111	Scène de l'enfer chinois	Scene of the Chinese hell
 BIB.GLAS.010112	Devant les quais de Hankow	In front of the quays of Hankou
 BIB.GLAS.010113	Steamer de rivière devant les quais de Hankow	River steamer in front of the quays of Hankou
 BIB.GLAS.010114	Steamer de haute mer ancré en face de Hankow	Seagoing steamer at anchor opposite Hankou
@@ -67,6 +72,7 @@ BIB.GLAS.010115	411. Wuchang - L'orchestre du Vice-Roi	Wuchang. The orchestra of
 BIB.GLAS.010117	412. Wuchang - Le Vice-roi se rendant au lunch	Wuchang. The viceroy on his way to the lunch
 BIB.GLAS.010118	Train direct de Péking en gare à Hankow	Direct train from Beijing in the station in Hankou
 BIB.GLAS.010119	413. Wuchang - Le Vice-Roi saluant ses invités	Wuchang. The viceroy greeting his guests
+BIB.GLAS.010120	Scène de l'enfer chinois	Scene of the Chinese hell
 BIB.GLAS.010121	Canotage à la voile à Hankow	Sailing in Hankou
 BIB.GLAS.010122	Allèges chargées de tourteaux de haricots - Hankow	Lighters loaded with bean cakes, Hankou
 BIB.GLAS.010123	La saison des chrysantèmes - Hankow	The season of the chrysanthemums, Hankou
@@ -105,6 +111,7 @@ BIB.GLAS.010155	Attelage chinois à Hankow	Chinese team of draft animals in Hank
 BIB.GLAS.010156	Laboureur chinois conduisant un buffle	Chinese plowman leading a buffalo
 BIB.GLAS.010159	Chaise à porteurs	Sedan chair
 BIB.GLAS.010160	Un buffle et son gardien	A buffalo and its keeper
+BIB.GLAS.010234	Murs de Kung - cheval en papier pour sacrifice	Walls of Kung. Paper horse for a sacrifice
 BIB.GLAS.010235	Pagode en papier pour bruler en offerande aux ancêtres sur les tombes	Paper pagoda, to be burned on the graves as an offering to the ancestors
 BIB.GLAS.010236	Partie inondée de Kung	Flooded part of Kung
 BIB.GLAS.010237	Tombeaux des Soung - Figure de guerrier	Tombs of the Song. Figure of a warrior
@@ -112,16 +119,23 @@ BIB.GLAS.010238	Tombeaux des Soung - l'éléphant	Tombs of the Song. The elephan
 BIB.GLAS.010239	Tombeaux des Soung - figures géantes	Tombs of the Song. Giant figures
 BIB.GLAS.010240	Tombeaux des Soung - Figures géantes	Tombs of the Song. Giant figures
 BIB.GLAS.010241	Tombeaux des Soung - le Bélier	Tombs of the Song. The ram
+BIB.GLAS.010242	Tombeaux de la dynastie des Soung - écuyers et chevaux	Tombs of the Song dynasty. Grooms and horses
 BIB.GLAS.010243	Transport du charbon dans la région de Kung	Transport of coal in the region of Kung
 BIB.GLAS.010244	Moyens de transport près de Kung	Means of transport near Kung
 BIB.GLAS.010245	Transport de marchandises dans le Honan	Transport of goods in Henan
 BIB.GLAS.010246	Habitation de troglodytes dans le loës près de Kung	Cave dwelling in the loess near Kung
+BIB.GLAS.010247	Arc monumental dans la rue de Kung	Monumental arch in the street of Kung
 BIB.GLAS.010248	Dans les terrains de Loës près de Kung	In the loess lands near Kung
 BIB.GLAS.010249	Habitations creusées dans le Loës - Kung	Dwellings dug into the loess, Kung
 BIB.GLAS.010251	Sur les bords du Lo-Ho près de Kung	On the banks of the Luo River near Kung
+BIB.GLAS.010252	Cortège nuptial près de Kung	Wedding procession near Kung
 BIB.GLAS.010253	Cortège nuptial près de Kung	Wedding procession near Kung
+BIB.GLAS.010254	Ville de Kung - Dans le temple de Soung	City of Kung. In the temple of Soung
+BIB.GLAS.010255	Temple de Tsang Wang à Kung	Temple of Tsang Wang in Kung
 BIB.GLAS.010256	Arc monumental dans la ville de Kung	Monumental arch in the city of Kung
 BIB.GLAS.010257	Entrée du yamen du sous préfet à Kung	Entrance of the yamen of the subprefect in Kung
+BIB.GLAS.010258	Tour sur les hauteurs près de Kung	Tower on the heights near Kung
+BIB.GLAS.010259	Lion de pierre près des tombeaux des Sung (Honan)	Stone lion near the tombs of the Song (Henan)
 BIB.GLAS.010260	Attelage bizarre - Tsen cheou	Strange team of draft animals, Tsen cheou
 BIB.GLAS.010261	Rue principale de Kung	Main street of Kung
 BIB.GLAS.010262	Monument devant le temple de Soung - Kung	Monument in front of the temple of Soung, Kung
@@ -142,6 +156,8 @@ BIB.GLAS.010282	Coolies porteurs de terre - Hankow	Laborers carrying earth, Hank
 BIB.GLAS.010283	Tribunes des femmes près d'un théâtre	Stands for the women near a theater
 BIB.GLAS.010284	Foule aux abords d'un théatre	Crowd near a theater
 BIB.GLAS.010285	Dans le faubourg de Kung	In the suburb of Kung
+BIB.GLAS.010286	Rue dans la ville de Kung	Street in the city of Kung
+BIB.GLAS.010287	Porte Sud de Kung	South gate of Kung
 BIB.GLAS.010288	Coolie cherchant ses parasites - Hankow	Laborer looking for his parasites, Hankou
 BIB.GLAS.010289	Loueur de pipes - Hankow	Man who rents out pipes, Hankou
 BIB.GLAS.010290	Barbiers en plein vent - Hankow	Open-air barbers, Hankou

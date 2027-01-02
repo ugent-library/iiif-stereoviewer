@@ -358,7 +358,8 @@
   "area": "Elsewhere in China",
   "images": [
    "BIB.GLAS.010760",
-   "BIB.FOT.006043"
+   "BIB.FOT.006043",
+   "BIB.GLAS.010384"
   ],
   "links": [
    {
@@ -371,7 +372,8 @@
     "BIB.GLAS.010760"
    ],
    "supported": [
-    "BIB.FOT.006043"
+    "BIB.FOT.006043",
+    "BIB.GLAS.010384"
    ]
   }
  },
@@ -399,7 +401,16 @@
    "BIB.FOT.006245",
    "BIB.FOT.006240",
    "BIB.FOT.006292",
-   "BIB.FOT.006233"
+   "BIB.FOT.006233",
+   "BIB.GLAS.010234",
+   "BIB.GLAS.010247",
+   "BIB.GLAS.010252",
+   "BIB.GLAS.010254",
+   "BIB.GLAS.010255",
+   "BIB.GLAS.010258",
+   "BIB.GLAS.010286",
+   "BIB.GLAS.010287",
+   "BIB.GLAS.010463"
   ],
   "links": [
    {
@@ -424,7 +435,18 @@
     "BIB.FOT.006245",
     "BIB.FOT.006240",
     "BIB.FOT.006292",
-    "BIB.FOT.006233"
+    "BIB.FOT.006233",
+    "BIB.GLAS.010234",
+    "BIB.GLAS.010247",
+    "BIB.GLAS.010252",
+    "BIB.GLAS.010254",
+    "BIB.GLAS.010255",
+    "BIB.GLAS.010258",
+    "BIB.GLAS.010286",
+    "BIB.GLAS.010287"
+   ],
+   "guess": [
+    "BIB.GLAS.010463"
    ]
   }
  },
@@ -802,7 +824,8 @@
    "BIB.GLAS.010521",
    "BIB.GLAS.010525",
    "BIB.GLAS.010528",
-   "BIB.GLAS.010530"
+   "BIB.GLAS.010530",
+   "BIB.GLAS.010056"
   ],
   "links": [
    {
@@ -841,7 +864,8 @@
     "BIB.GLAS.010521",
     "BIB.GLAS.010525",
     "BIB.GLAS.010528",
-    "BIB.GLAS.010530"
+    "BIB.GLAS.010530",
+    "BIB.GLAS.010056"
    ]
   }
  },
@@ -1222,7 +1246,8 @@
    "BIB.GLAS.010514",
    "BIB.GLAS.010517",
    "BIB.GLAS.010511",
-   "BIB.GLAS.010518"
+   "BIB.GLAS.010518",
+   "BIB.GLAS.010259"
   ],
   "links": [
    {
@@ -1242,7 +1267,8 @@
    "proven": [
     "BIB.FOT.006262",
     "BIB.FOT.006267",
-    "BIB.FOT.006269"
+    "BIB.FOT.006269",
+    "BIB.GLAS.010259"
    ],
    "supported": [
     "BIB.FOT.006260",
@@ -2527,7 +2553,7 @@
  {
   "name": "Mount Jigong, Henan",
   "wikidata": "Q834052",
-  "note": "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. A plate outside this collection, BIB.GLAS.010005, shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\".",
+  "note": "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. BIB.GLAS.010005 shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\".",
   "point": [
    114.0846,
    31.8037
@@ -2536,14 +2562,35 @@
   "images": [
    "BIB.GLAS.010681",
    "BIB.FOT.006301",
-   "BIB.GLAS.010682"
+   "BIB.GLAS.010682",
+   "BIB.GLAS.010005"
   ],
   "links": [],
   "certainty": {
    "guess": [
     "BIB.GLAS.010681",
     "BIB.FOT.006301",
-    "BIB.GLAS.010682"
+    "BIB.GLAS.010682",
+    "BIB.GLAS.010005"
+   ]
+  }
+ },
+ {
+  "name": "Beijing",
+  "wikidata": "Q956",
+  "note": "Exact spot not known, in the city or near it.",
+  "point": [
+   116.397,
+   39.908
+  ],
+  "area": "Elsewhere in China",
+  "images": [
+   "BIB.GLAS.010009"
+  ],
+  "links": [],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010009"
    ]
   }
  }

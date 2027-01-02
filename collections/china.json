@@ -1308,6 +1308,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292284580009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010384"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291254250009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -3264,16 +3274,6 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291635550009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010745"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "http://www.wikidata.org/entity/Q2600381",
      "type": "Dataset",
      "label": {
@@ -3468,16 +3468,6 @@
      "label": {
       "none": [
        "BIB.FOT.006256"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293191970009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006337"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -4461,6 +4451,16 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292982930009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010056"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "metadata": [
@@ -4857,6 +4857,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010747"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292472620009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010255"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -6548,6 +6558,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010716"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q737994",
      "type": "Dataset",
      "label": {
@@ -7316,6 +7336,16 @@
      "label": {
       "none": [
        "BIB.FOT.006203"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293211990009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006178"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -16632,6 +16662,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291248350009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010403"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290940240009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -16667,16 +16707,6 @@
      "label": {
       "none": [
        "BIB.FOT.006137"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292679780009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006138"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -16726,6 +16756,16 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291248350009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010403"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292838360009161/manifest?iiifVersion=3",
@@ -22437,6 +22477,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293176320009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006081"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -23010,6 +23060,26 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292893440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010716"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291816590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006202"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -23256,21 +23326,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292721970009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006197"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292056680009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006185"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292721970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006197"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -24622,6 +24692,16 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291525410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006183"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -27825,21 +27905,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291894480009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010622"
+       "BIB.GLAS.010458"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010621"
+       "BIB.GLAS.010622"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -27904,6 +27984,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291894480009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010458"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292416390009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -27919,16 +28009,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010621"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010622"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -29700,6 +29780,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291349970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010258"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q711275",
      "type": "Dataset",
      "label": {
@@ -31276,6 +31366,16 @@
      "label": {
       "none": [
        "BIB.FOT.006262"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292662410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006270"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -32870,6 +32970,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291102520009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006261"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -34026,6 +34136,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293309940009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010252"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292088720009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -34957,6 +35077,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010247"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292686130009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -34992,16 +35122,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010747"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293202000009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006367"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -35987,6 +36107,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291901590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010005"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010682"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -36022,16 +36162,6 @@
      "label": {
       "none": [
        "BIB.FOT.006303"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010682"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -36144,7 +36274,7 @@
        },
        "summary": {
         "en": [
-         "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. A plate outside this collection, BIB.GLAS.010005, shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\"."
+         "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. BIB.GLAS.010005 shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\"."
         ]
        }
       },
@@ -36449,6 +36579,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010681"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291901590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010005"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -37498,21 +37638,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292630470009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006324"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290910980009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006314"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292630470009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006324"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -39354,6 +39494,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010247"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -39369,16 +39519,6 @@
      "label": {
       "none": [
        "BIB.FOT.006329"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293062720009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006384"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -39917,6 +40057,16 @@
      "label": {
       "none": [
        "BIB.FOT.006326"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010247"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -40803,16 +40953,6 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292515770009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006062"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ]
   },
@@ -44501,6 +44641,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010919"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010247"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -49582,6 +49732,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292835590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010799"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -50784,6 +50944,342 @@
    ]
   },
   {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291901590009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010005"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010005.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010005.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293291310009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010681"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292376250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006301"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010682"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800690009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010611"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292361120009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010610"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292881630009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010609"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291692940009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010617"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010005"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow"
+      ],
+      "en": [
+       "European bungalows in the mountains of Sin-tien, north of Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "European bungalows with verandas on bare hills with pale rocks, and straw huts in the valley. Perhaps the summer resort on Mount Jigong."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291901590009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291901590009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Mount Jigong, Henan"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q834052",
+        "name": "Mount Jigong",
+        "chinese": "鸡公山",
+        "text": "Mount Jigong is a mountain in Shihe District, Xinyang, Henan Province, China, located near the border with Hubei Province to the south. The name, which means Rooster Mountain or Cockerel Mountain, is derived from its shape.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Mount_Jigong"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E9%B8%A1%E5%85%AC%E5%B1%B1"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q834052.jpg",
+         "width": 500,
+         "height": 750,
+         "page": "https://commons.wikimedia.org/wiki/File:Jigongshan_(Rooster_Mountain)_-_10323711716.jpg",
+         "year": "2010",
+         "by": "Gary Lee Todd, Ph.D.",
+         "license": "CC0",
+         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+       },
+       "summary": {
+        "en": [
+         "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. BIB.GLAS.010005 shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\"."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.0846,
+        31.8037
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010009"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010009.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010009.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291502030009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010827"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010009"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Mr De Vos et Vanderstichele chez Mr Bourdeau à Péking"
+      ],
+      "en": [
+       "Mr. De Vos and Vanderstichele at the home of Mr. Bourdeau in Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two men at a table in a glazed veranda in Beijing. The note names them: De Vos and Vanderstichele, at the home of Bourdeau. The note does not say who is who. On the blackboard are Chinese words, perhaps from a lesson. The book A Belgian Passage to China (2020, p. 252) also names this photograph."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Blackboard (uncertain, partly hidden)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "…親…母 咱同塊… 別越…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Chalk words, among them \"relative\", \"mother\", \"we\" and \"do not\"",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/manifest?iiifVersion=3#xywh=pct:17.5,25.3,12.8,18.9"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291210210009161/manifest?iiifVersion=3",
    "type": "Manifest",
    "label": {
@@ -51021,6 +51517,169 @@
      }
     }
    ]
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292982930009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010056"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010056.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010056.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293417680009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006066"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010056"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Plafond du théâtre - Temple de Confucius"
+      ],
+      "en": [
+       "Ceiling of the theatre. Temple of Confucius"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Ceiling of the theatre in the Shanxi-Shaanxi guild hall in Hankou, which Spruyt calls the temple of Confucius. Dragons and clouds are carved in the eight-sided middle."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292982930009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292982930009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 101-104"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the hall (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.275,
+        30.573
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292911230009161/manifest?iiifVersion=3",
@@ -52432,6 +53091,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010111"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010120"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291471870009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -52972,6 +53651,214 @@
    ]
   },
   {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010111"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010111.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010111.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010105"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292899910009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010628"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293363000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010629"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291495670009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010630"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292468300009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010631"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291621670009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010632"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292902680009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010633"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293161890009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010634"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290874400009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010635"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010120"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291383790009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006319"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010111"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Scène de l'enfer chinois"
+      ],
+      "en": [
+       "Scene of the Chinese hell"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the left is the wheel of rebirth, in the middle a small house with a judge, at the right a bridge with the dead below it. From the same series as BIB.GLAS.010628."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign on the bridge, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "奈河橋",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Naihe bridge, which the dead cross on their way to a new life",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3#xywh=pct:28.1,54.9,1.8,1.9"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291699760009161/manifest?iiifVersion=3",
    "type": "Manifest",
    "label": {
@@ -53354,6 +54241,214 @@
        "Small boat with a dark sail on the river, and a seagoing steamer with two masts behind it."
       ]
      }
+    }
+   ]
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010120"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010120.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010120.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293431940009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010105"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292899910009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010628"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293363000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010629"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291495670009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010630"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292468300009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010631"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291621670009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010632"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292902680009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010633"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293161890009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010634"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290874400009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010635"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010111"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291383790009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006319"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010120"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Scène de l'enfer chinois"
+      ],
+      "en": [
+       "Scene of the Chinese hell"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the left a dead person is pushed head first into a tub. At the right is a basin with a railing, the hell of cold and ice. From the same series as BIB.GLAS.010628."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign on the basin, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "寒冰獄",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Hell of cold and ice",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3#xywh=pct:31.3,65.3,1.7,1.9"
+      }
+     ]
     }
    ]
   },
@@ -54441,6 +55536,1243 @@
    ]
   },
   {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290901890009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010234"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010234.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010234.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010234"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Murs de Kung - cheval en papier pour sacrifice"
+      ],
+      "en": [
+       "Walls of Kung. Paper horse for a sacrifice"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A person carries a white paper horse along the brick wall of the old city of Kung. Such figures were burned for the dead or for the gods."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290901890009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290901890009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010247"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010247.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010247.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292362640009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006290"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291817120009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010724"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290973190009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006326"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010679"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006362"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292365230009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010648"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010247"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Arc monumental dans la rue de Kung"
+      ],
+      "en": [
+       "Monumental arch in the street of Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Stone memorial arch with carved beams across a street in Kung. People look at the camera at the right, pigs walk at the left. The large characters on the arch are worn."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293309940009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010252"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010252.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010252.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291771280009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006279"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291493100009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010818"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010252"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Cortège nuptial près de Kung"
+      ],
+      "en": [
+       "Wedding procession near Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Wedding procession with flags at the edge of a village near Kung, and a crowd along the road. Two donkeys with saddles stand in front."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293309940009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293309940009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016140009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010254"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010254.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010254.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010254"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Ville de Kung - Dans le temple de Soung"
+      ],
+      "en": [
+       "City of Kung. In the temple of Soung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Brick wall with tiled gates and pillars with small stone figures, in a temple in Kung. Stone tablets stand in the high grass."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016140009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291016140009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292472620009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010255"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010255.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010255.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006068"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006065"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010747"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006070"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291330870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010834"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010528"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010255"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Temple de Tsang Wang à Kung"
+      ],
+      "en": [
+       "Temple of Tsang Wang in Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Hall of a temple in Kung, with a courtyard that is partly under water. Children and adults stand at the dry side."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292472620009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292472620009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291349970009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010258"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010258.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010258.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291260390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010463"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291283430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010461"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292962260009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006246"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291679930009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010920"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010258"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tour sur les hauteurs près de Kung"
+      ],
+      "en": [
+       "Tower on the heights near Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Brick tower with two roofs on the heights near Kung. A person with a beard in a dark hat, a woman in a white hat, a child and a dark dog stand in the field, and another person behind them. Perhaps the family of Adolphe Spruyt, who lived in Kung from December 1905."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291349970009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291349970009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291311180009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010259"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010259.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010259.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010259"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Lion de pierre près des tombeaux des Sung (Honan)"
+      ],
+      "en": [
+       "Stone lion near the tombs of the Song (Henan)"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A person with a beard, in a cap and riding boots, sits on a stone lion that is half in the ground, near the tombs of the Northern Song emperors. The lion wears a chain."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291311180009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291311180009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Tombs of the Northern Song emperors, Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/130863194_609752",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Statues at one of the tombs today (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Song tombs on Wikipedia (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.theworldofchinese.com/2021/09/rediscovering-henans-forgotten-imperial-tombs",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Rediscovering Henan's forgotten imperial tombs"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.92,
+        34.66
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292973250009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010286"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010286.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010286.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292493410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006200"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010286"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Rue dans la ville de Kung"
+      ],
+      "en": [
+       "Street in the city of Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Street with shops in Kung. Baskets with grain or flour stand on the ground, planks lean against the wall and cloths hang above the street. Children look at the camera."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292973250009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292973250009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292248100009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010287"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010287.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010287.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010287"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Porte Sud de Kung"
+      ],
+      "en": [
+       "South gate of Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Market in front of the south gate of Kung. Porters with poles and ropes, food stalls and a wheelbarrow stand below the brick wall. A carved gate is at the right."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292248100009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292248100009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/manifest?iiifVersion=3",
    "type": "Manifest",
    "label": {
@@ -54468,21 +56800,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291688580009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006152"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006159"
+       "BIB.GLAS.010407"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -54503,6 +56825,56 @@
      "label": {
       "none": [
        "BIB.GLAS.010380"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291194040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010460"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010700"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292304680009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010703"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006152"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006159"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -54538,31 +56910,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010700"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291405300009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010701"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292304680009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010703"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -54663,21 +57015,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291688580009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006152"
+       "BIB.GLAS.010407"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006159"
+       "BIB.GLAS.010371"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -54693,11 +57045,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010371"
+       "BIB.FOT.006152"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006159"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -54883,21 +57245,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291688580009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006152"
+       "BIB.GLAS.010407"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006159"
+       "BIB.GLAS.010371"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -54913,11 +57275,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010371"
+       "BIB.FOT.006152"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006159"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -55085,6 +57457,326 @@
      }
     ]
    }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292284580009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010384"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010384.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010384.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291254250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010760"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292935970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006043"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "28"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Railway bridge over the Yellow River, with a train on it, seen from a stony bank. BIB.GLAS.010760 and BIB.FOT.006043 show the same bridge."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292284580009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292284580009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Yellow River bridge, near Zhengzhou"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q85879466",
+        "name": "Ping-Han Railway Zhengzhou Yellow River Bridge",
+        "chinese": "平汉铁路郑州黄河桥",
+        "text": "First railway bridge over the Yellow River, 3015 m long with 102 spans. Built by a Belgian company from 1903 to 1905, opened in 1906 and taken down in 1988.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E9%83%91%E5%B7%9E%E9%BB%84%E6%B2%B3%E6%A1%A5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q85879466.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20070818_Remains_of_Peking-Hankow_Railway_Zhengzhou_Bridge_05.jpg",
+         "year": "2007",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "First railway bridge over the Yellow River, on the line from Beijing to Hankou, 3 km long. A Belgian company built it from 1903 to 1905. BIB.GLAS.010760 shows it from downstream, after the note on the original plate, very probably from the south bank. Five spans remain on that side."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%B1%89%E9%93%81%E8%B7%AF%E9%83%91%E5%B7%9E%E9%BB%84%E6%B2%B3%E6%A1%A5",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Yellow River bridge on Wikipedia (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.5138,
+        34.9527
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291248350009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010403"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010403.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010403.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291549790009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010712"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293436780009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006135"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292838360009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010690"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291308180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006136"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "47"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Large fishing net on poles in flat water, with a small hut on stilts for the fisher. BIB.FOT.006135 shows the same net with a sailing boat."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291688580009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010407"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010407.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010407.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010371"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010378"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010380"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "51"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "White dog with dark ears, asleep on a cushion in front of an embroidered screen. It is the dog of Spruyt, recognized by the maintainer of this collection."
+      ]
+     }
+    }
+   ]
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292916640009161/manifest?iiifVersion=3",
@@ -56447,6 +59139,656 @@
    }
   },
   {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291878740009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010456"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010456.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010456.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292445020009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010457"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291330870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010834"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "100"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "House with plastered walls behind an earthen wall, and its reflection in a pool. A man, a woman and a girl in European clothes stand in front, Chinese people are near them. The veranda at the right is the one on BIB.GLAS.010457. Perhaps the house of the family of Adolphe Spruyt in Kung, where they came to live in December 1905."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292445020009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010457"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010457.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010457.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291878740009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010456"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "101"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A man with a beard, a woman and a girl lean on the railing of a veranda with a straw roof. A bird cage hangs behind them. The same house as on BIB.GLAS.010456."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291894480009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010458"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010458.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010458.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292063290009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006226"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291063070009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006227"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293355810009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010624"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010621"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291921410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010625"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292667210009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010622"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "102"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Living room with a piano, Chinese vases, plates, embroideries and photographs. At the left is a bamboo rack with papers. Perhaps a room of the family Spruyt."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293294120009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010459"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010459.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010459.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291194040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010460"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "103"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Portrait of Adolphe Spruyt, recognized by the maintainer of this collection. He has a beard and a moustache and wears a tweed jacket. The catalogue asks whether he is Adolphe or Philippe Spruyt."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291194040009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010460"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010460.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010460.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010371"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010700"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292304680009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010703"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293294120009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010459"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "104"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Portrait of Nadine, the daughter of Adolphe and Mania Spruyt, recognized by the maintainer of this collection. She wears a white pinafore and a bow in her long hair."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291283430009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010461"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010461.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010461.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291349970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010258"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291176150009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010846"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291573540009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010840"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "105"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A woman, a man and a girl in European clothes on horses, in front of a village gate with a small temple on top. The girl rides the white horse. Villagers look on."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291260390009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010463"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010463.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010463.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291349970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010258"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "107"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A man with a beard leans against a stone tablet. A woman in a white hat and a girl are at a tiled gate in a brick wall, with a river valley behind it. Probably the same gate and the same people as on BIB.GLAS.010258."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291260390009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291260390009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "guess",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292294600009161/manifest?iiifVersion=3",
    "type": "Manifest",
    "label": {
@@ -57232,6 +60574,21 @@
     {
      "label": {
       "en": [
+       "Handwritten on the plate BIB.GLAS.010242"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tombeaux de la dynastie des Soung - écuyers et chevaux"
+      ],
+      "en": [
+       "Tombs of the Song dynasty. Grooms and horses"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
        "Description"
       ]
      },
@@ -57416,6 +60773,21 @@
      "value": {
       "none": [
        "165"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010097"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Lion de pierre dans le temple de Confucius"
+      ],
+      "en": [
+       "Stone lion in the temple of Confucius"
       ]
      }
     },
@@ -62738,6 +66110,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291901590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010005"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292881630009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -62763,16 +66145,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010615"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291852540009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010612"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -63463,6 +66835,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010616"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291901590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010005"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -64240,6 +67622,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291894480009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010458"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292416390009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -64255,16 +67647,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010623"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010621"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -64363,11 +67745,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291894480009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010621"
+       "BIB.GLAS.010458"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -64760,6 +68142,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010111"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010120"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291383790009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -65089,6 +68491,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010111"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010120"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q1899406",
      "type": "Dataset",
      "label": {
@@ -65255,6 +68677,26 @@
      "label": {
       "none": [
        "BIB.GLAS.010635"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010111"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010120"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -65469,6 +68911,26 @@
      "label": {
       "none": [
        "BIB.GLAS.010635"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010111"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010120"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -65720,6 +69182,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010111"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010120"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291383790009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -65959,6 +69441,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010111"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010120"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q1899406",
      "type": "Dataset",
      "label": {
@@ -66145,6 +69647,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010111"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010120"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291424050009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -66321,6 +69843,26 @@
      "label": {
       "none": [
        "BIB.GLAS.010634"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292032490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010111"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291732200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010120"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -75147,6 +78689,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010247"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292365230009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -75509,6 +79061,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291901590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010005"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010682"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292297080009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -75549,16 +79121,6 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010682"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291882090009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -75584,16 +79146,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010611"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290880700009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010615"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -75668,7 +79220,7 @@
        },
        "summary": {
         "en": [
-         "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. A plate outside this collection, BIB.GLAS.010005, shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\"."
+         "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. BIB.GLAS.010005 shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\"."
         ]
        }
       },
@@ -75709,6 +79261,16 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291901590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010005"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293291310009161/manifest?iiifVersion=3",
@@ -75880,7 +79442,7 @@
        },
        "summary": {
         "en": [
-         "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. A plate outside this collection, BIB.GLAS.010005, shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\"."
+         "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. BIB.GLAS.010005 shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\"."
         ]
        }
       },
@@ -76536,6 +80098,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291248350009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010403"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293436780009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -76581,16 +80153,6 @@
      "label": {
       "none": [
        "BIB.FOT.006140"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291272690009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010604"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -77963,11 +81525,31 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291194040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010460"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010371"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292304680009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010703"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -77988,16 +81570,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010701"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292304680009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010703"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -78422,6 +81994,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291194040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010460"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291825430009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -78432,21 +82014,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010697"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291306780009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010700"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010697"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -79529,6 +83111,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291248350009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010403"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293212980009161/manifest?iiifVersion=3",
@@ -81233,6 +84825,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010648"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010247"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -87317,6 +90919,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292284580009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010384"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292935970009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -90258,6 +93870,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291100540009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010777"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q737994",
      "type": "Dataset",
      "label": {
@@ -91570,21 +95192,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290940240009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010800"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293378140009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010722"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290940240009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010800"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -92475,6 +96097,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290915880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006404"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -94806,6 +98438,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293309940009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010252"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -96086,6 +99728,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010009"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -96134,7 +99786,7 @@
      },
      "value": {
       "en": [
-       "Someone holds a thin stick or instrument in the wide open mouth of a man, perhaps a street dentist at work. Behind them a person with a mustache, a flat cap and a European jacket looks on. Two others stand at the side. In front are a large pan and metal tools. The brick building is probably the first Dazhimen station in Hankou: the side wing with two shuttered doors, the balustrade, the pointed stones on the pillars and the corner stones are the same as on BIB.GLAS.010596 and BIB.FOT.006047."
+       "Someone holds a thin stick or instrument in the wide open mouth of a man, perhaps a street dentist at work. Behind them a man with a mustache, a flat cap and a European jacket looks on. He is De Vos, one of the two men on BIB.GLAS.010009, recognized by the maintainer of this collection. Two others stand at the side. In front are a large pan and metal tools. The brick building is probably the first Dazhimen station in Hankou: the side wing with two shuttered doors, the balustrade, the pointed stones on the pillars and the corner stones are the same as on BIB.GLAS.010596 and BIB.FOT.006047."
       ]
      }
     }
@@ -98662,6 +102314,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291283430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010461"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -100261,6 +103923,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010661"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291283430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010461"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -108085,6 +111757,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293176320009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006081"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -108886,6 +112568,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291349970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010258"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "http://www.wikidata.org/entity/Q711275",

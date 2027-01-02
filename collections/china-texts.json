@@ -3067,11 +3067,33 @@
    }
   ]
  },
+ "BIB.GLAS.010005": {
+  "description": "European bungalows with verandas on bare hills with pale rocks, and straw huts in the valley. Perhaps the summer resort on Mount Jigong."
+ },
+ "BIB.GLAS.010009": {
+  "description": "Two men at a table in a glazed veranda in Beijing. The note names them: De Vos and Vanderstichele, at the home of Bourdeau. The note does not say who is who. On the blackboard are Chinese words, perhaps from a lesson. The book A Belgian Passage to China (2020, p. 252) also names this photograph.",
+  "texts": [
+   {
+    "place": "Blackboard (uncertain, partly hidden)",
+    "text": "…親…母 咱同塊… 別越…",
+    "meaning": "Chalk words, among them \"relative\", \"mother\", \"we\" and \"do not\"",
+    "region": [
+     17.5,
+     25.3,
+     12.8,
+     18.9
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010053": {
   "description": "White gunboat with two masts and a funnel, at anchor on a wide river. The handwritten note calls it English. It is a ship of the Bramble class, of which only four were built, and probably HMS Thistle: in 1909 she was the one of them that was permanently on the Yangtze."
  },
  "BIB.GLAS.010054": {
   "description": "Large timber raft on the river with wooden houses on it. Behind it a junk under sail."
+ },
+ "BIB.GLAS.010056": {
+  "description": "Ceiling of the theatre in the Shanxi-Shaanxi guild hall in Hankou, which Spruyt calls the temple of Confucius. Dragons and clouds are carved in the eight-sided middle."
  },
  "BIB.GLAS.010058": {
   "description": "Small sailing boat with passengers on the river Han. Behind it a passenger boat and a long row of masts."
@@ -3504,6 +3526,22 @@
  "BIB.GLAS.010108": {
   "description": "Junk under sail on a calm river, seen from behind, with timber rafts on the right."
  },
+ "BIB.GLAS.010111": {
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the left is the wheel of rebirth, in the middle a small house with a judge, at the right a bridge with the dead below it. From the same series as BIB.GLAS.010628.",
+  "texts": [
+   {
+    "place": "Sign on the bridge, right to left",
+    "text": "奈河橋",
+    "meaning": "Naihe bridge, which the dead cross on their way to a new life",
+    "region": [
+     28.1,
+     54.9,
+     1.8,
+     1.9
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010112": {
   "description": "Loaded boats, a small passenger boat and landing stages on the river."
  },
@@ -3525,6 +3563,22 @@
  },
  "BIB.GLAS.010114": {
   "description": "Small boat with a dark sail on the river, and a seagoing steamer with two masts behind it."
+ },
+ "BIB.GLAS.010120": {
+  "description": "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the left a dead person is pushed head first into a tub. At the right is a basin with a railing, the hell of cold and ice. From the same series as BIB.GLAS.010628.",
+  "texts": [
+   {
+    "place": "Sign on the basin, right to left",
+    "text": "寒冰獄",
+    "meaning": "Hell of cold and ice",
+    "region": [
+     31.3,
+     65.3,
+     1.7,
+     1.9
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010121": {
   "description": "Person in white with a beard in a small sailing boat on the river."
@@ -3550,6 +3604,33 @@
  "BIB.GLAS.010151": {
   "description": "Row of wheelbarrows with large bales, and people with a basket of fruit at the side of the road."
  },
+ "BIB.GLAS.010234": {
+  "description": "A person carries a white paper horse along the brick wall of the old city of Kung. Such figures were burned for the dead or for the gods."
+ },
+ "BIB.GLAS.010247": {
+  "description": "Stone memorial arch with carved beams across a street in Kung. People look at the camera at the right, pigs walk at the left. The large characters on the arch are worn."
+ },
+ "BIB.GLAS.010252": {
+  "description": "Wedding procession with flags at the edge of a village near Kung, and a crowd along the road. Two donkeys with saddles stand in front."
+ },
+ "BIB.GLAS.010254": {
+  "description": "Brick wall with tiled gates and pillars with small stone figures, in a temple in Kung. Stone tablets stand in the high grass."
+ },
+ "BIB.GLAS.010255": {
+  "description": "Hall of a temple in Kung, with a courtyard that is partly under water. Children and adults stand at the dry side."
+ },
+ "BIB.GLAS.010258": {
+  "description": "Brick tower with two roofs on the heights near Kung. A person with a beard in a dark hat, a woman in a white hat, a child and a dark dog stand in the field, and another person behind them. Perhaps the family of Adolphe Spruyt, who lived in Kung from December 1905."
+ },
+ "BIB.GLAS.010259": {
+  "description": "A person with a beard, in a cap and riding boots, sits on a stone lion that is half in the ground, near the tombs of the Northern Song emperors. The lion wears a chain."
+ },
+ "BIB.GLAS.010286": {
+  "description": "Street with shops in Kung. Baskets with grain or flour stand on the ground, planks lean against the wall and cloths hang above the street. Children look at the camera."
+ },
+ "BIB.GLAS.010287": {
+  "description": "Market in front of the south gate of Kung. Porters with poles and ropes, food stalls and a wheelbarrow stand below the brick wall. A carved gate is at the right."
+ },
  "BIB.GLAS.010371": {
   "description": "Front door of the house of Philippe Spruyt, a doctor in Hankou, with his name plate on the wall. On the steps, between chrysanthemums, stand Mania Spruyt, the wife of Adolphe Spruyt, in a hat with roses, their daughter Nadine, nicknamed Tchotte, in a large dark hat, and a small white dog with a dark ear. Mother and daughter were recognized by the maintainer of this collection, and so was the dog: it poses with the assistant of the photographer on BIB.GLAS.010378, BIB.GLAS.010380, BIB.GLAS.010752 and BIB.GLAS.010759. According to the book A Belgian Passage to China (2020, p. 110), which also gives the nickname, the family stayed in the house of Philippe when they came to Hankou. The plate is stained.",
   "texts": [
@@ -3571,6 +3652,15 @@
  },
  "BIB.GLAS.010380": {
   "description": "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
+ },
+ "BIB.GLAS.010384": {
+  "description": "Railway bridge over the Yellow River, with a train on it, seen from a stony bank. BIB.GLAS.010760 and BIB.FOT.006043 show the same bridge."
+ },
+ "BIB.GLAS.010403": {
+  "description": "Large fishing net on poles in flat water, with a small hut on stilts for the fisher. BIB.FOT.006135 shows the same net with a sailing boat."
+ },
+ "BIB.GLAS.010407": {
+  "description": "White dog with dark ears, asleep on a cushion in front of an embroidered screen. It is the dog of Spruyt, recognized by the maintainer of this collection."
  },
  "BIB.GLAS.010409": {
   "description": "Clubhouse of the race course seen from the front, with visitors in white and dark clothes on the veranda and the steps."
@@ -3787,6 +3877,27 @@
  },
  "BIB.GLAS.010439": {
   "description": "French Club, a brick house with arches on two floors and many chimneys, with a garden and a long trellis in front. The plate is damaged."
+ },
+ "BIB.GLAS.010456": {
+  "description": "House with plastered walls behind an earthen wall, and its reflection in a pool. A man, a woman and a girl in European clothes stand in front, Chinese people are near them. The veranda at the right is the one on BIB.GLAS.010457. Perhaps the house of the family of Adolphe Spruyt in Kung, where they came to live in December 1905."
+ },
+ "BIB.GLAS.010457": {
+  "description": "A man with a beard, a woman and a girl lean on the railing of a veranda with a straw roof. A bird cage hangs behind them. The same house as on BIB.GLAS.010456."
+ },
+ "BIB.GLAS.010458": {
+  "description": "Living room with a piano, Chinese vases, plates, embroideries and photographs. At the left is a bamboo rack with papers. Perhaps a room of the family Spruyt."
+ },
+ "BIB.GLAS.010459": {
+  "description": "Portrait of Adolphe Spruyt, recognized by the maintainer of this collection. He has a beard and a moustache and wears a tweed jacket. The catalogue asks whether he is Adolphe or Philippe Spruyt."
+ },
+ "BIB.GLAS.010460": {
+  "description": "Portrait of Nadine, the daughter of Adolphe and Mania Spruyt, recognized by the maintainer of this collection. She wears a white pinafore and a bow in her long hair."
+ },
+ "BIB.GLAS.010461": {
+  "description": "A woman, a man and a girl in European clothes on horses, in front of a village gate with a small temple on top. The girl rides the white horse. Villagers look on."
+ },
+ "BIB.GLAS.010463": {
+  "description": "A man with a beard leans against a stone tablet. A woman in a white hat and a girl are at a tiled gate in a brick wall, with a river valley behind it. Probably the same gate and the same people as on BIB.GLAS.010258."
  },
  "BIB.GLAS.010511": {
   "description": "Stone guardian at the foot of a large mound, one of the tombs of the Northern Song emperors. In front, the head and the curled mane of a stone lion stick out of the ground. A person in a cap with flaps stands beside the guardian, by the clothes the same as on BIB.FOT.006261. More statues stand at the left, and a smaller mound is far away."
@@ -6379,7 +6490,7 @@
   ]
  },
  "BIB.GLAS.010827": {
-  "description": "Someone holds a thin stick or instrument in the wide open mouth of a man, perhaps a street dentist at work. Behind them a person with a mustache, a flat cap and a European jacket looks on. Two others stand at the side. In front are a large pan and metal tools. The brick building is probably the first Dazhimen station in Hankou: the side wing with two shuttered doors, the balustrade, the pointed stones on the pillars and the corner stones are the same as on BIB.GLAS.010596 and BIB.FOT.006047."
+  "description": "Someone holds a thin stick or instrument in the wide open mouth of a man, perhaps a street dentist at work. Behind them a man with a mustache, a flat cap and a European jacket looks on. He is De Vos, one of the two men on BIB.GLAS.010009, recognized by the maintainer of this collection. Two others stand at the side. In front are a large pan and metal tools. The brick building is probably the first Dazhimen station in Hankou: the side wing with two shuttered doors, the balustrade, the pointed stones on the pillars and the corner stones are the same as on BIB.GLAS.010596 and BIB.FOT.006047."
  },
  "BIB.GLAS.010828": {
   "description": "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read. A Belgian Passage to China prints a part of this photograph in mirror image (p. 101) with the daily way of Philippe Spruyt by sedan chair through the narrow streets of Hankou.",
