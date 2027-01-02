@@ -15404,7 +15404,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/canvas/13293159530009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010009-description-body-1.
 :BIB.GLAS.010009-description-body-1 a oa:TextualBody;
-    rdf:value "Two men at a table in a glazed veranda in Beijing. The note names them: De Vos and Vanderstichele, at the home of Bourdeau. The note does not say who is who. On the blackboard are Chinese words, perhaps from a lesson. The book A Belgian Passage to China (2020, p. 252) also names this photograph."@en;
+    rdf:value "Two men at a table in a glazed veranda in Beijing. The note names them: De Vos and Vanderstichele, at the home of Bourdeau. The man at the left, in the white suit, is probably De Vos, who is named first. The maintainer of this collection recognizes him on photographs of Hankou, such as BIB.GLAS.010827. On the blackboard are Chinese words, perhaps from a lesson. The book A Belgian Passage to China (2020, p. 252) also names this photograph."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010009-text-1 a oa:Annotation;
@@ -28144,7 +28144,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291502030009161/canvas/13291519390009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010827-description-body-1.
 :BIB.GLAS.010827-description-body-1 a oa:TextualBody;
-    rdf:value "Someone holds a thin stick or instrument in the wide open mouth of a man, perhaps a street dentist at work. Behind them a man with a mustache, a flat cap and a European jacket looks on. He is De Vos, one of the two men on BIB.GLAS.010009, recognized by the maintainer of this collection. Two others stand at the side. In front are a large pan and metal tools. The brick building is probably the first Dazhimen station in Hankou: the side wing with two shuttered doors, the balustrade, the pointed stones on the pillars and the corner stones are the same as on BIB.GLAS.010596 and BIB.FOT.006047."@en;
+    rdf:value "Someone holds a thin stick or instrument in the wide open mouth of a man, perhaps a street dentist at work. Behind them a man with a mustache, a flat cap and a European jacket looks on. He is the man at the left on BIB.GLAS.010009, recognized by the maintainer of this collection: probably De Vos, whom the note on that plate names first. Two others stand at the side. In front are a large pan and metal tools. The brick building is probably the first Dazhimen station in Hankou: the side wing with two shuttered doors, the balustrade, the pointed stones on the pillars and the corner stones are the same as on BIB.GLAS.010596 and BIB.FOT.006047."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010828 a schema:VisualArtwork;
