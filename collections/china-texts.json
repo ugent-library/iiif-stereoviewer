@@ -3067,6 +3067,12 @@
    }
   ]
  },
+ "BIB.GLAS.010000": {
+  "description": "A person with a beard, in a light suit, sits on a boulder between flowers in the mountains. A white umbrella stands behind them."
+ },
+ "BIB.GLAS.010001": {
+  "description": "Waterfalls between large rocks, with a pool below."
+ },
  "BIB.GLAS.010005": {
   "description": "European bungalows with verandas on bare hills with pale rocks, and straw huts in the valley. Perhaps the summer resort on Mount Jigong."
  },
@@ -3243,6 +3249,48 @@
  },
  "BIB.GLAS.010058": {
   "description": "Small sailing boat with passengers on the river Han. Behind it a passenger boat and a long row of masts."
+ },
+ "BIB.GLAS.010065": {
+  "description": "Steel truss bridge of the railway in Shanxi, seen from the track through the whole length."
+ },
+ "BIB.GLAS.010066": {
+  "description": "Track before a short tunnel through a rock, on the railway in Shanxi. Many people are at work in the bed of the river below."
+ },
+ "BIB.GLAS.010067": {
+  "description": "Train with carriages before a tunnel in a steep rock face, on the railway in Shanxi. Many people are at work in the bed of the river, as on BIB.GLAS.010066."
+ },
+ "BIB.GLAS.010068": {
+  "description": "Track to a tunnel below a steep slope, on the railway in Shanxi."
+ },
+ "BIB.GLAS.010069": {
+  "description": "Track along a high rock face to a tunnel, on the railway in Shanxi."
+ },
+ "BIB.GLAS.010070": {
+  "description": "Track and a stone viaduct with arches along a river between mountains, on the railway in Shanxi."
+ },
+ "BIB.GLAS.010071": {
+  "description": "Gate and a part of the Great Wall that climbs a steep hill, with a paved road and stone houses. The catalogue calls it the Niangziguan pass, on the border of Shanxi and Hebei."
+ },
+ "BIB.GLAS.010072": {
+  "description": "Train in a curve below a high rock face along a river, on the railway in Shanxi."
+ },
+ "BIB.GLAS.010073": {
+  "description": "Track to a tunnel in a high rock face, on the railway in Shanxi."
+ },
+ "BIB.GLAS.010074": {
+  "description": "Wide valley with a river along the railway in Shanxi. Buildings stand on the top of a hill."
+ },
+ "BIB.GLAS.010076": {
+  "description": "River between mountains with terraced fields along the railway in Shanxi. A part of a track lies below."
+ },
+ "BIB.GLAS.010077": {
+  "description": "Cliffs of loess and fields along the railway in Shanxi, with a telegraph pole in front."
+ },
+ "BIB.GLAS.010078": {
+  "description": "Village on a slope along the railway in Shanxi. Some of the houses have a row of arches, like the front of a cave dwelling."
+ },
+ "BIB.GLAS.010079": {
+  "description": "Riders and soldiers on foot pass in a long row in Shanxi. People look on, one with an umbrella. Planks are stacked at the right."
  },
  "BIB.GLAS.010080": {
   "description": "Busy shopping street with stone slabs, and signs on both sides and above the street. A porter with a large bundle walks away from the camera. At the left someone sits at a table with what looks like an abacus, probably the counter of the money changer Xinglong, whose boards hang above it. Another plate of this photograph, BIB.GLAS.010566, shows one more sign at the left: …紅綠紙張書簡發客, red and green paper and letter paper, wholesale.",
@@ -3565,6 +3613,55 @@
  "BIB.GLAS.010102": {
   "description": "Two river steamers with striped funnels, and loaded boats along the bank. The four white bands on the funnels are the mark of the Japanese company Nisshin Kisen, founded in March 1907, so the photograph is probably from after that date. A ship of the same company is on BIB.GLAS.010113. Source: the fleet list of Nisshin Kisen by Kentwell and Dick, p. 7 (oldchinaships.com)."
  },
+ "BIB.GLAS.010103": {
+  "description": "A long row of porters carries sacks over a pontoon to a floating warehouse. A steamer with one funnel lies behind it. BIB.FOT.006039 shows the same ship and pontoon from a lower spot.",
+  "texts": [
+   {
+    "place": "Hull of the floating warehouse",
+    "text": "CHIN...",
+    "meaning": "Start of a name, the rest is outside the picture",
+    "region": [
+     36.89,
+     64.29,
+     3.01,
+     2.31
+    ]
+   },
+   {
+    "place": "Wall of the warehouse",
+    "text": "安...",
+    "meaning": "Peace. The next character is partly hidden",
+    "region": [
+     28.12,
+     57.8,
+     0.82,
+     2.2
+    ]
+   },
+   {
+    "place": "Plate on a boat, left",
+    "text": "HR11",
+    "meaning": "Number of the boat",
+    "region": [
+     10.6,
+     63,
+     1.5,
+     2.2
+    ]
+   },
+   {
+    "place": "Plate on the next boat",
+    "text": "HR22",
+    "meaning": "Number of the boat",
+    "region": [
+     13.15,
+     64,
+     1.0,
+     1.4
+    ]
+   }
+  ]
+ },
  "BIB.GLAS.010105": {
   "description": "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328. For scenes of the Chinese hell, probably photographed elsewhere, see BIB.GLAS.010628 to BIB.GLAS.010635.",
   "texts": [
@@ -3750,6 +3847,12 @@
  "BIB.GLAS.010151": {
   "description": "Row of wheelbarrows with large bales, and people with a basket of fruit at the side of the road."
  },
+ "BIB.GLAS.010157": {
+  "description": "Person with a wide hat on the back of a water buffalo."
+ },
+ "BIB.GLAS.010158": {
+  "description": "Covered litter on two poles, carried by a mule in front and one behind. A guide walks beside it, a passenger sits at the front."
+ },
  "BIB.GLAS.010234": {
   "description": "A person carries a white paper horse along the brick wall of the old city of Kung. Such figures were burned for the dead or for the gods."
  },
@@ -3770,6 +3873,36 @@
  },
  "BIB.GLAS.010259": {
   "description": "A person with a beard, in a cap and riding boots, sits on a stone lion that is half in the ground, near the tombs of the Northern Song emperors. The lion wears a chain."
+ },
+ "BIB.GLAS.010280": {
+  "description": "Two temple statues in robes, each with a tablet and a crown with strings of beads. The note calls them Buddhas, but this is the crown of an emperor or a god-king."
+ },
+ "BIB.GLAS.010281": {
+  "description": "Stone memorial arch for a widow in a village street in Shanxi.",
+  "texts": [
+   {
+    "place": "Top panel, right to left",
+    "text": "旌表節孝",
+    "meaning": "Honored for chastity and filial piety",
+    "region": [
+     18.53,
+     46.26,
+     3.7,
+     3.19
+    ]
+   },
+   {
+    "place": "Line below it, right to left (partly uncertain)",
+    "text": "貤封文林郎例贈承德郎王繼言繼配劉安人之坊",
+    "meaning": "Arch of Lady Liu, second wife of Wang Jiyan, who had the honorary titles Wenlinlang and Chengdelang",
+    "region": [
+     16.34,
+     51.1,
+     8.08,
+     1.98
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010286": {
   "description": "Street with shops in Kung. Baskets with grain or flour stand on the ground, planks lean against the wall and cloths hang above the street. Children look at the camera."
@@ -3801,6 +3934,22 @@
  },
  "BIB.GLAS.010384": {
   "description": "Railway bridge over the Yellow River, with a train on it, seen from a stony bank. BIB.GLAS.010760 and BIB.FOT.006043 show the same bridge."
+ },
+ "BIB.GLAS.010395": {
+  "description": "A soldier with a flat cap, bags and a strap walks towards the camera. Two others stand close together behind, one with a white cap. People look on from the bank.",
+  "texts": [
+   {
+    "place": "Chest of the soldier, right to left",
+    "text": "[...]隊",
+    "meaning": "Unit. The character before it is not readable",
+    "region": [
+     83.23,
+     40.44,
+     1.33,
+     1.76
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010403": {
   "description": "Large fishing net on poles in flat water, with a small hut on stilts for the fisher. BIB.FOT.006135 shows the same net with a sailing boat."
@@ -3837,6 +3986,206 @@
      51.77,
      0.6,
      2.77
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010425": {
+  "description": "Porters with bales at the river, with steamers behind them."
+ },
+ "BIB.GLAS.010429": {
+  "description": "Houses on high stilts along a river, with a row of small boats below. Terraces for drying stand on the roofs. Probably the Han at Hankou. The plate is stained.",
+  "texts": [
+   {
+    "place": "White wall, right to left (partly uncertain)",
+    "text": "玉記專辦外洋綢緞疋頭發莊",
+    "meaning": "Yuji, wholesale dealer in silks and piece goods from abroad",
+    "region": [
+     62.03,
+     37.03,
+     4.3,
+     1.43
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010433": {
+  "description": "Crowded steps at the river, with shop signs on a fence at the top and a building in scaffolding. The same steps are on BIB.FOT.006214, also with the scaffolding, and on BIB.GLAS.010083 and BIB.GLAS.010797.",
+  "texts": [
+   {
+    "place": "White sign, far left",
+    "text": "浙江 天寶銀樓",
+    "meaning": "Tianbao, silversmith from Zhejiang",
+    "region": [
+     88.69,
+     39.9,
+     0.87,
+     7.87
+    ]
+   },
+   {
+    "place": "White sign, left",
+    "text": "浙江 慶和銀樓",
+    "meaning": "Qinghe, gold and silver shop, Zhejiang",
+    "region": [
+     85.78,
+     40.06,
+     0.82,
+     7.7
+    ]
+   },
+   {
+    "place": "Next to it",
+    "text": "姚太和煙袋[號]",
+    "meaning": "Yao Taihe, tobacco pipes",
+    "region": [
+     85.14,
+     40.12,
+     0.66,
+     4.91
+    ]
+   },
+   {
+    "place": "Small sign, left",
+    "text": "整容",
+    "meaning": "Barber",
+    "region": [
+     85.44,
+     37.01,
+     0.64,
+     2.91
+    ]
+   },
+   {
+    "place": "Narrow sign on the gate, twice",
+    "text": "鎰泰鮮魚老行",
+    "meaning": "Yitai, old established dealer in fresh fish",
+    "region": [
+     81.04,
+     35.96,
+     0.76,
+     6.21
+    ]
+   },
+   {
+    "place": "Board on the gate, right to left",
+    "text": "通[...]",
+    "meaning": "Begins with \"passage\". The second character is not readable",
+    "region": [
+     81.74,
+     37.73,
+     2.48,
+     2.22
+    ]
+   },
+   {
+    "place": "White sign, left of the middle",
+    "text": "同春銀樓",
+    "meaning": "Tongchun, gold and silver shop",
+    "region": [
+     80.31,
+     36.32,
+     0.87,
+     7.79
+    ]
+   },
+   {
+    "place": "Next to it",
+    "text": "浙江 寶慶銀樓",
+    "meaning": "Baoqing, gold and silver shop, Zhejiang",
+    "region": [
+     79.49,
+     36.38,
+     0.82,
+     7.79
+    ]
+   },
+   {
+    "place": "White sign, middle",
+    "text": "蔡同泰參號",
+    "meaning": "Cai Tongtai, ginseng",
+    "region": [
+     78.2,
+     36.38,
+     0.76,
+     7.82
+    ]
+   },
+   {
+    "place": "Tall sign, right of the middle",
+    "text": "劉天保藥[局]",
+    "meaning": "Liu Tianbao, pharmacy",
+    "region": [
+     71.4,
+     36.39,
+     0.83,
+     10.96
+    ]
+   },
+   {
+    "place": "White sign above the awning",
+    "text": "浙江 益康[參號]",
+    "meaning": "Yikang, ginseng, Zhejiang",
+    "region": [
+     69.5,
+     39.88,
+     0.75,
+     4.43
+    ]
+   },
+   {
+    "place": "Small white sign",
+    "text": "義[盛]客棧",
+    "meaning": "Yisheng, inn",
+    "region": [
+     68.64,
+     38.82,
+     0.54,
+     3.9
+    ]
+   },
+   {
+    "place": "White wall",
+    "text": "福",
+    "meaning": "Good fortune",
+    "region": [
+     67.05,
+     43.84,
+     0.92,
+     5.32
+    ]
+   },
+   {
+    "place": "White sign, right",
+    "text": "義合老棧",
+    "meaning": "Yihe, old established inn or warehouse",
+    "region": [
+     64.85,
+     39.26,
+     0.57,
+     4.99
+    ]
+   },
+   {
+    "place": "Sign below it",
+    "text": "眼科",
+    "meaning": "Eye doctor",
+    "region": [
+     64.87,
+     44.22,
+     0.71,
+     3.34
+    ]
+   },
+   {
+    "place": "Tall white sign, right",
+    "text": "泰記洋行",
+    "meaning": "Taiji, foreign goods",
+    "region": [
+     64.13,
+     39.64,
+     0.75,
+     10.22
     ]
    }
   ]
@@ -4021,8 +4370,38 @@
    }
   ]
  },
+ "BIB.GLAS.010437": {
+  "description": "People dig in a ravine."
+ },
+ "BIB.GLAS.010438": {
+  "description": "People dig in a ravine, as on BIB.GLAS.010437."
+ },
  "BIB.GLAS.010439": {
   "description": "French Club, a brick house with arches on two floors and many chimneys, with a garden and a long trellis in front. The plate is damaged."
+ },
+ "BIB.GLAS.010440": {
+  "description": "Two brick pavilions with barred arches, the left one with a rich roof in three parts. Perhaps they protect stone tablets. The plate is stained."
+ },
+ "BIB.GLAS.010441": {
+  "description": "Stairs to a temple on the top of a steep hill. The plate is stained."
+ },
+ "BIB.GLAS.010448": {
+  "description": "Steep cliff, perhaps with dwellings at its foot. The plate is badly stained."
+ },
+ "BIB.GLAS.010450": {
+  "description": "Ravine in the loess with cave dwellings and steep walls."
+ },
+ "BIB.GLAS.010451": {
+  "description": "Cave dwellings in a ravine in the loess."
+ },
+ "BIB.GLAS.010452": {
+  "description": "Cave dwellings in walls of loess, behind a plowed field."
+ },
+ "BIB.GLAS.010453": {
+  "description": "Cave dwellings in a ravine in the loess."
+ },
+ "BIB.GLAS.010454": {
+  "description": "Ravine in the loess. The plate is stained."
  },
  "BIB.GLAS.010456": {
   "description": "House with plastered walls behind an earthen wall, and its reflection in a pool. A man, a woman and a girl in European clothes stand in front, Chinese people are near them. The veranda at the right is the one on BIB.GLAS.010457. Perhaps the house of the family of Adolphe Spruyt in Kung, where they came to live in December 1905."
@@ -4044,6 +4423,18 @@
  },
  "BIB.GLAS.010463": {
   "description": "A man with a beard leans against a stone tablet. A woman in a white hat and a girl are at a tiled gate in a brick wall, with a river valley behind it. Probably the same gate and the same people as on BIB.GLAS.010258."
+ },
+ "BIB.GLAS.010464": {
+  "description": "Walled village in the distance, behind fields. The plate is badly stained."
+ },
+ "BIB.GLAS.010465": {
+  "description": "Small town in a wide valley with fields, and mountains behind it."
+ },
+ "BIB.GLAS.010466": {
+  "description": "Valley with fields and a stream between cliffs. The plate is stained."
+ },
+ "BIB.GLAS.010486": {
+  "description": "Procession with flags, an umbrella, a fan and lanterns, in front of a straw roof and cliffs of loess. Perhaps the wedding procession of BIB.GLAS.010252 and BIB.GLAS.010253, near Kung: BIB.GLAS.010252 is the next plate in this series."
  },
  "BIB.GLAS.010511": {
   "description": "Stone guardian at the foot of a large mound, one of the tombs of the Northern Song emperors. In front, the head and the curled mane of a stone lion stick out of the ground. A person in a cap with flaps stands beside the guardian, by the clothes the same as on BIB.FOT.006261. More statues stand at the left, and a smaller mound is far away."
@@ -4212,6 +4603,9 @@
    }
   ]
  },
+ "BIB.GLAS.010534": {
+  "description": "Junk with a tall sail on a river, in front of a town with many boats and houses on stilts."
+ },
  "BIB.GLAS.010535": {
   "description": "Large house with pointed gables and arches on two floors, with a garden, a striped flagpole in front of the house next to it, and a name board on the gate post. In the French concession of Hankou, according to the catalogue, which calls it an official residence. The board rather points to a trading company.",
   "texts": [
@@ -4227,6 +4621,53 @@
     ]
    }
   ]
+ },
+ "BIB.GLAS.010536": {
+  "description": "A rickshaw puller rests on the shafts of the rickshaw. Behind is a brick house in European style with shutters and a white fence."
+ },
+ "BIB.GLAS.010546": {
+  "description": "Garden with a pavilion, a stone pillar and rocks, perhaps at the Guqin Terrace in Hanyang. BIB.FOT.006385 shows the same pavilion from closer by."
+ },
+ "BIB.GLAS.010556": {
+  "description": "Damaged house and beams on the ground, after a fire or a storm. People are at work, one at a table. A sign still hangs above the door.",
+  "texts": [
+   {
+    "place": "Sign above the door, right to left",
+    "text": "[...]正[...]",
+    "meaning": "Name of a shop. Only the middle character, \"upright\", is clear",
+    "region": [
+     75.4,
+     50.88,
+     1.59,
+     4.07
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010562": {
+  "description": "A person squats on the ground behind an animal and a stone roller, perhaps for threshing. Wooden frames stand on the hill. The plate is very dark."
+ },
+ "BIB.GLAS.010565": {
+  "description": "A horse and an ox rest with a cart in front of a walled building. People stand at the left."
+ },
+ "BIB.GLAS.010567": {
+  "description": "Entrance decorated with cloth and bows, with a long banner at the right. A crowd of adults and children looks at the camera.",
+  "texts": [
+   {
+    "place": "Cloth above the entrance, right to left",
+    "text": "紫府",
+    "meaning": "Purple mansion, a name for the home of the immortals",
+    "region": [
+     82.63,
+     5.71,
+     4.9,
+     7.25
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010575": {
+  "description": "Row of temple statues against a wooden wall: officials, guardians and a figure with raised arms. Each has a small board with a name. A bench stands in front."
  },
  "BIB.GLAS.010586": {
   "description": "Garden pavilion with upturned roof corners and a railing of curved bars, probably at the Guqin Terrace in Hanyang. People sit inside."

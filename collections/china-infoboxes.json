@@ -732,6 +732,64 @@
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
   }
  },
+ "Q5946191": {
+  "id": "Q5946191",
+  "name": "Shijiazhuang–Taiyuan Railway",
+  "chinese": "石太铁路",
+  "text": "Line of about 240 km from Shijiazhuang to Taiyuan through the Taihang mountains, opened in 1907. It was the first railway of Shanxi and joined the Beijing-Hankou railway at Shijiazhuang.",
+  "articles": [
+   {
+    "language": "English",
+    "url": "https://en.wikipedia.org/wiki/Shijiazhuang%E2%80%93Taiyuan_railway"
+   },
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%A4%AA%E9%93%81%E8%B7%AF"
+   }
+  ]
+ },
+ "Q1729497": {
+  "id": "Q1729497",
+  "name": "Niangzi Pass",
+  "chinese": "娘子关",
+  "text": "Pass with a gate in the Great Wall, on the border of Shanxi and Hebei.",
+  "articles": [
+   {
+    "language": "English",
+    "url": "https://en.wikipedia.org/wiki/Niangzi_Pass"
+   },
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A8%98%E5%AD%90%E5%85%B3"
+   }
+  ]
+ },
+ "Q46913": {
+  "id": "Q46913",
+  "name": "Shanxi",
+  "chinese": "山西省",
+  "text": "Shanxi is a province in North China. Its capital and largest city is Taiyuan, and its next most populated prefecture-level cities are Changzhi and Datong.",
+  "articles": [
+   {
+    "language": "English",
+    "url": "https://en.wikipedia.org/wiki/Shanxi"
+   },
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E8%A5%BF%E7%9C%81"
+   }
+  ],
+  "photo": {
+   "file": "china-commons/Q46913.jpg",
+   "width": 500,
+   "height": 332,
+   "page": "https://commons.wikimedia.org/wiki/File:PingYaoCityWall.jpg",
+   "year": "2007",
+   "by": "Peellden",
+   "license": "Public domain",
+   "licenseUrl": ""
+  }
+ },
  "Q225932": {
   "id": "Q225932",
   "name": "arhat",

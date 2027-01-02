@@ -81,6 +81,8 @@ Sources for the names, places and dates in the China collection, each with its c
 - [Guozijian on Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AD%90%E7%9B%91), [copy of 2026-10-20](https://web.archive.org/web/20261020051341/https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AD%90%E7%9B%91): Imperial College, Beijing
 - [Zhengyangmen on Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E6%AD%A3%E9%98%B3%E9%97%A8), [copy of 2026-11-19](https://web.archive.org/web/20261119140136/https://zh.wikipedia.org/wiki/%E6%AD%A3%E9%98%B3%E9%97%A8): Qianmen, Beijing
 - [Zijin Hotel](https://audiala.com/en/china/beijing/zijin-hotel), not archived: Belgian legation, Beijing
+- [Shijiazhuang-Taiyuan railway on Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%A4%AA%E9%93%81%E8%B7%AF), [copy of 2026-09-11](https://web.archive.org/web/20260911055327/https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%A4%AA%E9%93%81%E8%B7%AF): Railway in Shanxi
+- [Niangzi Pass on Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E5%A8%98%E5%AD%90%E5%85%B3), not archived: Niangziguan pass
 
 ## Ships
 

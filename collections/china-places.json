@@ -410,7 +410,8 @@
    "BIB.GLAS.010258",
    "BIB.GLAS.010286",
    "BIB.GLAS.010287",
-   "BIB.GLAS.010463"
+   "BIB.GLAS.010463",
+   "BIB.GLAS.010486"
   ],
   "links": [
    {
@@ -446,7 +447,8 @@
     "BIB.GLAS.010287"
    ],
    "guess": [
-    "BIB.GLAS.010463"
+    "BIB.GLAS.010463",
+    "BIB.GLAS.010486"
    ]
   }
  },
@@ -660,7 +662,8 @@
    "BIB.FOT.006133",
    "BIB.FOT.006214",
    "BIB.FOT.006222",
-   "BIB.GLAS.010083"
+   "BIB.GLAS.010083",
+   "BIB.GLAS.010433"
   ],
   "links": [
    {
@@ -672,7 +675,8 @@
    "proven": [
     "BIB.GLAS.010797",
     "BIB.FOT.006133",
-    "BIB.GLAS.010083"
+    "BIB.GLAS.010083",
+    "BIB.GLAS.010433"
    ],
    "supported": [
     "BIB.FOT.006214",
@@ -2387,7 +2391,8 @@
    "BIB.GLAS.010586",
    "BIB.FOT.006386",
    "BIB.FOT.006388",
-   "BIB.GLAS.010651"
+   "BIB.GLAS.010651",
+   "BIB.GLAS.010546"
   ],
   "links": [
    {
@@ -2411,7 +2416,8 @@
     "BIB.FOT.006383",
     "BIB.FOT.006385",
     "BIB.GLAS.010586",
-    "BIB.FOT.006386"
+    "BIB.FOT.006386",
+    "BIB.GLAS.010546"
    ]
   }
  },
@@ -2553,7 +2559,7 @@
  {
   "name": "Mount Jigong, Henan",
   "wikidata": "Q834052",
-  "note": "Perhaps the mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The numbers of the plates come right after that of Lijiazhai station. BIB.GLAS.010005 shows similar hills with pale rocks, straw huts and houses, and has the note \"Bungalows européens dans les montagnes de Sin-tien au Nord de Hankow\".",
+  "note": "Mountain resort of the foreigners near Lijiazhai (雞公山), about 140 km north of Hankou. The notes \"Shih Kung San\" on BIB.GLAS.010000 and \"Chih Koun San\" on a plate of BIB.FOT.006296 are probably this name. Two other notes speak of the mountains of Sin-tien, north of Hankou. The numbers of BIB.GLAS.010681 and BIB.GLAS.010682 come right after that of Lijiazhai station.",
   "point": [
    114.0846,
    31.8037
@@ -2563,7 +2569,10 @@
    "BIB.GLAS.010681",
    "BIB.FOT.006301",
    "BIB.GLAS.010682",
-   "BIB.GLAS.010005"
+   "BIB.GLAS.010005",
+   "BIB.GLAS.010000",
+   "BIB.FOT.006296",
+   "BIB.GLAS.010001"
   ],
   "links": [],
   "certainty": {
@@ -2571,7 +2580,12 @@
     "BIB.GLAS.010681",
     "BIB.FOT.006301",
     "BIB.GLAS.010682",
-    "BIB.GLAS.010005"
+    "BIB.GLAS.010005",
+    "BIB.GLAS.010001"
+   ],
+   "supported": [
+    "BIB.GLAS.010000",
+    "BIB.FOT.006296"
    ]
   }
  },
@@ -2784,6 +2798,101 @@
   "certainty": {
    "proven": [
     "BIB.GLAS.010023"
+   ]
+  }
+ },
+ {
+  "name": "Railway in Shanxi",
+  "wikidata": "Q5946191",
+  "about": "Line of about 240 km from Shijiazhuang to Taiyuan through the Taihang mountains, opened in 1907. It was the first railway of Shanxi and joined the Beijing-Hankou railway at Shijiazhuang.",
+  "note": "The notes name only the railway, not the spot. The point on the map is approximate.",
+  "point": [
+   113.58,
+   37.86
+  ],
+  "area": "Elsewhere in China",
+  "images": [
+   "BIB.GLAS.010065",
+   "BIB.GLAS.010066",
+   "BIB.GLAS.010067",
+   "BIB.GLAS.010068",
+   "BIB.GLAS.010069",
+   "BIB.GLAS.010070",
+   "BIB.GLAS.010072",
+   "BIB.GLAS.010073",
+   "BIB.GLAS.010074",
+   "BIB.GLAS.010076",
+   "BIB.GLAS.010077",
+   "BIB.GLAS.010078"
+  ],
+  "links": [
+   {
+    "label": "Shijiazhuang-Taiyuan railway on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shijiazhuang%E2%80%93Taiyuan_railway"
+   }
+  ],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010065",
+    "BIB.GLAS.010066",
+    "BIB.GLAS.010067",
+    "BIB.GLAS.010068",
+    "BIB.GLAS.010069",
+    "BIB.GLAS.010070",
+    "BIB.GLAS.010072",
+    "BIB.GLAS.010073",
+    "BIB.GLAS.010074",
+    "BIB.GLAS.010076",
+    "BIB.GLAS.010077",
+    "BIB.GLAS.010078"
+   ]
+  }
+ },
+ {
+  "name": "Niangziguan pass, Shanxi",
+  "wikidata": "Q1729497",
+  "about": "Pass with a gate in the Great Wall, on the border of Shanxi and Hebei.",
+  "note": "The catalogue gives this name. The note says only \"landscape along the railway of Shanxi\", which runs through the pass.",
+  "point": [
+   113.878,
+   37.967
+  ],
+  "area": "Elsewhere in China",
+  "images": [
+   "BIB.GLAS.010071"
+  ],
+  "links": [
+   {
+    "label": "Niangzi Pass on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Niangzi_Pass"
+   }
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010071"
+   ]
+  }
+ },
+ {
+  "name": "Shanxi",
+  "wikidata": "Q46913",
+  "note": "The notes name only the province. The point on the map is its capital, Taiyuan.",
+  "point": [
+   112.5644,
+   37.8733
+  ],
+  "area": "Elsewhere in China",
+  "images": [
+   "BIB.GLAS.010079",
+   "BIB.GLAS.010280",
+   "BIB.GLAS.010281"
+  ],
+  "links": [],
+  "certainty": {
+   "proven": [
+    "BIB.GLAS.010079",
+    "BIB.GLAS.010280",
+    "BIB.GLAS.010281"
    ]
   }
  }
