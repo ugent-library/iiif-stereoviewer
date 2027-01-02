@@ -7894,7 +7894,7 @@
      },
      "value": {
       "en": [
-       "Soldiers in light uniforms with pack animals, mules or donkeys and horses, carrying loads on wooden frames. Low buildings and a ridge of hills stand behind them."
+       "Soldiers in light uniforms with pack animals, mules or donkeys and horses, carrying loads on wooden frames. Low buildings and a ridge of hills stand behind them. The book A Belgian Passage to China (p. 250) captions it as maneuvers near Hankow. The hills suggest Wuchang or Hanyang, because Hankou is flat."
       ]
      }
     }
@@ -104031,7 +104031,43 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292151120009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292151120009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Exact spot not known, Wuchang (Wuhan)"
+        ]
+       },
+       "area": "Wuchang",
+       "map": [
+        1014,
+        1382
+       ],
+       "within": 1200,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "The notes on the original plates name only Wuchang, the seat of the viceroy, on the other side of the Yangtze: a street along the city wall, a reception of the viceroy and a street performer. The place on the map is the middle of the old city."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.3059,
+        30.5434
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292731870009161/manifest?iiifVersion=3",

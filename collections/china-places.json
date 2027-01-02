@@ -541,7 +541,8 @@
    "BIB.GLAS.010892",
    "BIB.FOT.006322",
    "BIB.GLAS.010891",
-   "BIB.FOT.006178"
+   "BIB.FOT.006178",
+   "BIB.GLAS.010890"
   ],
   "links": [],
   "certainty": {
@@ -556,6 +557,9 @@
     "BIB.FOT.006322",
     "BIB.GLAS.010891",
     "BIB.FOT.006178"
+   ],
+   "supported": [
+    "BIB.GLAS.010890"
    ]
   }
  },

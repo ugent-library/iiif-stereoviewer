@@ -2562,7 +2562,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291508780009161/canvas/13291495740009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006084-description-body-1.
 :BIB.FOT.006084-description-body-1 a oa:TextualBody;
-    rdf:value "Soldiers in light uniforms with pack animals, mules or donkeys and horses, carrying loads on wooden frames. Low buildings and a ridge of hills stand behind them."@en;
+    rdf:value "Soldiers in light uniforms with pack animals, mules or donkeys and horses, carrying loads on wooden frames. Low buildings and a ridge of hills stand behind them. The book A Belgian Passage to China (p. 250) captions it as maneuvers near Hankow. The hills suggest Wuchang or Hanyang, because Hankou is flat."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006085 a schema:Photograph;
@@ -28989,8 +28989,15 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-exact-spot-not-known-wuchang-wuhan;
     schema:workExample :BIB.GLAS.010890;
     schema:about <http://www.wikidata.org/entity/Q716488>.
+:photograph-BIB.GLAS.010890-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010890;
+    oa:hasBody :place-exact-spot-not-known-wuchang-wuhan;
+    :certainty :supported.
 :BIB.GLAS.010890 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010890";
     schema:identifier "BIB.GLAS.010890", "archive.ugent.be:D93A2CB6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794879", :BIB.GLAS.010890-number;
