@@ -768,7 +768,7 @@
   "name": "Hongshan pagoda, Wuchang (Wuhan)",
   "wikidata": "Q15942324",
   "about": "Tower of stone and brick with seven floors, 44 m high. Built from 1280 to 1291.",
-  "note": "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\".",
+  "note": "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\". Very probably the \"grande pagode à 7 étages\" on the map that Philippe Spruyt drew on 11 May 1899.",
   "point": [
    114.3363,
    30.536
@@ -795,6 +795,10 @@
    {
     "label": "Baotong temple on Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Baotong_Temple"
+   },
+   {
+    "label": "A Belgian passage to China, p. 100, map by Philippe Spruyt",
+    "url": "https://biblio.ugent.be/publication/8687556"
    }
   ],
   "certainty": {
@@ -2039,7 +2043,7 @@
  {
   "name": "Guqin Terrace, Hanyang (Wuhan)",
   "wikidata": "Q10913488",
-  "note": "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times.",
+  "note": "Probably this place, recognized by its layout on later pictures. The note on the original plate of BIB.FOT.006387 says \"Maison de thé sur le lac des lotus à Hanyang\" (tea house on the Lotus Lake), those of BIB.FOT.006384 and BIB.FOT.006388 name the garden and the entrance of the tea house. Philippe Spruyt drew a \"maison de thé du lac\" on his map of 11 May 1899, on the shore of the lake near the west end of Tortoise Hill, which fits this terrace. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times.",
   "point": [
    114.2583,
    30.5567
@@ -2064,19 +2068,25 @@
    {
     "label": "Guqin Terrace on Wikipedia, with old pictures (Chinese)",
     "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA"
+   },
+   {
+    "label": "A Belgian passage to China, p. 100, map by Philippe Spruyt",
+    "url": "https://biblio.ugent.be/publication/8687556"
    }
   ],
   "certainty": {
-   "guess": [
+   "supported": [
     "BIB.GLAS.010728",
     "BIB.FOT.006387",
     "BIB.FOT.006384",
+    "BIB.FOT.006388",
+    "BIB.GLAS.010651"
+   ],
+   "guess": [
     "BIB.FOT.006383",
     "BIB.FOT.006385",
     "BIB.GLAS.010586",
-    "BIB.FOT.006386",
-    "BIB.FOT.006388",
-    "BIB.GLAS.010651"
+    "BIB.FOT.006386"
    ]
   }
  },

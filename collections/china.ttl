@@ -259,10 +259,10 @@
     dwc:coordinateUncertaintyInMeters 400.
 :place-hongshan-pagoda-wuchang-wuhan a schema:Place;
     schema:name "Hongshan pagoda, Wuchang (Wuhan)"@en;
-    schema:description "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\"."@en;
+    schema:description "The pagoda of the Baotong temple, built from 1280 to 1291. The note on the original of BIB.FOT.006334 says \"Pagode de Houng San\". Very probably the \"grande pagode à 7 étages\" on the map that Philippe Spruyt drew on 11 May 1899."@en;
     schema:geo :place-hongshan-pagoda-wuchang-wuhan-point;
     schema:sameAs <http://www.wikidata.org/entity/Q15942324>;
-    rdfs:seeAlso <https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%B1%B1%E5%AE%9D%E5%A1%94>, <https://en.wikipedia.org/wiki/Baotong_Temple>.
+    rdfs:seeAlso <https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%B1%B1%E5%AE%9D%E5%A1%94>, <https://en.wikipedia.org/wiki/Baotong_Temple>, <https://biblio.ugent.be/publication/8687556>.
 :place-hongshan-pagoda-wuchang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.536;
     schema:longitude 114.3363;
@@ -568,10 +568,10 @@
     dwc:coordinateUncertaintyInMeters 150.
 :place-guqin-terrace-hanyang-wuhan a schema:Place;
     schema:name "Guqin Terrace, Hanyang (Wuhan)"@en;
-    schema:description "Probably this place, recognized by its layout on later pictures. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."@en;
+    schema:description "Probably this place, recognized by its layout on later pictures. The note on the original plate of BIB.FOT.006387 says \"Maison de thé sur le lac des lotus à Hanyang\" (tea house on the Lotus Lake), those of BIB.FOT.006384 and BIB.FOT.006388 name the garden and the entrance of the tea house. Philippe Spruyt drew a \"maison de thé du lac\" on his map of 11 May 1899, on the shore of the lake near the west end of Tortoise Hill, which fits this terrace. The terrace at Moon Lake recalls the lute player Boya and his friend Zhong Ziqi. It was damaged and restored several times."@en;
     schema:geo :place-guqin-terrace-hanyang-wuhan-point;
     schema:sameAs <http://www.wikidata.org/entity/Q10913488>;
-    rdfs:seeAlso <https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA>.
+    rdfs:seeAlso <https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4%E8%87%BA>, <https://biblio.ugent.be/publication/8687556>.
 :place-guqin-terrace-hanyang-wuhan-point a schema:GeoCoordinates;
     schema:latitude 30.5567;
     schema:longitude 114.2583.
@@ -13903,7 +13903,7 @@
     dcterms:creator :reader;
     oa:hasTarget :photograph-BIB.FOT.006384;
     oa:hasBody :place-guqin-terrace-hanyang-wuhan;
-    :certainty :guess.
+    :certainty :supported.
 :BIB.FOT.006384 a schema:VisualArtwork;
     schema:name "BIB.FOT.006384";
     schema:identifier "BIB.FOT.006384", "archive.ugent.be:13D6EA8E-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794735";
@@ -14017,7 +14017,7 @@
     dcterms:creator :reader;
     oa:hasTarget :photograph-BIB.FOT.006387;
     oa:hasBody :place-guqin-terrace-hanyang-wuhan;
-    :certainty :guess.
+    :certainty :supported.
 :BIB.FOT.006387 a schema:VisualArtwork;
     schema:name "BIB.FOT.006387";
     schema:identifier "BIB.FOT.006387", "archive.ugent.be:1026C5A8-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794738";
@@ -14040,7 +14040,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291467080009161/canvas/13291453850009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006387-description-body-1.
 :BIB.FOT.006387-description-body-1 a oa:TextualBody;
-    rdf:value "White buildings and a hall with upturned roofs behind a lake full of withered lotus, probably the Guqin Terrace at Moon Lake in Hanyang. The hall is probably the one on BIB.FOT.006384."@en;
+    rdf:value "White buildings and a hall with upturned roofs behind a lake full of withered lotus, probably the Guqin Terrace at Moon Lake in Hanyang. A map that Philippe Spruyt drew in 1899 shows a tea house on this shore (A Belgian Passage to China, p. 100). The hall is probably the one on BIB.FOT.006384."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006388 a schema:Photograph;
@@ -14055,7 +14055,7 @@
     dcterms:creator :reader;
     oa:hasTarget :photograph-BIB.FOT.006388;
     oa:hasBody :place-guqin-terrace-hanyang-wuhan;
-    :certainty :guess.
+    :certainty :supported.
 :BIB.FOT.006388 a schema:VisualArtwork;
     schema:name "BIB.FOT.006388";
     schema:identifier "BIB.FOT.006388", "archive.ugent.be:1472E4FC-0C8B-11EA-BA5A-A29A755DA7FD", "rug01:002794739";
@@ -22499,7 +22499,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291892920009161/canvas/13291892850009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010728-description-body-1.
 :BIB.GLAS.010728-description-body-1 a oa:TextualBody;
-    rdf:value "White buildings and a hall with upturned roofs behind a lake full of withered lotus, probably the Guqin Terrace at Moon Lake in Hanyang. The hall is probably the one on BIB.FOT.006384."@en;
+    rdf:value "White buildings and a hall with upturned roofs behind a lake full of withered lotus, probably the Guqin Terrace at Moon Lake in Hanyang. A map that Philippe Spruyt drew in 1899 shows a tea house on this shore (A Belgian Passage to China, p. 100). The hall is probably the one on BIB.FOT.006384."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010729 a schema:VisualArtwork;
