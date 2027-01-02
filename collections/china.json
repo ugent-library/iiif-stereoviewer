@@ -3176,6 +3176,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292303030009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006101"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -3451,6 +3461,16 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010013"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275570009161/manifest?iiifVersion=3",
@@ -3944,6 +3964,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010030"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -3954,21 +3984,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290971980009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010747"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010525"
+       "BIB.GLAS.010028"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -6563,6 +6583,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010716"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291138040009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010778"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -9595,6 +9625,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291877410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006106"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q582779",
      "type": "Dataset",
      "label": {
@@ -10758,6 +10798,16 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293100960009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006098"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -19700,11 +19750,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290975910009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293152530009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006165"
+       "BIB.GLAS.010023"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -24171,11 +24221,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291491830009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292493410009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006420"
+       "BIB.FOT.006200"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -25064,6 +25114,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010757"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q182634",
      "type": "Dataset",
      "label": {
@@ -25617,16 +25677,6 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293398330009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006368"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -28823,11 +28873,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006289"
+       "BIB.GLAS.010013"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -30108,21 +30158,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291573540009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010840"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291493100009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010818"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291573540009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010840"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -31934,6 +31984,31 @@
        },
        "area": "Elsewhere in China",
        "certainty": "supported",
+       "infobox": {
+        "id": "Q24841497",
+        "name": "Yongzhao Mausoleum",
+        "chinese": "永昭陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E6%98%AD%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q24841497.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by photographs of Edouard Chavannes, published in 1909: one from nearly the same spot as BIB.FOT.006287, and others of the same statues as on BIB.FOT.006264 and BIB.FOT.006265."
@@ -32142,6 +32217,31 @@
        },
        "area": "Elsewhere in China",
        "certainty": "supported",
+       "infobox": {
+        "id": "Q24841497",
+        "name": "Yongzhao Mausoleum",
+        "chinese": "永昭陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E6%98%AD%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q24841497.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by photographs of Edouard Chavannes, published in 1909: one from nearly the same spot as BIB.FOT.006287, and others of the same statues as on BIB.FOT.006264 and BIB.FOT.006265."
@@ -34700,6 +34800,31 @@
        },
        "area": "Elsewhere in China",
        "certainty": "supported",
+       "infobox": {
+        "id": "Q24841497",
+        "name": "Yongzhao Mausoleum",
+        "chinese": "永昭陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E6%98%AD%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q24841497.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by photographs of Edouard Chavannes, published in 1909: one from nearly the same spot as BIB.FOT.006287, and others of the same statues as on BIB.FOT.006264 and BIB.FOT.006265."
@@ -39031,16 +39156,6 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010747"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "metadata": [
@@ -40057,16 +40172,6 @@
      "label": {
       "none": [
        "BIB.FOT.006326"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010247"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -45633,16 +45738,6 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292870220009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006212"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -46413,21 +46508,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010768"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293106300009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010832"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291765170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010768"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -49545,6 +49640,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291274330009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006421"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -50940,6 +51045,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292884370009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006400"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ]
   },
@@ -51136,6 +51251,469 @@
    }
   },
   {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010006"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010006.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010006.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010006"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Temple de Boudda au Nord de Péking"
+      ],
+      "en": [
+       "Temple of Buddha in the north of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Glazed arch of the Imperial College (Guozijian) in Beijing, built in 1783. The note calls it a temple of Buddha, but the catalogue names the college, and the sign fits the one on this arch."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign above the middle gate, right to left (faint, completed from the known sign)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "圜橋教澤",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "The college by the round bridge spreads its teaching",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/manifest?iiifVersion=3#xywh=pct:16.6,37,4.8,5.4"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Imperial College (Guozijian), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q718582",
+        "name": "Guozijian",
+        "chinese": "北京国子监",
+        "since": 1306,
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Highest school of imperial China. The glazed arch dates from 1783.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing_Guozijian"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AD%90%E7%9B%91"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q718582.jpg",
+         "width": 500,
+         "height": 281,
+         "page": "https://commons.wikimedia.org/wiki/File:Guozijian_building_1.jpg",
+         "year": "2009",
+         "by": "Peiyu Liu",
+         "license": "CC BY-SA 2.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "The note on the plate speaks of a temple of Buddha in the north of Beijing."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Beijing_Guozijian",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Guozijian on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.407,
+        39.9455
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010007"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010007.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010007.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010012"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010007"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Cavaliers de l'armée régulière chinoise - Péking"
+      ],
+      "en": [
+       "Cavalry of the regular Chinese army. Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Chinese cavalry on white horses rides past the city wall of Beijing. Behind them are market tents and the Imperial Chinese Post Office. A person in a long robe walks in front. BIB.GLAS.010012 shows the same spot."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign of the post office, Chinese from right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "IMPERIAL CHINESE POST OFFICE 大清郵政局",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Imperial Chinese Post Office. The Chinese says: Post office of the Great Qing",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/manifest?iiifVersion=3#xywh=pct:2.1,37.2,6,3"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292033520009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010008"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010008.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010008.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010008"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Charrette chinoise dans les rues de Péking"
+      ],
+      "en": [
+       "Chinese cart in the streets of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Cart with a heavy load, pulled by a horse and other animals, on a wide unpaved street in Beijing. Street lamps and poles stand along the road, an arch is in the distance."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292033520009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292033520009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/manifest?iiifVersion=3",
    "type": "Manifest",
    "label": {
@@ -51272,6 +51850,4094 @@
        },
        "area": "Elsewhere in China",
        "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010010"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010010.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010010.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010011"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010013"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010018"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010021"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010010"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Temple jaune au Nord de Péking"
+      ],
+      "en": [
+       "Yellow Temple, north of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "White marble pagoda between trees in the Yellow Temple (Xihuang Temple) in Beijing, with two of its small corner towers and the stairs. It was built for the clothes of the sixth Panchen Lama."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Yellow Temple (Xihuang Temple), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1378964",
+        "name": "Xihuang Temple",
+        "chinese": "西黃寺",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the Municipal Level in Beijing"
+        ],
+        "text": "Tibetan Buddhist temple. The white pagoda was ordered in 1782 for the clothes of the sixth Panchen Lama.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Xihuang_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E9%BB%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1378964.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:West_Yellow_Temple_(20211213161315).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Spruyt calls it \"Temple jaune\"."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Xihuang_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Xihuang Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.3842,
+        39.9631
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010011"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010011.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010011.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010010"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010013"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010018"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010021"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010011"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Temple jaune à Péking"
+      ],
+      "en": [
+       "Yellow Temple in Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Marble arch in front of the white pagoda of the Yellow Temple (Xihuang Temple) in Beijing. A person in white stands at the gate. The book A Belgian Passage to China (2020, p. 253) also shows this photograph."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign on the marble arch, right to left (uncertain)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "慧因最上",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Wisdom is the highest cause",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/manifest?iiifVersion=3#xywh=pct:17.6,52.3,2.8,2.1"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Yellow Temple (Xihuang Temple), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1378964",
+        "name": "Xihuang Temple",
+        "chinese": "西黃寺",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the Municipal Level in Beijing"
+        ],
+        "text": "Tibetan Buddhist temple. The white pagoda was ordered in 1782 for the clothes of the sixth Panchen Lama.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Xihuang_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E9%BB%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1378964.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:West_Yellow_Temple_(20211213161315).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Spruyt calls it \"Temple jaune\"."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Xihuang_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Xihuang Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.3842,
+        39.9631
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010012"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010012.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010012.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010007"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010012"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Soldats réguliers chinois à Péking"
+      ],
+      "en": [
+       "Regular Chinese soldiers in Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Chinese soldiers with rifles on the shoulder march past the Imperial Chinese Post Office, below the city wall of Beijing. Rickshaws wait at the right. BIB.GLAS.010007 shows the same spot."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Sign of the post office, Chinese from right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "IMPERIAL CHINESE POST OFFICE 大清郵政局",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Imperial Chinese Post Office. The Chinese says: Post office of the Great Qing",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/manifest?iiifVersion=3#xywh=pct:12.6,32.8,4.4,4"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010013"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010013.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010013.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010010"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010011"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010018"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010021"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292515770009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006062"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292275570009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006282"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292321890009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006235"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010013"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Bas relief dans le Temple Jaune au Nord de Péking"
+      ],
+      "en": [
+       "Relief in the Yellow Temple, north of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Marble relief on the foot of the pagoda in the Yellow Temple in Beijing. A Buddha sits on an elephant in front of palace buildings, a strong man supports the corner. Lotus leaves and phoenixes are carved below."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Yellow Temple (Xihuang Temple), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1378964",
+        "name": "Xihuang Temple",
+        "chinese": "西黃寺",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the Municipal Level in Beijing"
+        ],
+        "text": "Tibetan Buddhist temple. The white pagoda was ordered in 1782 for the clothes of the sixth Panchen Lama.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Xihuang_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E9%BB%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1378964.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:West_Yellow_Temple_(20211213161315).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Spruyt calls it \"Temple jaune\"."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Xihuang_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Xihuang Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.3842,
+        39.9631
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292267200009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010014"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010014.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010014.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291693800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010015"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010016"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116080009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010017"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293018960009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006275"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292894530009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010918"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010014"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Temple des cinq pagodes à Péking"
+      ],
+      "en": [
+       "Temple of the Five Pagodas in Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Temple of the Five Pagodas (Zhenjue Temple) in Beijing, built in 1473: five stone pagodas on one high base with rows of Buddhas. The temple around it is gone, crops grow in front."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292267200009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292267200009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of the Five Pagodas (Zhenjue Temple), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1208573",
+        "name": "Zhenjue Temple",
+        "chinese": "真觉寺",
+        "since": 1270,
+        "text": "Buddhist temple of the Ming dynasty. The building with the five pagodas dates from 1473. It is now a museum of stone carvings.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Zhenjue_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E7%9C%9F%E8%A7%89%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1208573.jpg",
+         "width": 400,
+         "height": 318,
+         "page": "https://commons.wikimedia.org/wiki/File:Zjs.jpg",
+         "year": "",
+         "by": "",
+         "license": "CC BY-SA 2.5",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+        }
+       },
+       "summary": {
+        "en": [
+         "Spruyt calls it \"Temple des cinq pagodes\"."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Zhenjue_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Zhenjue Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.3242,
+        39.9442
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291693800009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010015"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010015.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010015.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292267200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010014"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010016"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116080009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010017"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010015"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Temple des cinq pagodes au Nord de Péking"
+      ],
+      "en": [
+       "Temple of the Five Pagodas, north of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Temple of the Five Pagodas (Zhenjue Temple) in Beijing, seen from a distance across vegetable fields."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291693800009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291693800009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of the Five Pagodas (Zhenjue Temple), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1208573",
+        "name": "Zhenjue Temple",
+        "chinese": "真觉寺",
+        "since": 1270,
+        "text": "Buddhist temple of the Ming dynasty. The building with the five pagodas dates from 1473. It is now a museum of stone carvings.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Zhenjue_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E7%9C%9F%E8%A7%89%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1208573.jpg",
+         "width": 400,
+         "height": 318,
+         "page": "https://commons.wikimedia.org/wiki/File:Zjs.jpg",
+         "year": "",
+         "by": "",
+         "license": "CC BY-SA 2.5",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+        }
+       },
+       "summary": {
+        "en": [
+         "Spruyt calls it \"Temple des cinq pagodes\"."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Zhenjue_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Zhenjue Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.3242,
+        39.9442
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017000009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010016"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010016.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010016.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292267200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010014"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291693800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010015"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116080009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010017"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293349670009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010780"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292373400009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006312"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010016"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Temple des cinq pagodes - Péking"
+      ],
+      "en": [
+       "Temple of the Five Pagodas. Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Stone tablet on a tortoise beside the Temple of the Five Pagodas (Zhenjue Temple) in Beijing. A woman in a dark hat and a man in a light hat and riding boots stand behind the tortoise. A boy and sheep are near them. The book A Belgian Passage to China (2020, p. 252) also shows this photograph."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017000009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017000009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of the Five Pagodas (Zhenjue Temple), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1208573",
+        "name": "Zhenjue Temple",
+        "chinese": "真觉寺",
+        "since": 1270,
+        "text": "Buddhist temple of the Ming dynasty. The building with the five pagodas dates from 1473. It is now a museum of stone carvings.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Zhenjue_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E7%9C%9F%E8%A7%89%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1208573.jpg",
+         "width": 400,
+         "height": 318,
+         "page": "https://commons.wikimedia.org/wiki/File:Zjs.jpg",
+         "year": "",
+         "by": "",
+         "license": "CC BY-SA 2.5",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+        }
+       },
+       "summary": {
+        "en": [
+         "Spruyt calls it \"Temple des cinq pagodes\"."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Zhenjue_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Zhenjue Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.3242,
+        39.9442
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116080009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010017"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010017.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010017.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292267200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010014"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291693800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010015"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010016"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010017"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Tombeau d'un bonze près du temple des cinq pagodes - Péking"
+      ],
+      "en": [
+       "Tomb of a monk near the Temple of the Five Pagodas. Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Open pavilion on eight pillars with a stone tablet on a tortoise, the tomb of a monk near the Temple of the Five Pagodas in Beijing. The roof is damaged."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116080009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116080009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of the Five Pagodas (Zhenjue Temple), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1208573",
+        "name": "Zhenjue Temple",
+        "chinese": "真觉寺",
+        "since": 1270,
+        "text": "Buddhist temple of the Ming dynasty. The building with the five pagodas dates from 1473. It is now a museum of stone carvings.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Zhenjue_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E7%9C%9F%E8%A7%89%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1208573.jpg",
+         "width": 400,
+         "height": 318,
+         "page": "https://commons.wikimedia.org/wiki/File:Zjs.jpg",
+         "year": "",
+         "by": "",
+         "license": "CC BY-SA 2.5",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+        }
+       },
+       "summary": {
+        "en": [
+         "Spruyt calls it \"Temple des cinq pagodes\"."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Zhenjue_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Zhenjue Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.3242,
+        39.9442
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010018"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010018.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010018.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010010"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010011"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010013"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010021"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293062720009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006384"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010018"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Dans le temple jaune au Nord de Péking"
+      ],
+      "en": [
+       "In the Yellow Temple, north of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A man in a white suit and a straw hat leans against a bronze incense burner in front of a hall of the Yellow Temple in Beijing. High grass grows in the court."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Yellow Temple (Xihuang Temple), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1378964",
+        "name": "Xihuang Temple",
+        "chinese": "西黃寺",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the Municipal Level in Beijing"
+        ],
+        "text": "Tibetan Buddhist temple. The white pagoda was ordered in 1782 for the clothes of the sixth Panchen Lama.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Xihuang_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E9%BB%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1378964.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:West_Yellow_Temple_(20211213161315).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Spruyt calls it \"Temple jaune\"."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Xihuang_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Xihuang Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.3842,
+        39.9631
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291184140009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010019"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010019.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010019.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292858010009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010020"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010019"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Temple du Ciel - Péking"
+      ],
+      "en": [
+       "Temple of Heaven. Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Hall of Prayer for Good Harvests in the Temple of Heaven in Beijing, on its terraces of white marble. Plants grow between the stones."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291184140009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291184140009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of Heaven, Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q125445",
+        "name": "Temple of Heaven",
+        "chinese": "天坛",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level",
+         "World Heritage Site"
+        ],
+        "text": "The Temple of Heaven is a complex of imperial religious Confucian buildings situated in the southeastern part of central Beijing. The complex was visited by the Emperors of the Ming and then later restored by the Qing dynasties for annual ceremonies of prayer to Heaven for a good harvest and other seasonal rites.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Temple_of_Heaven"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%9D%9B"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q125445.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg",
+         "year": "2016",
+         "by": "Shujianyang",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "BIB.GLAS.010019 shows the Hall of Prayer for Good Harvests."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Temple_of_Heaven",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Temple of Heaven on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.4066,
+        39.8822
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292858010009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010020"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010020.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010020.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291184140009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010019"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010020"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Dans le temple du ciel à Péking"
+      ],
+      "en": [
+       "In the Temple of Heaven in Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Marble gates and low round walls in the Temple of Heaven in Beijing, seen from a terrace, probably the Circular Mound Altar."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292858010009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292858010009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple of Heaven, Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q125445",
+        "name": "Temple of Heaven",
+        "chinese": "天坛",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level",
+         "World Heritage Site"
+        ],
+        "text": "The Temple of Heaven is a complex of imperial religious Confucian buildings situated in the southeastern part of central Beijing. The complex was visited by the Emperors of the Ming and then later restored by the Qing dynasties for annual ceremonies of prayer to Heaven for a good harvest and other seasonal rites.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Temple_of_Heaven"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%9D%9B"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q125445.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg",
+         "year": "2016",
+         "by": "Shujianyang",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "BIB.GLAS.010019 shows the Hall of Prayer for Good Harvests."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Temple_of_Heaven",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Temple of Heaven on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.4066,
+        39.8822
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010021"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010021.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010021.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010010"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010011"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010013"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010018"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006064"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292472620009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010255"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006065"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010030"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010747"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010021"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Temple jaune au Nord de Péking"
+      ],
+      "en": [
+       "Yellow Temple, north of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Paved road to a large hall of the Yellow Temple in Beijing. A person in white with a dark hat stands at the stairs, next to an incense burner."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Yellow Temple (Xihuang Temple), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q1378964",
+        "name": "Xihuang Temple",
+        "chinese": "西黃寺",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the Municipal Level in Beijing"
+        ],
+        "text": "Tibetan Buddhist temple. The white pagoda was ordered in 1782 for the clothes of the sixth Panchen Lama.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Xihuang_Temple"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E9%BB%83%E5%AF%BA"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1378964.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:West_Yellow_Temple_(20211213161315).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Spruyt calls it \"Temple jaune\"."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Xihuang_Temple",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Xihuang Temple on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.3842,
+        39.9631
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010022"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010022.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010022.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010022"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Un cortège mandarinal dans les rues de Péking"
+      ],
+      "en": [
+       "Procession of a mandarin in the streets of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Procession of a mandarin on a wide street in Beijing. Bearers in hats carry large round umbrellas, lanterns and sedan chairs."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293152530009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010023"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010023.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010023.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292896970009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006158"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291827750009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010607"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290947280009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006145"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293314540009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010535"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010023"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Hôtel de la Légation de Belgique à Péking"
+      ],
+      "en": [
+       "Residence of the Belgian legation in Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Residence of the Belgian legation in Beijing, in brick with stepped gables like those in Flanders. A coat of arms is on the middle gable. The building is now part of the Zijin Hotel."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293152530009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293152530009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Belgian legation, Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "summary": {
+        "en": [
+         "In the quarter of the foreign legations. The point on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://audiala.com/en/china/beijing/zijin-hotel",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The building today, Zijin Hotel"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.409,
+        39.901
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292098870009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010024"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010024.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010024.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010024"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Moutons à grosse queue près de Péking"
+      ],
+      "en": [
+       "Fat-tailed sheep near Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Sheep with fat tails and a goat graze beside a pagoda with carved Buddhas, near Beijing."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292098870009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292098870009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010025"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010025.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010025.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010025"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Scieurs de long à Péking"
+      ],
+      "en": [
+       "Pit sawyers in Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two sawyers cut a thick beam into planks in a street in Beijing. One stands on the beam, the other sits below it."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291941000009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010026"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010026.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010026.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291277330009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010032"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010033"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010026"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Puits publics dans les rues de Péking"
+      ],
+      "en": [
+       "Public wells in the streets of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Public well with pulleys in a street in Beijing, with wooden tubs and long troughs for animals. Torn posters cover the wall behind it."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291941000009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291941000009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010027"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010027.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010027.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010029"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292495430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010031"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010027"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Chameau employé comme bête de somme à Péking"
+      ],
+      "en": [
+       "Camel used as a pack animal in Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Camel with a pack saddle beside a white marble railing in Beijing. At the right is a building with arched gates. Two people stand in front of the camera."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290971980009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010028"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010028.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010028.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010030"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010029"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006064"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006065"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006068"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006070"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010528"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010028"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Une des portes de Péking"
+      ],
+      "en": [
+       "One of the gates of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Gate tower with three roofs on the city wall of Beijing. Carts pass through the gate below. It is the same gate as on BIB.GLAS.010030."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290971980009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290971980009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Qianmen (Zhengyangmen), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q197703",
+        "name": "Zhengyangmen",
+        "chinese": "正阳门",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Southern gate of the inner city. The tower was damaged in 1900 and rebuilt from 1903. The walled court in front of it is gone since 1915.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Zhengyangmen"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%AD%A3%E9%98%B3%E9%97%A8"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q197703.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Tiananmen_Square3.jpg",
+         "year": "2005",
+         "by": "Eunice winG from Malaysia",
+         "license": "CC BY 2.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "The notes only say \"one of the gates\". A book calls it the Hata-Men, but the two small temples in front of the gate fit the Qianmen."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Zhengyangmen",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Zhengyangmen on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E6%AD%A3%E9%98%B3%E9%97%A8",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Zhengyangmen on Wikipedia (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.3917,
+        39.8993
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010029"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010029.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010029.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290971980009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010028"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010030"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010027"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292495430009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010031"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010029"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Chameaux près d'une des portes de Péking"
+      ],
+      "en": [
+       "Camels near one of the gates of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Camels, a rider on a white horse, a cart and porters on the road along a city gate of Beijing. The ramp to the top of the wall is behind them. Perhaps the same gate as on BIB.GLAS.010030."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010030"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010030.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010030.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290971980009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010028"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010029"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006064"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291196360009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010747"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006065"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010528"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291330870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010834"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010030"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Une des Portes de Péking"
+      ],
+      "en": [
+       "One of the gates of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Gate tower with three roofs on the city wall of Beijing, seen from a height across the court in front of it. Carts and rickshaws stream through the gate. The book A Belgian Passage to China (2020, p. 252) also shows this photograph and calls it the Hata-Men (Chongwenmen). But a small walled temple stands at each side of the gate. Such temples, of Guanyin and Guandi, stood in front of the Qianmen (Zhengyangmen), and its tower was rebuilt from 1903 after the model of the Hata-Men."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Qianmen (Zhengyangmen), Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "guess",
+       "infobox": {
+        "id": "Q197703",
+        "name": "Zhengyangmen",
+        "chinese": "正阳门",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Southern gate of the inner city. The tower was damaged in 1900 and rebuilt from 1903. The walled court in front of it is gone since 1915.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Zhengyangmen"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%AD%A3%E9%98%B3%E9%97%A8"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q197703.jpg",
+         "width": 500,
+         "height": 375,
+         "page": "https://commons.wikimedia.org/wiki/File:Tiananmen_Square3.jpg",
+         "year": "2005",
+         "by": "Eunice winG from Malaysia",
+         "license": "CC BY 2.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "The notes only say \"one of the gates\". A book calls it the Hata-Men, but the two small temples in front of the gate fit the Qianmen."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Zhengyangmen",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Zhengyangmen on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E6%AD%A3%E9%98%B3%E9%97%A8",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Zhengyangmen on Wikipedia (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.3917,
+        39.8993
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292495430009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010031"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010031.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010031.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010027"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010029"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010031"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Chameaux dans les rues de Péking"
+      ],
+      "en": [
+       "Camels in the streets of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Row of camels with packs on a wide open space in Beijing. White railings and low buildings are behind them."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292495430009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292495430009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291277330009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010032"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010032.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010032.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291941000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010026"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010033"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010032"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Puits à eau dans les rues de Péking"
+      ],
+      "en": [
+       "Water well in the streets of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "People draw water from a well under a wooden frame with a pulley in Beijing. Riders pass behind it. A gate tower is in the distance."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291277330009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291277330009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Exact spot not known, in the city or near it."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        116.397,
+        39.908
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010033"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010033.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010033.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291941000009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010026"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291277330009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010032"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Handwritten on the plate BIB.GLAS.010033"
+      ]
+     },
+     "value": {
+      "fr": [
+       "Puits à eau dans les rues de Péking"
+      ],
+      "en": [
+       "Water well in the streets of Beijing"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Water well with pulleys, tubs and troughs in a street in Beijing. People draw water and pour it into a barrel. A shop advertises on the wall at the right."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Shop wall, from right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "廣貨 盆景 嫁妝 楠木作",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Goods from Canton, potted landscapes, dowry goods, workshop for nanmu wood",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/manifest?iiifVersion=3#xywh=pct:32.2,52.3,7,10.6"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Beijing"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "proven",
+       "infobox": {
+        "id": "Q956",
+        "name": "Beijing",
+        "chinese": "北京市",
+        "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Beijing"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q956.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+         "year": "2021",
+         "by": "N509FZ",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "Exact spot not known, in the city or near it."
@@ -54207,11 +58873,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292029410009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291549790009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010644"
+       "BIB.GLAS.010712"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -55736,21 +60402,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010679"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293201590009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006362"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010679"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -56165,11 +60831,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010528"
+       "BIB.GLAS.010021"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -60294,6 +64960,31 @@
        },
        "area": "Elsewhere in China",
        "certainty": "supported",
+       "infobox": {
+        "id": "Q24841496",
+        "name": "Yonghou Mausoleum",
+        "chinese": "永厚陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%8E%9A%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q24841496.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yonghou_Mausoleum_11.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
        "summary": {
         "en": [
          "永厚陵, tomb of emperor Yingzong of the Northern Song, who died in 1067. Named in the catalogue. Edouard Chavannes published a slab with the same wavy outline, from the tomb west of Yongzhao."
@@ -62748,6 +67439,16 @@
      "label": {
       "none": [
        "BIB.FOT.006384"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010021"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -66317,21 +71018,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292881630009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010609"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290880700009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010615"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292881630009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010609"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -70356,21 +75057,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006157"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293426810009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006151"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292544860009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006157"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -70539,21 +75240,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293426810009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006151"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010378"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293426810009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006151"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -72333,26 +77034,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010593"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292779230009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006325"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292742280009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010895"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -78146,6 +82827,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010882"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293021200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010893"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -86151,16 +90842,6 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291176150009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010846"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -86621,21 +91302,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006065"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006070"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006065"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -90398,6 +95079,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006208"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "http://www.wikidata.org/entity/Q46452",
@@ -95222,21 +99913,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293378140009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010722"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290940240009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010800"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293378140009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010722"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -95320,6 +100011,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291814900009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006174"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -96134,6 +100835,16 @@
      "label": {
       "none": [
        "BIB.FOT.006404"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291919200009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010905"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -100257,6 +104968,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291333660009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010676"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -101095,11 +105816,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010528"
+       "BIB.GLAS.010030"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -103973,16 +108694,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010461"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010735"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -107063,6 +111774,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292780460009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006181"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -109845,6 +114566,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292801800009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010673"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q716488",
      "type": "Dataset",
      "label": {
@@ -110099,16 +114830,6 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291799350009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010650"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -110908,6 +115629,16 @@
      "label": {
       "none": [
        "BIB.FOT.006030"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292835590009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010799"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -114408,16 +119139,6 @@
      "label": {
       "none": [
        "BIB.FOT.006069"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010525"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"

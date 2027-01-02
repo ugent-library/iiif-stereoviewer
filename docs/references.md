@@ -76,6 +76,11 @@ Sources for the names, places and dates in the China collection, each with its c
 - [The first building from the platform, 1911](https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg), not archived: Dazhimen station
 - [The village of Laocheng, with its history (Chinese)](http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html), [copy of 2023-01-24](https://web.archive.org/web/20230124014322/http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html): Old city of Gongxian
 - [Kuling on Wikipedia](https://en.wikipedia.org/wiki/Guling,_Jiangxi), [copy of 2026-01-28](https://web.archive.org/web/20260128220902/https://en.wikipedia.org/wiki/Guling,_Jiangxi): Kuling
+- [Xihuang Temple on Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E8%A5%BF%E9%BB%84%E5%AF%BA), [copy of 2026-01-07](https://web.archive.org/web/20260107215030/https://zh.wikipedia.org/wiki/%E8%A5%BF%E9%BB%84%E5%AF%BA): Yellow Temple, Beijing
+- [Zhenjue Temple on Wikipedia](https://en.wikipedia.org/wiki/Zhenjue_Temple), [copy of 2026-11-09](https://web.archive.org/web/20261109021045/https://en.wikipedia.org/wiki/Zhenjue_Temple): Temple of the Five Pagodas, Beijing
+- [Guozijian on Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AD%90%E7%9B%91), [copy of 2026-10-20](https://web.archive.org/web/20261020051341/https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AD%90%E7%9B%91): Imperial College, Beijing
+- [Zhengyangmen on Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E6%AD%A3%E9%98%B3%E9%97%A8), [copy of 2026-11-19](https://web.archive.org/web/20261119140136/https://zh.wikipedia.org/wiki/%E6%AD%A3%E9%98%B3%E9%97%A8): Qianmen, Beijing
+- [Zijin Hotel](https://audiala.com/en/china/beijing/zijin-hotel), not archived: Belgian legation, Beijing
 
 ## Ships
 

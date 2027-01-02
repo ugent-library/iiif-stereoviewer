@@ -3070,6 +3070,41 @@
  "BIB.GLAS.010005": {
   "description": "European bungalows with verandas on bare hills with pale rocks, and straw huts in the valley. Perhaps the summer resort on Mount Jigong."
  },
+ "BIB.GLAS.010006": {
+  "description": "Glazed arch of the Imperial College (Guozijian) in Beijing, built in 1783. The note calls it a temple of Buddha, but the catalogue names the college, and the sign fits the one on this arch.",
+  "texts": [
+   {
+    "place": "Sign above the middle gate, right to left (faint, completed from the known sign)",
+    "text": "圜橋教澤",
+    "meaning": "The college by the round bridge spreads its teaching",
+    "region": [
+     16.6,
+     37.0,
+     4.8,
+     5.4
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010007": {
+  "description": "Chinese cavalry on white horses rides past the city wall of Beijing. Behind them are market tents and the Imperial Chinese Post Office. A person in a long robe walks in front. BIB.GLAS.010012 shows the same spot.",
+  "texts": [
+   {
+    "place": "Sign of the post office, Chinese from right to left",
+    "text": "IMPERIAL CHINESE POST OFFICE 大清郵政局",
+    "meaning": "Imperial Chinese Post Office. The Chinese says: Post office of the Great Qing",
+    "region": [
+     2.1,
+     37.2,
+     6.0,
+     3.0
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010008": {
+  "description": "Cart with a heavy load, pulled by a horse and other animals, on a wide unpaved street in Beijing. Street lamps and poles stand along the road, an arch is in the distance."
+ },
  "BIB.GLAS.010009": {
   "description": "Two men at a table in a glazed veranda in Beijing. The note names them: De Vos and Vanderstichele, at the home of Bourdeau. The man at the left, in the white suit, is probably De Vos, who is named first. The maintainer of this collection recognizes him on photographs of Hankou, such as BIB.GLAS.010827. A bottle, probably of beer, and a glass with foam stand on the table. On the blackboard are Chinese words, perhaps from a lesson. The book A Belgian Passage to China (2020, p. 252) also names this photograph.",
   "texts": [
@@ -3082,6 +3117,117 @@
      25.3,
      12.8,
      18.9
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010010": {
+  "description": "White marble pagoda between trees in the Yellow Temple (Xihuang Temple) in Beijing, with two of its small corner towers and the stairs. It was built for the clothes of the sixth Panchen Lama."
+ },
+ "BIB.GLAS.010011": {
+  "description": "Marble arch in front of the white pagoda of the Yellow Temple (Xihuang Temple) in Beijing. A person in white stands at the gate. The book A Belgian Passage to China (2020, p. 253) also shows this photograph.",
+  "texts": [
+   {
+    "place": "Sign on the marble arch, right to left (uncertain)",
+    "text": "慧因最上",
+    "meaning": "Wisdom is the highest cause",
+    "region": [
+     17.6,
+     52.3,
+     2.8,
+     2.1
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010012": {
+  "description": "Chinese soldiers with rifles on the shoulder march past the Imperial Chinese Post Office, below the city wall of Beijing. Rickshaws wait at the right. BIB.GLAS.010007 shows the same spot.",
+  "texts": [
+   {
+    "place": "Sign of the post office, Chinese from right to left",
+    "text": "IMPERIAL CHINESE POST OFFICE 大清郵政局",
+    "meaning": "Imperial Chinese Post Office. The Chinese says: Post office of the Great Qing",
+    "region": [
+     12.6,
+     32.8,
+     4.4,
+     4.0
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010013": {
+  "description": "Marble relief on the foot of the pagoda in the Yellow Temple in Beijing. A Buddha sits on an elephant in front of palace buildings, a strong man supports the corner. Lotus leaves and phoenixes are carved below."
+ },
+ "BIB.GLAS.010014": {
+  "description": "Temple of the Five Pagodas (Zhenjue Temple) in Beijing, built in 1473: five stone pagodas on one high base with rows of Buddhas. The temple around it is gone, crops grow in front."
+ },
+ "BIB.GLAS.010015": {
+  "description": "Temple of the Five Pagodas (Zhenjue Temple) in Beijing, seen from a distance across vegetable fields."
+ },
+ "BIB.GLAS.010016": {
+  "description": "Stone tablet on a tortoise beside the Temple of the Five Pagodas (Zhenjue Temple) in Beijing. A woman in a dark hat and a man in a light hat and riding boots stand behind the tortoise. A boy and sheep are near them. The book A Belgian Passage to China (2020, p. 252) also shows this photograph."
+ },
+ "BIB.GLAS.010017": {
+  "description": "Open pavilion on eight pillars with a stone tablet on a tortoise, the tomb of a monk near the Temple of the Five Pagodas in Beijing. The roof is damaged."
+ },
+ "BIB.GLAS.010018": {
+  "description": "A man in a white suit and a straw hat leans against a bronze incense burner in front of a hall of the Yellow Temple in Beijing. High grass grows in the court."
+ },
+ "BIB.GLAS.010019": {
+  "description": "Hall of Prayer for Good Harvests in the Temple of Heaven in Beijing, on its terraces of white marble. Plants grow between the stones."
+ },
+ "BIB.GLAS.010020": {
+  "description": "Marble gates and low round walls in the Temple of Heaven in Beijing, seen from a terrace, probably the Circular Mound Altar."
+ },
+ "BIB.GLAS.010021": {
+  "description": "Paved road to a large hall of the Yellow Temple in Beijing. A person in white with a dark hat stands at the stairs, next to an incense burner."
+ },
+ "BIB.GLAS.010022": {
+  "description": "Procession of a mandarin on a wide street in Beijing. Bearers in hats carry large round umbrellas, lanterns and sedan chairs."
+ },
+ "BIB.GLAS.010023": {
+  "description": "Residence of the Belgian legation in Beijing, in brick with stepped gables like those in Flanders. A coat of arms is on the middle gable. The building is now part of the Zijin Hotel."
+ },
+ "BIB.GLAS.010024": {
+  "description": "Sheep with fat tails and a goat graze beside a pagoda with carved Buddhas, near Beijing."
+ },
+ "BIB.GLAS.010025": {
+  "description": "Two sawyers cut a thick beam into planks in a street in Beijing. One stands on the beam, the other sits below it."
+ },
+ "BIB.GLAS.010026": {
+  "description": "Public well with pulleys in a street in Beijing, with wooden tubs and long troughs for animals. Torn posters cover the wall behind it."
+ },
+ "BIB.GLAS.010027": {
+  "description": "Camel with a pack saddle beside a white marble railing in Beijing. At the right is a building with arched gates. Two people stand in front of the camera."
+ },
+ "BIB.GLAS.010028": {
+  "description": "Gate tower with three roofs on the city wall of Beijing. Carts pass through the gate below. It is the same gate as on BIB.GLAS.010030."
+ },
+ "BIB.GLAS.010029": {
+  "description": "Camels, a rider on a white horse, a cart and porters on the road along a city gate of Beijing. The ramp to the top of the wall is behind them. Perhaps the same gate as on BIB.GLAS.010030."
+ },
+ "BIB.GLAS.010030": {
+  "description": "Gate tower with three roofs on the city wall of Beijing, seen from a height across the court in front of it. Carts and rickshaws stream through the gate. The book A Belgian Passage to China (2020, p. 252) also shows this photograph and calls it the Hata-Men (Chongwenmen). But a small walled temple stands at each side of the gate. Such temples, of Guanyin and Guandi, stood in front of the Qianmen (Zhengyangmen), and its tower was rebuilt from 1903 after the model of the Hata-Men."
+ },
+ "BIB.GLAS.010031": {
+  "description": "Row of camels with packs on a wide open space in Beijing. White railings and low buildings are behind them."
+ },
+ "BIB.GLAS.010032": {
+  "description": "People draw water from a well under a wooden frame with a pulley in Beijing. Riders pass behind it. A gate tower is in the distance."
+ },
+ "BIB.GLAS.010033": {
+  "description": "Water well with pulleys, tubs and troughs in a street in Beijing. People draw water and pour it into a barrel. A shop advertises on the wall at the right.",
+  "texts": [
+   {
+    "place": "Shop wall, from right to left",
+    "text": "廣貨 盆景 嫁妝 楠木作",
+    "meaning": "Goods from Canton, potted landscapes, dowry goods, workshop for nanmu wood",
+    "region": [
+     32.2,
+     52.3,
+     7.0,
+     10.6
     ]
    }
   ]

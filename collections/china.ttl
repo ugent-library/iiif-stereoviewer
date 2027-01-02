@@ -711,6 +711,59 @@
 :place-beijing-point a schema:GeoCoordinates;
     schema:latitude 39.908;
     schema:longitude 116.397.
+:place-yellow-temple-xihuang-temple-beijing a schema:Place;
+    schema:name "Yellow Temple (Xihuang Temple), Beijing"@en;
+    schema:description "Spruyt calls it \"Temple jaune\"."@en;
+    schema:geo :place-yellow-temple-xihuang-temple-beijing-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q1378964>;
+    rdfs:seeAlso <https://en.wikipedia.org/wiki/Xihuang_Temple>.
+:place-yellow-temple-xihuang-temple-beijing-point a schema:GeoCoordinates;
+    schema:latitude 39.9631;
+    schema:longitude 116.3842.
+:place-temple-of-the-five-pagodas-zhenjue-temple-beijing a schema:Place;
+    schema:name "Temple of the Five Pagodas (Zhenjue Temple), Beijing"@en;
+    schema:description "Spruyt calls it \"Temple des cinq pagodes\"."@en;
+    schema:geo :place-temple-of-the-five-pagodas-zhenjue-temple-beijing-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q1208573>;
+    rdfs:seeAlso <https://en.wikipedia.org/wiki/Zhenjue_Temple>.
+:place-temple-of-the-five-pagodas-zhenjue-temple-beijing-point a schema:GeoCoordinates;
+    schema:latitude 39.9442;
+    schema:longitude 116.3242.
+:place-temple-of-heaven-beijing a schema:Place;
+    schema:name "Temple of Heaven, Beijing"@en;
+    schema:description "BIB.GLAS.010019 shows the Hall of Prayer for Good Harvests."@en;
+    schema:geo :place-temple-of-heaven-beijing-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q125445>;
+    rdfs:seeAlso <https://en.wikipedia.org/wiki/Temple_of_Heaven>.
+:place-temple-of-heaven-beijing-point a schema:GeoCoordinates;
+    schema:latitude 39.8822;
+    schema:longitude 116.4066.
+:place-imperial-college-guozijian-beijing a schema:Place;
+    schema:name "Imperial College (Guozijian), Beijing"@en;
+    schema:description "The note on the plate speaks of a temple of Buddha in the north of Beijing."@en;
+    schema:geo :place-imperial-college-guozijian-beijing-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q718582>;
+    rdfs:seeAlso <https://en.wikipedia.org/wiki/Beijing_Guozijian>.
+:place-imperial-college-guozijian-beijing-point a schema:GeoCoordinates;
+    schema:latitude 39.9455;
+    schema:longitude 116.407.
+:place-qianmen-zhengyangmen-beijing a schema:Place;
+    schema:name "Qianmen (Zhengyangmen), Beijing"@en;
+    schema:description "The notes only say \"one of the gates\". A book calls it the Hata-Men, but the two small temples in front of the gate fit the Qianmen."@en;
+    schema:geo :place-qianmen-zhengyangmen-beijing-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q197703>;
+    rdfs:seeAlso <https://en.wikipedia.org/wiki/Zhengyangmen>, <https://zh.wikipedia.org/wiki/%E6%AD%A3%E9%98%B3%E9%97%A8>.
+:place-qianmen-zhengyangmen-beijing-point a schema:GeoCoordinates;
+    schema:latitude 39.8993;
+    schema:longitude 116.3917.
+:place-belgian-legation-beijing a schema:Place;
+    schema:name "Belgian legation, Beijing"@en;
+    schema:description "In the quarter of the foreign legations. The point on the map is approximate."@en;
+    schema:geo :place-belgian-legation-beijing-point;
+    rdfs:seeAlso <https://audiala.com/en/china/beijing/zijin-hotel>.
+:place-belgian-legation-beijing-point a schema:GeoCoordinates;
+    schema:latitude 39.901;
+    schema:longitude 116.409.
 :photograph-BIB.FOT.006029 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1693,7 +1746,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292426170009161/canvas/13292426150009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292426170009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006055, :BIB.FOT.006203, :BIB.GLAS.010726, :BIB.FOT.006180.
+    dcterms:relation :BIB.FOT.006055, :BIB.FOT.006203, :BIB.GLAS.010726, :BIB.FOT.006180, :BIB.FOT.006101.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292426170009161/canvas/13292426150009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2886;
     schema:height 1444;
@@ -1761,7 +1814,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292515770009161/canvas/13292530040009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292515770009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006282, :BIB.FOT.006256.
+    dcterms:relation :BIB.GLAS.010013, :BIB.FOT.006282, :BIB.FOT.006256.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292515770009161/canvas/13292530040009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1446;
@@ -1845,7 +1898,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292425390009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010530, :BIB.FOT.006067, :BIB.GLAS.010528, :BIB.FOT.006069, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.GLAS.010747, :BIB.GLAS.010525.
+    dcterms:relation :BIB.GLAS.010530, :BIB.FOT.006067, :BIB.GLAS.010528, :BIB.FOT.006069, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.GLAS.010030, :BIB.FOT.006068, :BIB.GLAS.010028.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1450;
@@ -2422,7 +2475,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292927180009161/canvas/13292941920009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292927180009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006181, :BIB.GLAS.010716.
+    dcterms:relation :BIB.FOT.006181, :BIB.GLAS.010716, :BIB.GLAS.010778.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292927180009161/canvas/13292941920009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2924;
     schema:height 1442;
@@ -3137,7 +3190,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293100960009161/canvas/13293100950009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293100960009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010416.
+    dcterms:relation :BIB.GLAS.010416, :BIB.FOT.006106.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293100960009161/canvas/13293100950009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2928;
     schema:height 1440;
@@ -3455,7 +3508,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291877410009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291877410009161/canvas/13291889710009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291877410009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006098.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291877410009161/canvas/13291889710009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2924;
     schema:height 1428;
@@ -5214,7 +5268,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292896970009161/canvas/13292896890009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292896970009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010380, :BIB.FOT.006145, :BIB.FOT.006161, :BIB.FOT.006159, :BIB.FOT.006162, :BIB.FOT.006165.
+    dcterms:relation :BIB.GLAS.010380, :BIB.FOT.006145, :BIB.FOT.006161, :BIB.FOT.006159, :BIB.FOT.006162, :BIB.GLAS.010023.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292896970009161/canvas/13292896890009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2926;
     schema:height 1432;
@@ -6593,7 +6647,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292721970009161/canvas/13292751890009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292721970009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006187, :BIB.FOT.006185, :BIB.GLAS.010784, :BIB.FOT.006177, :BIB.GLAS.010741, :BIB.FOT.006420.
+    dcterms:relation :BIB.FOT.006187, :BIB.FOT.006185, :BIB.GLAS.010784, :BIB.FOT.006177, :BIB.GLAS.010741, :BIB.FOT.006200.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292721970009161/canvas/13292751890009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2920;
     schema:height 1444;
@@ -6909,7 +6963,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/canvas/13291461710009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291461820009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010757.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291461820009161/canvas/13291461710009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2882;
     schema:height 1442;
@@ -7139,8 +7194,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292870220009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292870220009161/canvas/13292870110009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292870220009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006368.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292870220009161/canvas/13292870110009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2888;
     schema:height 1444;
@@ -8240,7 +8294,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292321890009161/canvas/13292303110009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292321890009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006282, :BIB.FOT.006258, :BIB.FOT.006288, :BIB.FOT.006256, :BIB.GLAS.010931, :BIB.FOT.006289.
+    dcterms:relation :BIB.FOT.006282, :BIB.FOT.006258, :BIB.FOT.006288, :BIB.FOT.006256, :BIB.GLAS.010931, :BIB.GLAS.010013.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292321890009161/canvas/13292303110009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2916;
     schema:height 1438;
@@ -8710,7 +8764,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290848590009161/canvas/13290848540009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290848590009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010840, :BIB.GLAS.010818, :BIB.FOT.006248.
+    dcterms:relation :BIB.GLAS.010818, :BIB.GLAS.010840, :BIB.FOT.006248.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290848590009161/canvas/13290848540009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2916;
     schema:height 1442;
@@ -11138,7 +11192,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/canvas/13291247440009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291234540009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010679, :BIB.FOT.006329, :BIB.GLAS.010747.
+    dcterms:relation :BIB.GLAS.010679, :BIB.FOT.006329.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291234540009161/canvas/13291247440009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1444;
@@ -11453,7 +11507,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/canvas/13290879290009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290853050009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010678, :BIB.FOT.006323, :BIB.GLAS.010648, :BIB.GLAS.010724, :BIB.FOT.006326, :BIB.GLAS.010247.
+    dcterms:relation :BIB.GLAS.010678, :BIB.FOT.006323, :BIB.GLAS.010648, :BIB.GLAS.010724, :BIB.FOT.006326.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/canvas/13290879290009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2896;
     schema:height 1438;
@@ -13556,7 +13610,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293398330009161/canvas/13293387030009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293398330009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010593, :BIB.FOT.006325, :BIB.FOT.006212.
+    dcterms:relation :BIB.GLAS.010593, :BIB.FOT.006325.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293398330009161/canvas/13293387030009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2896;
     schema:height 1440;
@@ -13768,7 +13822,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/canvas/13292074960009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292075030009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010768, :BIB.GLAS.010832.
+    dcterms:relation :BIB.GLAS.010832, :BIB.GLAS.010768.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292075030009161/canvas/13292074960009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2922;
     schema:height 1442;
@@ -14734,7 +14788,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292884370009161/canvas/13292898790009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292884370009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006286, :BIB.FOT.006059.
+    dcterms:relation :BIB.FOT.006286, :BIB.FOT.006059, :BIB.FOT.006421.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292884370009161/canvas/13292898790009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2904;
     schema:height 1440;
@@ -15297,7 +15351,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291274330009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291274330009161/canvas/13291274280009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291274330009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006400.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291274330009161/canvas/13291274280009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2922;
     schema:height 1446;
@@ -15353,6 +15408,190 @@
     oa:hasBody :BIB.GLAS.010005-description-body-1.
 :BIB.GLAS.010005-description-body-1 a oa:TextualBody;
     rdf:value "European bungalows with verandas on bare hills with pale rocks, and straw huts in the valley. Perhaps the summer resort on Mount Jigong."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010006 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-imperial-college-guozijian-beijing;
+    schema:workExample :BIB.GLAS.010006.
+:photograph-BIB.GLAS.010006-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010006;
+    oa:hasBody :place-imperial-college-guozijian-beijing;
+    :certainty :supported.
+:BIB.GLAS.010006 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010006";
+    schema:identifier "BIB.GLAS.010006", "archive.ugent.be:19A5529A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793602";
+    schema:exampleOfWork :photograph-BIB.GLAS.010006;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793602>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/canvas/13292441790009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292441880009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven nota: : \"Temple de Bouddha au nord de Piking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/canvas/13292441790009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6983;
+    schema:height 2753;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010006-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/canvas/13292441790009161?iiifVersion=3#xywh=2723,0,1536,2753>;
+    oa:hasBody :BIB.GLAS.010006-note-body-1, :BIB.GLAS.010006-note-body-2.
+:BIB.GLAS.010006-note-body-1 a oa:TextualBody;
+    rdf:value "Temple de Boudda au Nord de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010006-note-body-2 a oa:TextualBody;
+    rdf:value "Temple of Buddha in the north of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010006-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/canvas/13292441790009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010006-description-body-1.
+:BIB.GLAS.010006-description-body-1 a oa:TextualBody;
+    rdf:value "Glazed arch of the Imperial College (Guozijian) in Beijing, built in 1783. The note calls it a temple of Buddha, but the catalogue names the college, and the sign fits the one on this arch."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010006-text-1 a oa:Annotation;
+    rdfs:label "Sign above the middle gate, right to left (faint, completed from the known sign)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/canvas/13292441790009161?iiifVersion=3#xywh=1159,1019,335,149>;
+    oa:hasBody :BIB.GLAS.010006-text-1-body-1, :BIB.GLAS.010006-text-1-body-2.
+:BIB.GLAS.010006-text-1-body-1 a oa:TextualBody;
+    rdf:value "圜橋教澤"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010006-text-1-body-2 a oa:TextualBody;
+    rdf:value "The college by the round bridge spreads its teaching"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/canvas/13292441790009161?iiifVersion=3#xywh=1159,1019,335,149> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/canvas/13292441790009161?iiifVersion=3>.
+:photograph-BIB.GLAS.010007 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010007.
+:photograph-BIB.GLAS.010007-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010007;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010007 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010007";
+    schema:identifier "BIB.GLAS.010007", "archive.ugent.be:38743A06-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793603";
+    schema:exampleOfWork :photograph-BIB.GLAS.010007;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793603>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/canvas/13291001770009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290986900009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven nota : \"Cavaliers de l'armée régulière Chinoises / Piking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010012.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/canvas/13291001770009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6983;
+    schema:height 2753;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010007-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/canvas/13291001770009161?iiifVersion=3#xywh=2723,0,1536,2753>;
+    oa:hasBody :BIB.GLAS.010007-note-body-1, :BIB.GLAS.010007-note-body-2.
+:BIB.GLAS.010007-note-body-1 a oa:TextualBody;
+    rdf:value "Cavaliers de l'armée régulière chinoise - Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010007-note-body-2 a oa:TextualBody;
+    rdf:value "Cavalry of the regular Chinese army. Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010007-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/canvas/13291001770009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010007-description-body-1.
+:BIB.GLAS.010007-description-body-1 a oa:TextualBody;
+    rdf:value "Chinese cavalry on white horses rides past the city wall of Beijing. Behind them are market tents and the Imperial Chinese Post Office. A person in a long robe walks in front. BIB.GLAS.010012 shows the same spot."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010007-text-1 a oa:Annotation;
+    rdfs:label "Sign of the post office, Chinese from right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/canvas/13291001770009161?iiifVersion=3#xywh=147,1024,419,83>;
+    oa:hasBody :BIB.GLAS.010007-text-1-body-1, :BIB.GLAS.010007-text-1-body-2.
+:BIB.GLAS.010007-text-1-body-1 a oa:TextualBody;
+    rdf:value "IMPERIAL CHINESE POST OFFICE 大清郵政局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010007-text-1-body-2 a oa:TextualBody;
+    rdf:value "Imperial Chinese Post Office. The Chinese says: Post office of the Great Qing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/canvas/13291001770009161?iiifVersion=3#xywh=147,1024,419,83> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/canvas/13291001770009161?iiifVersion=3>.
+:photograph-BIB.GLAS.010008 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010008.
+:photograph-BIB.GLAS.010008-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010008;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010008 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010008";
+    schema:identifier "BIB.GLAS.010008", "archive.ugent.be:393CDD6C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793604";
+    schema:exampleOfWork :photograph-BIB.GLAS.010008;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793604>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292033520009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292033520009161/canvas/13292033450009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292033520009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Charrette Chinoise dans les rues de Peking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292033520009161/canvas/13292033450009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6996;
+    schema:height 2733;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010008-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292033520009161/canvas/13292033450009161?iiifVersion=3#xywh=2728,0,1539,2733>;
+    oa:hasBody :BIB.GLAS.010008-note-body-1, :BIB.GLAS.010008-note-body-2.
+:BIB.GLAS.010008-note-body-1 a oa:TextualBody;
+    rdf:value "Charrette chinoise dans les rues de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010008-note-body-2 a oa:TextualBody;
+    rdf:value "Chinese cart in the streets of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010008-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292033520009161/canvas/13292033450009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010008-description-body-1.
+:BIB.GLAS.010008-description-body-1 a oa:TextualBody;
+    rdf:value "Cart with a heavy load, pulled by a horse and other animals, on a wide unpaved street in Beijing. Street lamps and poles stand along the road, an arch is in the distance."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010009 a schema:Photograph;
@@ -15422,6 +15661,1296 @@
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/canvas/13293159530009161?iiifVersion=3#xywh=1224,691,895,517> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/canvas/13293159530009161?iiifVersion=3>.
+:photograph-BIB.GLAS.010010 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-yellow-temple-xihuang-temple-beijing;
+    schema:workExample :BIB.GLAS.010010.
+:photograph-BIB.GLAS.010010-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010010;
+    oa:hasBody :place-yellow-temple-xihuang-temple-beijing;
+    :certainty :proven.
+:BIB.GLAS.010010 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010010";
+    schema:identifier "BIB.GLAS.010010", "archive.ugent.be:38D37B06-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793606";
+    schema:exampleOfWork :photograph-BIB.GLAS.010010;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793606>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/canvas/13291710140009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291710180009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Temple Jaune au nord de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010011, :BIB.GLAS.010013, :BIB.GLAS.010018, :BIB.GLAS.010021.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/canvas/13291710140009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6996;
+    schema:height 2733;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010010-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/canvas/13291710140009161?iiifVersion=3#xywh=2728,0,1539,2733>;
+    oa:hasBody :BIB.GLAS.010010-note-body-1, :BIB.GLAS.010010-note-body-2.
+:BIB.GLAS.010010-note-body-1 a oa:TextualBody;
+    rdf:value "Temple jaune au Nord de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010010-note-body-2 a oa:TextualBody;
+    rdf:value "Yellow Temple, north of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010010-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291710180009161/canvas/13291710140009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010010-description-body-1.
+:BIB.GLAS.010010-description-body-1 a oa:TextualBody;
+    rdf:value "White marble pagoda between trees in the Yellow Temple (Xihuang Temple) in Beijing, with two of its small corner towers and the stairs. It was built for the clothes of the sixth Panchen Lama."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010011 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-yellow-temple-xihuang-temple-beijing;
+    schema:workExample :BIB.GLAS.010011.
+:photograph-BIB.GLAS.010011-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010011;
+    oa:hasBody :place-yellow-temple-xihuang-temple-beijing;
+    :certainty :proven.
+:BIB.GLAS.010011 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010011";
+    schema:identifier "BIB.GLAS.010011", "archive.ugent.be:383E6DB8-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793607";
+    schema:exampleOfWork :photograph-BIB.GLAS.010011;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793607>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/canvas/13292220720009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292231170009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Temple Jaune à Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010010, :BIB.GLAS.010013, :BIB.GLAS.010018, :BIB.GLAS.010021.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/canvas/13292220720009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6996;
+    schema:height 2733;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010011-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/canvas/13292220720009161?iiifVersion=3#xywh=2728,0,1539,2733>;
+    oa:hasBody :BIB.GLAS.010011-note-body-1, :BIB.GLAS.010011-note-body-2.
+:BIB.GLAS.010011-note-body-1 a oa:TextualBody;
+    rdf:value "Temple jaune à Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010011-note-body-2 a oa:TextualBody;
+    rdf:value "Yellow Temple in Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010011-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/canvas/13292220720009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010011-description-body-1.
+:BIB.GLAS.010011-description-body-1 a oa:TextualBody;
+    rdf:value "Marble arch in front of the white pagoda of the Yellow Temple (Xihuang Temple) in Beijing. A person in white stands at the gate. The book A Belgian Passage to China (2020, p. 253) also shows this photograph."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010011-text-1 a oa:Annotation;
+    rdfs:label "Sign on the marble arch, right to left (uncertain)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/canvas/13292220720009161?iiifVersion=3#xywh=1231,1429,196,57>;
+    oa:hasBody :BIB.GLAS.010011-text-1-body-1, :BIB.GLAS.010011-text-1-body-2.
+:BIB.GLAS.010011-text-1-body-1 a oa:TextualBody;
+    rdf:value "慧因最上"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010011-text-1-body-2 a oa:TextualBody;
+    rdf:value "Wisdom is the highest cause"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/canvas/13292220720009161?iiifVersion=3#xywh=1231,1429,196,57> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292231170009161/canvas/13292220720009161?iiifVersion=3>.
+:photograph-BIB.GLAS.010012 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010012.
+:photograph-BIB.GLAS.010012-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010012;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010012 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010012";
+    schema:identifier "BIB.GLAS.010012", "archive.ugent.be:396C3EEA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793608";
+    schema:exampleOfWork :photograph-BIB.GLAS.010012;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793608>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/canvas/13292132380009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292132460009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Soldats réguliers chinois à Peking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010007.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/canvas/13292132380009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6996;
+    schema:height 2733;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010012-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/canvas/13292132380009161?iiifVersion=3#xywh=2728,0,1539,2733>;
+    oa:hasBody :BIB.GLAS.010012-note-body-1, :BIB.GLAS.010012-note-body-2.
+:BIB.GLAS.010012-note-body-1 a oa:TextualBody;
+    rdf:value "Soldats réguliers chinois à Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010012-note-body-2 a oa:TextualBody;
+    rdf:value "Regular Chinese soldiers in Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010012-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/canvas/13292132380009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010012-description-body-1.
+:BIB.GLAS.010012-description-body-1 a oa:TextualBody;
+    rdf:value "Chinese soldiers with rifles on the shoulder march past the Imperial Chinese Post Office, below the city wall of Beijing. Rickshaws wait at the right. BIB.GLAS.010007 shows the same spot."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010012-text-1 a oa:Annotation;
+    rdfs:label "Sign of the post office, Chinese from right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/canvas/13292132380009161?iiifVersion=3#xywh=881,896,308,109>;
+    oa:hasBody :BIB.GLAS.010012-text-1-body-1, :BIB.GLAS.010012-text-1-body-2.
+:BIB.GLAS.010012-text-1-body-1 a oa:TextualBody;
+    rdf:value "IMPERIAL CHINESE POST OFFICE 大清郵政局"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010012-text-1-body-2 a oa:TextualBody;
+    rdf:value "Imperial Chinese Post Office. The Chinese says: Post office of the Great Qing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/canvas/13292132380009161?iiifVersion=3#xywh=881,896,308,109> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292132460009161/canvas/13292132380009161?iiifVersion=3>.
+:photograph-BIB.GLAS.010013 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-yellow-temple-xihuang-temple-beijing;
+    schema:workExample :BIB.GLAS.010013.
+:photograph-BIB.GLAS.010013-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010013;
+    oa:hasBody :place-yellow-temple-xihuang-temple-beijing;
+    :certainty :proven.
+:BIB.GLAS.010013 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010013";
+    schema:identifier "BIB.GLAS.010013", "archive.ugent.be:390BEEA0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793609";
+    schema:exampleOfWork :photograph-BIB.GLAS.010013;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793609>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/canvas/13291315130009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291315180009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding :\"Bas relief dans les Temples Jaunes au nord de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010010, :BIB.GLAS.010011, :BIB.GLAS.010018, :BIB.GLAS.010021, :BIB.FOT.006062, :BIB.FOT.006282, :BIB.FOT.006235.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/canvas/13291315130009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6996;
+    schema:height 2733;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010013-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/canvas/13291315130009161?iiifVersion=3#xywh=2728,0,1539,2733>;
+    oa:hasBody :BIB.GLAS.010013-note-body-1, :BIB.GLAS.010013-note-body-2.
+:BIB.GLAS.010013-note-body-1 a oa:TextualBody;
+    rdf:value "Bas relief dans le Temple Jaune au Nord de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010013-note-body-2 a oa:TextualBody;
+    rdf:value "Relief in the Yellow Temple, north of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010013-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/canvas/13291315130009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010013-description-body-1.
+:BIB.GLAS.010013-description-body-1 a oa:TextualBody;
+    rdf:value "Marble relief on the foot of the pagoda in the Yellow Temple in Beijing. A Buddha sits on an elephant in front of palace buildings, a strong man supports the corner. Lotus leaves and phoenixes are carved below."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010014 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-five-pagodas-zhenjue-temple-beijing;
+    schema:workExample :BIB.GLAS.010014.
+:photograph-BIB.GLAS.010014-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010014;
+    oa:hasBody :place-temple-of-the-five-pagodas-zhenjue-temple-beijing;
+    :certainty :proven.
+:BIB.GLAS.010014 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010014";
+    schema:identifier "BIB.GLAS.010014", "archive.ugent.be:399C09F4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793610";
+    schema:exampleOfWork :photograph-BIB.GLAS.010014;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793610>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292267200009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292267200009161/canvas/13292267120009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292267200009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding :\"Temple des cinq pagodes à Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010015, :BIB.GLAS.010016, :BIB.GLAS.010017, :BIB.FOT.006275, :BIB.GLAS.010918.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292267200009161/canvas/13292267120009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6996;
+    schema:height 2733;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010014-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292267200009161/canvas/13292267120009161?iiifVersion=3#xywh=2728,0,1539,2733>;
+    oa:hasBody :BIB.GLAS.010014-note-body-1, :BIB.GLAS.010014-note-body-2.
+:BIB.GLAS.010014-note-body-1 a oa:TextualBody;
+    rdf:value "Temple des cinq pagodes à Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010014-note-body-2 a oa:TextualBody;
+    rdf:value "Temple of the Five Pagodas in Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010014-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292267200009161/canvas/13292267120009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010014-description-body-1.
+:BIB.GLAS.010014-description-body-1 a oa:TextualBody;
+    rdf:value "Temple of the Five Pagodas (Zhenjue Temple) in Beijing, built in 1473: five stone pagodas on one high base with rows of Buddhas. The temple around it is gone, crops grow in front."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010015 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-five-pagodas-zhenjue-temple-beijing;
+    schema:workExample :BIB.GLAS.010015.
+:photograph-BIB.GLAS.010015-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010015;
+    oa:hasBody :place-temple-of-the-five-pagodas-zhenjue-temple-beijing;
+    :certainty :proven.
+:BIB.GLAS.010015 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010015";
+    schema:identifier "BIB.GLAS.010015", "archive.ugent.be:39D2E1C2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793611";
+    schema:exampleOfWork :photograph-BIB.GLAS.010015;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793611>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291693800009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291693800009161/canvas/13291693690009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291693800009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding :\"Temple des cinq pagodes au nord de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010014, :BIB.GLAS.010016, :BIB.GLAS.010017.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291693800009161/canvas/13291693690009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6996;
+    schema:height 2733;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010015-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291693800009161/canvas/13291693690009161?iiifVersion=3#xywh=2728,0,1539,2733>;
+    oa:hasBody :BIB.GLAS.010015-note-body-1, :BIB.GLAS.010015-note-body-2.
+:BIB.GLAS.010015-note-body-1 a oa:TextualBody;
+    rdf:value "Temple des cinq pagodes au Nord de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010015-note-body-2 a oa:TextualBody;
+    rdf:value "Temple of the Five Pagodas, north of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010015-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291693800009161/canvas/13291693690009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010015-description-body-1.
+:BIB.GLAS.010015-description-body-1 a oa:TextualBody;
+    rdf:value "Temple of the Five Pagodas (Zhenjue Temple) in Beijing, seen from a distance across vegetable fields."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010016 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-five-pagodas-zhenjue-temple-beijing;
+    schema:workExample :BIB.GLAS.010016.
+:photograph-BIB.GLAS.010016-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010016;
+    oa:hasBody :place-temple-of-the-five-pagodas-zhenjue-temple-beijing;
+    :certainty :proven.
+:BIB.GLAS.010016 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010016";
+    schema:identifier "BIB.GLAS.010016", "archive.ugent.be:3A705D4E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793612";
+    schema:exampleOfWork :photograph-BIB.GLAS.010016;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793612>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017000009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017000009161/canvas/13291016950009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291017000009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding :\"Temple des cinq pagodes, Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010014, :BIB.GLAS.010015, :BIB.GLAS.010017, :BIB.GLAS.010780, :BIB.FOT.006312.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017000009161/canvas/13291016950009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6996;
+    schema:height 2733;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010016-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017000009161/canvas/13291016950009161?iiifVersion=3#xywh=2728,0,1539,2733>;
+    oa:hasBody :BIB.GLAS.010016-note-body-1, :BIB.GLAS.010016-note-body-2.
+:BIB.GLAS.010016-note-body-1 a oa:TextualBody;
+    rdf:value "Temple des cinq pagodes - Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010016-note-body-2 a oa:TextualBody;
+    rdf:value "Temple of the Five Pagodas. Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010016-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291017000009161/canvas/13291016950009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010016-description-body-1.
+:BIB.GLAS.010016-description-body-1 a oa:TextualBody;
+    rdf:value "Stone tablet on a tortoise beside the Temple of the Five Pagodas (Zhenjue Temple) in Beijing. A woman in a dark hat and a man in a light hat and riding boots stand behind the tortoise. A boy and sheep are near them. The book A Belgian Passage to China (2020, p. 252) also shows this photograph."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010017 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-the-five-pagodas-zhenjue-temple-beijing;
+    schema:workExample :BIB.GLAS.010017.
+:photograph-BIB.GLAS.010017-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010017;
+    oa:hasBody :place-temple-of-the-five-pagodas-zhenjue-temple-beijing;
+    :certainty :proven.
+:BIB.GLAS.010017 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010017";
+    schema:identifier "BIB.GLAS.010017", "archive.ugent.be:3B6313FE-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793613";
+    schema:exampleOfWork :photograph-BIB.GLAS.010017;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793613>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116080009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116080009161/canvas/13293115980009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293116080009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding :\"Tombeau d'un bonze, près du Temple des Cinq Pagodes, Péking\"."@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010014, :BIB.GLAS.010015, :BIB.GLAS.010016.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116080009161/canvas/13293115980009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6996;
+    schema:height 2733;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010017-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116080009161/canvas/13293115980009161?iiifVersion=3#xywh=2728,0,1539,2733>;
+    oa:hasBody :BIB.GLAS.010017-note-body-1, :BIB.GLAS.010017-note-body-2.
+:BIB.GLAS.010017-note-body-1 a oa:TextualBody;
+    rdf:value "Tombeau d'un bonze près du temple des cinq pagodes - Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010017-note-body-2 a oa:TextualBody;
+    rdf:value "Tomb of a monk near the Temple of the Five Pagodas. Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010017-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293116080009161/canvas/13293115980009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010017-description-body-1.
+:BIB.GLAS.010017-description-body-1 a oa:TextualBody;
+    rdf:value "Open pavilion on eight pillars with a stone tablet on a tortoise, the tomb of a monk near the Temple of the Five Pagodas in Beijing. The roof is damaged."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010018 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-yellow-temple-xihuang-temple-beijing;
+    schema:workExample :BIB.GLAS.010018.
+:photograph-BIB.GLAS.010018-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010018;
+    oa:hasBody :place-yellow-temple-xihuang-temple-beijing;
+    :certainty :proven.
+:BIB.GLAS.010018 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010018";
+    schema:identifier "BIB.GLAS.010018", "archive.ugent.be:3AA14670-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793614";
+    schema:exampleOfWork :photograph-BIB.GLAS.010018;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793614>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/canvas/13293303610009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293303660009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Dans le temple jaune, au nord de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010010, :BIB.GLAS.010011, :BIB.GLAS.010013, :BIB.GLAS.010021, :BIB.FOT.006384.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/canvas/13293303610009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010018-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/canvas/13293303610009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010018-note-body-1, :BIB.GLAS.010018-note-body-2.
+:BIB.GLAS.010018-note-body-1 a oa:TextualBody;
+    rdf:value "Dans le temple jaune au Nord de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010018-note-body-2 a oa:TextualBody;
+    rdf:value "In the Yellow Temple, north of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010018-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293303660009161/canvas/13293303610009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010018-description-body-1.
+:BIB.GLAS.010018-description-body-1 a oa:TextualBody;
+    rdf:value "A man in a white suit and a straw hat leans against a bronze incense burner in front of a hall of the Yellow Temple in Beijing. High grass grows in the court."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010019 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-heaven-beijing;
+    schema:workExample :BIB.GLAS.010019.
+:photograph-BIB.GLAS.010019-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010019;
+    oa:hasBody :place-temple-of-heaven-beijing;
+    :certainty :proven.
+:BIB.GLAS.010019 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010019";
+    schema:identifier "BIB.GLAS.010019", "archive.ugent.be:3AD86326-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793615";
+    schema:exampleOfWork :photograph-BIB.GLAS.010019;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793615>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291184140009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291184140009161/canvas/13291173000009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291184140009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010020.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291184140009161/canvas/13291173000009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010019-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291184140009161/canvas/13291173000009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010019-note-body-1, :BIB.GLAS.010019-note-body-2.
+:BIB.GLAS.010019-note-body-1 a oa:TextualBody;
+    rdf:value "Temple du Ciel - Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010019-note-body-2 a oa:TextualBody;
+    rdf:value "Temple of Heaven. Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010019-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291184140009161/canvas/13291173000009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010019-description-body-1.
+:BIB.GLAS.010019-description-body-1 a oa:TextualBody;
+    rdf:value "Hall of Prayer for Good Harvests in the Temple of Heaven in Beijing, on its terraces of white marble. Plants grow between the stones."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010020 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-temple-of-heaven-beijing;
+    schema:workExample :BIB.GLAS.010020.
+:photograph-BIB.GLAS.010020-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010020;
+    oa:hasBody :place-temple-of-heaven-beijing;
+    :certainty :proven.
+:BIB.GLAS.010020 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010020";
+    schema:identifier "BIB.GLAS.010020", "archive.ugent.be:3B08117A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793616";
+    schema:exampleOfWork :photograph-BIB.GLAS.010020;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793616>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292858010009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292858010009161/canvas/13292844150009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292858010009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Dans le Temple du Ciel à Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010019.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292858010009161/canvas/13292844150009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010020-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292858010009161/canvas/13292844150009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010020-note-body-1, :BIB.GLAS.010020-note-body-2.
+:BIB.GLAS.010020-note-body-1 a oa:TextualBody;
+    rdf:value "Dans le temple du ciel à Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010020-note-body-2 a oa:TextualBody;
+    rdf:value "In the Temple of Heaven in Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010020-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292858010009161/canvas/13292844150009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010020-description-body-1.
+:BIB.GLAS.010020-description-body-1 a oa:TextualBody;
+    rdf:value "Marble gates and low round walls in the Temple of Heaven in Beijing, seen from a terrace, probably the Circular Mound Altar."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010021 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-yellow-temple-xihuang-temple-beijing;
+    schema:workExample :BIB.GLAS.010021.
+:photograph-BIB.GLAS.010021-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010021;
+    oa:hasBody :place-yellow-temple-xihuang-temple-beijing;
+    :certainty :proven.
+:BIB.GLAS.010021 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010021";
+    schema:identifier "BIB.GLAS.010021", "archive.ugent.be:39FFB7EC-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793617";
+    schema:exampleOfWork :photograph-BIB.GLAS.010021;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793617>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/canvas/13291854500009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291854610009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Temple Jaune au nord de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010010, :BIB.GLAS.010011, :BIB.GLAS.010013, :BIB.GLAS.010018, :BIB.FOT.006064, :BIB.GLAS.010255, :BIB.FOT.006065, :BIB.GLAS.010030, :BIB.GLAS.010747.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/canvas/13291854500009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010021-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/canvas/13291854500009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010021-note-body-1, :BIB.GLAS.010021-note-body-2.
+:BIB.GLAS.010021-note-body-1 a oa:TextualBody;
+    rdf:value "Temple jaune au Nord de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010021-note-body-2 a oa:TextualBody;
+    rdf:value "Yellow Temple, north of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010021-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291854610009161/canvas/13291854500009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010021-description-body-1.
+:BIB.GLAS.010021-description-body-1 a oa:TextualBody;
+    rdf:value "Paved road to a large hall of the Yellow Temple in Beijing. A person in white with a dark hat stands at the stairs, next to an incense burner."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010022 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010022.
+:photograph-BIB.GLAS.010022-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010022;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010022 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010022";
+    schema:identifier "BIB.GLAS.010022", "archive.ugent.be:3B34B252-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793618";
+    schema:exampleOfWork :photograph-BIB.GLAS.010022;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793618>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/canvas/13293208180009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293218290009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Un cortige mandarinal dans les rues de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl, "(Incorrect ISSN)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/canvas/13293208180009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010022-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/canvas/13293208180009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010022-note-body-1, :BIB.GLAS.010022-note-body-2.
+:BIB.GLAS.010022-note-body-1 a oa:TextualBody;
+    rdf:value "Un cortège mandarinal dans les rues de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010022-note-body-2 a oa:TextualBody;
+    rdf:value "Procession of a mandarin in the streets of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010022-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/canvas/13293208180009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010022-description-body-1.
+:BIB.GLAS.010022-description-body-1 a oa:TextualBody;
+    rdf:value "Procession of a mandarin on a wide street in Beijing. Bearers in hats carry large round umbrellas, lanterns and sedan chairs."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010023 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-belgian-legation-beijing;
+    schema:workExample :BIB.GLAS.010023.
+:photograph-BIB.GLAS.010023-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010023;
+    oa:hasBody :place-belgian-legation-beijing;
+    :certainty :proven.
+:BIB.GLAS.010023 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010023";
+    schema:identifier "BIB.GLAS.010023", "archive.ugent.be:3A35BBE4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793619";
+    schema:exampleOfWork :photograph-BIB.GLAS.010023;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793619>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293152530009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293152530009161/canvas/13293171780009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293152530009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Hôtel de la légation de Belgique à Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.FOT.006158, :BIB.GLAS.010607, :BIB.FOT.006145, :BIB.GLAS.010535.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293152530009161/canvas/13293171780009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010023-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293152530009161/canvas/13293171780009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010023-note-body-1, :BIB.GLAS.010023-note-body-2.
+:BIB.GLAS.010023-note-body-1 a oa:TextualBody;
+    rdf:value "Hôtel de la Légation de Belgique à Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010023-note-body-2 a oa:TextualBody;
+    rdf:value "Residence of the Belgian legation in Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010023-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293152530009161/canvas/13293171780009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010023-description-body-1.
+:BIB.GLAS.010023-description-body-1 a oa:TextualBody;
+    rdf:value "Residence of the Belgian legation in Beijing, in brick with stepped gables like those in Flanders. A coat of arms is on the middle gable. The building is now part of the Zijin Hotel."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010024 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010024.
+:photograph-BIB.GLAS.010024-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010024;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010024 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010024";
+    schema:identifier "BIB.GLAS.010024", "archive.ugent.be:3B92C234-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793620";
+    schema:exampleOfWork :photograph-BIB.GLAS.010024;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793620>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292098870009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292098870009161/canvas/13292098780009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292098870009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Moutons à grosse queue près de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292098870009161/canvas/13292098780009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010024-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292098870009161/canvas/13292098780009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010024-note-body-1, :BIB.GLAS.010024-note-body-2.
+:BIB.GLAS.010024-note-body-1 a oa:TextualBody;
+    rdf:value "Moutons à grosse queue près de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010024-note-body-2 a oa:TextualBody;
+    rdf:value "Fat-tailed sheep near Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010024-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292098870009161/canvas/13292098780009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010024-description-body-1.
+:BIB.GLAS.010024-description-body-1 a oa:TextualBody;
+    rdf:value "Sheep with fat tails and a goat graze beside a pagoda with carved Buddhas, near Beijing."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010025 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010025.
+:photograph-BIB.GLAS.010025-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010025;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010025 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010025";
+    schema:identifier "BIB.GLAS.010025", "archive.ugent.be:3C1E9692-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793621";
+    schema:exampleOfWork :photograph-BIB.GLAS.010025;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793621>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/canvas/13292283140009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292283170009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Scieurs d. long à Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/canvas/13292283140009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010025-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/canvas/13292283140009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010025-note-body-1, :BIB.GLAS.010025-note-body-2.
+:BIB.GLAS.010025-note-body-1 a oa:TextualBody;
+    rdf:value "Scieurs de long à Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010025-note-body-2 a oa:TextualBody;
+    rdf:value "Pit sawyers in Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010025-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/canvas/13292283140009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010025-description-body-1.
+:BIB.GLAS.010025-description-body-1 a oa:TextualBody;
+    rdf:value "Two sawyers cut a thick beam into planks in a street in Beijing. One stands on the beam, the other sits below it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010026 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010026.
+:photograph-BIB.GLAS.010026-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010026;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010026 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010026";
+    schema:identifier "BIB.GLAS.010026", "archive.ugent.be:3C4E4A9A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793622";
+    schema:exampleOfWork :photograph-BIB.GLAS.010026;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793622>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291941000009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291941000009161/canvas/13291922760009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291941000009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Puits publics dans les rues de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010032, :BIB.GLAS.010033.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291941000009161/canvas/13291922760009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010026-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291941000009161/canvas/13291922760009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010026-note-body-1, :BIB.GLAS.010026-note-body-2.
+:BIB.GLAS.010026-note-body-1 a oa:TextualBody;
+    rdf:value "Puits publics dans les rues de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010026-note-body-2 a oa:TextualBody;
+    rdf:value "Public wells in the streets of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010026-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291941000009161/canvas/13291922760009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010026-description-body-1.
+:BIB.GLAS.010026-description-body-1 a oa:TextualBody;
+    rdf:value "Public well with pulleys in a street in Beijing, with wooden tubs and long troughs for animals. Torn posters cover the wall behind it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010027 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010027.
+:photograph-BIB.GLAS.010027-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010027;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010027 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010027";
+    schema:identifier "BIB.GLAS.010027", "archive.ugent.be:3BC0D0CA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793623";
+    schema:exampleOfWork :photograph-BIB.GLAS.010027;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793623>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/canvas/13293332930009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293332960009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Chameau employé comme bête de sommes à Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010029, :BIB.GLAS.010031.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/canvas/13293332930009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6752;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010027-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/canvas/13293332930009161?iiifVersion=3#xywh=2633,0,1485,2720>;
+    oa:hasBody :BIB.GLAS.010027-note-body-1, :BIB.GLAS.010027-note-body-2.
+:BIB.GLAS.010027-note-body-1 a oa:TextualBody;
+    rdf:value "Chameau employé comme bête de somme à Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010027-note-body-2 a oa:TextualBody;
+    rdf:value "Camel used as a pack animal in Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010027-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/canvas/13293332930009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010027-description-body-1.
+:BIB.GLAS.010027-description-body-1 a oa:TextualBody;
+    rdf:value "Camel with a pack saddle beside a white marble railing in Beijing. At the right is a building with arched gates. Two people stand in front of the camera."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010028 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-qianmen-zhengyangmen-beijing;
+    schema:workExample :BIB.GLAS.010028.
+:photograph-BIB.GLAS.010028-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010028;
+    oa:hasBody :place-qianmen-zhengyangmen-beijing;
+    :certainty :guess.
+:BIB.GLAS.010028 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010028";
+    schema:identifier "BIB.GLAS.010028", "archive.ugent.be:3CB4DE54-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793624";
+    schema:exampleOfWork :photograph-BIB.GLAS.010028;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793624>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290971980009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290971980009161/canvas/13291001880009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290971980009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Une des portes de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010030, :BIB.GLAS.010029, :BIB.FOT.006064, :BIB.FOT.006065, :BIB.FOT.006068, :BIB.FOT.006070, :BIB.GLAS.010528.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290971980009161/canvas/13291001880009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010028-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290971980009161/canvas/13291001880009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010028-note-body-1, :BIB.GLAS.010028-note-body-2.
+:BIB.GLAS.010028-note-body-1 a oa:TextualBody;
+    rdf:value "Une des portes de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010028-note-body-2 a oa:TextualBody;
+    rdf:value "One of the gates of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010028-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290971980009161/canvas/13291001880009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010028-description-body-1.
+:BIB.GLAS.010028-description-body-1 a oa:TextualBody;
+    rdf:value "Gate tower with three roofs on the city wall of Beijing. Carts pass through the gate below. It is the same gate as on BIB.GLAS.010030."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010029 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010029.
+:photograph-BIB.GLAS.010029-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010029;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010029 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010029";
+    schema:identifier "BIB.GLAS.010029", "archive.ugent.be:3BF3061C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793625";
+    schema:exampleOfWork :photograph-BIB.GLAS.010029;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793625>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/canvas/13292133110009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292133250009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Chameaux près d'une des portes de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010028, :BIB.GLAS.010030, :BIB.GLAS.010027, :BIB.GLAS.010031.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/canvas/13292133110009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6772;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010029-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/canvas/13292133110009161?iiifVersion=3#xywh=2641,0,1490,2720>;
+    oa:hasBody :BIB.GLAS.010029-note-body-1, :BIB.GLAS.010029-note-body-2.
+:BIB.GLAS.010029-note-body-1 a oa:TextualBody;
+    rdf:value "Chameaux près d'une des portes de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010029-note-body-2 a oa:TextualBody;
+    rdf:value "Camels near one of the gates of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010029-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292133250009161/canvas/13292133110009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010029-description-body-1.
+:BIB.GLAS.010029-description-body-1 a oa:TextualBody;
+    rdf:value "Camels, a rider on a white horse, a cart and porters on the road along a city gate of Beijing. The ramp to the top of the wall is behind them. Perhaps the same gate as on BIB.GLAS.010030."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010030 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-qianmen-zhengyangmen-beijing;
+    schema:workExample :BIB.GLAS.010030.
+:photograph-BIB.GLAS.010030-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010030;
+    oa:hasBody :place-qianmen-zhengyangmen-beijing;
+    :certainty :guess.
+:BIB.GLAS.010030 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010030";
+    schema:identifier "BIB.GLAS.010030", "archive.ugent.be:3CEB7E32-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793626";
+    schema:exampleOfWork :photograph-BIB.GLAS.010030;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793626>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/canvas/13292588990009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292589070009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Une des portes de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010028, :BIB.GLAS.010029, :BIB.FOT.006064, :BIB.GLAS.010747, :BIB.FOT.006065, :BIB.GLAS.010528, :BIB.GLAS.010834.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/canvas/13292588990009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010030-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/canvas/13292588990009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010030-note-body-1, :BIB.GLAS.010030-note-body-2.
+:BIB.GLAS.010030-note-body-1 a oa:TextualBody;
+    rdf:value "Une des Portes de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010030-note-body-2 a oa:TextualBody;
+    rdf:value "One of the gates of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010030-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292589070009161/canvas/13292588990009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010030-description-body-1.
+:BIB.GLAS.010030-description-body-1 a oa:TextualBody;
+    rdf:value "Gate tower with three roofs on the city wall of Beijing, seen from a height across the court in front of it. Carts and rickshaws stream through the gate. The book A Belgian Passage to China (2020, p. 252) also shows this photograph and calls it the Hata-Men (Chongwenmen). But a small walled temple stands at each side of the gate. Such temples, of Guanyin and Guandi, stood in front of the Qianmen (Zhengyangmen), and its tower was rebuilt from 1903 after the model of the Hata-Men."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010031 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010031.
+:photograph-BIB.GLAS.010031-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010031;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010031 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010031";
+    schema:identifier "BIB.GLAS.010031", "archive.ugent.be:3D1DC522-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793627";
+    schema:exampleOfWork :photograph-BIB.GLAS.010031;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793627>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292495430009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292495430009161/canvas/13292509270009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292495430009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Chameaux dans les rues de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010027, :BIB.GLAS.010029.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292495430009161/canvas/13292509270009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010031-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292495430009161/canvas/13292509270009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010031-note-body-1, :BIB.GLAS.010031-note-body-2.
+:BIB.GLAS.010031-note-body-1 a oa:TextualBody;
+    rdf:value "Chameaux dans les rues de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010031-note-body-2 a oa:TextualBody;
+    rdf:value "Camels in the streets of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010031-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292495430009161/canvas/13292509270009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010031-description-body-1.
+:BIB.GLAS.010031-description-body-1 a oa:TextualBody;
+    rdf:value "Row of camels with packs on a wide open space in Beijing. White railings and low buildings are behind them."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010032 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010032.
+:photograph-BIB.GLAS.010032-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010032;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010032 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010032";
+    schema:identifier "BIB.GLAS.010032", "archive.ugent.be:3D4F57A4-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793628";
+    schema:exampleOfWork :photograph-BIB.GLAS.010032;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793628>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291277330009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291277330009161/canvas/13291289090009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291277330009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Puits à eau dans les rues de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010026, :BIB.GLAS.010033.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291277330009161/canvas/13291289090009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010032-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291277330009161/canvas/13291289090009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010032-note-body-1, :BIB.GLAS.010032-note-body-2.
+:BIB.GLAS.010032-note-body-1 a oa:TextualBody;
+    rdf:value "Puits à eau dans les rues de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010032-note-body-2 a oa:TextualBody;
+    rdf:value "Water well in the streets of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010032-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291277330009161/canvas/13291289090009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010032-description-body-1.
+:BIB.GLAS.010032-description-body-1 a oa:TextualBody;
+    rdf:value "People draw water from a well under a wooden frame with a pulley in Beijing. Riders pass behind it. A gate tower is in the distance."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010033 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-beijing;
+    schema:workExample :BIB.GLAS.010033.
+:photograph-BIB.GLAS.010033-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010033;
+    oa:hasBody :place-beijing;
+    :certainty :proven.
+:BIB.GLAS.010033 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010033";
+    schema:identifier "BIB.GLAS.010033", "archive.ugent.be:3C858EF6-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793629";
+    schema:exampleOfWork :photograph-BIB.GLAS.010033;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793629>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/canvas/13293274320009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293264190009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Handgeschreven notitie op afbeelding : \"Puits à eau dans les rues de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
+    dcterms:relation :BIB.GLAS.010026, :BIB.GLAS.010032.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/canvas/13293274320009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6733;
+    schema:height 2720;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 1.
+:BIB.GLAS.010033-note a oa:Annotation;
+    rdfs:label "Handwritten note"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/canvas/13293274320009161?iiifVersion=3#xywh=2626,0,1481,2720>;
+    oa:hasBody :BIB.GLAS.010033-note-body-1, :BIB.GLAS.010033-note-body-2.
+:BIB.GLAS.010033-note-body-1 a oa:TextualBody;
+    rdf:value "Puits à eau dans les rues de Péking"@fr;
+    dcterms:language "fr";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010033-note-body-2 a oa:TextualBody;
+    rdf:value "Water well in the streets of Beijing"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+:BIB.GLAS.010033-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/canvas/13293274320009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010033-description-body-1.
+:BIB.GLAS.010033-description-body-1 a oa:TextualBody;
+    rdf:value "Water well with pulleys, tubs and troughs in a street in Beijing. People draw water and pour it into a barrel. A shop advertises on the wall at the right."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010033-text-1 a oa:Annotation;
+    rdfs:label "Shop wall, from right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/canvas/13293274320009161?iiifVersion=3#xywh=2168,1423,471,288>;
+    oa:hasBody :BIB.GLAS.010033-text-1-body-1, :BIB.GLAS.010033-text-1-body-2.
+:BIB.GLAS.010033-text-1-body-1 a oa:TextualBody;
+    rdf:value "廣貨 盆景 嫁妝 楠木作"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010033-text-1-body-2 a oa:TextualBody;
+    rdf:value "Goods from Canton, potted landscapes, dowry goods, workshop for nanmu wood"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/canvas/13293274320009161?iiifVersion=3#xywh=2168,1423,471,288> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293264190009161/canvas/13293274320009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010053 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -16594,7 +18123,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292674780009161/canvas/13292686280009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292674780009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Handgeschreven notitie op afbeelding : \"Steamer de haute mer amarré en face de Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
-    dcterms:relation :BIB.GLAS.010112, :BIB.GLAS.010102, :BIB.FOT.006140, :BIB.GLAS.010122, :BIB.GLAS.010053, :BIB.GLAS.010644.
+    dcterms:relation :BIB.GLAS.010112, :BIB.GLAS.010102, :BIB.FOT.006140, :BIB.GLAS.010122, :BIB.GLAS.010053, :BIB.GLAS.010712.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292674780009161/canvas/13292686280009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6751;
     schema:height 2739;
@@ -17140,7 +18669,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/canvas/13293423370009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293423480009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Handgeschreven notitie op afbeelding : \"Arc monumental dans la rue de Kung\"."@nl, "Doos voor herverpakking: doos C"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
-    dcterms:relation :BIB.FOT.006290, :BIB.GLAS.010724, :BIB.FOT.006326, :BIB.GLAS.010679, :BIB.FOT.006362, :BIB.GLAS.010648.
+    dcterms:relation :BIB.FOT.006290, :BIB.GLAS.010724, :BIB.FOT.006326, :BIB.FOT.006362, :BIB.GLAS.010679, :BIB.GLAS.010648.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293423480009161/canvas/13293423370009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6837;
     schema:height 2746;
@@ -17295,7 +18824,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292472620009161/canvas/13292486310009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292472620009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Handgeschreven notitie op afbeelding : \"Temple de TSang Wang à Kung\"."@nl, "Doos voor herverpakking: doos C"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
-    dcterms:relation :BIB.FOT.006068, :BIB.FOT.006065, :BIB.GLAS.010747, :BIB.FOT.006070, :BIB.GLAS.010834, :BIB.GLAS.010528.
+    dcterms:relation :BIB.FOT.006068, :BIB.FOT.006065, :BIB.GLAS.010747, :BIB.FOT.006070, :BIB.GLAS.010834, :BIB.GLAS.010021.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292472620009161/canvas/13292486310009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6825;
     schema:height 2720;
@@ -19308,7 +20837,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292182870009161/canvas/13292172470009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292182870009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006384.
+    dcterms:relation :BIB.FOT.006384, :BIB.GLAS.010021.
 :BIB.GLAS.010586-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 230.
@@ -20058,7 +21587,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291852540009161/canvas/13291852510009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291852540009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010610, :BIB.GLAS.010682, :BIB.GLAS.010681, :BIB.GLAS.010613, :BIB.GLAS.010609, :BIB.GLAS.010615.
+    dcterms:relation :BIB.GLAS.010610, :BIB.GLAS.010682, :BIB.GLAS.010681, :BIB.GLAS.010613, :BIB.GLAS.010615, :BIB.GLAS.010609.
 :BIB.GLAS.010612-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 256.
@@ -21034,7 +22563,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291044330009161/canvas/13291061830009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291044330009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006160, :BIB.GLAS.010636, :BIB.FOT.006157, :BIB.FOT.006151, :BIB.GLAS.010637, :BIB.FOT.006161.
+    dcterms:relation :BIB.FOT.006160, :BIB.GLAS.010636, :BIB.FOT.006151, :BIB.FOT.006157, :BIB.GLAS.010637, :BIB.FOT.006161.
 :BIB.GLAS.010638-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 284.
@@ -21063,7 +22592,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291728330009161/canvas/13291728200009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291728330009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010637, :BIB.FOT.006161, :BIB.GLAS.010535, :BIB.FOT.006151, :BIB.GLAS.010378.
+    dcterms:relation :BIB.GLAS.010637, :BIB.FOT.006161, :BIB.GLAS.010535, :BIB.GLAS.010378, :BIB.FOT.006151.
 :BIB.GLAS.010639-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 285.
@@ -21507,7 +23036,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291799350009161/canvas/13291809120009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291799350009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010593, :BIB.FOT.006325, :BIB.GLAS.010895.
+    dcterms:relation :BIB.GLAS.010593.
 :BIB.GLAS.010650-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 298.
@@ -22751,7 +24280,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292801800009161/canvas/13292801720009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292801800009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: Boeddhistische optocht (nr. 457-507)"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010672, :BIB.FOT.006128, :BIB.GLAS.010882.
+    dcterms:relation :BIB.GLAS.010672, :BIB.FOT.006128, :BIB.GLAS.010882, :BIB.GLAS.010893.
 :BIB.GLAS.010673-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 477.
@@ -24587,8 +26116,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/canvas/13292651620009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292638890009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010846.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292638890009161/canvas/13292651620009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -24715,7 +26243,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292199480009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010528, :BIB.GLAS.010736, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006366.
+    dcterms:relation :BIB.GLAS.010528, :BIB.GLAS.010736, :BIB.FOT.006070, :BIB.FOT.006065, :BIB.FOT.006366.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292199480009161/canvas/13292199390009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -25873,7 +27401,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291938390009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006208.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -26946,7 +28475,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291512930009161/canvas/13291512920009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291512930009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010709, :BIB.GLAS.010676, :BIB.GLAS.010722, :BIB.GLAS.010800, :BIB.GLAS.010795, :BIB.FOT.006137.
+    dcterms:relation :BIB.GLAS.010709, :BIB.GLAS.010676, :BIB.GLAS.010800, :BIB.GLAS.010722, :BIB.GLAS.010795, :BIB.FOT.006137.
 :BIB.GLAS.010792-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 309.
@@ -26965,7 +28494,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293033250009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293033250009161/canvas/13293049700009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293033250009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006174.
 :BIB.GLAS.010793-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 310.
@@ -27181,7 +28711,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292835590009161/canvas/13292850950009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292835590009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006404.
+    dcterms:relation :BIB.FOT.006404, :BIB.GLAS.010905.
 :BIB.GLAS.010799-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 316.
@@ -28232,7 +29762,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291483040009161/canvas/13291499760009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291483040009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010826.
+    dcterms:relation :BIB.GLAS.010826, :BIB.GLAS.010676.
 :BIB.GLAS.010829-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 346.
@@ -28395,7 +29925,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291330870009161/canvas/13291330810009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291330870009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006064, :BIB.GLAS.010528.
+    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006064, :BIB.GLAS.010030.
 :BIB.GLAS.010834-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 351.
@@ -29145,7 +30675,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291176150009161/canvas/13291186990009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291176150009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010146, :BIB.GLAS.010661, :BIB.GLAS.010461, :BIB.GLAS.010735.
+    dcterms:relation :BIB.GLAS.010146, :BIB.GLAS.010661, :BIB.GLAS.010461.
 :BIB.GLAS.010846-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 366.
@@ -29896,7 +31426,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293379740009161/canvas/13293379610009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293379740009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010594, :BIB.GLAS.010902.
+    dcterms:relation :BIB.GLAS.010594, :BIB.GLAS.010902, :BIB.FOT.006181.
 :BIB.GLAS.010870-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 390.
@@ -30653,7 +32183,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293021200009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293021200009161/canvas/13293007210009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293021200009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010673.
 :BIB.GLAS.010893-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 413.
@@ -30700,8 +32231,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292742280009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292742280009161/canvas/13292742210009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292742280009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010650.
+    skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
 :BIB.GLAS.010895-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 415.
@@ -30905,7 +32435,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291919200009161/canvas/13291919150009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291919200009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006030.
+    dcterms:relation :BIB.FOT.006030, :BIB.GLAS.010799.
 :BIB.GLAS.010905-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 425.
@@ -31749,7 +33279,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290927280009161/canvas/13290927180009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290927280009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006069, :BIB.GLAS.010525.
+    dcterms:relation :BIB.FOT.006069.
 :BIB.GLAS.010934-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 454.
@@ -38022,84 +39552,6 @@
     skos:note "Handgeschreven nota: \"Correct / Dans les montagnes de Sintian au nord de Hankow.\""@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292063230009161/canvas/13292063150009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6733;
-    schema:height 2720;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010006 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010006";
-    schema:identifier "BIB.GLAS.010006", "archive.ugent.be:19A5529A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793602";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793602>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/canvas/13292441790009161?iiifVersion=3>;
-    skos:note "Handgeschreven nota: : \"Temple de Bouddha au nord de Piking\"."@nl, "Extra info : De Guozijian, opgericht door de Chinese Staat tijdens de Yuan, Ming en Qing dynastieën, was gedurende het grootste deel van de geschiedenis van het keizerlijke China de academische onderwijsinstelling van het hoogste niveau."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292441880009161/canvas/13292441790009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6983;
-    schema:height 2753;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010007 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010007";
-    schema:identifier "BIB.GLAS.010007", "archive.ugent.be:38743A06-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793603";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793603>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/canvas/13291001770009161?iiifVersion=3>;
-    skos:note "Handgeschreven nota : \"Cavaliers de l'armée régulière Chinoises / Piking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290986900009161/canvas/13291001770009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6983;
-    schema:height 2753;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010013 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010013";
-    schema:identifier "BIB.GLAS.010013", "archive.ugent.be:390BEEA0-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793609";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793609>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/canvas/13291315130009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding :\"Bas relief dans les Temples Jaunes au nord de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291315180009161/canvas/13291315130009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6996;
-    schema:height 2733;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010022 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010022";
-    schema:identifier "BIB.GLAS.010022", "archive.ugent.be:3B34B252-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793618";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793618>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/canvas/13293208180009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Un cortige mandarinal dans les rues de Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl, "(Incorrect ISSN)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293218290009161/canvas/13293208180009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6733;
-    schema:height 2720;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010025 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010025";
-    schema:identifier "BIB.GLAS.010025", "archive.ugent.be:3C1E9692-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793621";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793621>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/canvas/13292283140009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Scieurs d. long à Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292283170009161/canvas/13292283140009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6733;
-    schema:height 2720;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010027 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010027";
-    schema:identifier "BIB.GLAS.010027", "archive.ugent.be:3BC0D0CA-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002793623";
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002793623>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/canvas/13293332930009161?iiifVersion=3>;
-    skos:note "Handgeschreven notitie op afbeelding : \"Chameau employé comme bête de sommes à Péking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293332960009161/canvas/13293332930009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6752;
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
 :BIB.GLAS.010065 a schema:VisualArtwork;

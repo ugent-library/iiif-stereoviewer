@@ -325,6 +325,56 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   }
  },
+ "Q24841497": {
+  "id": "Q24841497",
+  "name": "Yongzhao Mausoleum",
+  "chinese": "永昭陵",
+  "heritage": [
+   "Major Historical and Cultural Site Protected at the National Level"
+  ],
+  "text": "",
+  "articles": [
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E6%98%AD%E9%99%B5"
+   }
+  ],
+  "photo": {
+   "file": "china-commons/Q24841497.jpg",
+   "width": 500,
+   "height": 333,
+   "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+   "year": "2023",
+   "by": "Windmemories",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ },
+ "Q24841496": {
+  "id": "Q24841496",
+  "name": "Yonghou Mausoleum",
+  "chinese": "永厚陵",
+  "heritage": [
+   "Major Historical and Cultural Site Protected at the National Level"
+  ],
+  "text": "",
+  "articles": [
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%8E%9A%E9%99%B5"
+   }
+  ],
+  "photo": {
+   "file": "china-commons/Q24841496.jpg",
+   "width": 500,
+   "height": 333,
+   "page": "https://commons.wikimedia.org/wiki/File:20230216_Yonghou_Mausoleum_11.jpg",
+   "year": "2023",
+   "by": "Windmemories",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ },
  "Q11180187": {
   "id": "Q11180187",
   "name": "",
@@ -509,6 +559,177 @@
    "by": "Gary Lee Todd, Ph.D.",
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+ },
+ "Q956": {
+  "id": "Q956",
+  "name": "Beijing",
+  "chinese": "北京市",
+  "text": "Beijing, previously romanized as Peking, is the capital city of China. With more than 21.8 million residents, it is the world's most populous national capital city, as well as China's second-largest city by urban area, after Shanghai.",
+  "articles": [
+   {
+    "language": "English",
+    "url": "https://en.wikipedia.org/wiki/Beijing"
+   },
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+   }
+  ],
+  "photo": {
+   "file": "china-commons/Q956.jpg",
+   "width": 500,
+   "height": 333,
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+   "year": "2021",
+   "by": "N509FZ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ },
+ "Q1378964": {
+  "id": "Q1378964",
+  "name": "Xihuang Temple",
+  "chinese": "西黃寺",
+  "heritage": [
+   "Major Historical and Cultural Site Protected at the Municipal Level in Beijing"
+  ],
+  "text": "Tibetan Buddhist temple. The white pagoda was ordered in 1782 for the clothes of the sixth Panchen Lama.",
+  "articles": [
+   {
+    "language": "English",
+    "url": "https://en.wikipedia.org/wiki/Xihuang_Temple"
+   },
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E9%BB%83%E5%AF%BA"
+   }
+  ],
+  "photo": {
+   "file": "china-commons/Q1378964.jpg",
+   "width": 500,
+   "height": 333,
+   "page": "https://commons.wikimedia.org/wiki/File:West_Yellow_Temple_(20211213161315).jpg",
+   "year": "2021",
+   "by": "N509FZ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ },
+ "Q1208573": {
+  "id": "Q1208573",
+  "name": "Zhenjue Temple",
+  "chinese": "真觉寺",
+  "since": 1270,
+  "text": "Buddhist temple of the Ming dynasty. The building with the five pagodas dates from 1473. It is now a museum of stone carvings.",
+  "articles": [
+   {
+    "language": "English",
+    "url": "https://en.wikipedia.org/wiki/Zhenjue_Temple"
+   },
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E7%9C%9F%E8%A7%89%E5%AF%BA"
+   }
+  ],
+  "photo": {
+   "file": "china-commons/Q1208573.jpg",
+   "width": 400,
+   "height": 318,
+   "page": "https://commons.wikimedia.org/wiki/File:Zjs.jpg",
+   "year": "",
+   "by": "",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  }
+ },
+ "Q125445": {
+  "id": "Q125445",
+  "name": "Temple of Heaven",
+  "chinese": "天坛",
+  "heritage": [
+   "Major Historical and Cultural Site Protected at the National Level",
+   "World Heritage Site"
+  ],
+  "text": "The Temple of Heaven is a complex of imperial religious Confucian buildings situated in the southeastern part of central Beijing. The complex was visited by the Emperors of the Ming and then later restored by the Qing dynasties for annual ceremonies of prayer to Heaven for a good harvest and other seasonal rites.",
+  "articles": [
+   {
+    "language": "English",
+    "url": "https://en.wikipedia.org/wiki/Temple_of_Heaven"
+   },
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%9D%9B"
+   }
+  ],
+  "photo": {
+   "file": "china-commons/Q125445.jpg",
+   "width": 500,
+   "height": 333,
+   "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg",
+   "year": "2016",
+   "by": "Shujianyang",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ },
+ "Q718582": {
+  "id": "Q718582",
+  "name": "Guozijian",
+  "chinese": "北京国子监",
+  "since": 1306,
+  "heritage": [
+   "Major Historical and Cultural Site Protected at the National Level"
+  ],
+  "text": "Highest school of imperial China. The glazed arch dates from 1783.",
+  "articles": [
+   {
+    "language": "English",
+    "url": "https://en.wikipedia.org/wiki/Beijing_Guozijian"
+   },
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AD%90%E7%9B%91"
+   }
+  ],
+  "photo": {
+   "file": "china-commons/Q718582.jpg",
+   "width": 500,
+   "height": 281,
+   "page": "https://commons.wikimedia.org/wiki/File:Guozijian_building_1.jpg",
+   "year": "2009",
+   "by": "Peiyu Liu",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  }
+ },
+ "Q197703": {
+  "id": "Q197703",
+  "name": "Zhengyangmen",
+  "chinese": "正阳门",
+  "heritage": [
+   "Major Historical and Cultural Site Protected at the National Level"
+  ],
+  "text": "Southern gate of the inner city. The tower was damaged in 1900 and rebuilt from 1903. The walled court in front of it is gone since 1915.",
+  "articles": [
+   {
+    "language": "English",
+    "url": "https://en.wikipedia.org/wiki/Zhengyangmen"
+   },
+   {
+    "language": "Chinese",
+    "url": "https://zh.wikipedia.org/wiki/%E6%AD%A3%E9%98%B3%E9%97%A8"
+   }
+  ],
+  "photo": {
+   "file": "china-commons/Q197703.jpg",
+   "width": 500,
+   "height": 375,
+   "page": "https://commons.wikimedia.org/wiki/File:Tiananmen_Square3.jpg",
+   "year": "2005",
+   "by": "Eunice winG from Malaysia",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
   }
  },
  "Q225932": {
