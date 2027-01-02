@@ -566,7 +566,7 @@
    "how": "The city wall that the gate was part of"
   },
   "about": "The Binyang gate was built in 1371, straight east in the wall and level with the end of Snake Hill. On 5 September 1926 the regiment of Ye Ting attacked the town here, and 191 of its men died below the wall. The wall was taken down from 1927, of its gates only the Zhonghe gate was kept.",
-  "note": "The great east gate (Dadongmen) of Wuchang, at today's crossing of Wuluo Road and Zhongshan Road. The name is above the gate on BIB.GLAS.010678. BIB.GLAS.010679 perhaps shows the city side: the tower looks the same.",
+  "note": "The great east gate (Dadongmen) of Wuchang, at today's crossing of Wuluo Road and Zhongshan Road. The name is above the gate on BIB.GLAS.010678. BIB.GLAS.010679 very probably shows the city side: the tower has the same roofs, ridge ornaments and windows.",
   "point": [
    114.315,
    30.54
@@ -593,7 +593,7 @@
     "BIB.GLAS.010678",
     "BIB.FOT.006323"
    ],
-   "guess": [
+   "supported": [
     "BIB.GLAS.010679",
     "BIB.FOT.006329"
    ]

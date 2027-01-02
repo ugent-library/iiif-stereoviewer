@@ -212,7 +212,7 @@
     dwc:coordinateUncertaintyInMeters 1200.
 :place-binyang-gate-wuchang-wuhan a schema:Place;
     schema:name "Binyang gate, Wuchang (Wuhan)"@en;
-    schema:description "The great east gate (Dadongmen) of Wuchang, at today's crossing of Wuluo Road and Zhongshan Road. The name is above the gate on BIB.GLAS.010678. BIB.GLAS.010679 perhaps shows the city side: the tower looks the same."@en;
+    schema:description "The great east gate (Dadongmen) of Wuchang, at today's crossing of Wuluo Road and Zhongshan Road. The name is above the gate on BIB.GLAS.010678. BIB.GLAS.010679 very probably shows the city side: the tower has the same roofs, ridge ornaments and windows."@en;
     schema:geo :place-binyang-gate-wuchang-wuhan-point;
     rdfs:seeAlso <https://kknews.cc/history/8g8px2e.html>, <http://www.wikidata.org/entity/Q17028212>.
 :place-binyang-gate-wuchang-wuhan-point a schema:GeoCoordinates;
@@ -11268,7 +11268,7 @@
     dcterms:creator :reader;
     oa:hasTarget :photograph-BIB.FOT.006329;
     oa:hasBody :place-binyang-gate-wuchang-wuhan;
-    :certainty :guess.
+    :certainty :supported.
 :BIB.FOT.006329 a schema:VisualArtwork;
     schema:name "BIB.FOT.006329";
     schema:identifier "BIB.FOT.006329", "archive.ugent.be:EB319408-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794680";
@@ -11292,7 +11292,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290853050009161/canvas/13290879290009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006329-description-body-1.
 :BIB.FOT.006329-description-body-1 a oa:TextualBody;
-    rdf:value "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large advertisements hang on both sides of the gate. One shows a woman with long loose hair above a name in white: very probably princess Chujo, the trademark of the Japanese medicine Chujoto. The small texts and the other posters are not sharp enough to read."@en;
+    rdf:value "Gate in a city wall, with a tower with two roofs on top. Very probably the city side of the Binyang gate on BIB.GLAS.010678: the tower has the same roofs, ridge ornaments and windows, there is no name above the arch, and the battlements stand at the far side of the walkway. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large advertisements hang on both sides of the gate. One shows a woman with long loose hair above a name in white: very probably princess Chujo, the trademark of the Japanese medicine Chujoto. The small texts and the other posters are not sharp enough to read."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006329-text-1 a oa:Annotation;
@@ -21401,7 +21401,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292211660009161/canvas/13292211640009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010679-description-body-1.
 :BIB.GLAS.010679-description-body-1 a oa:TextualBody;
-    rdf:value "Gate in a city wall, with a tower with two roofs on top. The tower looks the same as that of the Binyang gate on BIB.GLAS.010678, so this is perhaps the city side of that gate. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large advertisements hang on both sides of the gate. One shows a woman with long loose hair above a name in white: very probably princess Chujo, the trademark of the Japanese medicine Chujoto. The small texts and the other posters are not sharp enough to read."@en;
+    rdf:value "Gate in a city wall, with a tower with two roofs on top. Very probably the city side of the Binyang gate on BIB.GLAS.010678: the tower has the same roofs, ridge ornaments and windows, there is no name above the arch, and the battlements stand at the far side of the walkway. Bearers come through the gate with loads on shoulder poles, the one in front perhaps with hides. Large advertisements hang on both sides of the gate. One shows a woman with long loose hair above a name in white: very probably princess Chujo, the trademark of the Japanese medicine Chujoto. The small texts and the other posters are not sharp enough to read."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010679-text-1 a oa:Annotation;
