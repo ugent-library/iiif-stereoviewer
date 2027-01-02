@@ -1,6 +1,6 @@
 # Souvenirs de Chine: open questions
 
-Questions about the stereo photographs of China by Adolphe and Philippe Spruyt, in the collection of Ghent University Library. Each name opens the photograph in the viewer. The Text button shows where a text is.
+Questions about the stereo photographs of China by Adolphe and Philippe Spruyt, in the collection of Ghent University Library. [People in the photographs](people.md) lists the names that are known. Each name opens the photograph in the viewer. The Text button shows where a text is.
 
 ## People
 
