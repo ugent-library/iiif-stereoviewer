@@ -64813,7 +64813,7 @@
      },
      "value": {
       "en": [
-       "Brick tower with two roofs on the heights near Kung. A person with a beard in a dark hat, a woman in a white hat, a child and a dark dog stand in the field, and another person behind them. Perhaps the family of Adolphe Spruyt, who lived in Kung from December 1905."
+       "Brick tower with two roofs on the heights near Kung. A person with a beard in a dark hat, a woman in a white hat, a child and a dark dog stand in the field, and another person behind them. The woman and the child are probably Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine, as on BIB.GLAS.010463. The family lived in Kung from December 1905."
       ]
      }
     }
@@ -69224,16 +69224,6 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291560180009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010448"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291809700009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -69286,151 +69276,6 @@
      "value": {
       "en": [
        "Stairs to a temple on the top of a steep hill. The plate is stained."
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291560180009161/manifest?iiifVersion=3",
-   "type": "Manifest",
-   "label": {
-    "none": [
-     "BIB.GLAS.010448"
-    ]
-   },
-   "summary": {
-    "en": [
-     "Extra glass plate"
-    ]
-   },
-   "thumbnail": [
-    {
-     "id": "china/BIB.GLAS.010448.jpg",
-     "type": "Image",
-     "format": "image/jpeg"
-    }
-   ],
-   "seeAlso": [
-    {
-     "id": "china-color/BIB.GLAS.010448.jpg",
-     "type": "Image",
-     "format": "image/jpeg",
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292613170009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010450"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291597490009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010451"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291990540009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010452"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292703090009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010453"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292051190009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010454"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290866950009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010441"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292541380009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010464"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291809700009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010601"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292875130009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010466"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    }
-   ],
-   "metadata": [
-    {
-     "label": {
-      "en": [
-       "Number on the plate"
-      ]
-     },
-     "value": {
-      "none": [
-       "92"
-      ]
-     }
-    },
-    {
-     "label": {
-      "en": [
-       "Description"
-      ]
-     },
-     "value": {
-      "en": [
-       "Steep cliff, perhaps with dwellings at its foot. The plate is badly stained."
       ]
      }
     }
@@ -69499,16 +69344,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010454"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291560180009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010448"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -69624,16 +69459,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010454"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291560180009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010448"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -69774,16 +69599,6 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291560180009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010448"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290514460009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -69919,16 +69734,6 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291560180009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010448"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290514460009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -70059,16 +69864,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010453"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291560180009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010448"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -70752,7 +70547,7 @@
      },
      "value": {
       "en": [
-       "A man with a beard leans against a stone tablet. A woman in a white hat and a girl are at a tiled gate in a brick wall, with a river valley behind it. Probably the same gate and the same people as on BIB.GLAS.010258."
+       "Philippe Spruyt leans against a stone tablet. Mania Spruyt, the wife of his brother Adolphe, in a white hat, and her daughter Nadine are at a tiled gate in a brick wall, with a river valley behind it. All three were recognized by the maintainer of this collection. Probably the same gate and the same people as on BIB.GLAS.010258."
       ]
      }
     }
@@ -70887,16 +70682,6 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291560180009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010448"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "metadata": [
@@ -70920,11 +70705,54 @@
      },
      "value": {
       "en": [
-       "Walled village in the distance, behind fields. The plate is badly stained."
+       "View from a height over fields to a town behind a wall with battlements. The tiled roofs fill one side, a long building with pillars stands apart, and hills of loess rise behind. Perhaps the old city of Kung: the plates before it in this series, BIB.GLAS.010258 (also no. 106) and BIB.GLAS.010463 (no. 107), were taken on the heights near that city. The plate is badly stained."
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292541380009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292541380009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Old city of Gongxian (Kung), Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "guess",
+       "summary": {
+        "en": [
+         "Very probably the \"Kung\" of the notes on the original plates: the old seat of the county of Gong, on the river Luo near the Song tombs, today the village of Laocheng. The city was often flooded, and the county government left it in 1928. The place on the map is approximate."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "http://www.tcmap.com.cn/henan/gongyi_zhanjiezhen_laochengcun.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The village of Laocheng, with its history (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        113.055,
+        34.791
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291401060009161/manifest?iiifVersion=3",
