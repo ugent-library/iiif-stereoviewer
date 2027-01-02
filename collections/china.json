@@ -165,6 +165,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -257,6 +264,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -321,6 +335,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -516,6 +537,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290997550009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -599,6 +627,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -701,6 +736,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -858,6 +900,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -1051,6 +1100,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -1163,6 +1219,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -1253,6 +1316,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -1458,6 +1528,13 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -1651,6 +1728,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -1983,6 +2067,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -2041,6 +2132,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -2300,6 +2398,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -2466,6 +2571,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -2520,6 +2632,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -2609,6 +2728,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -2726,6 +2852,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -2784,6 +2917,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -2887,6 +3027,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -3009,6 +3156,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -3134,6 +3288,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -3550,6 +3711,13 @@
        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -4456,6 +4624,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -4701,6 +4876,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -5645,6 +5827,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -5811,6 +6000,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -5942,6 +6138,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -6091,6 +6294,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -6251,6 +6461,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -6381,6 +6598,13 @@
        "licenseUrl": ""
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -6583,6 +6807,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -6815,6 +7046,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -6866,6 +7104,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -7092,6 +7337,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -7302,6 +7554,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -7619,6 +7878,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -7720,6 +7986,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -7827,6 +8100,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -7925,6 +8205,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -8043,6 +8330,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -8195,6 +8489,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -8293,6 +8594,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -8543,6 +8851,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -8663,6 +8978,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -8771,6 +9093,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -8941,6 +9270,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -9023,6 +9359,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -9071,6 +9414,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -9229,6 +9579,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -9415,6 +9772,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -9541,6 +9905,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -9714,6 +10085,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -9752,6 +10130,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -9919,6 +10304,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -10054,6 +10446,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -10216,6 +10615,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291540070009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -10312,6 +10718,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "navPlace": {
@@ -10472,6 +10885,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -10840,6 +11260,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -11006,6 +11433,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -11044,6 +11478,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -11122,6 +11563,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -11700,6 +12148,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -12161,6 +12616,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -12453,6 +12915,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -12605,6 +13074,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -12878,6 +13354,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -13137,6 +13620,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -13287,6 +13777,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -13575,6 +14072,13 @@
        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -14304,6 +14808,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -14660,6 +15171,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -14866,6 +15384,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -15013,6 +15538,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -15316,6 +15848,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -15536,6 +16075,13 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -15594,6 +16140,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -15878,6 +16431,13 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -16121,6 +16681,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -16479,6 +17046,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -16698,6 +17272,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -16802,6 +17383,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -17171,6 +17759,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -17335,6 +17930,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -17449,6 +18051,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -17984,6 +18593,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -18095,6 +18711,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -18518,6 +19141,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006730009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -18689,6 +19319,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -19054,6 +19691,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -19893,6 +20537,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -20427,6 +21078,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -20568,6 +21226,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -20650,6 +21315,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -20704,6 +21376,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -20846,6 +21525,13 @@
        "licenseUrl": ""
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -21105,6 +21791,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -21193,6 +21886,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -21327,6 +22027,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -21355,6 +22062,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -21500,6 +22214,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -21548,6 +22269,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -21627,6 +22355,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -21665,6 +22400,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -21754,6 +22496,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -21877,6 +22626,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -22051,6 +22807,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -22079,6 +22842,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -22176,6 +22946,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -22227,6 +23004,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -22344,6 +23128,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -22428,6 +23219,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -22523,6 +23321,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -22629,6 +23434,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -22673,6 +23485,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -22739,6 +23558,13 @@
        "licenseUrl": ""
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -22816,6 +23642,13 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -22854,6 +23687,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -23066,6 +23906,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -23156,6 +24003,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -23240,6 +24094,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -23346,6 +24207,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -23499,6 +24367,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -23543,6 +24418,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -23651,6 +24533,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -23726,6 +24615,13 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -23764,6 +24660,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -23804,6 +24707,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -23832,6 +24742,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -23887,6 +24804,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -24109,6 +25033,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -24163,6 +25094,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -24350,6 +25288,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -24398,6 +25343,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "navPlace": {
@@ -24563,6 +25515,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -24675,6 +25634,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -25076,6 +26042,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -25170,6 +26143,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -25315,6 +26295,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -25373,6 +26360,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -25454,6 +26448,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -25520,6 +26521,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -25589,6 +26597,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -25828,6 +26843,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -26863,6 +27885,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -27244,6 +28273,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -27559,6 +28595,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -27636,6 +28679,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -27725,6 +28775,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -27869,6 +28926,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -28117,6 +29181,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -28374,6 +29445,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -28481,6 +29559,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -28832,6 +29917,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -28952,6 +30044,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -29057,6 +30156,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -29115,6 +30221,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -29401,6 +30514,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -29539,6 +30659,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -29567,6 +30694,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "navPlace": {
@@ -29724,6 +30858,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "navPlace": {
@@ -30027,6 +31168,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293321660009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -30182,6 +31330,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -30378,6 +31533,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -30552,6 +31714,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293388350009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -30697,6 +31866,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -30871,6 +32047,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "navPlace": {
@@ -31164,6 +32347,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -31339,6 +32529,13 @@
        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -31571,6 +32768,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -32033,6 +33237,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -32300,6 +33511,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -32345,6 +33563,13 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -32373,6 +33598,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -32599,6 +33831,13 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -32684,6 +33923,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -32732,6 +33978,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -32892,6 +34145,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -33013,6 +34273,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -33142,6 +34409,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -33556,6 +34830,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -33610,6 +34891,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -33699,6 +34987,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -33841,6 +35136,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -34292,6 +35594,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -34370,6 +35679,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -34515,6 +35831,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -34626,6 +35949,13 @@
        "licenseUrl": ""
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -34753,6 +36083,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -34904,6 +36241,13 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -34979,6 +36323,13 @@
        "licenseUrl": ""
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -35087,6 +36438,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -35432,6 +36790,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -35536,6 +36901,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "navPlace": {
@@ -36128,6 +37500,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -36415,6 +37794,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -36453,6 +37839,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -36512,6 +37905,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -36808,6 +38208,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292630470009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -36989,6 +38396,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -37077,6 +38491,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -37252,6 +38673,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -37629,6 +39057,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -37922,6 +39357,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292617830009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -37997,6 +39439,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -38235,6 +39684,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -38615,6 +40071,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -38746,6 +40209,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -38787,6 +40257,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -39090,6 +40567,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -39156,6 +40640,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -39236,6 +40727,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -39277,6 +40775,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -39356,6 +40861,13 @@
        "licenseUrl": ""
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -39567,6 +41079,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -39935,6 +41454,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -40146,6 +41670,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -40485,6 +42016,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -40771,6 +42309,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -40965,6 +42510,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -41240,6 +42792,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -41362,6 +42921,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -41403,6 +42969,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -41734,6 +43307,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -42049,6 +43629,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -42210,6 +43797,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -42294,6 +43888,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -42548,6 +44149,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -42861,6 +44469,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -42975,6 +44590,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -43665,6 +45287,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -43785,6 +45414,13 @@
        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -44032,6 +45668,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -44140,6 +45783,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -44194,6 +45844,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -44633,6 +46290,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -44815,6 +46479,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -45047,6 +46718,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -45091,6 +46769,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -45602,6 +47287,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -45941,6 +47633,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -46111,6 +47810,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -46149,6 +47855,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -46195,6 +47908,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -46272,6 +47992,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -46347,6 +48074,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -46407,6 +48141,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -46462,6 +48203,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -46490,6 +48238,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -46529,6 +48284,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -46609,6 +48371,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -46657,6 +48426,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -46716,6 +48492,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -46795,6 +48578,13 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -46833,6 +48623,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -46882,6 +48679,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -47030,6 +48834,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -47114,6 +48925,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -47220,6 +49038,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -47249,6 +49074,13 @@
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -47277,6 +49109,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -47336,6 +49175,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -47405,6 +49251,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -47531,6 +49384,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -47600,6 +49460,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -47659,6 +49526,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -47707,6 +49581,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -47903,6 +49784,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -48334,6 +50222,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -48459,6 +50352,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -50859,6 +52757,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -51306,6 +53209,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -51486,6 +53394,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -51597,6 +53510,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -51755,6 +53673,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -51943,6 +53868,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -52156,6 +54088,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -52463,6 +54402,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -52585,6 +54531,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -52758,6 +54711,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -53083,6 +55043,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -53279,6 +55246,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -53647,6 +55621,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -53911,6 +55892,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -54610,6 +56598,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -55022,6 +57017,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -55126,6 +57128,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -55182,6 +57191,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -55267,6 +57283,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -55318,6 +57341,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -55376,6 +57406,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -55449,6 +57486,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -55795,6 +57839,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -55902,6 +57953,13 @@
        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -56176,6 +58234,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -56334,6 +58399,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -56385,6 +58457,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -56468,6 +58547,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -56803,6 +58889,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -57406,6 +59499,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -59490,6 +61590,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -60345,6 +62452,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -60428,6 +62542,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -61383,6 +63504,13 @@
        "licenseUrl": ""
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -63290,6 +65418,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -63438,6 +65573,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -63589,6 +65731,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -63801,6 +65950,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -64308,6 +66464,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -64609,6 +66772,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -64761,6 +66931,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -64926,6 +67103,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -65042,6 +67226,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -65372,6 +67563,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -65595,6 +67791,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -65869,6 +68072,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -66167,6 +68377,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -66686,6 +68903,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -66781,6 +69005,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -66866,6 +69097,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -66931,6 +69169,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -66992,6 +69237,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -67123,6 +69375,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -67408,6 +69667,13 @@
        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -67811,6 +70077,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -68212,6 +70485,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -68600,6 +70880,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -68966,6 +71253,13 @@
        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -69376,6 +71670,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -69742,6 +72043,13 @@
        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -70165,6 +72473,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -70250,6 +72565,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -70291,6 +72613,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -70344,6 +72673,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -70449,6 +72785,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -70500,6 +72843,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -70819,6 +73169,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -70975,6 +73332,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -71595,6 +73959,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -71698,6 +74069,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -71932,6 +74310,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -72005,6 +74390,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -72066,6 +74458,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -72224,6 +74623,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -72315,6 +74721,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -72443,6 +74856,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -72714,6 +75134,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -72875,6 +75302,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -73268,6 +75702,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -73409,6 +75850,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -73455,6 +75901,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -73591,6 +76042,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -73777,6 +76233,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -73971,6 +76434,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -74483,6 +76953,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -74578,6 +77055,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -74780,6 +77262,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -74955,6 +77442,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -75176,6 +77668,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -75393,6 +77892,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -75518,6 +78022,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -75614,6 +78123,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -75782,6 +78296,13 @@
        "licenseUrl": ""
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -75971,6 +78492,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -76193,6 +78719,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -76303,6 +78834,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -76382,6 +78918,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -76566,6 +79109,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -76697,6 +79247,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -76790,6 +79345,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -76903,6 +79463,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -76996,6 +79561,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -77240,6 +79810,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -77331,6 +79906,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -77495,6 +80075,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -77567,6 +80152,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -77761,6 +80351,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -77915,6 +80510,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -78127,6 +80727,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -78438,6 +81043,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -78833,6 +81445,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -78916,6 +81533,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -79001,6 +81623,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -79098,6 +81725,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -79136,6 +81770,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -79336,6 +81977,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -79936,6 +82584,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -80470,6 +83125,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -80695,6 +83357,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -80995,6 +83664,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -81225,6 +83899,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -81388,6 +84069,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -81511,6 +84199,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -81567,6 +84260,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -81636,6 +84336,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -81902,6 +84609,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -82046,6 +84760,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -82250,6 +84971,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -82485,6 +85213,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -82640,6 +85375,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -82792,6 +85532,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -82942,6 +85689,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -83085,6 +85839,13 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
    ]
   },
   {
@@ -83140,6 +85901,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -83282,6 +86048,13 @@
        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -83497,6 +86270,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -83701,6 +86481,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -83847,6 +86634,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -83950,6 +86742,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -84018,6 +86817,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -84084,6 +86890,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -84411,6 +87224,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -84597,6 +87415,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -84707,6 +87530,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -84820,6 +87648,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -84903,6 +87736,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ]
   },
@@ -85240,6 +88078,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -85303,6 +88146,11 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    },
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -85432,6 +88280,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -85473,6 +88328,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -85623,6 +88485,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -85761,6 +88630,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -85862,6 +88738,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -85980,6 +88863,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -86140,6 +89030,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -86327,6 +89224,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -86445,6 +89349,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -86496,6 +89407,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -86725,6 +89643,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -86827,6 +89752,13 @@
        "licenseUrl": ""
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -87173,6 +90105,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -87275,6 +90214,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -87952,6 +90898,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -88064,6 +91017,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -88206,6 +91166,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -88330,6 +91297,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -88416,6 +91390,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -88663,6 +91644,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -88714,6 +91702,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -89031,6 +92026,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -89108,6 +92110,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -89228,6 +92237,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -89331,6 +92347,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -89422,6 +92445,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -89517,6 +92547,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -89603,6 +92640,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -89883,6 +92927,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -89991,6 +93042,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -90253,6 +93311,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -90524,6 +93589,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -90753,6 +93825,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -90934,6 +94013,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -91090,6 +94176,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -91417,6 +94510,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -91649,6 +94749,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -91790,6 +94897,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -92128,6 +95242,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -92511,6 +95632,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -92789,6 +95917,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -92890,6 +96025,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -93048,6 +96190,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -93124,6 +96273,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -93346,6 +96502,13 @@
        "licenseUrl": ""
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -93613,6 +96776,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -93799,6 +96969,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -94576,6 +97753,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -94714,6 +97898,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -94902,6 +98093,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -95068,6 +98266,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -95119,6 +98324,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -95232,6 +98444,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -95462,6 +98681,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -95523,6 +98749,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -95669,6 +98902,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -95908,6 +99148,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -96221,6 +99468,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -96320,6 +99574,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -96721,6 +99982,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -96872,6 +100140,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -97037,6 +100312,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -97090,6 +100372,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -97141,6 +100430,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -97226,6 +100522,13 @@
        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -97333,6 +100636,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -97413,6 +100723,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -97484,6 +100801,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -97613,6 +100937,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -97939,6 +101270,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -98212,6 +101550,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -98335,6 +101680,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -98386,6 +101738,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -98657,6 +102016,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -99058,6 +102424,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -99109,6 +102482,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -99461,6 +102841,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -99522,6 +102909,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -99768,6 +103162,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -99841,6 +103242,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -99978,6 +103386,13 @@
        "licenseUrl": ""
       }
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -100133,6 +103548,13 @@
      }
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -100213,6 +103635,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -100274,6 +103703,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -100448,6 +103884,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -100659,6 +104102,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -100825,6 +104275,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -100908,6 +104365,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -100959,6 +104423,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -101024,6 +104495,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -101077,6 +104555,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -101128,6 +104613,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -101203,6 +104695,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -101266,6 +104765,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -101317,6 +104823,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -101467,6 +104980,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -101528,6 +105048,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -101852,6 +105379,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -102518,6 +106052,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -102839,6 +106380,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -102890,6 +106438,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -102982,6 +106537,13 @@
        }
       ]
      }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -103142,6 +106704,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -103193,6 +106762,13 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -104066,6 +107642,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -104107,6 +107690,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [
@@ -104330,6 +107920,13 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     }
    ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
    "metadata": [
     {
      "label": {
@@ -104441,6 +108038,13 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
    "metadata": [

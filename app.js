@@ -866,15 +866,17 @@ const FACETS = {
   kind: { all: 'All kinds', values: item => item.kind ? [item.kind] : [] },
   subject: { all: 'All subjects', values: item => item.subjects.map(s => s.name) },
   where: { all: 'All places', values: item => item.place ? [item.place.name] : [] },
+  people: { all: 'With or without people', values: item => collection.peopled ? [item.people ? 'People close by' : 'Nobody close by'] : [] },
   has: { all: 'All details', values: item => Object.keys(DETAILS).filter(name => DETAILS[name](item)) },
 };
 
 function fillFacets() {
+  collection.peopled = collection.items.some(i => i.people);
   for (const item of collection.items) item.facets = Object.fromEntries(Object.keys(FACETS).map(id => [id, new Set(FACETS[id].values(item))]));
   const found = id => [...new Set(collection.items.flatMap(i => [...i.facets[id]]))];
   const kinds = found('kind'), { items } = collection;
   const details = Object.keys(DETAILS).filter(name => found('has').includes(name) && (name !== 'Without description' || items.some(hasDescription)) && (name !== 'Not on the map' || items.some(isDrawn)));
-  const names = { kind: kinds.length > 1 && kinds.length <= 12 ? kinds : [], subject: found('subject').sort((a, b) => a.localeCompare(b)), has: details };
+  const names = { people: found('people').sort().reverse(), kind: kinds.length > 1 && kinds.length <= 12 ? kinds : [], subject: found('subject').sort((a, b) => a.localeCompare(b)), has: details };
   for (const [id, values] of Object.entries(names)) $(id).replaceChildren(...values.map(v => new Option(v, v)));
   $('where').replaceChildren();
   const spots = new Map(items.filter(i => i.place).map(i => [i.place.name, i.place]));

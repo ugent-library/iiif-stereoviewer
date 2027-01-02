@@ -34,7 +34,7 @@
   #facets { flex: 0 0 100%; min-width: 0; display: flex; flex-wrap: wrap; gap: 8px; }
   #facets[hidden] { display: none; }
   #facets .facet { flex-basis: calc(50% - 4px); text-overflow: ellipsis; }
-  #facets #order { flex-basis: 100%; }
+  #facets :is(#people, #order) { flex-basis: 100%; }
   #items .heading { grid-column: 1 / -1; margin: 12px 4px 0; padding-top: 12px; border-top: 1px solid #54483d; font-size: .875rem; }
   #found { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px; padding: 4px 12px 4px 16px; }
   #count { margin: 0; color: var(--dim); font-size: .875rem; }
@@ -269,6 +269,7 @@
       <select id="subject" class="facet" aria-label="Subject"></select>
       <select id="where" class="facet" aria-label="Place"></select>
       <select id="has" class="facet" aria-label="Details"></select>
+      <select id="people" class="facet" aria-label="People"></select>
       <select id="order" aria-label="Order" hidden>
         <option value="name">By catalogue name</option>
         <option value="number">By plate number</option>

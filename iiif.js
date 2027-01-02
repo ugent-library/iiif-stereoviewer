@@ -7,6 +7,7 @@
   const SIMILAR = 'https://github.com/ugent-library/iiif-stereoviewer#similar';
   const SUBJECT = 'https://github.com/ugent-library/iiif-stereoviewer#subject';
   const REVERSED = 'https://github.com/ugent-library/iiif-stereoviewer#reversed';
+  const PEOPLE = 'https://github.com/ugent-library/iiif-stereoviewer#people';
   const TWIN = 'https://github.com/ugent-library/iiif-stereoviewer#twin';
   const MAP = 'https://github.com/ugent-library/iiif-stereoviewer#map';
   const CLOSED = 'https://github.com/ugent-library/iiif-stereoviewer#closed';
@@ -128,6 +129,7 @@
         place: parsePlace(i.navPlace, url),
         color: list(i.seeAlso).filter(s => s.profile === COLOR_LAYER).map(s => webLink(new URL(idOf(s), url).href))[0] || null,
         reversed: list(i.service).some(s => s.profile === REVERSED),
+        people: list(i.service).some(s => s.profile === PEOPLE),
         twins: list(i.seeAlso).filter(s => s.profile === TWIN).map(idOf),
         similar: list(i.seeAlso).filter(s => s.profile === SIMILAR).map(idOf),
         subjects: list(i.seeAlso).filter(s => s.profile === SUBJECT).map(s => ({ name: text(s.label).trim(), probably: !!s.probably, infobox: parseInfobox(s.infobox, url) })),

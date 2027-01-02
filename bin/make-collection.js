@@ -30,6 +30,7 @@ Optional files next to the collection add to the images:
   <collection>-similar.json  similar scenes per image, written by make-similar
   <collection>-related.json  lists of images that belong together, added by hand
   <collection>-twins.json    lists of images that are prints of the same photograph
+  <collection>-people.txt    photographs with people close to the camera, an image of each
   <collection>-reversed.txt  images to show the other way round: plates that must not be
                              mirrored, and cards that must. Remove their thumbnails
                              after a change
@@ -118,6 +119,8 @@ async function main() {
   };
   const twins = groups('-twins.json'), related = groups('-related.json');
 
+  const people = new Set(readOptional(beside('-people.txt'), s => s.split('\n').filter(Boolean), []).flatMap(image => [image, ...twins.get(image) || []]));
+
   // A subject is on all prints of a photograph.
   const subjects = new Map();
   for (const { name: title, wikidata, images, probably = [], links } of readOptional(beside('-subjects.json'), JSON.parse, [])) {
@@ -160,7 +163,8 @@ async function main() {
       }))];
     }
     if (subjects.has(label)) item.seeAlso = [...item.seeAlso || [], ...subjects.get(label)];
-    if (reversed.has(label)) item.service = [{ id: 'https://github.com/ugent-library/iiif-stereoviewer', type: 'Service', profile: 'https://github.com/ugent-library/iiif-stereoviewer#reversed' }];
+    const marks = [...reversed.has(label) ? ['reversed'] : [], ...people.has(label) ? ['people'] : []];
+    if (marks.length) item.service = marks.map(mark => ({ id: 'https://github.com/ugent-library/iiif-stereoviewer', type: 'Service', profile: `https://github.com/ugent-library/iiif-stereoviewer#${mark}` }));
     const metadata = makeMetadata(numbers.get(label), [label, ...same].flatMap(name => captions.get(name) || []), texts[label]);
     if (metadata.length) item.metadata = metadata;
     if (texts[label] && texts[label].texts) item.annotations = makeAnnotations(id, texts[label].texts);
