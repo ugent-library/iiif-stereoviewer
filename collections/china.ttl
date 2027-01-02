@@ -8634,7 +8634,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291220500009161/canvas/13291202430009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006251-description-body-1.
 :BIB.FOT.006251-description-body-1 a oa:TextualBody;
-    rdf:value "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right."@en;
+    rdf:value "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right. Perhaps the east gate of Luoyang: the plates with the neighboring numbers were taken near that city."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006251-text-1 a oa:Annotation;
@@ -29703,7 +29703,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292215420009161/canvas/13292226220009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010919-description-body-1.
 :BIB.GLAS.010919-description-body-1 a oa:TextualBody;
-    rdf:value "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right."@en;
+    rdf:value "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right. Perhaps the east gate of Luoyang: the plates with the neighboring numbers were taken near that city."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010919-text-1 a oa:Annotation;
