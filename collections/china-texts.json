@@ -3071,12 +3071,12 @@
   "description": "European bungalows with verandas on bare hills with pale rocks, and straw huts in the valley. Perhaps the summer resort on Mount Jigong."
  },
  "BIB.GLAS.010009": {
-  "description": "Two men at a table in a glazed veranda in Beijing. The note names them: De Vos and Vanderstichele, at the home of Bourdeau. The man at the left, in the white suit, is probably De Vos, who is named first. The maintainer of this collection recognizes him on photographs of Hankou, such as BIB.GLAS.010827. On the blackboard are Chinese words, perhaps from a lesson. The book A Belgian Passage to China (2020, p. 252) also names this photograph.",
+  "description": "Two men at a table in a glazed veranda in Beijing. The note names them: De Vos and Vanderstichele, at the home of Bourdeau. The man at the left, in the white suit, is probably De Vos, who is named first. The maintainer of this collection recognizes him on photographs of Hankou, such as BIB.GLAS.010827. A bottle, probably of beer, and a glass with foam stand on the table. On the blackboard are Chinese words, perhaps from a lesson. The book A Belgian Passage to China (2020, p. 252) also names this photograph.",
   "texts": [
    {
     "place": "Blackboard (uncertain, partly hidden)",
-    "text": "…親…母 咱同塊… 別越…",
-    "meaning": "Chalk words, among them \"relative\", \"mother\", \"we\" and \"do not\"",
+    "text": "…親父母 喒同塊… 別越口… 阿…",
+    "meaning": "Chalk words in four columns, from right to left, among them \"parents\", \"we together\" and \"do not cross\"",
     "region": [
      17.5,
      25.3,
@@ -3581,7 +3581,7 @@
   ]
  },
  "BIB.GLAS.010121": {
-  "description": "Person in white with a beard in a small sailing boat on the river."
+  "description": "Man in a white suit with a mustache and a short beard in a small sailing boat on the river. Perhaps De Vos, the man at the left on BIB.GLAS.010009, by a likeness seen by the maintainer of this collection."
  },
  "BIB.GLAS.010122": {
   "description": "Lighter on the river bank with stacks of round bean cakes, the rest of soybeans after the oil is pressed out, used as fertilizer and fodder."

@@ -15378,7 +15378,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/canvas/13293159530009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293159620009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Handgeschreven notitie op afbeelding : \"M. De Vos et Vanderstichele chez Mr. Bourdeau à Peking\"."@nl, "Doos voor herverpakking: doos A"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
-    dcterms:relation :BIB.GLAS.010827.
+    dcterms:relation :BIB.GLAS.010827, :BIB.GLAS.010121.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/canvas/13293159530009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6996;
     schema:height 2733;
@@ -15404,7 +15404,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/canvas/13293159530009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010009-description-body-1.
 :BIB.GLAS.010009-description-body-1 a oa:TextualBody;
-    rdf:value "Two men at a table in a glazed veranda in Beijing. The note names them: De Vos and Vanderstichele, at the home of Bourdeau. The man at the left, in the white suit, is probably De Vos, who is named first. The maintainer of this collection recognizes him on photographs of Hankou, such as BIB.GLAS.010827. On the blackboard are Chinese words, perhaps from a lesson. The book A Belgian Passage to China (2020, p. 252) also names this photograph."@en;
+    rdf:value "Two men at a table in a glazed veranda in Beijing. The note names them: De Vos and Vanderstichele, at the home of Bourdeau. The man at the left, in the white suit, is probably De Vos, who is named first. The maintainer of this collection recognizes him on photographs of Hankou, such as BIB.GLAS.010827. A bottle, probably of beer, and a glass with foam stand on the table. On the blackboard are Chinese words, perhaps from a lesson. The book A Belgian Passage to China (2020, p. 252) also names this photograph."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010009-text-1 a oa:Annotation;
@@ -15414,11 +15414,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/canvas/13293159530009161?iiifVersion=3#xywh=1224,691,895,517>;
     oa:hasBody :BIB.GLAS.010009-text-1-body-1, :BIB.GLAS.010009-text-1-body-2.
 :BIB.GLAS.010009-text-1-body-1 a oa:TextualBody;
-    rdf:value "…親…母 咱同塊… 別越…"@zh-hant;
+    rdf:value "…親父母 喒同塊… 別越口… 阿…"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.GLAS.010009-text-1-body-2 a oa:TextualBody;
-    rdf:value "Chalk words, among them \"relative\", \"mother\", \"we\" and \"do not\""@en;
+    rdf:value "Chalk words in four columns, from right to left, among them \"parents\", \"we together\" and \"do not cross\""@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/canvas/13293159530009161?iiifVersion=3#xywh=1224,691,895,517> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/canvas/13293159530009161?iiifVersion=3>.
@@ -16699,7 +16699,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292755870009161/canvas/13292755840009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292755870009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Handgeschreven notitie op afbeelding : \"canotage à la voile à Hankow\"."@nl, "Doos voor herverpakking: doos B"@nl, "Versie 1 (wellicht gebruikt voor afdrukken van volgende versies)"@nl;
-    dcterms:relation :BIB.FOT.006130, :BIB.GLAS.010712, :BIB.FOT.006139, :BIB.FOT.006138, :BIB.GLAS.010800, :BIB.FOT.006135.
+    dcterms:relation :BIB.GLAS.010009, :BIB.GLAS.010827, :BIB.FOT.006130, :BIB.GLAS.010712, :BIB.FOT.006139, :BIB.FOT.006138, :BIB.GLAS.010800, :BIB.FOT.006135.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292755870009161/canvas/13292755840009161?iiifVersion=3> a schema:ImageObject;
     schema:width 7028;
     schema:height 2792;
@@ -16725,7 +16725,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292755870009161/canvas/13292755840009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010121-description-body-1.
 :BIB.GLAS.010121-description-body-1 a oa:TextualBody;
-    rdf:value "Person in white with a beard in a small sailing boat on the river."@en;
+    rdf:value "Man in a white suit with a mustache and a short beard in a small sailing boat on the river. Perhaps De Vos, the man at the left on BIB.GLAS.010009, by a likeness seen by the maintainer of this collection."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010122 a schema:Photograph;
@@ -28129,7 +28129,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291502030009161/canvas/13291519390009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291502030009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010009, :BIB.FOT.006047, :BIB.GLAS.010596.
+    dcterms:relation :BIB.GLAS.010009, :BIB.GLAS.010121, :BIB.FOT.006047, :BIB.GLAS.010596.
 :BIB.GLAS.010827-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 344.

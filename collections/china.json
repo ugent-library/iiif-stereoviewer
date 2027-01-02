@@ -51171,6 +51171,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292755870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010121"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -51209,7 +51219,7 @@
      },
      "value": {
       "en": [
-       "Two men at a table in a glazed veranda in Beijing. The note names them: De Vos and Vanderstichele, at the home of Bourdeau. The man at the left, in the white suit, is probably De Vos, who is named first. The maintainer of this collection recognizes him on photographs of Hankou, such as BIB.GLAS.010827. On the blackboard are Chinese words, perhaps from a lesson. The book A Belgian Passage to China (2020, p. 252) also names this photograph."
+       "Two men at a table in a glazed veranda in Beijing. The note names them: De Vos and Vanderstichele, at the home of Bourdeau. The man at the left, in the white suit, is probably De Vos, who is named first. The maintainer of this collection recognizes him on photographs of Hankou, such as BIB.GLAS.010827. A bottle, probably of beer, and a glass with foam stand on the table. On the blackboard are Chinese words, perhaps from a lesson. The book A Belgian Passage to China (2020, p. 252) also names this photograph."
       ]
      }
     }
@@ -51232,13 +51242,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "…親…母 咱同塊… 別越…",
+         "value": "…親父母 喒同塊… 別越口… 阿…",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Chalk words, among them \"relative\", \"mother\", \"we\" and \"do not\"",
+         "value": "Chalk words in four columns, from right to left, among them \"parents\", \"we together\" and \"do not cross\"",
          "language": "en"
         }
        ],
@@ -54480,6 +54490,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293159620009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010009"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291502030009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010827"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293212980009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -54571,7 +54601,7 @@
      },
      "value": {
       "en": [
-       "Person in white with a beard in a small sailing boat on the river."
+       "Man in a white suit with a mustache and a short beard in a small sailing boat on the river. Perhaps De Vos, the man at the left on BIB.GLAS.010009, by a likeness seen by the maintainer of this collection."
       ]
      }
     }
@@ -99733,6 +99763,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010009"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292755870009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010121"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
