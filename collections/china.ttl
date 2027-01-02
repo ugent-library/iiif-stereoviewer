@@ -10278,7 +10278,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290903250009161/canvas/13290916130009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006297-description-body-1.
 :BIB.FOT.006297-description-body-1 a oa:TextualBody;
-    rdf:value "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680. Perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which a book names so. On both the strap of a bag runs over the same shoulder, a white handkerchief is in the same breast pocket, and the person wears knee breeches with long stockings."@en;
+    rdf:value "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680. This is Philippe Spruyt, recognized by the maintainer of this collection. A book names him on BIB.FOT.006289 too. On both photographs the strap of a bag runs over the same shoulder, a white handkerchief is in the same breast pocket, and the person wears knee breeches with long stockings."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006298 a schema:Photograph;
@@ -19953,7 +19953,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291349970009161/canvas/13291349930009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010258-description-body-1.
 :BIB.GLAS.010258-description-body-1 a oa:TextualBody;
-    rdf:value "Brick tower with two roofs on the heights near Kung. A person with a beard in a dark hat, a woman in a white hat, a child and a dark dog stand in the field, and another person behind them. The woman and the child are probably Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine, as on BIB.GLAS.010463. The family lived in Kung from December 1905."@en;
+    rdf:value "Brick tower with two roofs on the heights near Kung. Adolphe Spruyt, with a beard and a dark hat, his wife Mania, in a white hat, their daughter Nadine and a dark dog stand in the field, and another person behind them. The three were recognized by the maintainer of this collection. On BIB.GLAS.010463 Mania and Nadine are with Philippe Spruyt, so perhaps the brothers took turns with the camera. The family lived in Kung from December 1905."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010259 a schema:Photograph;
@@ -21786,7 +21786,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292445020009161/canvas/13292444920009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010457-description-body-1.
 :BIB.GLAS.010457-description-body-1 a oa:TextualBody;
-    rdf:value "A man with a beard, a woman and a girl lean on the railing of a veranda with a straw roof. A bird cage hangs behind them. The same house as on BIB.GLAS.010456."@en;
+    rdf:value "Mania Spruyt, the wife of Adolphe Spruyt, their daughter Nadine and a man with a beard lean on the railing of a veranda with a straw roof. Mania and Nadine were recognized by the maintainer of this collection, the man is perhaps Philippe Spruyt. A bird cage hangs behind them. The same house as on BIB.GLAS.010456."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010458 a schema:Photograph;
@@ -21963,7 +21963,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291260390009161/canvas/13291260320009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010463-description-body-1.
 :BIB.GLAS.010463-description-body-1 a oa:TextualBody;
-    rdf:value "Philippe Spruyt leans against a stone tablet. Mania Spruyt, the wife of his brother Adolphe, in a white hat, and her daughter Nadine are at a tiled gate in a brick wall, with a river valley behind it. All three were recognized by the maintainer of this collection. Probably the same gate and the same people as on BIB.GLAS.010258."@en;
+    rdf:value "Philippe Spruyt leans against a stone tablet. Mania Spruyt, the wife of his brother Adolphe, in a white hat, and her daughter Nadine are at a tiled gate in a brick wall, with a river valley behind it. All three were recognized by the maintainer of this collection. Probably the same gate as on BIB.GLAS.010258, where Mania and Nadine are with Adolphe. Perhaps the brothers took turns with the camera."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010464 a schema:Photograph;
@@ -22195,7 +22195,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684840009161/canvas/13291684780009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010514-description-body-1.
 :BIB.GLAS.010514-description-body-1 a oa:TextualBody;
-    rdf:value "Picnic on the slope of a mound: two men with beards, one in a cap and one in a hat, a woman in a fur jacket and a girl in a dark coat, with a black dog. Saddled horses and people who look after them are behind, and other mounds stand on the plain. The catalogue names the men, as probable, Adolphe and Philippe Spruyt. The woman and the girl are probably Mania Spruyt, the wife of Adolphe, and their daughter Nadine: the next plate, a plate of BIB.FOT.006270, shows the same company."@en;
+    rdf:value "Picnic on the slope of a mound: two men with beards, one in a cap and one in a hat, a woman in a fur jacket and a girl in a dark coat, with a black dog. Saddled horses and people who look after them are behind, and other mounds stand on the plain. The whole family Spruyt is together here: the brothers Adolphe and Philippe, Mania, the wife of Adolphe, and their daughter Nadine, recognized by the maintainer of this collection. The next plate, a plate of BIB.FOT.006270, shows the same company."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010516 a schema:Photograph;
@@ -24432,7 +24432,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291751240009161/canvas/13291751170009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010626-description-body-1.
 :BIB.GLAS.010626-description-body-1 a oa:TextualBody;
-    rdf:value "A woman in a suit with dark trim and a man with a beard and a watch chain on a bench, between palms in wooden tubs. A table with a white cloth stands at the left. The woman is perhaps Mania Spruyt, by her likeness to BIB.GLAS.010701."@en;
+    rdf:value "Adolphe Spruyt, with a beard and a watch chain, and a woman in a suit with dark trim on a bench, between palms in wooden tubs. A table with a white cloth stands at the left. Adolphe was recognized by the maintainer of this collection. The woman is perhaps his wife Mania, by her likeness to BIB.GLAS.010701."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010627 a schema:Photograph;
@@ -27011,7 +27011,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292740890009161/canvas/13292740800009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010683-description-body-1.
 :BIB.GLAS.010683-description-body-1 a oa:TextualBody;
-    rdf:value "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680. Perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which a book names so. On both the strap of a bag runs over the same shoulder, a white handkerchief is in the same breast pocket, and the person wears knee breeches with long stockings."@en;
+    rdf:value "Person with a full beard, a sun helmet, knee breeches and white shoes in the gate of a battlemented stone wall, probably of a fort in the mountains. The place is unknown, perhaps near Lijiazhai: the station there is on BIB.GLAS.010680. This is Philippe Spruyt, recognized by the maintainer of this collection. A book names him on BIB.FOT.006289 too. On both photographs the strap of a bag runs over the same shoulder, a white handkerchief is in the same breast pocket, and the person wears knee breeches with long stockings."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010684 a schema:VisualArtwork;
