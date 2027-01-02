@@ -28622,7 +28622,38 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291903160009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291903160009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple hall, perhaps at Longmen, near Luoyang"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "guess",
+       "summary": {
+        "en": [
+         "Perhaps the inside of Xiangshan temple, or of another temple near Luoyang. The number of the plate lies between those of the view of this temple and of the caves of Longmen."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.4739,
+        34.5558
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292321890009161/manifest?iiifVersion=3",
@@ -34385,7 +34416,95 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301010009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301010009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Tombs of the Northern Song emperors, Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/130863194_609752",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Statues at one of the tombs today (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Song tombs on Wikipedia (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.theworldofchinese.com/2021/09/rediscovering-henans-forgotten-imperial-tombs",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Rediscovering Henan's forgotten imperial tombs"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.92,
+        34.66
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290934260009161/manifest?iiifVersion=3",
@@ -61487,7 +61606,61 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292361120009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292361120009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Houses of Kuling, Lushan mountains"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "within": 150,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "The place of the camera, southwest of the houses, looking northeast. Found by comparing the skyline with height data. The two photographs were taken about 200 m apart."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://registry.opendata.aws/copernicus-dem/",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Height data: Copernicus DEM, 30 m"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://en.wikipedia.org/wiki/Guling,_Jiangxi",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Kuling on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        115.972,
+        29.5587
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800690009161/manifest?iiifVersion=3",
@@ -61590,7 +61763,61 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800690009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291800690009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Houses of Kuling, Lushan mountains"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "within": 150,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "The place of the camera, southwest of the houses, looking northeast. Found by comparing the skyline with height data. The two photographs were taken about 200 m apart."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://registry.opendata.aws/copernicus-dem/",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Height data: Copernicus DEM, 30 m"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://en.wikipedia.org/wiki/Guling,_Jiangxi",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Kuling on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        115.972,
+        29.5587
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291852540009161/manifest?iiifVersion=3",
@@ -61693,7 +61920,61 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291852540009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291852540009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Straw huts at Kuling, Lushan mountains"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "within": 150,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "The place of the camera, looking north. Found by comparing the skyline with height data. The number of the plate follows those of the views of Kuling."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://registry.opendata.aws/copernicus-dem/",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Height data: Copernicus DEM, 30 m"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://en.wikipedia.org/wiki/Guling,_Jiangxi",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Kuling on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        115.9789,
+        29.5722
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291882090009161/manifest?iiifVersion=3",
@@ -61992,7 +62273,61 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290880700009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290880700009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Mountains near Kuling, Lushan mountains"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "within": 150,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "The place of the camera, looking south. Found by comparing the skyline with height data. Clouds hide a part of the ridge."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://registry.opendata.aws/copernicus-dem/",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Height data: Copernicus DEM, 30 m"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://en.wikipedia.org/wiki/Guling,_Jiangxi",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Kuling on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        115.96,
+        29.5622
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293305720009161/manifest?iiifVersion=3",
@@ -108410,7 +108745,38 @@
       ]
      }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291549670009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291549670009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Temple hall, perhaps at Longmen, near Luoyang"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "guess",
+       "summary": {
+        "en": [
+         "Perhaps the inside of Xiangshan temple, or of another temple near Luoyang. The number of the plate lies between those of the view of this temple and of the caves of Longmen."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.4739,
+        34.5558
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291180350009161/manifest?iiifVersion=3",

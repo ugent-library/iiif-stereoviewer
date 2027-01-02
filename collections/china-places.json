@@ -108,6 +108,26 @@
   }
  },
  {
+  "name": "Temple hall, perhaps at Longmen, near Luoyang",
+  "note": "Perhaps the inside of Xiangshan temple, or of another temple near Luoyang. The number of the plate lies between those of the view of this temple and of the caves of Longmen.",
+  "point": [
+   112.4739,
+   34.5558
+  ],
+  "area": "Elsewhere in China",
+  "images": [
+   "BIB.GLAS.010928",
+   "BIB.FOT.006234"
+  ],
+  "links": [],
+  "certainty": {
+   "guess": [
+    "BIB.GLAS.010928",
+    "BIB.FOT.006234"
+   ]
+  }
+ },
+ {
   "name": "Ferry on the Yi, Longmen, near Luoyang",
   "note": "The place of the camera, on the west bank of the river Yi, looking to the southeast. Found by comparing the skyline with height data.",
   "point": [
@@ -419,6 +439,92 @@
   "certainty": {
    "proven": [
     "BIB.GLAS.010609"
+   ]
+  }
+ },
+ {
+  "name": "Houses of Kuling, Lushan mountains",
+  "note": "The place of the camera, southwest of the houses, looking northeast. Found by comparing the skyline with height data. The two photographs were taken about 200 m apart.",
+  "point": [
+   115.972,
+   29.5587
+  ],
+  "area": "Elsewhere in China",
+  "within": 150,
+  "images": [
+   "BIB.GLAS.010610",
+   "BIB.GLAS.010611"
+  ],
+  "links": [
+   {
+    "label": "Height data: Copernicus DEM, 30 m",
+    "url": "https://registry.opendata.aws/copernicus-dem/"
+   },
+   {
+    "label": "Kuling on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Guling,_Jiangxi"
+   }
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010610",
+    "BIB.GLAS.010611"
+   ]
+  }
+ },
+ {
+  "name": "Straw huts at Kuling, Lushan mountains",
+  "note": "The place of the camera, looking north. Found by comparing the skyline with height data. The number of the plate follows those of the views of Kuling.",
+  "point": [
+   115.9789,
+   29.5722
+  ],
+  "area": "Elsewhere in China",
+  "within": 150,
+  "images": [
+   "BIB.GLAS.010612"
+  ],
+  "links": [
+   {
+    "label": "Height data: Copernicus DEM, 30 m",
+    "url": "https://registry.opendata.aws/copernicus-dem/"
+   },
+   {
+    "label": "Kuling on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Guling,_Jiangxi"
+   }
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010612"
+   ]
+  }
+ },
+ {
+  "name": "Mountains near Kuling, Lushan mountains",
+  "note": "The place of the camera, looking south. Found by comparing the skyline with height data. Clouds hide a part of the ridge.",
+  "point": [
+   115.96,
+   29.5622
+  ],
+  "area": "Elsewhere in China",
+  "within": 150,
+  "images": [
+   "BIB.GLAS.010615"
+  ],
+  "links": [
+   {
+    "label": "Height data: Copernicus DEM, 30 m",
+    "url": "https://registry.opendata.aws/copernicus-dem/"
+   },
+   {
+    "label": "Kuling on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Guling,_Jiangxi"
+   }
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010615"
    ]
   }
  },
@@ -1104,7 +1210,8 @@
    "BIB.FOT.006267",
    "BIB.FOT.006268",
    "BIB.FOT.006269",
-   "BIB.FOT.006270"
+   "BIB.FOT.006270",
+   "BIB.FOT.006287"
   ],
   "links": [
    {
@@ -1134,7 +1241,8 @@
     "BIB.FOT.006263",
     "BIB.FOT.006266",
     "BIB.FOT.006268",
-    "BIB.FOT.006270"
+    "BIB.FOT.006270",
+    "BIB.FOT.006287"
    ]
   }
  },

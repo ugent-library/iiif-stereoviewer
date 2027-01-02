@@ -98,6 +98,13 @@
     schema:latitude 34.5561;
     schema:longitude 112.4708;
     dwc:coordinateUncertaintyInMeters 150.
+:place-temple-hall-perhaps-at-longmen-near-luoyang a schema:Place;
+    schema:name "Temple hall, perhaps at Longmen, near Luoyang"@en;
+    schema:description "Perhaps the inside of Xiangshan temple, or of another temple near Luoyang. The number of the plate lies between those of the view of this temple and of the caves of Longmen."@en;
+    schema:geo :place-temple-hall-perhaps-at-longmen-near-luoyang-point.
+:place-temple-hall-perhaps-at-longmen-near-luoyang-point a schema:GeoCoordinates;
+    schema:latitude 34.5558;
+    schema:longitude 112.4739.
 :place-ferry-on-the-yi-longmen-near-luoyang a schema:Place;
     schema:name "Ferry on the Yi, Longmen, near Luoyang"@en;
     schema:description "The place of the camera, on the west bank of the river Yi, looking to the southeast. Found by comparing the skyline with height data."@en;
@@ -176,6 +183,33 @@
 :place-kuling-lushan-mountains-point a schema:GeoCoordinates;
     schema:latitude 29.5702;
     schema:longitude 115.9768.
+:place-houses-of-kuling-lushan-mountains a schema:Place;
+    schema:name "Houses of Kuling, Lushan mountains"@en;
+    schema:description "The place of the camera, southwest of the houses, looking northeast. Found by comparing the skyline with height data. The two photographs were taken about 200 m apart."@en;
+    schema:geo :place-houses-of-kuling-lushan-mountains-point;
+    rdfs:seeAlso <https://registry.opendata.aws/copernicus-dem/>, <https://en.wikipedia.org/wiki/Guling,_Jiangxi>.
+:place-houses-of-kuling-lushan-mountains-point a schema:GeoCoordinates;
+    schema:latitude 29.5587;
+    schema:longitude 115.972;
+    dwc:coordinateUncertaintyInMeters 150.
+:place-straw-huts-at-kuling-lushan-mountains a schema:Place;
+    schema:name "Straw huts at Kuling, Lushan mountains"@en;
+    schema:description "The place of the camera, looking north. Found by comparing the skyline with height data. The number of the plate follows those of the views of Kuling."@en;
+    schema:geo :place-straw-huts-at-kuling-lushan-mountains-point;
+    rdfs:seeAlso <https://registry.opendata.aws/copernicus-dem/>, <https://en.wikipedia.org/wiki/Guling,_Jiangxi>.
+:place-straw-huts-at-kuling-lushan-mountains-point a schema:GeoCoordinates;
+    schema:latitude 29.5722;
+    schema:longitude 115.9789;
+    dwc:coordinateUncertaintyInMeters 150.
+:place-mountains-near-kuling-lushan-mountains a schema:Place;
+    schema:name "Mountains near Kuling, Lushan mountains"@en;
+    schema:description "The place of the camera, looking south. Found by comparing the skyline with height data. Clouds hide a part of the ridge."@en;
+    schema:geo :place-mountains-near-kuling-lushan-mountains-point;
+    rdfs:seeAlso <https://registry.opendata.aws/copernicus-dem/>, <https://en.wikipedia.org/wiki/Guling,_Jiangxi>.
+:place-mountains-near-kuling-lushan-mountains-point a schema:GeoCoordinates;
+    schema:latitude 29.5622;
+    schema:longitude 115.96;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-lijiazhai-station-henan a schema:Place;
     schema:name "Lijiazhai station, Henan"@en;
     schema:description "Station about 150 km north of Hankou, on the line to Beijing, opened in 1902. The sign reads LI KIA TSAI. The note on the original of BIB.GLAS.010684 says \"Environs de Li Kia Tsai\", the surroundings of this place."@en;
@@ -8136,7 +8170,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-temple-hall-perhaps-at-longmen-near-luoyang;
     schema:workExample :BIB.FOT.006234, :BIB.GLAS.010928.
+:photograph-BIB.FOT.006234-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006234;
+    oa:hasBody :place-temple-hall-perhaps-at-longmen-near-luoyang;
+    :certainty :guess.
 :BIB.FOT.006234 a schema:VisualArtwork;
     schema:name "BIB.FOT.006234";
     schema:identifier "BIB.FOT.006234", "archive.ugent.be:AD4A5AC6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794585";
@@ -9790,7 +9831,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
     schema:workExample :BIB.FOT.006287, :BIB.GLAS.010501.
+:photograph-BIB.FOT.006287-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006287;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :supported.
 :BIB.FOT.006287 a schema:VisualArtwork;
     schema:name "BIB.FOT.006287";
     schema:identifier "BIB.FOT.006287", "archive.ugent.be:CEDC17F6-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794638";
@@ -18558,7 +18606,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-houses-of-kuling-lushan-mountains;
     schema:workExample :BIB.GLAS.010610.
+:photograph-BIB.GLAS.010610-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010610;
+    oa:hasBody :place-houses-of-kuling-lushan-mountains;
+    :certainty :supported.
 :BIB.GLAS.010610 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010610";
     schema:identifier "BIB.GLAS.010610", "archive.ugent.be:9AFE400E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794206", :BIB.GLAS.010610-number;
@@ -18583,7 +18638,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-houses-of-kuling-lushan-mountains;
     schema:workExample :BIB.GLAS.010611.
+:photograph-BIB.GLAS.010611-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010611;
+    oa:hasBody :place-houses-of-kuling-lushan-mountains;
+    :certainty :supported.
 :BIB.GLAS.010611 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010611";
     schema:identifier "BIB.GLAS.010611", "archive.ugent.be:9BF0F74A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794207", :BIB.GLAS.010611-number;
@@ -18608,7 +18670,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-straw-huts-at-kuling-lushan-mountains;
     schema:workExample :BIB.GLAS.010612.
+:photograph-BIB.GLAS.010612-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010612;
+    oa:hasBody :place-straw-huts-at-kuling-lushan-mountains;
+    :certainty :supported.
 :BIB.GLAS.010612 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010612";
     schema:identifier "BIB.GLAS.010612", "archive.ugent.be:9D7E036E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794208", :BIB.GLAS.010612-number;
@@ -18683,7 +18752,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-mountains-near-kuling-lushan-mountains;
     schema:workExample :BIB.GLAS.010615.
+:photograph-BIB.GLAS.010615-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010615;
+    oa:hasBody :place-mountains-near-kuling-lushan-mountains;
+    :certainty :supported.
 :BIB.GLAS.010615 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010615";
     schema:identifier "BIB.GLAS.010615", "archive.ugent.be:9DB16FE2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794211", :BIB.GLAS.010615-number;
