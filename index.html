@@ -27,11 +27,18 @@
   #tabs { display: flex; gap: 8px; margin: 0 12px 8px; }
   #tabs button { flex: 1; justify-content: center; }
   #filters { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 12px; }
-  #filters > * { min-width: 0; flex: 1; min-height: 44px; padding: 8px; border: 1px solid #54483d; border-radius: 8px;
+  #filters :is(input, select) { min-width: 0; flex: 1; min-height: 44px; padding: 8px; border: 1px solid #54483d; border-radius: 8px;
              background: var(--bg); color: var(--ink); font: inherit; }
-  #filters #order { flex-basis: 100%; }
+  #fold::after { content: ''; margin-left: 8px; border: 5px solid transparent; border-bottom: 0; border-top-color: currentColor; }
+  #fold[aria-expanded=true]::after { transform: rotate(180deg); }
+  #facets { flex: 0 0 100%; min-width: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  #facets[hidden] { display: none; }
+  #facets .facet { flex-basis: calc(50% - 4px); text-overflow: ellipsis; }
+  #facets #order { flex-basis: 100%; }
   #items .heading { grid-column: 1 / -1; margin: 12px 4px 0; padding-top: 12px; border-top: 1px solid #54483d; font-size: .875rem; }
-  #count { margin: 8px 16px; color: var(--dim); font-size: .875rem; }
+  #found { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px; padding: 4px 12px 4px 16px; }
+  #count { margin: 0; color: var(--dim); font-size: .875rem; }
+  #clear { min-height: 32px; padding: 4px 10px; font-size: .875rem; }
   #items { flex: 1; overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 4px 12px 16px; list-style: none;
            display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-content: start; }
   #spots { flex: 1; overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 0 12px 16px; list-style: none; }
@@ -42,7 +49,7 @@
   #spots button:hover { background: #372f28; }
   #spots button[aria-current] { border-color: var(--accent); }
   #spots small { color: var(--dim); font-size: .875rem; }
-  #browser.placing :is(#kind, #order, #items), #browser:not(.placing) #spots { display: none; }
+  #browser.placing :is(#fold, #facets, #clear, #items), #browser:not(.placing) #spots { display: none; }
   .cards a { display: block; padding: 4px; border: 2px solid transparent; border-radius: 8px; color: var(--dim);
              font-size: .75rem; text-align: center; text-decoration: none; overflow-wrap: anywhere; }
   .cards a:hover { background: #372f28; }
@@ -256,13 +263,19 @@
   </div>
   <div id="filters">
     <input id="search" type="search" placeholder="Search" aria-label="Search the collection">
-    <select id="kind" aria-label="Kind"></select>
-    <select id="order" aria-label="Order" hidden>
-      <option value="name">By catalogue name</option>
-      <option value="number">By plate number</option>
-    </select>
+    <button id="fold" aria-expanded="false" aria-controls="facets">Filters</button>
+    <div id="facets" hidden>
+      <select id="kind" class="facet" aria-label="Kind"></select>
+      <select id="subject" class="facet" aria-label="Subject"></select>
+      <select id="where" class="facet" aria-label="Place"></select>
+      <select id="has" class="facet" aria-label="Details"></select>
+      <select id="order" aria-label="Order" hidden>
+        <option value="name">By catalogue name</option>
+        <option value="number">By plate number</option>
+      </select>
+    </div>
   </div>
-  <p id="count" role="status"></p>
+  <div id="found"><p id="count" role="status"></p><button id="clear" hidden>Clear</button></div>
   <ul id="items" class="cards"></ul>
   <ul id="spots"></ul>
 </aside>

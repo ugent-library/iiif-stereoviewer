@@ -849,41 +849,65 @@ function manifestLink(ref) {
   return `?${query}`;
 }
 
-const WITH_TEXT = '#text';
 const hasText = item => item.metadata.some(m => m.region);
-const WITH_PLACE = '#place', WITH_INFOBOX = '#infobox', SUBJECT = '#subject:', PLACE = '#place:';
 const hasInfobox = item => !!(item.place && item.place.infobox) || item.subjects.some(s => s.infobox);
+const hasDescription = item => item.metadata.some(m => m.label === 'Description');
+const isDrawn = item => !!(item.place && item.place.map);
+const DETAILS = {
+  'With text': hasText,
+  'With place': item => !!item.place,
+  'With infobox': hasInfobox,
+  'Without description': item => !hasDescription(item),
+  'Not on the map': item => !isDrawn(item),
+};
 
-function isKind(item, kind) {
-  if (kind.startsWith(SUBJECT)) return item.subjects.some(s => s.name === kind.slice(SUBJECT.length));
-  if (kind.startsWith(PLACE)) return !!item.place && item.place.name === kind.slice(PLACE.length);
-  return kind === WITH_TEXT ? hasText(item) : kind === WITH_PLACE ? !!item.place : kind === WITH_INFOBOX ? hasInfobox(item) : item.kind === kind;
+// The menus that filter the list, with the values of an image in each.
+const FACETS = {
+  kind: { all: 'All kinds', values: item => item.kind ? [item.kind] : [] },
+  subject: { all: 'All subjects', values: item => item.subjects.map(s => s.name) },
+  where: { all: 'All places', values: item => item.place ? [item.place.name] : [] },
+  has: { all: 'All details', values: item => Object.keys(DETAILS).filter(name => DETAILS[name](item)) },
+};
+
+function fillFacets() {
+  for (const item of collection.items) item.facets = Object.fromEntries(Object.keys(FACETS).map(id => [id, new Set(FACETS[id].values(item))]));
+  const found = id => [...new Set(collection.items.flatMap(i => [...i.facets[id]]))];
+  const kinds = found('kind'), { items } = collection;
+  const details = Object.keys(DETAILS).filter(name => found('has').includes(name) && (name !== 'Without description' || items.some(hasDescription)) && (name !== 'Not on the map' || items.some(isDrawn)));
+  const names = { kind: kinds.length > 1 && kinds.length <= 12 ? kinds : [], subject: found('subject').sort((a, b) => a.localeCompare(b)), has: details };
+  for (const [id, values] of Object.entries(names)) $(id).replaceChildren(...values.map(v => new Option(v, v)));
+  $('where').replaceChildren();
+  const spots = new Map(items.filter(i => i.place).map(i => [i.place.name, i.place]));
+  const areas = new Map();
+  for (const place of [...spots.values()].sort(comparePlaces)) {
+    if (!areas.has(place.area)) areas.set(place.area, place.area ? $('where').appendChild(Object.assign(document.createElement('optgroup'), { label: place.area })) : $('where'));
+    areas.get(place.area).append(new Option(shortName(place), place.name));
+  }
+  for (const id in FACETS) {
+    for (const option of $(id).options) option.dataset.name = option.text;
+    $(id).hidden = !$(id).options.length;
+    $(id).prepend(new Option(FACETS[id].all, ''));
+    $(id).value = '';
+  }
+}
+
+// Clears the search and the menus, except for the given choices.
+function chooseFacets(chosen = {}) {
+  for (const id in FACETS) $(id).value = chosen[id] || '';
+  $('search').value = '';
+  filterItems();
 }
 
 // The list is not part of the full screen.
 function listSubject(name) {
   if (document.fullscreenElement) document.exitFullscreen();
-  $('kind').value = SUBJECT + name;
-  $('search').value = '';
-  filterItems();
+  chooseFacets({ subject: name });
   showTab(false);
   openBrowser(true);
   $('items').scrollTop = 0;
 }
 
-// Keeps to the images of a place. The menu only has the last chosen place, the map has them all.
-function keepToPlace({ name, items }) {
-  const old = $('kind').querySelector('.place');
-  if (old) old.remove();
-  if (items.length > 1) {
-    const group = Object.assign(document.createElement('optgroup'), { label: 'Place', className: 'place' });
-    group.append(new Option(name, PLACE + name));
-    $('kind').append(group);
-  }
-  $('kind').value = items.length > 1 ? PLACE + name : '';
-  $('search').value = '';
-  filterItems();
-}
+const keepToPlace = ({ name, items }) => chooseFacets({ where: items.length > 1 ? name : '' });
 
 // Prints of a photograph share the number of the plate, and stay together: first the plate with the number.
 function numberItems() {
@@ -914,20 +938,38 @@ function listItems() {
   filterItems();
 }
 
+// An image counts for a value if it matches the search and the other menus.
 function filterItems() {
-  const words = $('search').value.toLowerCase().split(/\s+/).filter(Boolean), kind = $('kind').value;
+  const words = $('search').value.toLowerCase().split(/\s+/).filter(Boolean);
+  const chosen = Object.keys(FACETS).filter(id => $(id).value);
+  const counts = Object.fromEntries(Object.keys(FACETS).map(id => [id, new Map()]));
   let shown = 0;
   let unnumbered = 0;
   listed.forEach(({ item, li }) => {
     const text = [item.label, item.kind, item.number, ...item.metadata.flatMap(m => m.values.map(v => v.text)), item.place ? item.place.name : '', item.place && item.place.infobox ? item.place.infobox.chinese : '', ...item.subjects.map(s => s.name)].join(' ').toLowerCase();
-    const match = (!kind || isKind(item, kind)) && words.every(w => text.includes(w));
+    const found = words.every(w => text.includes(w)), missed = chosen.filter(id => !item.facets[id].has($(id).value));
+    const match = found && !missed.length;
     li.hidden = !match;
     if (match) shown++;
     if (match && !item.number) unnumbered++;
+    if (!found || missed.length > 1) return;
+    for (const id of missed.length ? missed : Object.keys(FACETS)) {
+      for (const value of item.facets[id]) counts[id].set(value, (counts[id].get(value) || 0) + 1);
+    }
   });
+  for (const id in FACETS) {
+    for (const option of $(id).querySelectorAll('[data-name]')) {
+      const count = counts[id].get(option.value) || 0;
+      option.text = `${option.dataset.name} (${count})`;
+      option.disabled = !count && !option.selected;
+    }
+  }
   const heading = $('items').querySelector('.heading');
   if (heading) heading.hidden = !unnumbered;
   $('count').textContent = shown === collection.items.length ? `${shown} images` : `${shown} of ${collection.items.length} images`;
+  if (chosen.length) $('count').textContent += `: ${chosen.map(id => $(id).selectedOptions[0].dataset.name).join(', ')}`;
+  $('fold').textContent = chosen.length ? `Filters (${chosen.length})` : 'Filters';
+  $('clear').hidden = !chosen.length && !words.length;
   updateTurns();
 }
 
@@ -940,21 +982,10 @@ async function loadCollection(url) {
   $('collection').title = collection.summary;
   numberItems();
   $('order').hidden = !collection.items.some(i => i.number);
-  const kinds = [...new Set(collection.items.map(i => i.kind).filter(Boolean))];
-  const options = kinds.length > 1 && kinds.length <= 12 ? kinds.map(k => new Option(k, k)) : [];
-  if (collection.items.some(hasText)) options.push(new Option('With text', WITH_TEXT));
-  if (collection.items.some(i => i.place)) options.push(new Option('With place', WITH_PLACE));
-  if (collection.items.some(hasInfobox)) options.push(new Option('With infobox', WITH_INFOBOX));
-  const subjects = [...new Set(collection.items.flatMap(i => i.subjects.map(s => s.name)))].sort((a, b) => a.localeCompare(b));
-  if (subjects.length) {
-    const group = Object.assign(document.createElement('optgroup'), { label: 'Subjects' });
-    group.append(...subjects.map(s => new Option(s, SUBJECT + s)));
-    options.push(group);
-  }
-  $('kind').replaceChildren(new Option('All', ''), ...options);
-  $('kind').hidden = !options.length;
+  fillFacets();
+  $('fold').hidden = [...$('facets').children].every(menu => menu.hidden);
   const kind = new URLSearchParams(location.search).get('kind');
-  if (kinds.includes(kind)) $('kind').value = kind;
+  if ([...$('kind').options].some(o => o.value === kind)) $('kind').value = kind;
   listItems();
   $('tabs').hidden = !collection.map;
   if (collection.map) listPlaces();
@@ -1012,7 +1043,12 @@ addEventListener('keydown', e => {
   else if (e.key === 'ArrowRight') turn(1);
 });
 $('search').addEventListener('input', filterList);
-$('kind').addEventListener('change', filterItems);
+for (const id in FACETS) $(id).addEventListener('change', filterItems);
+$('clear').addEventListener('click', () => chooseFacets());
+$('fold').addEventListener('click', () => {
+  $('facets').hidden = !$('facets').hidden;
+  $('fold').setAttribute('aria-expanded', !$('facets').hidden);
+});
 $('order').addEventListener('change', () => {
   saveSettings();
   listItems();
@@ -1036,15 +1072,22 @@ addEventListener('popstate', () => {
 let places = [], townMap = null, mapReady = null;
 const isMapped = () => !$('plan').hidden;
 
+function shortName({ name, area }) {
+  const end = area ? name.indexOf(`, ${area}`) : -1;
+  return end > 0 ? name.slice(0, end) : name;
+}
+
+const comparePlaces = (a, b) => !a.map - !b.map || a.area.localeCompare(b.area) || shortName(a).localeCompare(shortName(b));
+
 // The places with their images, by area. Areas that are not on the map come last.
 function listPlaces() {
   const found = new Map();
   for (const item of collection.items.filter(i => i.place)) {
-    const { name, area } = item.place, end = area ? name.indexOf(`, ${area}`) : -1;
-    if (!found.has(name)) found.set(name, { ...item.place, short: end > 0 ? name.slice(0, end) : name, items: [] });
+    const { name } = item.place;
+    if (!found.has(name)) found.set(name, { ...item.place, short: shortName(item.place), items: [] });
     found.get(name).items.push(item);
   }
-  places = [...found.values()].sort((a, b) => !a.map - !b.map || a.area.localeCompare(b.area) || a.short.localeCompare(b.short));
+  places = [...found.values()].sort(comparePlaces);
   let area = null;
   for (const place of places) {
     if (place.area !== area) $('spots').append(Object.assign(document.createElement('li'), { className: 'heading', textContent: area = place.area }));
