@@ -3574,6 +3574,15 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006112-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291050250009161/canvas/13291037380009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006112-description-body-1.
+:BIB.FOT.006112-description-body-1 a oa:TextualBody;
+    rdf:value "People work with poles and ropes at a wooden frame beside a mound of earth, near a thatched house in the fields. The book A Belgian Passage to China (2020, p. 247) says that a body is put in a coffin, but the coffin is not clearly visible."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006113 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -3603,7 +3612,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/canvas/13293064700009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006113-description-body-1.
 :BIB.FOT.006113-description-body-1 a oa:TextualBody;
-    rdf:value "Funeral procession in a crowded street, very probably the same as on BIB.FOT.006123. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.FOT.006108 and BIB.FOT.006122. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat."@en;
+    rdf:value "Funeral procession in a crowded street, very probably the same as on BIB.FOT.006123. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.FOT.006108 and BIB.FOT.006122. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat. The book A Belgian Passage to China (2020, p. 247) calls it a procession of mandarins in Wuchang, but the place is uncertain."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006114 a schema:Photograph;
@@ -4622,6 +4631,15 @@
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006143-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292368420009161/canvas/13292368300009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006143-description-body-1.
+:BIB.FOT.006143-description-body-1 a oa:TextualBody;
+    rdf:value "Ferryboat with passengers and baskets, a boatman stands at the long oar. Sailing boats lie along the other bank. The book A Belgian Passage to China (2020, p. 237) calls it a ferry across the Han."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006144 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -5371,7 +5389,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291525120009161/canvas/13291541770009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006164-description-body-1.
 :BIB.FOT.006164-description-body-1 a oa:TextualBody;
-    rdf:value "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police."@en;
+    rdf:value "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police. The book A Belgian Passage to China (2020, p. 232) calls it a review of the police at the English concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006165 a schema:Photograph;
@@ -8634,7 +8652,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291220500009161/canvas/13291202430009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006251-description-body-1.
 :BIB.FOT.006251-description-body-1 a oa:TextualBody;
-    rdf:value "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right. Perhaps the east gate of Luoyang: the plates with the neighboring numbers were taken near that city."@en;
+    rdf:value "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right. Perhaps the east gate of Luoyang: the plates with the neighboring numbers were taken near that city. The book A Belgian Passage to China (2020, p. 230) prints it among the gates of Hankou, Hanyang and Wuchang, so the place is uncertain."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006251-text-1 a oa:Annotation;
@@ -12799,6 +12817,15 @@
     schema:height 1446;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006357-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293069820009161/canvas/13293069780009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006357-description-body-1.
+:BIB.FOT.006357-description-body-1 a oa:TextualBody;
+    rdf:value "Women and girls wash clothes on a narrow pier of planks, with baskets beside them. Low houses stand on the other side of the water. The book A Belgian Passage to China (2020, p. 234) places it in Hanyang."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006358 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -21685,6 +21712,15 @@
     schema:height 2665;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010688-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291009140009161/canvas/13290994460009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010688-description-body-1.
+:BIB.GLAS.010688-description-body-1 a oa:TextualBody;
+    rdf:value "People work with poles and ropes at a wooden frame beside a mound of earth, near a thatched house in the fields. The book A Belgian Passage to China (2020, p. 247) says that a body is put in a coffin, but the coffin is not clearly visible."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010689 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010689";
     schema:identifier "BIB.GLAS.010689", "archive.ugent.be:AB7CDC92-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794285", :BIB.GLAS.010689-number;
@@ -25091,6 +25127,15 @@
     schema:width 6970;
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010783-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291521310009161/canvas/13291504420009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010783-description-body-1.
+:BIB.GLAS.010783-description-body-1 a oa:TextualBody;
+    rdf:value "Boats with lowered sails lie at a stone landing with two street lamps. Someone fills a bucket at the foot of the steps. The book A Belgian Passage to China (2020, p. 237) places it where the Han flows into the Yangtze."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010784 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010784";
     schema:identifier "BIB.GLAS.010784", "archive.ugent.be:BDC586E2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794773", :BIB.GLAS.010784-number;
@@ -28305,7 +28350,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291805760009161/canvas/13291795660009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010868-description-body-1.
 :BIB.GLAS.010868-description-body-1 a oa:TextualBody;
-    rdf:value "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police."@en;
+    rdf:value "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police. The book A Belgian Passage to China (2020, p. 232) calls it a review of the police at the English concession."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010869 a schema:VisualArtwork;
@@ -29248,6 +29293,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010900-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292880640009161/canvas/13292866520009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010900-description-body-1.
+:BIB.GLAS.010900-description-body-1 a oa:TextualBody;
+    rdf:value "Ferryboat with passengers and baskets, a boatman stands at the long oar. Sailing boats lie along the other bank. The book A Belgian Passage to China (2020, p. 237) calls it a ferry across the Han."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010901 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010901";
     schema:identifier "BIB.GLAS.010901", "archive.ugent.be:893A7B1C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794890", :BIB.GLAS.010901-number;
@@ -29611,7 +29665,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/canvas/13291308980009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010915-description-body-1.
 :BIB.GLAS.010915-description-body-1 a oa:TextualBody;
-    rdf:value "Funeral procession in a crowded street, very probably the same as on BIB.GLAS.010845. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.GLAS.010671 and BIB.GLAS.010667. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat."@en;
+    rdf:value "Funeral procession in a crowded street, very probably the same as on BIB.GLAS.010845. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.GLAS.010671 and BIB.GLAS.010667. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat. The book A Belgian Passage to China (2020, p. 247) calls it a procession of mandarins in Wuchang, but the place is uncertain."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010916 a schema:Photograph;
@@ -29710,7 +29764,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292215420009161/canvas/13292226220009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010919-description-body-1.
 :BIB.GLAS.010919-description-body-1 a oa:TextualBody;
-    rdf:value "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right. Perhaps the east gate of Luoyang: the plates with the neighboring numbers were taken near that city."@en;
+    rdf:value "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right. Perhaps the east gate of Luoyang: the plates with the neighboring numbers were taken near that city. The book A Belgian Passage to China (2020, p. 230) prints it among the gates of Hankou, Hanyang and Wuchang, so the place is uncertain."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010919-text-1 a oa:Annotation;

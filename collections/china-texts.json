@@ -465,8 +465,11 @@
    }
   ]
  },
+ "BIB.FOT.006112": {
+  "description": "People work with poles and ropes at a wooden frame beside a mound of earth, near a thatched house in the fields. The book A Belgian Passage to China (2020, p. 247) says that a body is put in a coffin, but the coffin is not clearly visible."
+ },
  "BIB.FOT.006113": {
-  "description": "Funeral procession in a crowded street, very probably the same as on BIB.FOT.006123. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.FOT.006108 and BIB.FOT.006122. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat."
+  "description": "Funeral procession in a crowded street, very probably the same as on BIB.FOT.006123. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.FOT.006108 and BIB.FOT.006122. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat. The book A Belgian Passage to China (2020, p. 247) calls it a procession of mandarins in Wuchang, but the place is uncertain."
  },
  "BIB.FOT.006114": {
   "description": "Funeral procession in a street with Western style houses, the same as on BIB.FOT.006119. A long row of bearers, some of them children, carries large boards on poles. Such boards usually show the titles and honors of the family. The one in front has a column of characters, blurred by the movement, which probably names an expectant county magistrate. This can be the rank of the deceased or of a relative. Behind them come flags, a large umbrella and a small tower with two roofs. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession.",
@@ -622,6 +625,9 @@
    }
   ]
  },
+ "BIB.FOT.006143": {
+  "description": "Ferryboat with passengers and baskets, a boatman stands at the long oar. Sailing boats lie along the other bank. The book A Belgian Passage to China (2020, p. 237) calls it a ferry across the Han."
+ },
  "BIB.FOT.006145": {
   "description": "Street along the river front of Hankou. In the middle the brick house of the merchant Panoff with its corner tower, on the right a part of the Banque de l'Indochine."
  },
@@ -675,7 +681,7 @@
   "description": "View from a hill over the roofs of Hanyang to the Yangtze, with the Qingchuan pavilion on its mound at the water. On the other side lies Wuchang."
  },
  "BIB.FOT.006164": {
-  "description": "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police."
+  "description": "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police. The book A Belgian Passage to China (2020, p. 232) calls it a review of the police at the English concession."
  },
  "BIB.FOT.006165": {
   "description": "The Yokohama Specie Bank on the Bund of Hankou, a brick building with pointed gables and two floors of arches. Rickshaws and a person with a large load on the shoulder pass in front of it."
@@ -1467,7 +1473,7 @@
   ]
  },
  "BIB.FOT.006251": {
-  "description": "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right. Perhaps the east gate of Luoyang: the plates with the neighboring numbers were taken near that city.",
+  "description": "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right. Perhaps the east gate of Luoyang: the plates with the neighboring numbers were taken near that city. The book A Belgian Passage to China (2020, p. 230) prints it among the gates of Hankou, Hanyang and Wuchang, so the place is uncertain.",
   "texts": [
    {
     "place": "Sign behind the rider",
@@ -2501,6 +2507,9 @@
     ]
    }
   ]
+ },
+ "BIB.FOT.006357": {
+  "description": "Women and girls wash clothes on a narrow pier of planks, with baskets beside them. Low houses stand on the other side of the water. The book A Belgian Passage to China (2020, p. 234) places it in Hanyang."
  },
  "BIB.FOT.006358": {
   "description": "Prisoner with a cangue, a heavy wooden board locked around the neck as a punishment. The prisoner lies on the ground beside a white brick building with barred windows. Paper strips with writing are pasted along the edges of the board. Such strips usually named the prisoner, the crime and the length of the punishment, but these are too small to read. Another person sits near the fence. In a letter of 11 May 1899 Philippe Spruyt writes that criminals with a cangue were shown to the public opposite the railway offices, then in the Chinese city of Hankou (A Belgian Passage to China, p. 101). It is not known if this photograph was taken there."
@@ -4897,6 +4906,9 @@
  "BIB.GLAS.010684": {
   "description": "Three Europeans rest on a path in the hills near Lijiazhai, with a large dog. Two stand with walking sticks, the third sits in the grass with a cap. Two Chinese bearers behind them carry suitcases on poles. The trees are bare. The man with the dark hat, the heavy mustache and knee breeches, third from the right, is perhaps the man with the mustache on BIB.GLAS.010681, BIB.GLAS.010770 and BIB.GLAS.010771, by likeness."
  },
+ "BIB.GLAS.010688": {
+  "description": "People work with poles and ropes at a wooden frame beside a mound of earth, near a thatched house in the fields. The book A Belgian Passage to China (2020, p. 247) says that a body is put in a coffin, but the coffin is not clearly visible."
+ },
  "BIB.GLAS.010692": {
   "description": "Railway carriage.",
   "texts": [
@@ -5945,6 +5957,9 @@
  "BIB.GLAS.010782": {
   "description": "Onlookers in a row on a stack of heavy beams. A boy in an embroidered jacket looks at the camera. They probably watch the fire of BIB.GLAS.010740."
  },
+ "BIB.GLAS.010783": {
+  "description": "Boats with lowered sails lie at a stone landing with two street lamps. Someone fills a bucket at the foot of the steps. The book A Belgian Passage to China (2020, p. 237) places it where the Han flows into the Yangtze."
+ },
  "BIB.GLAS.010785": {
   "description": "Fruit seller at a brick building.",
   "texts": [
@@ -6945,7 +6960,7 @@
   ]
  },
  "BIB.GLAS.010868": {
-  "description": "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police."
+  "description": "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police. The book A Belgian Passage to China (2020, p. 232) calls it a review of the police at the English concession."
  },
  "BIB.GLAS.010871": {
   "description": "Shopping street with signs for silk, seafood, pipes and opium. The same street as BIB.GLAS.010656.",
@@ -7139,6 +7154,9 @@
  "BIB.GLAS.010893": {
   "description": "Formal greeting between Chinese officials and foreigners in white uniforms, on the steps of a pavilion hung with flags. An old official with a white beard raises joined hands, an officer with a sword salutes. The official at the right wears a square badge of rank and a string of court beads. Probably the same reception as in BIB.GLAS.010890. This photograph was published as Zhang Zhidong (張之洞), viceroy of Hubei and Hunan until 1907, receiving a foreign delegation."
  },
+ "BIB.GLAS.010900": {
+  "description": "Ferryboat with passengers and baskets, a boatman stands at the long oar. Sailing boats lie along the other bank. The book A Belgian Passage to China (2020, p. 237) calls it a ferry across the Han."
+ },
  "BIB.GLAS.010910": {
   "description": "Brick gate with shop signs.",
   "texts": [
@@ -7181,10 +7199,10 @@
   "description": "Theatre in the open air, seen from a distance and from above. The stage and the stands of poles and planks are under cloths, with a crowd and food stalls around them. Long warehouses stand behind."
  },
  "BIB.GLAS.010915": {
-  "description": "Funeral procession in a crowded street, very probably the same as on BIB.GLAS.010845. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.GLAS.010671 and BIB.GLAS.010667. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat."
+  "description": "Funeral procession in a crowded street, very probably the same as on BIB.GLAS.010845. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.GLAS.010671 and BIB.GLAS.010667. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat. The book A Belgian Passage to China (2020, p. 247) calls it a procession of mandarins in Wuchang, but the place is uncertain."
  },
  "BIB.GLAS.010919": {
-  "description": "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right. Perhaps the east gate of Luoyang: the plates with the neighboring numbers were taken near that city.",
+  "description": "Crowded street in a walled town, seen towards a double city gate with a small tower on the wall. A rider in European clothes sits on a white horse at the left. The road is deeply rutted, bird cages hang in front of a shop at the right. Perhaps the east gate of Luoyang: the plates with the neighboring numbers were taken near that city. The book A Belgian Passage to China (2020, p. 230) prints it among the gates of Hankou, Hanyang and Wuchang, so the place is uncertain.",
   "texts": [
    {
     "place": "Sign behind the rider",
