@@ -3612,7 +3612,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293064800009161/canvas/13293064700009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006113-description-body-1.
 :BIB.FOT.006113-description-body-1 a oa:TextualBody;
-    rdf:value "Funeral procession in a crowded street, very probably the same as on BIB.FOT.006123. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.FOT.006108 and BIB.FOT.006122. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat. The book A Belgian Passage to China (2020, p. 247) calls it a procession of mandarins in Wuchang, but the place is uncertain."@en;
+    rdf:value "Funeral procession in a crowded street, very probably the same as on BIB.FOT.006123. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.FOT.006108 and BIB.FOT.006122. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat. The book A Belgian Passage to China (2020, p. 247) calls it a procession of mandarins in Wuchang, but the place is uncertain. The flag on the houses at the left is probably the Chinese dragon flag: a dark cloth with pale marks in the middle."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006114 a schema:Photograph;
@@ -3698,7 +3698,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292668440009161/canvas/13292656940009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006115-description-body-1.
 :BIB.FOT.006115-description-body-1 a oa:TextualBody;
-    rdf:value "Crowd along a street, probably waiting for the funeral procession on BIB.FOT.006123, which is taken from the same spot. Rickshaws and sedan chairs stand on the left. On the right is a long row of people with flat straw hats."@en;
+    rdf:value "Crowd along a street, probably waiting for the funeral procession on BIB.FOT.006123, which is taken from the same spot. Rickshaws and sedan chairs stand on the left. On the right is a long row of people with flat straw hats. The flag on the houses at the left is probably the Chinese dragon flag: a dark cloth with pale marks in the middle."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006116 a schema:Photograph;
@@ -4005,7 +4005,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292092830009161/canvas/13292104890009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006123-description-body-1.
 :BIB.FOT.006123-description-body-1 a oa:TextualBody;
-    rdf:value "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory. The funeral on BIB.FOT.006108 looks similar: the bearers wear the same white jackets and flat white caps."@en;
+    rdf:value "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory. The funeral on BIB.FOT.006108 looks similar: the bearers wear the same white jackets and flat white caps. The flag on the houses at the left is probably the Chinese dragon flag: a dark cloth with pale marks in the middle."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006124 a schema:Photograph;
@@ -27589,7 +27589,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290626410009161/canvas/13290631440009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010844-description-body-1.
 :BIB.GLAS.010844-description-body-1 a oa:TextualBody;
-    rdf:value "Crowd along a street, probably waiting for the funeral procession on BIB.GLAS.010845, which is taken from the same spot. Rickshaws and sedan chairs stand on the left. On the right is a long row of people with flat straw hats."@en;
+    rdf:value "Crowd along a street, probably waiting for the funeral procession on BIB.GLAS.010845, which is taken from the same spot. Rickshaws and sedan chairs stand on the left. On the right is a long row of people with flat straw hats. The flag on the houses at the left is probably the Chinese dragon flag: a dark cloth with pale marks in the middle."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010845 a schema:VisualArtwork;
@@ -27618,7 +27618,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293154950009161/canvas/13293154820009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010845-description-body-1.
 :BIB.GLAS.010845-description-body-1 a oa:TextualBody;
-    rdf:value "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory. The funeral on BIB.GLAS.010671 looks similar: the bearers wear the same white jackets and flat white caps."@en;
+    rdf:value "Procession in a crowded street, probably a large funeral. Bearers in white caps carry a canopied bier, probably with the coffin, among sedan chairs draped in white, the color of mourning. Dark smoke drifts over the horizon, perhaps from a fire, a steamship or a factory. The funeral on BIB.GLAS.010671 looks similar: the bearers wear the same white jackets and flat white caps. The flag on the houses at the left is probably the Chinese dragon flag: a dark cloth with pale marks in the middle."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010846 a schema:VisualArtwork;
@@ -29665,7 +29665,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291309050009161/canvas/13291308980009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010915-description-body-1.
 :BIB.GLAS.010915-description-body-1 a oa:TextualBody;
-    rdf:value "Funeral procession in a crowded street, very probably the same as on BIB.GLAS.010845. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.GLAS.010671 and BIB.GLAS.010667. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat. The book A Belgian Passage to China (2020, p. 247) calls it a procession of mandarins in Wuchang, but the place is uncertain."@en;
+    rdf:value "Funeral procession in a crowded street, very probably the same as on BIB.GLAS.010845. Bearers in white caps carry a bier under a beam with carved scales, among sedan chairs. Some of the chairs are draped in white, the color of mourning. The bier, the small tower with two roofs and the bearers look like those of the funeral on BIB.GLAS.010671 and BIB.GLAS.010667. It is not certain that it is the same funeral: there the sky is gray and hardly anyone wears a straw hat. The book A Belgian Passage to China (2020, p. 247) calls it a procession of mandarins in Wuchang, but the place is uncertain. The flag on the houses at the left is probably the Chinese dragon flag: a dark cloth with pale marks in the middle."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010916 a schema:Photograph;
