@@ -5406,7 +5406,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/canvas/13291004120009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291004220009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006219, :BIB.GLAS.010821.
+    dcterms:relation :BIB.GLAS.010821, :BIB.FOT.006219, :BIB.FOT.006358.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/canvas/13291004120009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2912;
     schema:height 1448;
@@ -7331,12 +7331,21 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292610830009161/canvas/13292610750009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292610830009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006168, :BIB.GLAS.010822, :BIB.GLAS.010720.
+    dcterms:relation :BIB.GLAS.010822, :BIB.FOT.006168, :BIB.FOT.006358, :BIB.GLAS.010720.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292610830009161/canvas/13292610750009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006219-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292610830009161/canvas/13292610750009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006219-description-body-1.
+:BIB.FOT.006219-description-body-1 a oa:TextualBody;
+    rdf:value "Prisoner in a standing cage (zhanlong), an instrument of punishment, with a crowd around it. The prisoner stands on a pile of bricks with the neck held at the top. Probably the same cage as on BIB.FOT.006168, from another side. In a letter of 11 May 1899 Philippe Spruyt writes that criminals with a cangue were shown to the public opposite the railway offices, then in the Chinese city of Hankou (A Belgian Passage to China, p. 101). The book prints this photograph with that passage. It is not certain that it was taken there."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006220 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -11811,7 +11820,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293374630009161/canvas/13293364850009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006351-description-body-1.
 :BIB.FOT.006351-description-body-1 a oa:TextualBody;
-    rdf:value "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel."@en;
+    rdf:value "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel. A Belgian Passage to China prints this photograph in mirror image (p. 101) with the daily way of Philippe Spruyt from home in Hanyang to the railway office in Hankou: about one hour by sedan chair, with a ferry over the Han, as Philippe wrote on 11 May 1899."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006351-text-1 a oa:Annotation;
@@ -12598,7 +12607,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291963810009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291963810009161/canvas/13291963760009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291963810009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010821, :BIB.FOT.006219, :BIB.GLAS.010822, :BIB.FOT.006168.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291963810009161/canvas/13291963760009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2898;
     schema:height 1438;
@@ -12610,7 +12620,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291963810009161/canvas/13291963760009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006358-description-body-1.
 :BIB.FOT.006358-description-body-1 a oa:TextualBody;
-    rdf:value "Prisoner with a cangue, a heavy wooden board locked around the neck as a punishment. The prisoner lies on the ground beside a white brick building with barred windows. Paper strips with writing are pasted along the edges of the board. Such strips usually named the prisoner, the crime and the length of the punishment, but these are too small to read. Another person sits near the fence."@en;
+    rdf:value "Prisoner with a cangue, a heavy wooden board locked around the neck as a punishment. The prisoner lies on the ground beside a white brick building with barred windows. Paper strips with writing are pasted along the edges of the board. Such strips usually named the prisoner, the crime and the length of the punishment, but these are too small to read. Another person sits near the fence. In a letter of 11 May 1899 Philippe Spruyt writes that criminals with a cangue were shown to the public opposite the railway offices, then in the Chinese city of Hankou (A Belgian Passage to China, p. 101). It is not known if this photograph was taken there."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006359 a schema:Photograph;
@@ -20207,7 +20217,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291157570009161/canvas/13291168300009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010657-description-body-1.
 :BIB.GLAS.010657-description-body-1 a oa:TextualBody;
-    rdf:value "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel."@en;
+    rdf:value "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel. A Belgian Passage to China prints this photograph in mirror image (p. 101) with the daily way of Philippe Spruyt from home in Hanyang to the railway office in Hankou: about one hour by sedan chair, with a ferry over the Han, as Philippe wrote on 11 May 1899."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010657-text-1 a oa:Annotation;
@@ -23895,7 +23905,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291938390009161/canvas/13291938280009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010757-description-body-1.
 :BIB.GLAS.010757-description-body-1 a oa:TextualBody;
-    rdf:value "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read."@en;
+    rdf:value "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read. A Belgian Passage to China prints a part of this photograph in mirror image (p. 101) with the daily way of Philippe Spruyt by sedan chair through the narrow streets of Hankou."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010757-text-1 a oa:Annotation;
@@ -25878,7 +25888,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292965730009161/canvas/13292979440009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292965730009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010822, :BIB.FOT.006168.
+    dcterms:relation :BIB.GLAS.010822, :BIB.FOT.006168, :BIB.FOT.006358.
 :BIB.GLAS.010821-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 338.
@@ -25887,6 +25897,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010821-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292965730009161/canvas/13292979440009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010821-description-body-1.
+:BIB.GLAS.010821-description-body-1 a oa:TextualBody;
+    rdf:value "Prisoner in a standing cage (zhanlong), an instrument of punishment, with a crowd around it. The prisoner stands on a pile of bricks with the neck held at the top. Probably the same cage as on BIB.GLAS.010822, from another side. In a letter of 11 May 1899 Philippe Spruyt writes that criminals with a cangue were shown to the public opposite the railway offices, then in the Chinese city of Hankou (A Belgian Passage to China, p. 101). The book prints this photograph with that passage. It is not certain that it was taken there."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010822 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010822";
     schema:identifier "BIB.GLAS.010822", "archive.ugent.be:C53BEF4C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794811", :BIB.GLAS.010822-number;
@@ -25898,7 +25917,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292293530009161/canvas/13292293460009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292293530009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010821, :BIB.FOT.006219.
+    dcterms:relation :BIB.GLAS.010821, :BIB.FOT.006219, :BIB.FOT.006358.
 :BIB.GLAS.010822-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 339.
@@ -26147,7 +26166,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/canvas/13291735950009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010828-description-body-1.
 :BIB.GLAS.010828-description-body-1 a oa:TextualBody;
-    rdf:value "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read."@en;
+    rdf:value "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read. A Belgian Passage to China prints a part of this photograph in mirror image (p. 101) with the daily way of Philippe Spruyt by sedan chair through the narrow streets of Hankou."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010828-text-1 a oa:Annotation;

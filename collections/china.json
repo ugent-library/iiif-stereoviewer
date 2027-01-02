@@ -20131,6 +20131,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292965730009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010821"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292610830009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -20141,11 +20151,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292965730009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291963810009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010821"
+       "BIB.FOT.006358"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -25138,6 +25148,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292293530009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010822"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -25148,11 +25168,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292293530009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291963810009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010822"
+       "BIB.FOT.006358"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -25181,6 +25201,18 @@
       ],
       "en": [
        "Punishment by suspension, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Prisoner in a standing cage (zhanlong), an instrument of punishment, with a crowd around it. The prisoner stands on a pile of bricks with the neck held at the top. Probably the same cage as on BIB.FOT.006168, from another side. In a letter of 11 May 1899 Philippe Spruyt writes that criminals with a cangue were shown to the public opposite the railway offices, then in the Chinese city of Hankou (A Belgian Passage to China, p. 101). The book prints this photograph with that passage. It is not certain that it was taken there."
       ]
      }
     }
@@ -39290,7 +39322,7 @@
      },
      "value": {
       "en": [
-       "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel."
+       "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel. A Belgian Passage to China prints this photograph in mirror image (p. 101) with the daily way of Philippe Spruyt from home in Hanyang to the railway office in Hankou: about one hour by sedan chair, with a ferry over the Han, as Philippe wrote on 11 May 1899."
       ]
      }
     }
@@ -40998,6 +41030,46 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292965730009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010821"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292610830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006219"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292293530009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010822"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291004220009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006168"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q2936360",
      "type": "Dataset",
      "label": {
@@ -41043,7 +41115,7 @@
      },
      "value": {
       "en": [
-       "Prisoner with a cangue, a heavy wooden board locked around the neck as a punishment. The prisoner lies on the ground beside a white brick building with barred windows. Paper strips with writing are pasted along the edges of the board. Such strips usually named the prisoner, the crime and the length of the punishment, but these are too small to read. Another person sits near the fence."
+       "Prisoner with a cangue, a heavy wooden board locked around the neck as a punishment. The prisoner lies on the ground beside a white brick building with barred windows. Paper strips with writing are pasted along the edges of the board. Such strips usually named the prisoner, the crime and the length of the punishment, but these are too small to read. Another person sits near the fence. In a letter of 11 May 1899 Philippe Spruyt writes that criminals with a cangue were shown to the public opposite the railway offices, then in the Chinese city of Hankou (A Belgian Passage to China, p. 101). It is not known if this photograph was taken there."
       ]
      }
     }
@@ -65305,7 +65377,7 @@
      },
      "value": {
       "en": [
-       "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel."
+       "Busy shopping street with signs for money, liquor, jewelry, clocks and fuel. A Belgian Passage to China prints this photograph in mirror image (p. 101) with the daily way of Philippe Spruyt from home in Hanyang to the railway office in Hankou: about one hour by sedan chair, with a ferry over the Han, as Philippe wrote on 11 May 1899."
       ]
      }
     }
@@ -81026,7 +81098,7 @@
      },
      "value": {
       "en": [
-       "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read."
+       "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read. A Belgian Passage to China prints a part of this photograph in mirror image (p. 101) with the daily way of Philippe Spruyt by sedan chair through the narrow streets of Hankou."
       ]
      }
     }
@@ -88986,6 +89058,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291963810009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006358"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "metadata": [
@@ -89013,6 +89095,18 @@
       ],
       "en": [
        "Punishment by suspension, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Prisoner in a standing cage (zhanlong), an instrument of punishment, with a crowd around it. The prisoner stands on a pile of bricks with the neck held at the top. Probably the same cage as on BIB.GLAS.010822, from another side. In a letter of 11 May 1899 Philippe Spruyt writes that criminals with a cangue were shown to the public opposite the railway offices, then in the Chinese city of Hankou (A Belgian Passage to China, p. 101). The book prints this photograph with that passage. It is not certain that it was taken there."
       ]
      }
     }
@@ -89071,6 +89165,16 @@
      "label": {
       "none": [
        "BIB.FOT.006219"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291963810009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006358"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -90038,7 +90142,7 @@
      },
      "value": {
       "en": [
-       "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read."
+       "Busy street with a sedan chair, beside opium shops and a building in Western style. A lantern hangs in front. The large carved characters on the wall and the other boards are not read. A Belgian Passage to China prints a part of this photograph in mirror image (p. 101) with the daily way of Philippe Spruyt by sedan chair through the narrow streets of Hankou."
       ]
      }
     }
