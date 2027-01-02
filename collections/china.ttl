@@ -10415,7 +10415,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006311-description-body-1.
 :BIB.FOT.006311-description-body-1 a oa:TextualBody;
-    rdf:value "Row of shops along the city wall."@en;
+    rdf:value "Row of shops along the city wall. The note on BIB.GLAS.010052, another plate of this photograph, reads \"Rue de Wuchang\". Bamboo poles and strips stand in front of the shops, and a sign names bamboo blinds. A rickshaw comes down the street. The board on the pole shows a hand that points. It is probably a traffic sign of the police: the first row very probably has the word for police, and vehicles are named twice."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006311-text-1 a oa:Annotation;
@@ -10478,6 +10478,81 @@
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=716,724,29,75> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>.
+:BIB.FOT.006311-text-5 a oa:Annotation;
+    rdfs:label "Board on a pole, top row, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=564,632,83,23>;
+    oa:hasBody :BIB.FOT.006311-text-5-body-1, :BIB.FOT.006311-text-5-body-2.
+:BIB.FOT.006311-text-5-body-1 a oa:TextualBody;
+    rdf:value "[警]察下[局]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006311-text-5-body-2 a oa:TextualBody;
+    rdf:value "Very probably \"Police\", then perhaps \"lower station\""@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=564,632,83,23> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>.
+:BIB.FOT.006311-text-6 a oa:Annotation;
+    rdfs:label "Board on a pole, lower row, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=564,670,83,18>;
+    oa:hasBody :BIB.FOT.006311-text-6-body-1, :BIB.FOT.006311-text-6-body-2.
+:BIB.FOT.006311-text-6-body-1 a oa:TextualBody;
+    rdf:value "中[此停]車[處]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006311-text-6-body-2 a oa:TextualBody;
+    rdf:value "Perhaps \"place to stop for vehicles\""@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=564,670,83,18> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>.
+:BIB.FOT.006311-text-7 a oa:Annotation;
+    rdfs:label "Board on a pole, right edge"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=630,646,17,52>;
+    oa:hasBody :BIB.FOT.006311-text-7-body-1, :BIB.FOT.006311-text-7-body-2.
+:BIB.FOT.006311-text-7-body-1 a oa:TextualBody;
+    rdf:value "車[轎]…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006311-text-7-body-2 a oa:TextualBody;
+    rdf:value "Vehicles and perhaps sedan chairs. The rest is not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=630,646,17,52> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>.
+:BIB.FOT.006311-text-8 a oa:Annotation;
+    rdfs:label "White board above the rickshaw"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=822,678,37,49>;
+    oa:hasBody :BIB.FOT.006311-text-8-body-1, :BIB.FOT.006311-text-8-body-2.
+:BIB.FOT.006311-text-8-body-1 a oa:TextualBody;
+    rdf:value "雷…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006311-text-8-body-2 a oa:TextualBody;
+    rdf:value "Lei (family name, of the shop owner)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=822,678,37,49> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>.
+:BIB.FOT.006311-text-9 a oa:Annotation;
+    rdfs:label "White board, further back"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=661,741,23,111>;
+    oa:hasBody :BIB.FOT.006311-text-9-body-1, :BIB.FOT.006311-text-9-body-2.
+:BIB.FOT.006311-text-9-body-1 a oa:TextualBody;
+    rdf:value "張[茂盛]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006311-text-9-body-2 a oa:TextualBody;
+    rdf:value "Perhaps Zhang Maosheng (name of a shop)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3#xywh=661,741,23,111> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291081030009161/canvas/13291080970009161?iiifVersion=3>.
 :photograph-BIB.FOT.006312 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -24113,7 +24188,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010756-description-body-1.
 :BIB.GLAS.010756-description-body-1 a oa:TextualBody;
-    rdf:value "Row of shops along the city wall."@en;
+    rdf:value "Row of shops along the city wall. The note on BIB.GLAS.010052, another plate of this photograph, reads \"Rue de Wuchang\". Bamboo poles and strips stand in front of the shops, and a sign names bamboo blinds. A rickshaw comes down the street. The board on the pole shows a hand that points. It is probably a traffic sign of the police: the first row very probably has the word for police, and vehicles are named twice."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010756-text-1 a oa:Annotation;
@@ -24176,6 +24251,81 @@
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3#xywh=5444,1187,77,201> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3>.
+:BIB.GLAS.010756-text-5 a oa:Annotation;
+    rdfs:label "Board on a pole, top row, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3#xywh=5705,935,223,62>;
+    oa:hasBody :BIB.GLAS.010756-text-5-body-1, :BIB.GLAS.010756-text-5-body-2.
+:BIB.GLAS.010756-text-5-body-1 a oa:TextualBody;
+    rdf:value "[警]察下[局]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010756-text-5-body-2 a oa:TextualBody;
+    rdf:value "Very probably \"Police\", then perhaps \"lower station\""@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3#xywh=5705,935,223,62> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3>.
+:BIB.GLAS.010756-text-6 a oa:Annotation;
+    rdfs:label "Board on a pole, lower row, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3#xywh=5705,1038,223,49>;
+    oa:hasBody :BIB.GLAS.010756-text-6-body-1, :BIB.GLAS.010756-text-6-body-2.
+:BIB.GLAS.010756-text-6-body-1 a oa:TextualBody;
+    rdf:value "中[此停]車[處]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010756-text-6-body-2 a oa:TextualBody;
+    rdf:value "Perhaps \"place to stop for vehicles\""@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3#xywh=5705,1038,223,49> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3>.
+:BIB.GLAS.010756-text-7 a oa:Annotation;
+    rdfs:label "Board on a pole, right edge"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3#xywh=5705,973,45,141>;
+    oa:hasBody :BIB.GLAS.010756-text-7-body-1, :BIB.GLAS.010756-text-7-body-2.
+:BIB.GLAS.010756-text-7-body-1 a oa:TextualBody;
+    rdf:value "車[轎]…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010756-text-7-body-2 a oa:TextualBody;
+    rdf:value "Vehicles and perhaps sedan chairs. The rest is not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3#xywh=5705,973,45,141> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3>.
+:BIB.GLAS.010756-text-8 a oa:Annotation;
+    rdfs:label "White board above the rickshaw"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3#xywh=5137,1059,98,132>;
+    oa:hasBody :BIB.GLAS.010756-text-8-body-1, :BIB.GLAS.010756-text-8-body-2.
+:BIB.GLAS.010756-text-8-body-1 a oa:TextualBody;
+    rdf:value "雷…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010756-text-8-body-2 a oa:TextualBody;
+    rdf:value "Lei (family name, of the shop owner)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3#xywh=5137,1059,98,132> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3>.
+:BIB.GLAS.010756-text-9 a oa:Annotation;
+    rdfs:label "White board, further back"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3#xywh=5604,1227,63,297>;
+    oa:hasBody :BIB.GLAS.010756-text-9-body-1, :BIB.GLAS.010756-text-9-body-2.
+:BIB.GLAS.010756-text-9-body-1 a oa:TextualBody;
+    rdf:value "張[茂盛]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010756-text-9-body-2 a oa:TextualBody;
+    rdf:value "Perhaps Zhang Maosheng (name of a shop)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3#xywh=5604,1227,63,297> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291402140009161/canvas/13291419920009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010757 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -27211,7 +27361,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010842-description-body-1.
 :BIB.GLAS.010842-description-body-1 a oa:TextualBody;
-    rdf:value "Row of shops along the city wall."@en;
+    rdf:value "Row of shops along the city wall. The note on BIB.GLAS.010052, another plate of this photograph, reads \"Rue de Wuchang\". Bamboo poles and strips stand in front of the shops, and a sign names bamboo blinds. A rickshaw comes down the street. The board on the pole shows a hand that points. It is probably a traffic sign of the police: the first row very probably has the word for police, and vehicles are named twice."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010842-text-1 a oa:Annotation;
@@ -27274,6 +27424,81 @@
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3#xywh=5480,1209,77,200> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3>.
+:BIB.GLAS.010842-text-5 a oa:Annotation;
+    rdfs:label "Board on a pole, top row, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3#xywh=5748,971,223,62>;
+    oa:hasBody :BIB.GLAS.010842-text-5-body-1, :BIB.GLAS.010842-text-5-body-2.
+:BIB.GLAS.010842-text-5-body-1 a oa:TextualBody;
+    rdf:value "[警]察下[局]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010842-text-5-body-2 a oa:TextualBody;
+    rdf:value "Very probably \"Police\", then perhaps \"lower station\""@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3#xywh=5748,971,223,62> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3>.
+:BIB.GLAS.010842-text-6 a oa:Annotation;
+    rdfs:label "Board on a pole, lower row, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3#xywh=5748,1073,223,48>;
+    oa:hasBody :BIB.GLAS.010842-text-6-body-1, :BIB.GLAS.010842-text-6-body-2.
+:BIB.GLAS.010842-text-6-body-1 a oa:TextualBody;
+    rdf:value "中[此停]車[處]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010842-text-6-body-2 a oa:TextualBody;
+    rdf:value "Perhaps \"place to stop for vehicles\""@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3#xywh=5748,1073,223,48> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3>.
+:BIB.GLAS.010842-text-7 a oa:Annotation;
+    rdfs:label "Board on a pole, right edge"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3#xywh=5748,1008,45,140>;
+    oa:hasBody :BIB.GLAS.010842-text-7-body-1, :BIB.GLAS.010842-text-7-body-2.
+:BIB.GLAS.010842-text-7-body-1 a oa:TextualBody;
+    rdf:value "車[轎]…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010842-text-7-body-2 a oa:TextualBody;
+    rdf:value "Vehicles and perhaps sedan chairs. The rest is not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3#xywh=5748,1008,45,140> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3>.
+:BIB.GLAS.010842-text-8 a oa:Annotation;
+    rdfs:label "White board above the rickshaw"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3#xywh=5180,1094,98,132>;
+    oa:hasBody :BIB.GLAS.010842-text-8-body-1, :BIB.GLAS.010842-text-8-body-2.
+:BIB.GLAS.010842-text-8-body-1 a oa:TextualBody;
+    rdf:value "雷…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010842-text-8-body-2 a oa:TextualBody;
+    rdf:value "Lei (family name, of the shop owner)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3#xywh=5180,1094,98,132> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3>.
+:BIB.GLAS.010842-text-9 a oa:Annotation;
+    rdfs:label "White board, further back"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3#xywh=5647,1261,63,296>;
+    oa:hasBody :BIB.GLAS.010842-text-9-body-1, :BIB.GLAS.010842-text-9-body-2.
+:BIB.GLAS.010842-text-9-body-1 a oa:TextualBody;
+    rdf:value "張[茂盛]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010842-text-9-body-2 a oa:TextualBody;
+    rdf:value "Perhaps Zhang Maosheng (name of a shop)"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3#xywh=5647,1261,63,296> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291049760009161/canvas/13291049670009161?iiifVersion=3>.
 :BIB.GLAS.010843 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010843";
     schema:identifier "BIB.GLAS.010843", "archive.ugent.be:C9DB3454-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794832", :BIB.GLAS.010843-number;

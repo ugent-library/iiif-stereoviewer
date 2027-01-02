@@ -1610,7 +1610,7 @@
   "description": "Official celebration or reception at a brick pavilion with a veranda, hung with flags. Guests, some in official dress, walk along a terrace with potted plants. At the edge hangs the dragon flag, the national flag of China under the Qing dynasty. Probably the reception of a foreign delegation by the viceroy Zhang Zhidong (張之洞), as in BIB.GLAS.010893."
  },
  "BIB.FOT.006311": {
-  "description": "Row of shops along the city wall.",
+  "description": "Row of shops along the city wall. The note on BIB.GLAS.010052, another plate of this photograph, reads \"Rue de Wuchang\". Bamboo poles and strips stand in front of the shops, and a sign names bamboo blinds. A rickshaw comes down the street. The board on the pole shows a hand that points. It is probably a traffic sign of the police: the first row very probably has the word for police, and vehicles are named twice.",
   "texts": [
    {
     "place": "White board, middle",
@@ -1654,6 +1654,61 @@
      50.29,
      0.99,
      5.21
+    ]
+   },
+   {
+    "place": "Board on a pole, top row, right to left",
+    "text": "[警]察下[局]",
+    "meaning": "Very probably \"Police\", then perhaps \"lower station\"",
+    "region": [
+     19.45,
+     43.9,
+     2.87,
+     1.61
+    ]
+   },
+   {
+    "place": "Board on a pole, lower row, right to left",
+    "text": "中[此停]車[處]",
+    "meaning": "Perhaps \"place to stop for vehicles\"",
+    "region": [
+     19.45,
+     46.56,
+     2.87,
+     1.26
+    ]
+   },
+   {
+    "place": "Board on a pole, right edge",
+    "text": "車[轎]…",
+    "meaning": "Vehicles and perhaps sedan chairs. The rest is not readable",
+    "region": [
+     21.74,
+     44.88,
+     0.58,
+     3.63
+    ]
+   },
+   {
+    "place": "White board above the rickshaw",
+    "text": "雷…",
+    "meaning": "Lei (family name, of the shop owner)",
+    "region": [
+     28.37,
+     47.11,
+     1.26,
+     3.42
+    ]
+   },
+   {
+    "place": "White board, further back",
+    "text": "張[茂盛]",
+    "meaning": "Perhaps Zhang Maosheng (name of a shop)",
+    "region": [
+     22.81,
+     51.44,
+     0.81,
+     7.68
     ]
    }
   ]
@@ -5651,7 +5706,7 @@
   ]
  },
  "BIB.GLAS.010756": {
-  "description": "Row of shops along the city wall.",
+  "description": "Row of shops along the city wall. The note on BIB.GLAS.010052, another plate of this photograph, reads \"Rue de Wuchang\". Bamboo poles and strips stand in front of the shops, and a sign names bamboo blinds. A rickshaw comes down the street. The board on the pole shows a hand that points. It is probably a traffic sign of the police: the first row very probably has the word for police, and vehicles are named twice.",
   "texts": [
    {
     "place": "White board, middle",
@@ -5695,6 +5750,61 @@
      43.93,
      1.11,
      7.45
+    ]
+   },
+   {
+    "place": "Board on a pole, top row, right to left",
+    "text": "[警]察下[局]",
+    "meaning": "Very probably \"Police\", then perhaps \"lower station\"",
+    "region": [
+     81.85,
+     34.6,
+     3.2,
+     2.3
+    ]
+   },
+   {
+    "place": "Board on a pole, lower row, right to left",
+    "text": "中[此停]車[處]",
+    "meaning": "Perhaps \"place to stop for vehicles\"",
+    "region": [
+     81.85,
+     38.4,
+     3.2,
+     1.8
+    ]
+   },
+   {
+    "place": "Board on a pole, right edge",
+    "text": "車[轎]…",
+    "meaning": "Vehicles and perhaps sedan chairs. The rest is not readable",
+    "region": [
+     81.85,
+     36.0,
+     0.65,
+     5.2
+    ]
+   },
+   {
+    "place": "White board above the rickshaw",
+    "text": "雷…",
+    "meaning": "Lei (family name, of the shop owner)",
+    "region": [
+     73.7,
+     39.2,
+     1.4,
+     4.9
+    ]
+   },
+   {
+    "place": "White board, further back",
+    "text": "張[茂盛]",
+    "meaning": "Perhaps Zhang Maosheng (name of a shop)",
+    "region": [
+     80.4,
+     45.4,
+     0.9,
+     11.0
     ]
    }
   ]
@@ -6542,7 +6652,7 @@
   ]
  },
  "BIB.GLAS.010842": {
-  "description": "Row of shops along the city wall.",
+  "description": "Row of shops along the city wall. The note on BIB.GLAS.010052, another plate of this photograph, reads \"Rue de Wuchang\". Bamboo poles and strips stand in front of the shops, and a sign names bamboo blinds. A rickshaw comes down the street. The board on the pole shows a hand that points. It is probably a traffic sign of the police: the first row very probably has the word for police, and vehicles are named twice.",
   "texts": [
    {
     "place": "White board, middle",
@@ -6586,6 +6696,61 @@
      44.96,
      1.11,
      7.45
+    ]
+   },
+   {
+    "place": "Board on a pole, top row, right to left",
+    "text": "[警]察下[局]",
+    "meaning": "Very probably \"Police\", then perhaps \"lower station\"",
+    "region": [
+     82.5,
+     36.1,
+     3.2,
+     2.3
+    ]
+   },
+   {
+    "place": "Board on a pole, lower row, right to left",
+    "text": "中[此停]車[處]",
+    "meaning": "Perhaps \"place to stop for vehicles\"",
+    "region": [
+     82.5,
+     39.9,
+     3.2,
+     1.8
+    ]
+   },
+   {
+    "place": "Board on a pole, right edge",
+    "text": "車[轎]…",
+    "meaning": "Vehicles and perhaps sedan chairs. The rest is not readable",
+    "region": [
+     82.5,
+     37.5,
+     0.65,
+     5.2
+    ]
+   },
+   {
+    "place": "White board above the rickshaw",
+    "text": "雷…",
+    "meaning": "Lei (family name, of the shop owner)",
+    "region": [
+     74.35,
+     40.7,
+     1.4,
+     4.9
+    ]
+   },
+   {
+    "place": "White board, further back",
+    "text": "張[茂盛]",
+    "meaning": "Perhaps Zhang Maosheng (name of a shop)",
+    "region": [
+     81.05,
+     46.9,
+     0.9,
+     11.0
     ]
    }
   ]
