@@ -31805,6 +31805,18 @@
        "Tombs of the Song. The ram"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Stone ram at Yongzhao, the tomb of emperor Renzong, with a stone figure at the left. The dark line behind the seated person is not a stick but a break in the base of the ram. Edouard Chavannes photographed the same ram, with the same break, and the same figure."
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -31817,68 +31829,63 @@
       "properties": {
        "label": {
         "en": [
-         "Tombs of the Northern Song emperors, Gongyi"
+         "Yongzhao, tomb of emperor Renzong, Gongyi"
         ]
        },
        "area": "Elsewhere in China",
-       "certainty": "proven",
-       "infobox": {
-        "id": "Q1721528",
-        "name": "Imperial Mausoleums of the Northern Song Dynasty",
-        "chinese": "宋陵",
-        "heritage": [
-         "Major Historical and Cultural Site Protected at the National Level"
-        ],
-        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
-        "articles": [
-         {
-          "language": "Chinese",
-          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
-         }
-        ],
-        "photo": {
-         "file": "china-commons/Q1721528.jpg",
-         "width": 500,
-         "height": 333,
-         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
-         "year": "2023",
-         "by": "Windmemories",
-         "license": "CC BY-SA 4.0",
-         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-        }
-       },
+       "certainty": "supported",
        "summary": {
         "en": [
-         "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
+         "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by photographs of Edouard Chavannes, published in 1909: one from nearly the same spot as BIB.FOT.006287, and others of the same statues as on BIB.FOT.006264 and BIB.FOT.006265."
         ]
        },
        "homepage": [
         {
-         "id": "https://www.sohu.com/a/130863194_609752",
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0301.html.en",
          "type": "Text",
          "label": {
           "en": [
-           "Statues at one of the tombs today (Chinese)"
+           "The photograph of Chavannes, no. 482"
           ]
          },
          "format": "text/html"
         },
         {
-         "id": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5",
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0307.html.en",
          "type": "Text",
          "label": {
           "en": [
-           "Song tombs on Wikipedia (Chinese)"
+           "The ram on the photograph of Chavannes, no. 489"
           ]
          },
          "format": "text/html"
         },
         {
-         "id": "https://www.theworldofchinese.com/2021/09/rediscovering-henans-forgotten-imperial-tombs",
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0313.html.en",
          "type": "Text",
          "label": {
           "en": [
-           "Rediscovering Henan's forgotten imperial tombs"
+           "The figure with the crown, no. 494"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0315.html.en",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The figure beside the ram, no. 497"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://global.chinadaily.com.cn/a/202607/29/WS6a693726a310986e2b467cbc_4.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "China Daily on the Song tombs and the old photographs of the Belgian railway (2026)"
           ]
          },
          "format": "text/html"
@@ -31888,8 +31895,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        112.92,
-        34.66
+        112.9801,
+        34.7445
        ]
       }
      }
@@ -32006,6 +32013,18 @@
        "Tombs of the Song. Giant figures"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Row of stone figures at Yongzhao, the tomb of emperor Renzong. The nearest one wears a high crown and holds a box. Edouard Chavannes photographed the same figure. A person in a cap with flaps stands beside it."
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -32018,68 +32037,63 @@
       "properties": {
        "label": {
         "en": [
-         "Tombs of the Northern Song emperors, Gongyi"
+         "Yongzhao, tomb of emperor Renzong, Gongyi"
         ]
        },
        "area": "Elsewhere in China",
-       "certainty": "proven",
-       "infobox": {
-        "id": "Q1721528",
-        "name": "Imperial Mausoleums of the Northern Song Dynasty",
-        "chinese": "宋陵",
-        "heritage": [
-         "Major Historical and Cultural Site Protected at the National Level"
-        ],
-        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
-        "articles": [
-         {
-          "language": "Chinese",
-          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
-         }
-        ],
-        "photo": {
-         "file": "china-commons/Q1721528.jpg",
-         "width": 500,
-         "height": 333,
-         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
-         "year": "2023",
-         "by": "Windmemories",
-         "license": "CC BY-SA 4.0",
-         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-        }
-       },
+       "certainty": "supported",
        "summary": {
         "en": [
-         "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
+         "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by photographs of Edouard Chavannes, published in 1909: one from nearly the same spot as BIB.FOT.006287, and others of the same statues as on BIB.FOT.006264 and BIB.FOT.006265."
         ]
        },
        "homepage": [
         {
-         "id": "https://www.sohu.com/a/130863194_609752",
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0301.html.en",
          "type": "Text",
          "label": {
           "en": [
-           "Statues at one of the tombs today (Chinese)"
+           "The photograph of Chavannes, no. 482"
           ]
          },
          "format": "text/html"
         },
         {
-         "id": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5",
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0307.html.en",
          "type": "Text",
          "label": {
           "en": [
-           "Song tombs on Wikipedia (Chinese)"
+           "The ram on the photograph of Chavannes, no. 489"
           ]
          },
          "format": "text/html"
         },
         {
-         "id": "https://www.theworldofchinese.com/2021/09/rediscovering-henans-forgotten-imperial-tombs",
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0313.html.en",
          "type": "Text",
          "label": {
           "en": [
-           "Rediscovering Henan's forgotten imperial tombs"
+           "The figure with the crown, no. 494"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0315.html.en",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The figure beside the ram, no. 497"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://global.chinadaily.com.cn/a/202607/29/WS6a693726a310986e2b467cbc_4.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "China Daily on the Song tombs and the old photographs of the Belgian railway (2026)"
           ]
          },
          "format": "text/html"
@@ -32089,8 +32103,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        112.92,
-        34.66
+        112.9801,
+        34.7445
        ]
       }
      }
@@ -34568,7 +34582,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by a photograph of Edouard Chavannes, published in 1909, taken from nearly the same spot."
+         "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by photographs of Edouard Chavannes, published in 1909: one from nearly the same spot as BIB.FOT.006287, and others of the same statues as on BIB.FOT.006264 and BIB.FOT.006265."
         ]
        },
        "homepage": [
@@ -34578,6 +34592,36 @@
          "label": {
           "en": [
            "The photograph of Chavannes, no. 482"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0307.html.en",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The ram on the photograph of Chavannes, no. 489"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0313.html.en",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The figure with the crown, no. 494"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0315.html.en",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The figure beside the ram, no. 497"
           ]
          },
          "format": "text/html"

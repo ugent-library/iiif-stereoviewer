@@ -61,6 +61,9 @@ Sources for the names, places and dates in the China collection, each with its c
 - [Song tombs on Wikipedia (Chinese)](https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5), [copy of 2026-07-19](https://web.archive.org/web/20260719104801/https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5): Tombs of the Northern Song emperors
 - [Rediscovering Henan's forgotten imperial tombs](https://www.theworldofchinese.com/2021/09/rediscovering-henans-forgotten-imperial-tombs), [copy of 2026-09-06](https://web.archive.org/web/20260906081616/https://www.theworldofchinese.com/2021/09/rediscovering-henans-forgotten-imperial-tombs): Tombs of the Northern Song emperors
 - [Chavannes, *Mission archéologique dans la Chine septentrionale*, 1909, plate 304](https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0301.html.en): Yongzhao, tomb of emperor Renzong
+- [Chavannes, *Mission archéologique dans la Chine septentrionale*, 1909, plate 307](https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0307.html.en): Yongzhao, tomb of emperor Renzong
+- [Chavannes, *Mission archéologique dans la Chine septentrionale*, 1909, plate 310](https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0313.html.en): Yongzhao, tomb of emperor Renzong
+- [Chavannes, *Mission archéologique dans la Chine septentrionale*, 1909, plate 311](https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0315.html.en): Yongzhao, tomb of emperor Renzong
 - [Chavannes, *Mission archéologique dans la Chine septentrionale*, 1909, plate 312](https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0317.html.en): Yonghou, tomb of emperor Yingzong
 - [Chavannes, *Mission archéologique dans la Chine septentrionale*, 1909, plate 425](https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-5/page/0243.html.en): View of Xiangshan temple, Longmen
 - [Chavannes, *Mission archéologique dans la Chine septentrionale*, 1909, plate 423](https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-5/page/0239.html.en): Kuixing tower, Luoyang

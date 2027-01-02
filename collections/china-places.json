@@ -1214,8 +1214,6 @@
    "BIB.FOT.006261",
    "BIB.FOT.006262",
    "BIB.FOT.006263",
-   "BIB.FOT.006264",
-   "BIB.FOT.006265",
    "BIB.FOT.006266",
    "BIB.FOT.006267",
    "BIB.FOT.006268",
@@ -1243,8 +1241,6 @@
   "certainty": {
    "proven": [
     "BIB.FOT.006262",
-    "BIB.FOT.006264",
-    "BIB.FOT.006265",
     "BIB.FOT.006267",
     "BIB.FOT.006269"
    ],
@@ -1265,13 +1261,15 @@
  {
   "name": "Yongzhao, tomb of emperor Renzong, Gongyi",
   "wikidata": "Q24841497",
-  "note": "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by a photograph of Edouard Chavannes, published in 1909, taken from nearly the same spot.",
+  "note": "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by photographs of Edouard Chavannes, published in 1909: one from nearly the same spot as BIB.FOT.006287, and others of the same statues as on BIB.FOT.006264 and BIB.FOT.006265.",
   "point": [
    112.9801,
    34.7445
   ],
   "area": "Elsewhere in China",
   "images": [
+   "BIB.FOT.006264",
+   "BIB.FOT.006265",
    "BIB.FOT.006287"
   ],
   "links": [
@@ -1280,12 +1278,26 @@
     "url": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0301.html.en"
    },
    {
+    "label": "The ram on the photograph of Chavannes, no. 489",
+    "url": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0307.html.en"
+   },
+   {
+    "label": "The figure with the crown, no. 494",
+    "url": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0313.html.en"
+   },
+   {
+    "label": "The figure beside the ram, no. 497",
+    "url": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0315.html.en"
+   },
+   {
     "label": "China Daily on the Song tombs and the old photographs of the Belgian railway (2026)",
     "url": "https://global.chinadaily.com.cn/a/202607/29/WS6a693726a310986e2b467cbc_4.html"
    }
   ],
   "certainty": {
    "supported": [
+    "BIB.FOT.006264",
+    "BIB.FOT.006265",
     "BIB.FOT.006287"
    ]
   }

@@ -373,10 +373,10 @@
     schema:longitude 112.92.
 :place-yongzhao-tomb-of-emperor-renzong-gongyi a schema:Place;
     schema:name "Yongzhao, tomb of emperor Renzong, Gongyi"@en;
-    schema:description "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by a photograph of Edouard Chavannes, published in 1909, taken from nearly the same spot."@en;
+    schema:description "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by photographs of Edouard Chavannes, published in 1909: one from nearly the same spot as BIB.FOT.006287, and others of the same statues as on BIB.FOT.006264 and BIB.FOT.006265."@en;
     schema:geo :place-yongzhao-tomb-of-emperor-renzong-gongyi-point;
     schema:sameAs <http://www.wikidata.org/entity/Q24841497>;
-    rdfs:seeAlso <https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0301.html.en>, <https://global.chinadaily.com.cn/a/202607/29/WS6a693726a310986e2b467cbc_4.html>.
+    rdfs:seeAlso <https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0301.html.en>, <https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0307.html.en>, <https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0313.html.en>, <https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0315.html.en>, <https://global.chinadaily.com.cn/a/202607/29/WS6a693726a310986e2b467cbc_4.html>.
 :place-yongzhao-tomb-of-emperor-renzong-gongyi-point a schema:GeoCoordinates;
     schema:latitude 34.7445;
     schema:longitude 112.9801.
@@ -9115,14 +9115,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
+    schema:contentLocation :place-yongzhao-tomb-of-emperor-renzong-gongyi;
     schema:workExample :BIB.FOT.006264, :BIB.GLAS.010241, :BIB.GLAS.010507.
 :photograph-BIB.FOT.006264-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
     oa:hasTarget :photograph-BIB.FOT.006264;
-    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
-    :certainty :proven.
+    oa:hasBody :place-yongzhao-tomb-of-emperor-renzong-gongyi;
+    :certainty :supported.
 :BIB.FOT.006264 a schema:VisualArtwork;
     schema:name "BIB.FOT.006264";
     schema:identifier "BIB.FOT.006264", "archive.ugent.be:C58127FA-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794615";
@@ -9140,18 +9140,27 @@
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006264-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291698130009161/canvas/13291709410009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006264-description-body-1.
+:BIB.FOT.006264-description-body-1 a oa:TextualBody;
+    rdf:value "Stone ram at Yongzhao, the tomb of emperor Renzong, with a stone figure at the left. The dark line behind the seated person is not a stick but a break in the base of the ram. Edouard Chavannes photographed the same ram, with the same break, and the same figure."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006265 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
+    schema:contentLocation :place-yongzhao-tomb-of-emperor-renzong-gongyi;
     schema:workExample :BIB.FOT.006265, :BIB.GLAS.010240, :BIB.GLAS.010508.
 :photograph-BIB.FOT.006265-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
     oa:hasTarget :photograph-BIB.FOT.006265;
-    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
-    :certainty :proven.
+    oa:hasBody :place-yongzhao-tomb-of-emperor-renzong-gongyi;
+    :certainty :supported.
 :BIB.FOT.006265 a schema:VisualArtwork;
     schema:name "BIB.FOT.006265";
     schema:identifier "BIB.FOT.006265", "archive.ugent.be:C60BB91A-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794616";
@@ -9169,6 +9178,15 @@
     schema:height 1440;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006265-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292937770009161/canvas/13292922750009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006265-description-body-1.
+:BIB.FOT.006265-description-body-1 a oa:TextualBody;
+    rdf:value "Row of stone figures at Yongzhao, the tomb of emperor Renzong. The nearest one wears a high crown and holds a box. Edouard Chavannes photographed the same figure. A person in a cap with flaps stands beside it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006266 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
