@@ -552,11 +552,12 @@ async function loadUrl(url) {
 // Manifests may contain markup, only the text is used.
 const plain = html => new DOMParser().parseFromString(html.replace(/<br\s*\/?>/gi, '\n'), 'text/html').body.textContent.trim();
 
-const PLATE_NUMBER = 'Number on the plate';
+const PLATE_NUMBER = 'Number on the plate', OTHER_PLATES = 'Other plates of this photograph';
 
 // The texts appear below the picture, and beside it in full screen.
 function showTexts(info) {
-  const texts = (info && info.metadata || []).filter(m => m.label !== PLATE_NUMBER);
+  const metadata = info && info.metadata || [], texts = metadata.filter(m => m.label !== PLATE_NUMBER && m.label !== OTHER_PLATES);
+  const plates = metadata.find(m => m.label === OTHER_PLATES);
   state.region = state.spot = null;
   const box = $('texts');
   box.classList.add('texts');
@@ -587,9 +588,14 @@ function showTexts(info) {
   const warning = document.createElement('p');
   warning.append(Object.assign(document.createElement('small'), { textContent: 'Read and translated by a computer, not checked by an expert.' }));
   if (texts.length) box.append(warning);
+  if (plates) {
+    const p = document.createElement('p');
+    p.append(Object.assign(document.createElement('small'), { textContent: plates.label }), plates.values[0].text);
+    box.append(p);
+  }
   const subjects = info && info.subjects || [];
   $('read').textContent = texts.length ? 'Text' : info && info.place ? 'Place' : 'About';
-  $('read').hidden = $('texts').hidden = !texts.length && !(info && info.place) && !subjects.length;
+  $('read').hidden = $('texts').hidden = !texts.length && !plates && !(info && info.place) && !subjects.length;
   showPanel();
 }
 
@@ -820,6 +826,7 @@ function showItem(item) {
   return li;
 }
 
+const otherPlates = item => item.metadata.filter(m => m.label === OTHER_PLATES).flatMap(m => m.values[0].text.split(', '));
 const plateNumber = item => (item.metadata.find(m => m.label === PLATE_NUMBER) || { values: [{}] }).values[0].text;
 
 function showNoted(item, note) {
@@ -953,6 +960,10 @@ function filterItems() {
     const found = words.every(w => text.includes(w)), missed = chosen.filter(id => !item.facets[id].has($(id).value));
     const match = found && !missed.length;
     li.hidden = !match;
+    // Says why this image is found, when the search is for one of its other plates.
+    li.querySelector('.plate')?.remove();
+    const plate = match && otherPlates(item).find(name => words.some(w => /\d{3}/.test(w) && name.toLowerCase().includes(w)));
+    if (plate) li.firstChild.append(Object.assign(document.createElement('small'), { className: 'plate', textContent: `Also ${plate}` }));
     if (match) shown++;
     if (match && !item.number) unnumbered++;
     if (!found || missed.length > 1) return;

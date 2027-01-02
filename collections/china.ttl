@@ -1815,7 +1815,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006061-description-body-1.
 :BIB.FOT.006061-description-body-1 a oa:TextualBody;
-    rdf:value "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. This is Charles Bernard, a Belgian pharmacist who opened the first European pharmacy in Hankou (A Belgian Passage to China, p. 102 and 105). The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063 and BIB.FOT.006068. The one at the left is perhaps Philippe Spruyt. The man at the right, with the stick, would then be Charles Bernard. The four characters on the board above the middle relief and the couplet beside it are not readable."@en;
+    rdf:value "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. This is Charles Bernard, a Belgian pharmacist who opened the first European pharmacy in Hankou (A Belgian Passage to China, p. 102 and 105). The caption does not tell who is who, but the man at the right, with the stick, is Charles Bernard, recognized by the maintainer of this collection. The one at the left is then Philippe Spruyt. By their clothes they are the two men on BIB.FOT.006063 and BIB.FOT.006068. The four characters on the board above the middle relief and the couplet beside it are not readable."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006062 a schema:Photograph;
@@ -1883,7 +1883,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006063-description-body-1.
 :BIB.FOT.006063-description-body-1 a oa:TextualBody;
-    rdf:value "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which Wuhan wanqing yingxiang (2023) names so. The man with the mustache at the right would then be Charles Bernard. The catalogue contradicts itself: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063."@en;
+    rdf:value "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the mustache and the stick at the right is Charles Bernard, the man with the beard at the left is Philippe Spruyt, both recognized by the maintainer of this collection. The catalogue differs: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063. On BIB.GLAS.010521, from the same spot and in the same pose, Adolphe Spruyt stands at the left. Probably the brothers took turns with the camera."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006063-text-1 a oa:Annotation;
@@ -2135,7 +2135,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006068-description-body-1.
 :BIB.FOT.006068-description-body-1 a oa:TextualBody;
-    rdf:value "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. A Belgian Passage to China prints this photograph in mirror image (p. 103) and calls them Philippe Spruyt and \"his friend and alter ego, the pharmacist Charles Bernard\", in the courtyard of the Temple of Confucius. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063: the man with the beard is perhaps Philippe Spruyt, the man at the right, with the stick, would then be Charles Bernard. The couplet half on the pillar at the far left is not readable."@en;
+    rdf:value "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. A Belgian Passage to China prints this photograph in mirror image (p. 103) and calls them Philippe Spruyt and \"his friend and alter ego, the pharmacist Charles Bernard\", in the courtyard of the Temple of Confucius. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063: the man at the right, with the stick, is Charles Bernard, recognized by the maintainer of this collection, and the man with the beard is then Philippe Spruyt. The couplet half on the pillar at the far left is not readable."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006068-text-1 a oa:Annotation;
@@ -22344,7 +22344,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/canvas/13293337040009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293337120009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006061, :BIB.FOT.006063, :BIB.FOT.006068, :BIB.GLAS.010525.
+    dcterms:relation :BIB.FOT.006061, :BIB.FOT.006063, :BIB.FOT.006068, :BIB.GLAS.010525, :BIB.GLAS.010522.
 :BIB.GLAS.010521-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 165.
@@ -22359,7 +22359,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/canvas/13293337040009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010521-description-body-1.
 :BIB.GLAS.010521-description-body-1 a oa:TextualBody;
-    rdf:value "Two men in European coats and hats lean against the pedestal of a large stone lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. Taken from the same spot as BIB.FOT.006063. By the clothes, the man at the right with the stick is the same as on that photograph. The man at the left wears another coat and hat, so this is probably a third person, perhaps the one who took the other photograph. The catalogue contradicts itself: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063."@en;
+    rdf:value "Adolphe Spruyt (left, with the beard) and the pharmacist Charles Bernard (right, with the stick), a friend of his brother Philippe, recognized by the maintainer of this collection, lean against the pedestal of a large stone lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. They are also on BIB.GLAS.010525. Taken from the same spot as BIB.FOT.006063. Bernard is on that photograph too, in the same pose, but there Philippe Spruyt stands at the left. Probably the brothers took turns with the camera. The catalogue differs: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010521-text-1 a oa:Annotation;
@@ -22377,6 +22377,35 @@
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/canvas/13293337040009161?iiifVersion=3#xywh=2440,271,565,205> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/canvas/13293337040009161?iiifVersion=3>.
+:BIB.GLAS.010522 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010522";
+    schema:identifier "BIB.GLAS.010522", "archive.ugent.be:81D30074-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794118", :BIB.GLAS.010522-number;
+    schema:exampleOfWork :photograph-BIB.FOT.006063;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794118>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/canvas/13291317960009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291318060009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010521.
+:BIB.GLAS.010522-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 166.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/canvas/13291317960009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010522-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/canvas/13291317960009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010522-description-body-1.
+:BIB.GLAS.010522-description-body-1 a oa:TextualBody;
+    rdf:value "Philippe Spruyt (left, with the beard) and his friend, the pharmacist Charles Bernard (right, with the stick), both recognized by the maintainer of this collection, lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. It is the plate of the print BIB.FOT.006063 and much sharper. On BIB.GLAS.010521, from the same spot and in the same pose, Adolphe Spruyt stands at the left. The catalogue calls the man at the right Adolphe Spruyt, and Philippe Spruyt on BIB.GLAS.010521."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010525 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -22415,7 +22444,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010525-description-body-1.
 :BIB.GLAS.010525-description-body-1 a oa:TextualBody;
-    rdf:value "Theatre stage of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006068 and BIB.FOT.006070, seen from close by. The carved beams show scenes from plays, and verses hang on the pillars. Three people stand in front of it. According to the catalogue one of them is Philippe Spruyt."@en;
+    rdf:value "Theatre stage of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006068 and BIB.FOT.006070, seen from close by. The carved beams show scenes from plays, and verses hang on the pillars. Three people stand in front of it. The two in European coats and hats are Adolphe Spruyt and the pharmacist Charles Bernard, the same men as on BIB.GLAS.010521, recognized by the maintainer of this collection. The catalogue names Philippe Spruyt instead of Adolphe. The third is an old man with a white beard."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010525-text-1 a oa:Annotation;
@@ -41327,20 +41356,6 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293452720009161/canvas/13293452590009161?iiifVersion=3>;
     skos:note "Extra info: Een Chinese schermmuur - een yingbi (影壁) of zhaobi (照壁) genoemd - dient om boze geesten buiten te houden, privacy te bieden en positieve energie (qi) in een gebouw vast te houden."@nl, "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293452720009161/canvas/13293452590009161?iiifVersion=3> a schema:ImageObject;
-    schema:width 6972;
-    schema:height 2738;
-    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
-:BIB.GLAS.010522 a schema:VisualArtwork;
-    schema:name "BIB.GLAS.010522";
-    schema:identifier "BIB.GLAS.010522", "archive.ugent.be:81D30074-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794118";
-    schema:exampleOfWork :photograph-BIB.FOT.006063;
-    schema:material "glass"@en;
-    schema:artform "stereo glass plate"@en;
-    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794118>;
-    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/manifest?iiifVersion=3>;
-    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/canvas/13291317960009161?iiifVersion=3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
-<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/canvas/13291317960009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6972;
     schema:height 2738;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.

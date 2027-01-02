@@ -54,13 +54,14 @@ function readOptional(file, parse, fallback) {
   return fs.existsSync(file) ? parse(fs.readFileSync(file, 'utf8')) : fallback;
 }
 
-// Number, notes and description as IIIF metadata.
-function makeMetadata(number, captions, about) {
+// Number, notes, description and other plates as IIIF metadata.
+function makeMetadata(number, captions, about, plates) {
   const entry = (label, value) => ({ label: { en: [label] }, value });
   const metadata = [];
   if (number) metadata.push(entry('Number on the plate', { none: [number] }));
   for (const [plate, note, translation] of captions) metadata.push(entry(`Handwritten on the plate ${plate}`, { fr: [note], en: [translation] }));
   if (about && about.description) metadata.push(entry('Description', { en: [about.description] }));
+  if (plates.length) metadata.push(entry('Other plates of this photograph', { none: [plates.join(', ')] }));
   return metadata;
 }
 
@@ -136,6 +137,7 @@ async function main() {
 
   const rows = s => s.split('\n').filter(Boolean).map(line => line.split('\t'));
   const photograph = new Map(readOptional(beside('-variants.tsv'), rows, []));
+  const copies = Map.groupBy(photograph.keys(), plate => photograph.get(plate));
   const captions = Map.groupBy(readOptional(beside('-captions.tsv'), rows, []), ([plate]) => photograph.get(plate) || plate);
   const kinds = new Map(readOptional(beside('-kinds.tsv'), rows, []));
 
@@ -165,7 +167,8 @@ async function main() {
     if (subjects.has(label)) item.seeAlso = [...item.seeAlso || [], ...subjects.get(label)];
     const marks = [...reversed.has(label) ? ['reversed'] : [], ...people.has(label) ? ['people'] : []];
     if (marks.length) item.service = marks.map(mark => ({ id: 'https://github.com/ugent-library/iiif-stereoviewer', type: 'Service', profile: `https://github.com/ugent-library/iiif-stereoviewer#${mark}` }));
-    const metadata = makeMetadata(numbers.get(label), [label, ...same].flatMap(name => captions.get(name) || []), texts[label]);
+    const metadata = makeMetadata(numbers.get(label), [label, ...same].flatMap(name => captions.get(name) || []), texts[label],
+      [label, ...same].flatMap(name => copies.get(name) || []).sort());
     if (metadata.length) item.metadata = metadata;
     if (texts[label] && texts[label].texts) item.annotations = makeAnnotations(id, texts[label].texts);
     if (places.has(label)) {

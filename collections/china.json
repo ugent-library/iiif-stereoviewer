@@ -187,6 +187,18 @@
        "Group of laborers at rest, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010296"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -284,6 +296,18 @@
       ],
       "en": [
        "Laborer looking for his parasites, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010288"
       ]
      }
     }
@@ -651,6 +675,18 @@
        "Man who rents out pipes, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010289"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -758,6 +794,18 @@
       ],
       "en": [
        "Water carriers in Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010293"
       ]
      }
     }
@@ -918,6 +966,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010424"
+      ]
+     }
+    }
    ]
   },
   {
@@ -1011,6 +1073,18 @@
       ],
       "en": [
        "Laborers carrying earth, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010282"
       ]
      }
     }
@@ -1132,6 +1206,18 @@
        "Laborers carrying earth, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010136"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -1251,6 +1337,18 @@
        "Laborers taking earth from the river bank"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010135"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -1355,6 +1453,18 @@
      "value": {
       "en": [
        "Four Chinese people with a large camera on a tripod, on a sandbank beside the railway bridge over the Yellow River. One holds an umbrella above the camera, another bends over a case with equipment. According to the book A Belgian Passage to China (2020, p. 95), which shows this photograph, they are the assistants of Dr. Spruyt with his camera in 1905, photographed by Philippe Spruyt. BIB.GLAS.010760 shows the same bridge."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010385"
       ]
      }
     }
@@ -2643,6 +2753,18 @@
        "On the rails. By handcar"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010131"
+      ]
+     }
     }
    ]
   },
@@ -2797,6 +2919,18 @@
      "value": {
       "en": [
        "Large crowd on a square in front of a long white building, probably about a thousand people. Those in the front rows laugh and push to get into the picture. Awnings and large umbrellas stand at the back. The reason for the gathering is unknown."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010564"
       ]
      }
     }
@@ -3371,7 +3505,19 @@
      },
      "value": {
       "en": [
-       "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. This is Charles Bernard, a Belgian pharmacist who opened the first European pharmacy in Hankou (A Belgian Passage to China, p. 102 and 105). The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063 and BIB.FOT.006068. The one at the left is perhaps Philippe Spruyt. The man at the right, with the stick, would then be Charles Bernard. The four characters on the board above the middle relief and the couplet beside it are not readable."
+       "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. This is Charles Bernard, a Belgian pharmacist who opened the first European pharmacy in Hankou (A Belgian Passage to China, p. 102 and 105). The caption does not tell who is who, but the man at the right, with the stick, is Charles Bernard, recognized by the maintainer of this collection. The one at the left is then Philippe Spruyt. By their clothes they are the two men on BIB.FOT.006063 and BIB.FOT.006068. The four characters on the board above the middle relief and the couplet beside it are not readable."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010098, BIB.GLAS.010520"
       ]
      }
     }
@@ -3538,6 +3684,18 @@
        "Temple of Confucius. Ceramic medallion"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010099, BIB.GLAS.010529"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -3655,6 +3813,16 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010522"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291095940009161/manifest?iiifVersion=3",
@@ -3779,7 +3947,7 @@
      },
      "value": {
       "en": [
-       "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which Wuhan wanqing yingxiang (2023) names so. The man with the mustache at the right would then be Charles Bernard. The catalogue contradicts itself: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063."
+       "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the mustache and the stick at the right is Charles Bernard, the man with the beard at the left is Philippe Spruyt, both recognized by the maintainer of this collection. The catalogue differs: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063. On BIB.GLAS.010521, from the same spot and in the same pose, Adolphe Spruyt stands at the left. Probably the brothers took turns with the camera."
       ]
      }
     }
@@ -4087,6 +4255,18 @@
        "Tower of Kuixing, the god of examinations, in the Shanxi-Shaanxi guild hall in Hankou, seen from a courtyard with potted plants. Two people in European clothes and hats stand among the plants. Small inscriptions at the sides of the boards and the board above the door are not readable. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102): a court with plants and large jars for red fish, and in it a tower with two floors for the god of literature, who stands on one foot with a writing brush in the hand."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010100, BIB.GLAS.010531"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -4351,6 +4531,18 @@
        "Corner of a courtyard in the Shanxi-Shaanxi guild hall in Hankou, with a two-storey pavilion, a round relief in the wall and a stone railing. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102). The small tower is probably one of the two that he mentions beside the front of the temple, for the bell and for the drum."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010101, BIB.GLAS.010527"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -4523,6 +4715,18 @@
      "value": {
       "en": [
        "Eight-sided ceiling with a carved dragon among clouds around a shining ball, in the Shanxi-Shaanxi guild hall in Hankou. Rows of small brackets surround it. A glass plate of this photograph, BIB.GLAS.010526, has number 170, in the middle of the plates of the guild hall."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010526"
       ]
      }
     }
@@ -4701,6 +4905,18 @@
      "value": {
       "en": [
        "Garden with a pavilion on an artificial hill of pierced rocks, very probably in the Shanxi-Shaanxi guild hall in Hankou. A person with a beard, in a white suit, sits in front of the opening of a cave. The catalogue of the glass plate calls this person Adolphe Spruyt. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102) and mentions such a garden, with rocks, artificial caves, plants and a pool with red fish. A glass plate of this photograph, BIB.GLAS.010532, has number 176, in the middle of the plates of the guild hall (164 to 177)."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010532"
       ]
      }
     }
@@ -4979,7 +5195,19 @@
      },
      "value": {
       "en": [
-       "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. A Belgian Passage to China prints this photograph in mirror image (p. 103) and calls them Philippe Spruyt and \"his friend and alter ego, the pharmacist Charles Bernard\", in the courtyard of the Temple of Confucius. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063: the man with the beard is perhaps Philippe Spruyt, the man at the right, with the stick, would then be Charles Bernard. The couplet half on the pillar at the far left is not readable."
+       "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. A Belgian Passage to China prints this photograph in mirror image (p. 103) and calls them Philippe Spruyt and \"his friend and alter ego, the pharmacist Charles Bernard\", in the courtyard of the Temple of Confucius. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063: the man at the right, with the stick, is Charles Bernard, recognized by the maintainer of this collection, and the man with the beard is then Philippe Spruyt. The couplet half on the pillar at the far left is not readable."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010107, BIB.GLAS.010524"
       ]
      }
     }
@@ -5336,6 +5564,18 @@
        "Altar with carved dragons on the pillars in the Shanxi-Shaanxi guild hall in Hankou. A spiral of incense hangs at the left, a drum stands at the right. The couplets on the pillars and scrolls are not readable."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010096, BIB.GLAS.010533"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -5584,6 +5824,18 @@
      "value": {
       "en": [
        "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, the same as in BIB.FOT.006068, with a cloth above it, tables on the stage and rows of cords hanging at the sides. A timber frame rises above the roofs at the left."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010523"
       ]
      }
     }
@@ -5904,6 +6156,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010383"
+      ]
+     }
+    }
    ]
   },
   {
@@ -6087,6 +6353,18 @@
      "value": {
       "en": [
        "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010359"
       ]
      }
     }
@@ -6712,6 +6990,18 @@
        "Fruit seller near a theater"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010137, BIB.GLAS.010364"
+      ]
+     }
     }
    ]
   },
@@ -6931,6 +7221,18 @@
      "value": {
       "en": [
        "Theatre in the open air, the same stage as in BIB.FOT.006078. An actor in a long robe stands in front, other actors and helpers sit and stand around. Spectators watch from the ground and from a raised stand at the right; some turn to the camera. The writing on the boards and the cloth on the two front poles is not readable."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010291, BIB.GLAS.010358"
       ]
      }
     }
@@ -7153,6 +7455,18 @@
      "value": {
       "en": [
        "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010360"
       ]
      }
     }
@@ -7459,6 +7773,18 @@
        "Stands for the women near a theater"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010283, BIB.GLAS.010361"
+      ]
+     }
     }
    ]
   },
@@ -7686,6 +8012,18 @@
       ],
       "en": [
        "Crowd near a theater"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010284, BIB.GLAS.010357"
       ]
      }
     }
@@ -8007,6 +8345,18 @@
        "Soldiers in light uniforms with pack animals, mules or donkeys and horses, carrying loads on wooden frames. Low buildings and a ridge of hills stand behind them. The book A Belgian Passage to China (p. 250) captions it as maneuvers near Hankow. The hills suggest Wuchang or Hanyang, because Hankou is flat."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010399"
+      ]
+     }
     }
    ]
   },
@@ -8132,6 +8482,18 @@
        "Army camp with long rows of pointed tents. Soldiers sit on the ground beside their packs, the rifles stand together in stacks. A furled flag with characters hangs beside them, only partly visible."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010095, BIB.GLAS.010387"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -8227,6 +8589,18 @@
      "value": {
       "en": [
        "Soldiers with field bags stand around large earthenware jars at a shelter of woven mats, some reach into the jars. Tents stand in the background. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010396"
       ]
      }
     }
@@ -8351,6 +8725,18 @@
        "Soldier with a bicycle, a rolled blanket on the handlebar and a bag in the frame. A porter with a carrying pole walks past, a ship lies behind them."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010153, BIB.GLAS.010397"
+      ]
+     }
     }
    ]
   },
@@ -8459,6 +8845,18 @@
      "value": {
       "en": [
        "Soldiers eat from bowls, squatting in a circle between pointed tents. Others stand around them, one with a sword. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010388"
       ]
      }
     }
@@ -8618,6 +9016,18 @@
        "Soldier in shirtsleeves mends or folds clothes in front of a tent, another stands beside the tent. Straw lies on the ground inside. Probably the same army camp as in BIB.FOT.006085."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010390"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -8740,6 +9150,18 @@
        "Soldiers and two people in European clothes stand around a large canvas funnel with spouts, hung from three poles above basins and buckets at the water. Probably a filter for drinking water. One of the soldiers wears a white armband with a dark sign. Sacks are stacked at the left."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010154, BIB.GLAS.010398"
+      ]
+     }
     }
    ]
   },
@@ -8821,6 +9243,18 @@
      "value": {
       "en": [
        "Horses, and soldiers with full packs, between pointed tents. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010392"
       ]
      }
     }
@@ -8980,6 +9414,18 @@
        "Soldiers pack or unpack in front of their tents, with blankets, straps and knapsacks on the ground. Probably the same army camp as in BIB.FOT.006085."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010389"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -9105,6 +9551,18 @@
      "value": {
       "en": [
        "Horses tied to ropes between rows of poles. In front lies a long row of knapsacks, each with a mess tin and a pair of shoes, guarded by soldiers. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010391"
       ]
      }
     }
@@ -9237,6 +9695,18 @@
      "value": {
       "en": [
        "Field kitchen in an army camp, with large pans, buckets and bowls on a wooden chest. Behind it stand two-wheeled carts with covered loads, tents and a row of houses. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010152, BIB.GLAS.010393"
       ]
      }
     }
@@ -9409,6 +9879,18 @@
        "Long column of soldiers with packs on the bank of a wide river. People watch at the waterside."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010394"
+      ]
+     }
     }
    ]
   },
@@ -9553,6 +10035,18 @@
      "value": {
       "en": [
        "Visitors in European dress on the veranda of the clubhouse at the race course of Hankou. Flowers decorate the broad steps."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010411"
       ]
      }
     }
@@ -9743,6 +10237,18 @@
      "value": {
       "en": [
        "People in turbans, probably Sikhs, sit and talk in groups on the grass of a race course. Others in dark uniforms and caps sit on a white fence. Behind them stands a small raised lodge with a tiled roof, probably for the judges of the races. Several of the Sikhs in Hankou worked for the police of the foreign concessions."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010147, BIB.GLAS.010415"
       ]
      }
     }
@@ -10281,6 +10787,18 @@
        "Rider in a striped shirt on a dark horse at the race course of Hankou. Behind the horse stands the clubhouse with its pointed tower."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010414"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -10468,6 +10986,18 @@
        "Women in Japanese kimonos with wide sashes on the veranda of the clubhouse at the race course of Hankou. Visitors in European dress sit beside them. Hankou had a Japanese concession from 1898."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010148, BIB.GLAS.010412"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -10612,6 +11142,18 @@
        "Visitors in European dress on the lawn in front of the clubhouse at the race course of Hankou. One carries binoculars, others hold booklets, probably the program of the races."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010116, BIB.GLAS.010145, BIB.GLAS.010410"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -10752,6 +11294,20 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010418"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291540070009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -10865,6 +11421,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010417"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -11664,6 +12234,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010560"
+      ]
+     }
     }
    ]
   },
@@ -13808,6 +14392,18 @@
        "Wedding boat on the river Han, on its way to Hanyang. The richly decorated sedan chair of the bride stands in the middle, bearers and boatmen sit around it. Behind it lies the Wushengmiao wharf of Hankou."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010133, BIB.GLAS.010538"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -13965,6 +14561,18 @@
      "value": {
       "en": [
        "Wedding procession in Hankou. Bearers carry the closed, decorated sedan chair of the bride past wooden houses and huts, behind people with lanterns on poles. A child in front looks at the camera. The note on BIB.GLAS.010060, another plate of this photograph, reads \"Cortège nuptial à Hankow\"."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010060, BIB.GLAS.010537"
       ]
      }
     }
@@ -16270,6 +16878,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010421"
+      ]
+     }
+    }
    ]
   },
   {
@@ -16467,6 +17089,18 @@
      "value": {
       "en": [
        "Busy steps at the river, with shop signs on a fence at the top. The same steps, seen from close by, are on BIB.FOT.006214 and BIB.FOT.006222."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010086"
       ]
      }
     }
@@ -16827,6 +17461,18 @@
        "Fishermen on the flooded land, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010059, BIB.GLAS.010404"
+      ]
+     }
     }
    ]
   },
@@ -16886,6 +17532,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010402"
+      ]
+     }
     }
    ]
   },
@@ -16982,6 +17642,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010367"
+      ]
+     }
     }
    ]
   },
@@ -17250,6 +17924,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010422"
+      ]
+     }
+    }
    ]
   },
   {
@@ -17357,6 +18045,18 @@
      "value": {
       "en": [
        "Wooden gate at a landing on the river."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010366"
       ]
      }
     }
@@ -17588,6 +18288,18 @@
        "Junks on the Han"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010085"
+      ]
+     }
     }
    ]
   },
@@ -17804,6 +18516,18 @@
        "The bend of the Han opposite the steelworks, Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010044"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -17958,6 +18682,18 @@
        "Street along the river front of Hankou. In the middle the brick house of the merchant Panoff with its corner tower, on the right a part of the Banque de l'Indochine."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010141"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -18099,6 +18835,18 @@
      "value": {
       "en": [
        "A person in a dark suit and a light hat stands with two dogs on the steps of the Banque de l'Indochine in Hankou, between pots of chrysanthemums."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010123"
       ]
      }
     }
@@ -18270,6 +19018,18 @@
      "value": {
       "en": [
        "Houses along the river in the German concession of Hankou. A rickshaw puller rests in the shafts."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010142, BIB.GLAS.010382"
       ]
      }
     }
@@ -18504,6 +19264,18 @@
        "Panorama of the Yangtze and Wuchang, seen from Tortoise Hill, Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010036"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -18637,6 +19409,18 @@
       ],
       "en": [
        "View of the British Bund, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010143"
       ]
      }
     }
@@ -18920,6 +19704,18 @@
        "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010379"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -19041,6 +19837,18 @@
       ],
       "en": [
        "Lovers of songbirds. View taken on Tortoise Hill, Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010048"
       ]
      }
     }
@@ -20020,6 +20828,18 @@
        "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010381"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -20879,6 +21699,18 @@
        "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police. The book A Belgian Passage to China (2020, p. 232) calls it a review of the police at the English concession."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010138"
+      ]
+     }
     }
    ]
   },
@@ -21021,6 +21853,18 @@
      "value": {
       "en": [
        "The Yokohama Specie Bank on the Bund of Hankou, a brick building with pointed gables and two floors of arches. Rickshaws and a person with a large load on the shoulder pass in front of it."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010139"
       ]
      }
     }
@@ -21556,6 +22400,18 @@
        "Surroundings of Hankou. Village market"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010267"
+      ]
+     }
     }
    ]
   },
@@ -21645,6 +22501,18 @@
        "Seller of heels for women's shoes, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010272"
+      ]
+     }
     }
    ]
   },
@@ -21706,6 +22574,18 @@
       ],
       "en": [
        "Sugar cane seller, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010091"
       ]
      }
     }
@@ -22106,6 +22986,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010362"
+      ]
+     }
+    }
    ]
   },
   {
@@ -22213,6 +23107,18 @@
      "value": {
       "en": [
        "Street barbers at work. In front a barber shaves the face of a customer who wears a white cloth, or cleans an eye. The stand with the hat holds the tools, beside it stands a basin for water. More barbers work behind them. Signs and pictures hang on the doors."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010273, BIB.GLAS.010431"
       ]
      }
     }
@@ -22633,6 +23539,18 @@
        "Street performers in a ring of spectators, probably acrobats or conjurers. A bare-chested man holds a small white object to his mouth, a child with bare chest stands at the right. In front a man squats with a sheet of paper in his hands, beside a pan, a bundle of cloth and a long pole. White houses on the hill behind."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010277"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -22884,6 +23802,18 @@
        "Open-air barbers, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010290, BIB.GLAS.010363"
+      ]
+     }
     }
    ]
   },
@@ -23024,6 +23954,18 @@
      "value": {
       "en": [
        "Street market. A person in a turban and uniform, probably a Sikh of the police of a foreign concession, stands beside a seller of chickens. Bamboo cages stand on the ground. The doors with paper signs are also on BIB.FOT.006174."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010275"
       ]
      }
     }
@@ -23637,6 +24579,18 @@
        "Traveling shoemaker, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010271"
+      ]
+     }
     }
    ]
   },
@@ -23848,6 +24802,18 @@
       ],
       "en": [
        "Paper pagoda, to be burned on the graves as an offering to the ancestors"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010235"
       ]
      }
     }
@@ -24416,6 +25382,18 @@
        "Shop with a row of lanterns and a butcher in front."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010377"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -24510,6 +25488,18 @@
       ],
       "en": [
        "Group of Chinese children"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010087"
       ]
      }
     }
@@ -24635,6 +25625,18 @@
      "value": {
       "en": [
        "Butcher in front of a grocery shop."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010270"
       ]
      }
     }
@@ -24783,6 +25785,18 @@
        "Food shop, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010062"
+      ]
+     }
     }
    ]
   },
@@ -24844,6 +25858,18 @@
       ],
       "en": [
        "Hankou. Maker of dough figurines"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010063"
       ]
      }
     }
@@ -25469,6 +26495,18 @@
        "Fortune teller, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010268"
+      ]
+     }
     }
    ]
   },
@@ -25708,6 +26746,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010561"
+      ]
+     }
     }
    ]
   },
@@ -26087,6 +27139,18 @@
      "value": {
       "en": [
        "Wide steps at a river landing, full of carriers with baskets and buckets. A fence hung with shop signs stands at the top, in front of a building in scaffolding. The same steps, seen from the river and without the scaffolding, are on BIB.GLAS.010797 and BIB.FOT.006133. BIB.FOT.006222 shows them from the side."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010376"
       ]
      }
     }
@@ -26601,6 +27665,18 @@
        "On the wall of the Chinese city of Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010093"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -26916,6 +27992,18 @@
        "Prisoner in a standing cage (zhanlong), an instrument of punishment, with a crowd around it. The prisoner stands on a pile of bricks with the neck held at the top. Probably the same cage as on BIB.FOT.006168, from another side. In a letter of 11 May 1899 Philippe Spruyt writes that criminals with a cangue were shown to the public opposite the railway offices, then in the Chinese city of Hankou (A Belgian Passage to China, p. 101). The book prints this photograph with that passage. It is not certain that it was taken there."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010278"
+      ]
+     }
     }
    ]
   },
@@ -27065,6 +28153,18 @@
      "value": {
       "en": [
        "Vegetable market in front of a row of shops. Baskets with lotus roots and greens on wooden trestles, a customer in a white coat, and someone looking out of a window above."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010274"
       ]
      }
     }
@@ -27321,6 +28421,18 @@
      "value": {
       "en": [
        "Crowd of carriers with poles, buckets and baskets on the wide steps of a river landing. People look out of the windows of the house at the left. Advertisements hang on the wall below, one of them with a pair of eyes. The same steps are on BIB.FOT.006214, BIB.GLAS.010797 and BIB.FOT.006133."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010084"
       ]
      }
     }
@@ -27936,6 +29048,18 @@
        "Room full of Chinese art, with a carved lion in a wooden frame shaped like a gate, embroideries, a folding screen and a table of twisted roots. The same room as on BIB.GLAS.010697. According to the book A Belgian Passage to China (2020, p. 123) this room is in the home of Philippe Spruyt in Hankou. But the note on the plate BIB.GLAS.010037, of the same room, only speaks of the home of a European."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010037"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -28250,6 +29374,18 @@
        "Chinese waterwheel driven by a cow"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010094, BIB.GLAS.010492"
+      ]
+     }
     }
    ]
   },
@@ -28289,6 +29425,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010493"
+      ]
+     }
     }
    ]
   },
@@ -28749,6 +29899,18 @@
        "In the suburb of Kung"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010285, BIB.GLAS.010484"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -29002,6 +30164,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010443"
+      ]
+     }
+    }
    ]
   },
   {
@@ -29040,6 +30216,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010467"
+      ]
+     }
     }
    ]
   },
@@ -29126,6 +30316,20 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010519"
+      ]
+     }
+    }
    ]
   },
   {
@@ -29196,6 +30400,18 @@
       ],
       "en": [
        "Means of transport near Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010244, BIB.GLAS.010499"
       ]
      }
     }
@@ -29304,6 +30520,18 @@
      "value": {
       "en": [
        "Brick gate over a rutted road, the gate of a suburb of Kung (Gongxian), east of Luoyang. A person with a stick, children in padded clothes and a horse stand before it. Iron tools lie for sale on the ground at the right."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010276, BIB.GLAS.010482"
       ]
      }
     }
@@ -29529,6 +30757,20 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010442"
+      ]
+     }
     }
    ]
   },
@@ -29856,6 +31098,18 @@
        "Entrance of a temple in Kung"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010263, BIB.GLAS.010477"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -30138,6 +31392,18 @@
        "Transport of coal in the region of Kung"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010243, BIB.GLAS.010495"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -30237,6 +31503,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010489"
+      ]
+     }
     }
    ]
   },
@@ -30357,6 +31637,18 @@
       ],
       "en": [
        "Wedding procession near Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010253, BIB.GLAS.010488"
       ]
      }
     }
@@ -30522,6 +31814,18 @@
       ],
       "en": [
        "Dwellings dug into the loess, Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010249, BIB.GLAS.010448"
       ]
      }
     }
@@ -30742,6 +32046,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010498"
+      ]
+     }
+    }
    ]
   },
   {
@@ -30795,6 +32113,18 @@
       ],
       "en": [
        "Transport of goods in Henan"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010245, BIB.GLAS.010500"
       ]
      }
     }
@@ -30853,6 +32183,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010496"
+      ]
+     }
     }
    ]
   },
@@ -31212,6 +32556,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010497"
+      ]
+     }
+    }
    ]
   },
   {
@@ -31300,6 +32658,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010444"
+      ]
+     }
     }
    ]
   },
@@ -31402,6 +32774,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010504"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -31568,6 +32954,20 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010509"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291102520009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -31728,6 +33128,18 @@
       ],
       "en": [
        "Tombs of the Song. Figure of a warrior"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010237, BIB.GLAS.010513"
       ]
      }
     }
@@ -31894,6 +33306,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010505"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -32095,6 +33521,18 @@
      "value": {
       "en": [
        "Stone ram at Yongzhao, the tomb of emperor Renzong, with a stone figure at the left. The dark line behind the seated person is not a stick but a break in the base of the ram. Edouard Chavannes photographed the same ram, with the same break, and the same figure."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010241, BIB.GLAS.010507"
       ]
      }
     }
@@ -32330,6 +33768,18 @@
        "Row of stone figures at Yongzhao, the tomb of emperor Renzong. The nearest one wears a high crown and holds a box. Edouard Chavannes photographed the same figure. A person in a cap with flaps stands beside it."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010240, BIB.GLAS.010508"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -32526,6 +33976,20 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010506"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293388350009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -32705,6 +34169,18 @@
        "Tombs of the Song. The elephant"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010238, BIB.GLAS.010503"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -32881,6 +34357,20 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010510"
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292849650009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -33031,6 +34521,18 @@
       ],
       "en": [
        "Tombs of the Song. Giant figures"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010239, BIB.GLAS.010502"
       ]
      }
     }
@@ -33219,6 +34721,18 @@
      "value": {
       "en": [
        "Europeans among the fallen statues of the tombs of the Northern Song emperors. A person with a beard and a cap stands behind a statue that is half in the ground. A girl in a dark coat, two seated people, a dog and a horse are behind. The book A Belgian Passage to China (2020, p. 228) prints this photograph in mirror image, and names both brothers Philippe and Adolphe Spruyt, Adolphe's wife Mania and their daughter Nadine. The caption does not tell which brother is which."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010515"
       ]
      }
     }
@@ -33426,6 +34940,18 @@
       ],
       "en": [
        "Cave dwelling in the loess near Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010246, BIB.GLAS.010455"
       ]
      }
     }
@@ -33841,6 +35367,18 @@
        "Brick gate with three arches and tiled roofs, standing in the water beside walled buildings, probably a temple. On the bank are a dog, a person in a hat, probably with a gun on the back, and a smaller figure in a dark coat or dress."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010262, BIB.GLAS.010480"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -34154,6 +35692,18 @@
        "Main street of Kung"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010261, BIB.GLAS.010471"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -34253,6 +35803,18 @@
        "Flooded part of Kung"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010236, BIB.GLAS.010470"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -34325,6 +35887,20 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010490"
+      ]
+     }
     }
    ]
   },
@@ -34438,6 +36014,18 @@
        "Strange team of draft animals, Tsen cheou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010260"
+      ]
+     }
     }
    ]
   },
@@ -34474,6 +36062,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010494"
+      ]
+     }
     }
    ]
   },
@@ -34525,6 +36127,18 @@
       ],
       "en": [
        "On the banks of the Luo River near Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010251, BIB.GLAS.010491"
       ]
      }
     }
@@ -34673,6 +36287,18 @@
        "Temple altar with two seated gods with fierce painted faces, under an arch of clouds. Two smaller figures sit at their feet and attendants stand at both sides. The wall behind them is cracked. The temple and the gods are not identified."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010445"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -34743,6 +36369,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010475"
+      ]
+     }
+    }
    ]
   },
   {
@@ -34786,6 +36426,18 @@
       ],
       "en": [
        "Fisherman on a catamaran"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010134, BIB.GLAS.010476"
       ]
      }
     }
@@ -34941,6 +36593,18 @@
      "value": {
       "en": [
        "A large mound at the end of a field, with two rows of stone statues on the way to it. Smaller mounds are behind it, and a stone pillar stands at the right."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010501"
       ]
      }
     }
@@ -35191,6 +36855,18 @@
        "Temple statues: an official with a tablet, a winged figure with fangs and claws whose right hand is broken off, and a guardian in armor. A European with a beard, a cap and a cigarette sits in front, with a stick and a small book or paper. BIB.FOT.006289 was probably taken in the same temple, with a person in other clothes in front."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010250, BIB.GLAS.010446"
+      ]
+     }
     }
    ]
   },
@@ -35331,6 +37007,18 @@
        "Temple statues: a winged figure with claws, a guardian in armor with a raised fist, an official with a tablet and an attendant behind an altar. A European with a beard, a cap and gloves sits in front: Philippe Spruyt, according to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023). BIB.FOT.006288 was probably taken in the same temple, with a person in other clothes in front. Perhaps the same man as on BIB.GLAS.010683 and at the left on BIB.FOT.006063, by likeness."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010447"
+      ]
+     }
     }
    ]
   },
@@ -35468,6 +37156,18 @@
       ],
       "en": [
        "Monumental arch in the city of Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010256, BIB.GLAS.010473"
       ]
      }
     }
@@ -35617,6 +37317,18 @@
       ],
       "en": [
        "In the loess lands near Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010248, BIB.GLAS.010449"
       ]
      }
     }
@@ -35782,6 +37494,18 @@
       ],
       "en": [
        "Guardian spirit of the gate at the temple of Sang Wang, Kung"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010279, BIB.GLAS.010478"
       ]
      }
     }
@@ -35982,6 +37706,18 @@
        "Entrance of the yamen of the subprefect in Kung"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010257, BIB.GLAS.010472"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -36078,6 +37814,18 @@
        "Old Chinese women"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010294, BIB.GLAS.010485"
+      ]
+     }
     }
    ]
   },
@@ -36152,6 +37900,18 @@
       ],
       "en": [
        "Chih Koun San. Small chapel along the road"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010002"
       ]
      }
     }
@@ -36879,6 +38639,18 @@
        "Three Europeans rest on a path in the hills near Lijiazhai, with a large dog. Two stand with walking sticks, the third sits in the grass with a cap. Two Chinese bearers behind them carry suitcases on poles. The trees are bare. The man with the dark hat, the heavy mustache and knee breeches, third from the right, is the man with the mustache on BIB.GLAS.010681, BIB.GLAS.010770 and BIB.GLAS.010771, recognized by the maintainer of this collection."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010038"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -37159,6 +38931,18 @@
        "Formal greeting between Chinese officials and foreigners in white uniforms, on the steps of a pavilion hung with flags. An old official with a white beard raises joined hands, an officer with a sword salutes. The official at the right wears a square badge of rank and a string of court beads. Probably the same reception as in BIB.GLAS.010890. This photograph was published as Zhang Zhidong (張之洞), viceroy of Hubei and Hunan until 1907, receiving a foreign delegation."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010119"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -37254,6 +39038,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010573"
+      ]
+     }
     }
    ]
   },
@@ -37579,6 +39377,18 @@
        "Official celebration or reception at a brick pavilion with a veranda, hung with flags. Guests, some in official dress, walk along a terrace with potted plants. At the edge hangs the dragon flag, the national flag of China under the Qing dynasty. Probably the reception of a foreign delegation by the viceroy Zhang Zhidong (張之洞), as in BIB.GLAS.010893."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010117"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -37728,6 +39538,18 @@
      "value": {
       "en": [
        "Row of shops along the city wall. The note on BIB.GLAS.010052, another plate of this photograph, reads \"Rue de Wuchang\". Bamboo poles and strips stand in front of the shops, and a sign names bamboo blinds. A rickshaw comes down the street. The board on the pole shows a hand that points. It is probably a traffic sign of the police: the first row very probably has the word for police, and vehicles are named twice."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010052"
       ]
      }
     }
@@ -38229,6 +40051,18 @@
        "A Chinese priest, surroundings of Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010092, BIB.GLAS.010569"
+      ]
+     }
     }
    ]
   },
@@ -38572,6 +40406,18 @@
        "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the left is a brick terrace with stairs, from which the dead look back at their home for the last time. At the right the dead lie among sharp rocks and a dog or another animal waits in front. From the same series as BIB.GLAS.010628."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010110"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -38732,6 +40578,18 @@
      "value": {
       "en": [
        "Altar of the laughing Buddha Maitreya, a shining statue with a bare belly behind open curtains. Incense burners, bowls and candle stands are on the tables. The photograph was taken in 1905 or later: a paper strip on the curtain has the date. The temple is not identified."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010574"
       ]
      }
     }
@@ -39171,6 +41029,18 @@
        "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. The dead are punished: one lies on a brick oven, one hangs upside down from a post, others lie on the ground or on a rock at the right. The sign on the oven is not sharp enough to read. From the same series as BIB.GLAS.010628."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010106"
+      ]
+     }
     }
    ]
   },
@@ -39356,6 +41226,18 @@
      "value": {
       "en": [
        "Official celebration or reception at a brick pavilion with a veranda, hung with flags. A military brass band plays in front of it, guests stand on the veranda. Probably the reception of a foreign delegation by the viceroy Zhang Zhidong (張之洞), as in BIB.GLAS.010893."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010115"
       ]
      }
     }
@@ -39955,6 +41837,18 @@
        "Gate of a temple or monastery."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010563"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -40150,6 +42044,18 @@
      "value": {
       "en": [
        "Entrance of the temple of the Eastern Peak (Dongyue), the same as on BIB.GLAS.010649."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010034"
       ]
      }
     }
@@ -40684,6 +42590,18 @@
        "Monuments to widows on the road to the pagoda, Wuchang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010051, BIB.GLAS.010576"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -40910,6 +42828,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010572"
+      ]
+     }
+    }
    ]
   },
   {
@@ -41013,6 +42945,18 @@
       ],
       "en": [
        "Wuchang. Pagoda of Hongshan"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010050"
       ]
      }
     }
@@ -41243,6 +43187,20 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010571"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -41558,6 +43516,18 @@
        "People have climbed a high wooden fence to watch a fire. Thick smoke rises from the roof of a large building behind it. A person with a stick stands in the street, probably to keep the crowd back. BIB.FOT.006346 probably shows the same fire from further away."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010124, BIB.GLAS.010550"
+      ]
+     }
     }
    ]
   },
@@ -41599,6 +43569,18 @@
      "value": {
       "en": [
        "Workers on the roof of a row of wooden houses take off the tiles, while others with poles and ladders stand below. Perhaps the houses are pulled down to stop a fire: the photograph is among those of a large fire."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010557"
       ]
      }
     }
@@ -41681,6 +43663,18 @@
        "Crowd among furniture, chests, bedding and baskets piled up in the open, probably saved from a fire. Behind them a wooden shed with mats and a fence."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010554"
+      ]
+     }
     }
    ]
   },
@@ -41744,6 +43738,18 @@
      "value": {
       "en": [
        "Crowd before a brick building that has burned out: the roof is gone and the sky shows through the windows. On the left men in white uniforms with sticks, probably police. BIB.FOT.006344 shows the same corner."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010125, BIB.GLAS.010551"
       ]
      }
     }
@@ -41870,6 +43876,18 @@
      "value": {
       "en": [
        "Chinese firefighters in wide hats work a hand pump with a thick hose. On the right a row of brick buildings that has burned out. The writing on their hats and vests, probably the name of their brigade, is not legible. BIB.FOT.006343 shows the same corner."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010127, BIB.GLAS.010552"
       ]
      }
     }
@@ -42054,6 +44072,18 @@
        "Crowd on open ground with long stone or wooden beams, watching a large fire. A column of dark smoke rises behind a wall and houses. BIB.FOT.006340 probably shows the same fire from close by."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010128, BIB.GLAS.010548"
+      ]
+     }
     }
    ]
   },
@@ -42129,6 +44159,18 @@
        "Onlookers in a row on a stack of heavy beams. A boy in an embroidered jacket looks at the camera. They probably watch the fire of BIB.FOT.006346."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010129, BIB.GLAS.010549"
+      ]
+     }
     }
    ]
   },
@@ -42199,6 +44241,18 @@
        "Large crowd on open ground, with a column of dark smoke from a fire behind the houses. On the right furniture and baskets, probably brought to safety."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010555"
+      ]
+     }
     }
    ]
   },
@@ -42247,6 +44301,18 @@
      "value": {
       "en": [
        "Western firefighters in helmets. Two walk by while others kneel to join the hoses in the street. Probably the fire brigade of one of the concessions."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010553"
       ]
      }
     }
@@ -44279,6 +46345,18 @@
        "Women and girls wash clothes on a narrow pier of planks, with baskets beside them. Low houses stand on the other side of the water. The book A Belgian Passage to China (2020, p. 234) places it in Hanyang."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010064"
+      ]
+     }
     }
    ]
   },
@@ -45168,6 +47246,18 @@
        "Busy street in front of a gate with a tower on top. A porter with a tub on a carrying pole walks to the gate, a shop at the right sells jars and pots. Cigarette advertisements hang around the gate. The place is not known."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010081, BIB.GLAS.010542"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -45324,6 +47414,18 @@
        "Monk in a temple in Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010047"
+      ]
+     }
     }
    ]
   },
@@ -45417,6 +47519,18 @@
        "Old monk, gatekeeper of a temple"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010088"
+      ]
+     }
     }
    ]
   },
@@ -45481,6 +47595,18 @@
       ],
       "en": [
        "Pagoda on the river bank in Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010042"
       ]
      }
     }
@@ -45673,6 +47799,18 @@
      "value": {
       "en": [
        "Stone gate of the Xiangxiang landing in Hanyang, seen from the river side."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010374"
       ]
      }
     }
@@ -45993,6 +48131,18 @@
        "Weathered wooden memorial gate with three tiers of roofs and small bells, on the steps of a landing. A porter carries a large bale down the steps. Behind the gate a painted screen wall with boats upside down on trestles, and at the right a boat under repair. The place is not known."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010375"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -46119,6 +48269,18 @@
      "value": {
       "en": [
        "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A child leads a person with a stick and a stringed instrument, probably a blind musician."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010130"
       ]
      }
     }
@@ -46360,6 +48522,18 @@
      "value": {
       "en": [
        "Stone gate of the Xiangxiang landing in Hanyang, seen from the street toward the river, with a sailing boat behind it and people in the shade. The other side of the gate is on BIB.FOT.006366."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010045, BIB.GLAS.010568"
       ]
      }
     }
@@ -46611,6 +48785,18 @@
        "Pond of the Guiyuan temple in Hanyang, with a two-storey tower and a round gate behind a stone railing. A bamboo raft floats on the water. The same photograph as BIB.GLAS.010834."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010041"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -46802,6 +48988,18 @@
       ],
       "en": [
        "Anglers, Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010149"
       ]
      }
     }
@@ -47373,6 +49571,18 @@
        "On the road to the tea house in Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010043, BIB.GLAS.010543"
+      ]
+     }
     }
    ]
   },
@@ -47444,6 +49654,18 @@
      "value": {
       "en": [
        "The Xiangxiang landing in Hanyang seen from the water, with the stone gate at the top of the steps. Water carriers and children on the steps, small boats in front, and people on the quay walls who look at the photographer."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010373"
       ]
      }
     }
@@ -48152,6 +50374,18 @@
        "Braiders of bamboo cables, Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010292"
+      ]
+     }
     }
    ]
   },
@@ -48243,6 +50477,18 @@
       ],
       "en": [
        "Shelter of a beggar"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010089, BIB.GLAS.010545"
       ]
      }
     }
@@ -48520,6 +50766,18 @@
      "value": {
       "en": [
        "Two-storey hall with an open gallery in a garden with rocks, probably at the Guqin Terrace in Hanyang. Probably the hall behind the lake on BIB.GLAS.010728."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010109, BIB.GLAS.010547"
       ]
      }
     }
@@ -48998,6 +51256,18 @@
        "White buildings and a hall with upturned roofs behind a lake full of withered lotus, probably the Guqin Terrace at Moon Lake in Hanyang. A map that Philippe Spruyt drew in 1899 shows a tea house on this shore (A Belgian Passage to China, p. 100). The hall is probably the one on BIB.FOT.006384."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010046, BIB.GLAS.010544"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -49180,6 +51450,18 @@
      "value": {
       "en": [
        "Two women and a child on the stone steps along a white wall with lattice and shuttered windows, probably at the Guqin Terrace in Hanyang. One of the women hides her face from the photographer behind a fan."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010082"
       ]
      }
     }
@@ -49394,6 +51676,18 @@
        "Cabbage harvest, surroundings of Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010061, BIB.GLAS.010559"
+      ]
+     }
     }
    ]
   },
@@ -49537,6 +51831,18 @@
       ],
       "en": [
        "A buffalo and its keeper"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010160"
       ]
      }
     }
@@ -49686,6 +51992,18 @@
       ],
       "en": [
        "Beggar women carrying their children, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010295"
       ]
      }
     }
@@ -49903,6 +52221,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010420"
+      ]
+     }
+    }
    ]
   },
   {
@@ -50024,6 +52356,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010405"
+      ]
+     }
     }
    ]
   },
@@ -50366,6 +52712,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010428"
+      ]
+     }
+    }
    ]
   },
   {
@@ -50472,6 +52832,18 @@
       ],
       "en": [
        "Transport by Chinese wheelbarrow"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010055"
       ]
      }
     }
@@ -50837,6 +53209,18 @@
       ],
       "en": [
        "Chinese team of draft animals in Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010155, BIB.GLAS.010406"
       ]
      }
     }
@@ -51318,6 +53702,18 @@
      "value": {
       "en": [
        "Small wooden shrine on four high legs, with open doors and a lattice, in front of a row of wooden houses. A person stands at the right. The shadow in the grass in front is probably that of the photographer."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010540"
       ]
      }
     }
@@ -57190,6 +59586,18 @@
        "Small sailing boat with passengers on the river Han. Behind it a passenger boat and a long row of masts."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010430"
+      ]
+     }
     }
    ]
   },
@@ -59959,6 +62367,18 @@
        "Busy shopping street with stone slabs, and signs on both sides and above the street. A porter with a large bundle walks away from the camera. At the left someone sits at a table with what looks like an abacus, probably the counter of the money changer Xinglong, whose boards hang above it. Another plate of this photograph, BIB.GLAS.010566, shows one more sign at the left: …紅綠紙張書簡發客, red and green paper and letter paper, wholesale."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010566"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -60350,6 +62770,18 @@
      "value": {
       "en": [
        "Landing on the river Han with boats, porters and a wide stairway. Signs of shops hang on a wooden frame in front of the houses. The same stairway as on BIB.FOT.006133: the house with the pillars is on both. Most of these shops also have a sign on BIB.FOT.006214."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010432"
       ]
      }
     }
@@ -61136,6 +63568,18 @@
        "A long row of porters carries sacks over a pontoon to a floating warehouse. A steamer with one funnel lies behind it. BIB.FOT.006039 shows the same ship and pontoon from a lower spot."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010423"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -61467,6 +63911,18 @@
      "value": {
       "en": [
        "Entrance of the temple with three doors, painted guardians and a wide stairway with broken stone lions in front. The shadow in the front is that of a mast with ropes. The same building as on BIB.FOT.006328. For scenes of the Chinese hell, probably photographed elsewhere, see BIB.GLAS.010628 to BIB.GLAS.010635."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010577"
       ]
      }
     }
@@ -63073,6 +65529,18 @@
        "People with furniture, baskets and chests on an open ground, saved from a fire."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010558"
+      ]
+     }
     }
    ]
   },
@@ -63196,6 +65664,18 @@
      "value": {
       "en": [
        "Seven-storey pagoda between the trees on a slope, with the plain behind it."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010570"
       ]
      }
     }
@@ -63366,6 +65846,18 @@
        "Clubhouse and grandstand of the race course with a pointed tower and a veranda, with visitors on the steps."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010408"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -63523,6 +66015,18 @@
      "value": {
       "en": [
        "Jockeys on horseback behind a wooden rail."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010413"
       ]
      }
     }
@@ -63710,6 +66214,18 @@
        "Man pushing a loaded wheelbarrow with a large wheel, along a stone wall."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010427"
+      ]
+     }
     }
    ]
   },
@@ -63826,6 +66342,18 @@
        "Row of wheelbarrows with large bales, and people with a basket of fruit at the side of the road."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010426"
+      ]
+     }
     }
    ]
   },
@@ -63904,6 +66432,18 @@
      "value": {
       "en": [
        "Person with a wide hat on the back of a water buffalo."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010541"
       ]
      }
     }
@@ -64064,6 +66604,18 @@
      "value": {
       "en": [
        "A person carries a white paper horse along the brick wall of the old city of Kung. Such figures were burned for the dead or for the gods."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010469"
       ]
      }
     }
@@ -64239,6 +66791,18 @@
        "Stone memorial arch with carved beams across a street in Kung. People look at the camera at the right, pigs walk at the left. The large characters on the arch are worn."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010474"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -64387,6 +66951,18 @@
        "Wedding procession with flags at the edge of a village near Kung, and a crowd along the road. Two donkeys with saddles stand in front."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010487"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -64493,6 +67069,18 @@
      "value": {
       "en": [
        "Brick wall with tiled gates and pillars with small stone figures, in a temple in Kung. Stone tablets stand in the high grass."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010481"
       ]
      }
     }
@@ -64663,6 +67251,18 @@
        "Hall of a temple in Kung, with a courtyard that is partly under water. Children and adults stand at the dry side."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010479"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -64814,6 +67414,18 @@
      "value": {
       "en": [
        "Brick tower with two roofs on the heights near Kung. A person with a beard in a dark hat, a woman in a white hat, a child and a dark dog stand in the field, and another person behind them. The woman and the child are probably Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine, as on BIB.GLAS.010463. The family lived in Kung from December 1905."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010462"
       ]
      }
     }
@@ -65529,6 +68141,18 @@
        "Street with shops in Kung. Baskets with grain or flour stand on the ground, planks lean against the wall and cloths hang above the street. Children look at the camera."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010483"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -65640,6 +68264,18 @@
      "value": {
       "en": [
        "Market in front of the south gate of Kung. Porters with poles and ropes, food stalls and a wheelbarrow stand below the brick wall. A carved gate is at the right."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010468"
       ]
      }
     }
@@ -71973,6 +74609,18 @@
        "Stone officials, and horses with their grooms, along the road to a tomb of the Northern Song emperors. A person in a cap with flaps stands between them, by the clothes the same as on BIB.FOT.006261. A low wall and bare trees are behind. BIB.FOT.006266 shows similar statues from another place."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010242"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -72130,6 +74778,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010522"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -72175,7 +74833,19 @@
      },
      "value": {
       "en": [
-       "Two men in European coats and hats lean against the pedestal of a large stone lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. Taken from the same spot as BIB.FOT.006063. By the clothes, the man at the right with the stick is the same as on that photograph. The man at the left wears another coat and hat, so this is probably a third person, perhaps the one who took the other photograph. The catalogue contradicts itself: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063."
+       "Adolphe Spruyt (left, with the beard) and the pharmacist Charles Bernard (right, with the stick), a friend of his brother Philippe, recognized by the maintainer of this collection, lean against the pedestal of a large stone lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. They are also on BIB.GLAS.010525. Taken from the same spot as BIB.FOT.006063. Bernard is on that photograph too, in the same pose, but there Philippe Spruyt stands at the left. Probably the brothers took turns with the camera. The catalogue differs: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010097"
       ]
      }
     }
@@ -72219,6 +74889,212 @@
     "features": [
      {
       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 101-104"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the hall (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.275,
+        30.573
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010522"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010522.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010522.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006063"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010521"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "http://www.wikidata.org/entity/Q1069772",
+     "type": "Dataset",
+     "label": {
+      "en": [
+       "Guardian lions"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#subject",
+     "infobox": {
+      "id": "Q1069772",
+      "name": "Chinese guardian lions",
+      "chinese": "石狮子",
+      "text": "Chinese guardian lions, or imperial guardian lions, are a traditional Chinese architectural ornament. Typically made of stone, they are also known as stone lions or shishi.",
+      "articles": [
+       {
+        "language": "English",
+        "url": "https://en.wikipedia.org/wiki/Chinese_guardian_lions"
+       },
+       {
+        "language": "Chinese",
+        "url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E7%8B%AE%E5%AD%90"
+       }
+      ],
+      "photo": {
+       "file": "china-commons/Q1069772.jpg",
+       "width": 500,
+       "height": 375,
+       "page": "https://commons.wikimedia.org/wiki/File:Chinese_tempelleeuw_rechts.JPG",
+       "year": "2009",
+       "by": "Pvt pauline",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+     }
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "166"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Philippe Spruyt (left, with the beard) and his friend, the pharmacist Charles Bernard (right, with the stick), both recognized by the maintainer of this collection, lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. It is the plate of the print BIB.FOT.006063 and much sharper. On BIB.GLAS.010521, from the same spot and in the same pose, Adolphe Spruyt stands at the left. The catalogue calls the man at the right Adolphe Spruyt, and Philippe Spruyt on BIB.GLAS.010521."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291318060009161/manifest?iiifVersion=3#place",
       "type": "Feature",
       "properties": {
        "label": {
@@ -72448,7 +75324,7 @@
      },
      "value": {
       "en": [
-       "Theatre stage of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006068 and BIB.FOT.006070, seen from close by. The carved beams show scenes from plays, and verses hang on the pillars. Three people stand in front of it. According to the catalogue one of them is Philippe Spruyt."
+       "Theatre stage of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006068 and BIB.FOT.006070, seen from close by. The carved beams show scenes from plays, and verses hang on the pillars. Three people stand in front of it. The two in European coats and hats are Adolphe Spruyt and the pharmacist Charles Bernard, the same men as on BIB.GLAS.010521, recognized by the maintainer of this collection. The catalogue names Philippe Spruyt instead of Adolphe. The third is an old man with a white beard."
       ]
      }
     }
@@ -74260,6 +77136,18 @@
        "Surroundings of Hankou. Village market"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010267"
+      ]
+     }
     }
    ]
   },
@@ -74369,6 +77257,18 @@
       ],
       "en": [
        "A buffalo and its keeper"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010160"
       ]
      }
     }
@@ -74586,6 +77486,18 @@
        "Beggar women carrying their children, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010295"
+      ]
+     }
     }
    ]
   },
@@ -74719,6 +77631,18 @@
       ],
       "en": [
        "Anglers, Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010149"
       ]
      }
     }
@@ -75007,6 +77931,18 @@
        "View of the Han, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010057"
+      ]
+     }
     }
    ]
   },
@@ -75198,6 +78134,18 @@
        "Chinese plowman leading a buffalo"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010156"
+      ]
+     }
     }
    ]
   },
@@ -75264,6 +78212,18 @@
       ],
       "en": [
        "Braiders of bamboo cables, Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010292"
       ]
      }
     }
@@ -75487,6 +78447,18 @@
      "value": {
       "en": [
        "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A street lamp stands beside it."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010049"
       ]
      }
     }
@@ -75822,6 +78794,18 @@
      "value": {
       "en": [
        "Brick building of the Chinese railway company, probably the first Dazhimen station in Hankou, with arcades, a slate roof and round windows. Food stalls stand under awnings at both sides of the square. Someone with a cloth over the head walks towards the camera."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010140"
       ]
      }
     }
@@ -76824,6 +79808,18 @@
        "Lovers of songbirds. View taken on Tortoise Hill, Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010048"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -77168,6 +80164,18 @@
        "Panorama of the Yangtze and Wuchang, seen from Tortoise Hill, Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010036"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -77466,6 +80474,18 @@
        "View of the British Bund, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010143"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -77630,6 +80650,18 @@
      "value": {
       "en": [
        "Street along the river front of Hankou. In the middle the brick house of the merchant Panoff with its corner tower, on the right a part of the Banque de l'Indochine."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010141"
       ]
      }
     }
@@ -77818,6 +80850,18 @@
        "The bend of the Han opposite the steelworks, Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010044"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -77970,6 +81014,18 @@
       ],
       "en": [
        "View of Kuling"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010004"
       ]
      }
     }
@@ -79537,6 +82593,18 @@
        "Room full of Chinese art, with a carved lion in a wooden frame shaped like a gate, embroideries, a folding screen and a table of twisted roots. The same room as on BIB.GLAS.010697. According to the book A Belgian Passage to China (2020, p. 123) this room is in the home of Philippe Spruyt in Hankou. But the note on the plate BIB.GLAS.010037, of the same room, only speaks of the home of a European."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010037"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -80396,6 +83464,18 @@
        "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the top sits a figure with a crown, probably the bodhisattva Dizang, with an old man and a monk with a staff beside him. Below are a judge at a table, officials, jailers and the dead. At the right is the mirror that shows the deeds of the dead. The wooden gallery, the louvered shutters and the garden pavilion look like those of a European house, where the figures were probably set up for the camera. The place is not known."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010039"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -81177,6 +84257,18 @@
        "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. A judge sits at the top, jailers with animal or demon faces punish the dead. At the right is a walled town with a figure in the gate and three on top. Slips hang from some of the dead, the writing on them is too small to read. Someone with a hat stands at the left. From the same series as BIB.GLAS.010628."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010040"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -81436,6 +84528,18 @@
        "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. At the left is a brick terrace with stairs, from which the dead look back at their home for the last time. At the right the dead lie among sharp rocks and a dog or another animal waits in front. From the same series as BIB.GLAS.010628."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010110"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -81683,6 +84787,18 @@
      "value": {
       "en": [
        "Carved and painted figures of the Chinese underworld, set out in a courtyard in front of a cloth with dragons. The dead are punished: one lies on a brick oven, one hangs upside down from a post, others lie on the ground or on a rock at the right. The sign on the oven is not sharp enough to read. From the same series as BIB.GLAS.010628."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010106"
       ]
      }
     }
@@ -82743,6 +85859,18 @@
        "The Yokohama Specie Bank on the Bund of Hankou, a brick building with pointed gables and two floors of arches. Rickshaws and a person with a large load on the shoulder pass in front of it."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010139"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -83169,6 +86297,18 @@
        "A person in a dark suit and a light hat stands with two dogs on the steps of the Banque de l'Indochine in Hankou, between pots of chrysanthemums."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010123"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -83482,6 +86622,18 @@
        "Seller of heels for women's shoes, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010272"
+      ]
+     }
     }
    ]
   },
@@ -83626,6 +86778,18 @@
        "A \"lorcha\" on the Yangtze, Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010104"
+      ]
+     }
     }
    ]
   },
@@ -83699,6 +86863,18 @@
       ],
       "en": [
        "Group of Chinese children"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010087"
       ]
      }
     }
@@ -84035,6 +87211,18 @@
      "value": {
       "en": [
        "Gate of a temple or monastery."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010035"
       ]
      }
     }
@@ -84523,6 +87711,18 @@
        "Hexagonal pavilion with a double roof on a paved road at the foot of a hill, probably the Buqian pavilion in Hanyang. A child leads a person with a stick and a stringed instrument, probably a blind musician."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010130"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -84684,6 +87884,18 @@
        "Two women and a child on the stone steps along a white wall with lattice and shuttered windows, probably at the Guqin Terrace in Hanyang. One of the women hides her face from the photographer behind a fan."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010082"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -84840,6 +88052,18 @@
       ],
       "en": [
        "Laborer looking for his parasites, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010288"
       ]
      }
     }
@@ -91852,6 +95076,18 @@
        "Three Europeans rest on a path in the hills near Lijiazhai, with a large dog. Two stand with walking sticks, the third sits in the grass with a cap. Two Chinese bearers behind them carry suitcases on poles. The trees are bare. The man with the dark hat, the heavy mustache and knee breeches, third from the right, is the man with the mustache on BIB.GLAS.010681, BIB.GLAS.010770 and BIB.GLAS.010771, recognized by the maintainer of this collection."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010038"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -93260,6 +96496,18 @@
        "The Bund, the street along the river in the British concession of Hankou, seen from above. Many people and rickshaws stand along the lawn, as if they wait for something. On the left the trading houses, the nearest two of Jardine Matheson."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010372"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -93603,6 +96851,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010362"
+      ]
+     }
+    }
    ]
   },
   {
@@ -93816,6 +97078,18 @@
      "value": {
       "en": [
        "Stone pillar and incense burner in front of a Buddhist temple, with monks behind the railing. On the steps sit a woman with roses on her hat and a girl who turns her face away, in the same clothes as on BIB.GLAS.010703. They are Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine, recognized by the maintainer of this collection."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010370"
       ]
      }
     }
@@ -94220,6 +97494,18 @@
      "value": {
       "en": [
        "Woman in a suit with roses on her hat and a girl in a light dress among stone stupas on a hillside, probably the tombs of monks. The same clothes as on BIB.GLAS.010700. They are Mania Spruyt, the wife of Adolphe Spruyt, and their daughter Nadine, recognized by the maintainer of this collection."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010369"
       ]
      }
     }
@@ -94828,6 +98114,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010367"
+      ]
+     }
+    }
    ]
   },
   {
@@ -95051,6 +98351,18 @@
        "Crowd near a theater"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010284, BIB.GLAS.010357"
+      ]
+     }
     }
    ]
   },
@@ -95231,6 +98543,18 @@
        "Fruit seller near a theater"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010137, BIB.GLAS.010364"
+      ]
+     }
     }
    ]
   },
@@ -95354,6 +98678,18 @@
        "Fishermen on the flooded land, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010059, BIB.GLAS.010404"
+      ]
+     }
     }
    ]
   },
@@ -95462,6 +98798,18 @@
      "value": {
       "en": [
        "Shop with a row of lanterns and a butcher in front."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010377"
       ]
      }
     }
@@ -95703,6 +99051,18 @@
        "Theatre in the open air, the same stage as in BIB.FOT.006078. An actor in a long robe stands in front, other actors and helpers sit and stand around. Spectators watch from the ground and from a raised stand at the right; some turn to the camera. The writing on the boards and the cloth on the two front poles is not readable."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010291, BIB.GLAS.010358"
+      ]
+     }
     }
    ]
   },
@@ -95804,6 +99164,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010365"
+      ]
+     }
     }
    ]
   },
@@ -95920,6 +99294,18 @@
       ],
       "en": [
        "Open-air barbers, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010290, BIB.GLAS.010363"
       ]
      }
     }
@@ -96095,6 +99481,18 @@
       ],
       "en": [
        "Fruit seller near a theater"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010137, BIB.GLAS.010364"
       ]
      }
     }
@@ -96286,6 +99684,18 @@
      "value": {
       "en": [
        "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010359"
       ]
      }
     }
@@ -96515,6 +99925,18 @@
        "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010360"
+      ]
+     }
     }
    ]
   },
@@ -96616,6 +100038,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010362"
+      ]
+     }
     }
    ]
   },
@@ -96724,6 +100160,18 @@
      "value": {
       "en": [
        "Wooden gate at a landing on the river."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010366"
       ]
      }
     }
@@ -96903,6 +100351,20 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010367"
+      ]
+     }
+    }
    ]
   },
   {
@@ -96948,6 +100410,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010560"
+      ]
+     }
     }
    ]
   },
@@ -97063,6 +100539,18 @@
        "Gate of a temple or monastery."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010563"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -97162,6 +100650,18 @@
       ],
       "en": [
        "Cabbage harvest, surroundings of Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010061, BIB.GLAS.010559"
       ]
      }
     }
@@ -97279,6 +100779,18 @@
        "Large crowd on a square in front of a long white building, probably about a thousand people. Those in the front rows laugh and push to get into the picture. Awnings and large umbrellas stand at the back. The reason for the gathering is unknown."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010564"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -97375,6 +100887,18 @@
      "value": {
       "en": [
        "Crowd among furniture, chests, bedding and baskets piled up in the open, probably saved from a fire. Behind them a wooden shed with mats and a fence."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010554"
       ]
      }
     }
@@ -97476,6 +101000,18 @@
      "value": {
       "en": [
        "White buildings and a hall with upturned roofs behind a lake full of withered lotus, probably the Guqin Terrace at Moon Lake in Hanyang. A map that Philippe Spruyt drew in 1899 shows a tea house on this shore (A Belgian Passage to China, p. 100). The hall is probably the one on BIB.FOT.006384."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010046, BIB.GLAS.010544"
       ]
      }
     }
@@ -97641,6 +101177,18 @@
        "People have climbed a high wooden fence to watch a fire. Thick smoke rises from the roof of a large building behind it. A person with a stick stands in the street, probably to keep the crowd back. BIB.GLAS.010740 probably shows the same fire from further away."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010124, BIB.GLAS.010550"
+      ]
+     }
     }
    ]
   },
@@ -97725,6 +101273,18 @@
        "Sedan chair"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010159, BIB.GLAS.010539"
+      ]
+     }
     }
    ]
   },
@@ -97791,6 +101351,18 @@
      "value": {
       "en": [
        "Chinese firefighters in wide hats work a hand pump with a thick hose. On the right a row of brick buildings that has burned out. The writing on their hats and vests, probably the name of their brigade, is not legible. BIB.FOT.006343 shows the same corner."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010127, BIB.GLAS.010552"
       ]
      }
     }
@@ -97877,6 +101449,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010561"
+      ]
+     }
     }
    ]
   },
@@ -97981,6 +101567,18 @@
      "value": {
       "en": [
        "Busy street in front of a gate with a tower on top. A porter with a tub on a carrying pole walks to the gate, a shop at the right sells jars and pots. Cigarette advertisements hang around the gate. The place is not known."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010081, BIB.GLAS.010542"
       ]
      }
     }
@@ -98182,6 +101780,18 @@
        "People in turbans, probably Sikhs, sit and talk in groups on the grass of a race course. Others in dark uniforms and caps sit on a white fence. Behind them stands a small raised lodge with a tiled roof, probably for the judges of the races. Several of the Sikhs in Hankou worked for the police of the foreign concessions."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010147, BIB.GLAS.010415"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -98314,6 +101924,18 @@
      "value": {
       "en": [
        "Rider in a striped shirt on a dark horse at the race course of Hankou. Behind the horse stands the clubhouse with its pointed tower."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010414"
       ]
      }
     }
@@ -98531,6 +102153,18 @@
      "value": {
       "en": [
        "Stone gate of the Xiangxiang landing in Hanyang, seen from the river side."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010374"
       ]
      }
     }
@@ -98851,6 +102485,18 @@
        "Weathered wooden memorial gate with three tiers of roofs and small bells, on the steps of a landing. A porter carries a large bale down the steps. Behind the gate a painted screen wall with boats upside down on trestles, and at the right a boat under repair. The place is not known."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010375"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -98952,6 +102598,18 @@
      "value": {
       "en": [
        "The Xiangxiang landing in Hanyang seen from the water, with the stone gate at the top of the steps. Water carriers and children on the steps, small boats in front, and people on the quay walls who look at the photographer."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010373"
       ]
      }
     }
@@ -99266,6 +102924,18 @@
        "Wedding procession in Hankou. Bearers carry the closed, decorated sedan chair of the bride past wooden houses and huts, behind people with lanterns on poles. A child in front looks at the camera. The note on BIB.GLAS.010060, another plate of this photograph, reads \"Cortège nuptial à Hankow\"."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010060, BIB.GLAS.010537"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -99424,6 +103094,18 @@
        "Crowd on open ground with long stone or wooden beams, watching a large fire. A column of dark smoke rises behind a wall and houses. BIB.GLAS.010729 probably shows the same fire from close by."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010128, BIB.GLAS.010548"
+      ]
+     }
     }
    ]
   },
@@ -99497,6 +103179,18 @@
      "value": {
       "en": [
        "Small wooden shrine on four high legs, with open doors and a lattice, in front of a row of wooden houses. A person stands at the right. The shadow in the grass in front is probably that of the photographer."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010540"
       ]
      }
     }
@@ -99661,6 +103355,18 @@
      "value": {
       "en": [
        "Visitors in European dress on the lawn in front of the clubhouse at the race course of Hankou. One carries binoculars, others hold booklets, probably the program of the races."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010116, BIB.GLAS.010145, BIB.GLAS.010410"
       ]
      }
     }
@@ -99856,6 +103562,18 @@
       ],
       "en": [
        "Old monk, gatekeeper of a temple"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010088"
       ]
      }
     }
@@ -100761,6 +104479,18 @@
        "Pond of the Guiyuan temple in Hanyang, with a two-storey tower and a round gate behind a stone railing. A bamboo raft floats on the water. The same photograph as BIB.GLAS.010834."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010041"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -101155,6 +104885,18 @@
        "Chinese team of draft animals in Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010155, BIB.GLAS.010406"
+      ]
+     }
     }
    ]
   },
@@ -101530,6 +105272,18 @@
        "Visitors in European dress on the veranda of the clubhouse at the race course of Hankou. Flowers decorate the broad steps."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010411"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -101765,6 +105519,18 @@
        "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010379"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -101935,6 +105701,18 @@
        "Shop with a row of lanterns and a butcher in front."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010377"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -102066,6 +105844,18 @@
       ],
       "en": [
        "Chinese funeral"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010090"
       ]
      }
     }
@@ -102217,6 +106007,18 @@
      "value": {
       "en": [
        "Row of shops along the city wall. The note on BIB.GLAS.010052, another plate of this photograph, reads \"Rue de Wuchang\". Bamboo poles and strips stand in front of the shops, and a sign names bamboo blinds. A rickshaw comes down the street. The board on the pole shows a hand that points. It is probably a traffic sign of the police: the first row very probably has the word for police, and vehicles are named twice."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010052"
       ]
      }
     }
@@ -102802,6 +106604,18 @@
        "On the wall of the Chinese city of Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010093"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -103010,6 +106824,18 @@
        "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010381"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -103135,6 +106961,18 @@
        "Railway bridge over the Yellow River, with a train on it. People sit and stand on the stony bank. BIB.FOT.006043 shows the same bridge, with a large camera in front of it."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010003, BIB.GLAS.010386"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -103258,6 +107096,18 @@
      "value": {
       "en": [
        "Horses tied to ropes between rows of poles. In front lies a long row of knapsacks, each with a mess tin and a pair of shoes, guarded by soldiers. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010391"
       ]
      }
     }
@@ -103422,6 +107272,18 @@
        "Soldier in shirtsleeves mends or folds clothes in front of a tent, another stands beside the tent. Straw lies on the ground inside. Probably the same army camp as in BIB.FOT.006085."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010390"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -103577,6 +107439,18 @@
      "value": {
       "en": [
        "Soldiers pack or unpack in front of their tents, with blankets, straps and knapsacks on the ground. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010389"
       ]
      }
     }
@@ -103749,6 +107623,18 @@
      "value": {
       "en": [
        "Army camp with long rows of pointed tents. Soldiers sit on the ground beside their packs, the rifles stand together in stacks. A furled flag with characters hangs beside them, only partly visible."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010095, BIB.GLAS.010387"
       ]
      }
     }
@@ -103949,6 +107835,18 @@
       ],
       "en": [
        "Monk in a temple in Hanyang"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010047"
       ]
      }
     }
@@ -104528,6 +108426,18 @@
        "Two men in European clothes with bicycles beside flooded land. A newspaper caption calls them Philippe Spruyt (left) and a friend. The bicycle on the right, with a single brake lever, is probably the same as on BIB.GLAS.010771. The man with the large, heavy mustache who holds it is the same man as on that photograph, recognized by the maintainer of this collection. He is not the man on BIB.GLAS.010009 and BIB.GLAS.010827, who is probably De Vos. He is also the third from the right on BIB.GLAS.010684 and the man at the left on BIB.GLAS.010681."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010400"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -104681,6 +108591,18 @@
        "Men in European clothes with glasses in their hands beside flooded land, with a folding chair and a parasol. The bicycle at the right, with a single brake lever, is probably the same as on BIB.GLAS.010770. The man with the large, heavy mustache beside it is the same man as on that photograph, recognized by the maintainer of this collection. He is also the third from the right on BIB.GLAS.010684 and the man at the left on BIB.GLAS.010681."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010401"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -104804,6 +108726,18 @@
        "Soldiers and two people in European clothes stand around a large canvas funnel with spouts, hung from three poles above basins and buckets at the water. Probably a filter for drinking water. One of the soldiers wears a white armband with a dark sign. Sacks are stacked at the left."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010154, BIB.GLAS.010398"
+      ]
+     }
     }
    ]
   },
@@ -104879,6 +108813,18 @@
        "Soldier with a bicycle, a rolled blanket on the handlebar and a bag in the frame. A porter with a carrying pole walks past, a ship lies behind them."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010153, BIB.GLAS.010397"
+      ]
+     }
     }
    ]
   },
@@ -104952,6 +108898,18 @@
      "value": {
       "en": [
        "Field kitchen in an army camp, with large pans, buckets and bowls on a wooden chest. Behind it stand two-wheeled carts with covered loads, tents and a row of houses. Probably the same army camp as in BIB.FOT.006085."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010152, BIB.GLAS.010393"
       ]
      }
     }
@@ -105271,6 +109229,18 @@
        "Theatre in the open air: a stage of poles and planks under cloths, with two bearded actors in long robes and a large crowd in front. Most people in the crowd wear a braid. The writing on the boards and the cloth on the two front poles is not readable."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010360"
+      ]
+     }
     }
    ]
   },
@@ -105462,6 +109432,18 @@
        "Audience at a theatre in the open air, with the same stage as in BIB.FOT.006078 in the distance. People sit on a beam with their backs to the camera, several with their hair in a bun, and a child looks over it. A large striped cloth hangs at the right, and spectators fill a raised stand at the left."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010359"
+      ]
+     }
     }
    ]
   },
@@ -105578,6 +109560,18 @@
       ],
       "en": [
        "Open-air barbers, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010290, BIB.GLAS.010363"
       ]
      }
     }
@@ -105698,6 +109692,18 @@
        "Open-air barbers, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010290, BIB.GLAS.010363"
+      ]
+     }
     }
    ]
   },
@@ -105769,6 +109775,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010405"
+      ]
+     }
     }
    ]
   },
@@ -105865,6 +109885,20 @@
      "id": "https://github.com/ugent-library/iiif-stereoviewer",
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#reversed"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010571"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -106138,6 +110172,18 @@
        "Fruit seller near a theater"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010137, BIB.GLAS.010364"
+      ]
+     }
     }
    ]
   },
@@ -106218,6 +110264,18 @@
        "Onlookers in a row on a stack of heavy beams. A boy in an embroidered jacket looks at the camera. They probably watch the fire of BIB.GLAS.010740."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010129, BIB.GLAS.010549"
+      ]
+     }
     }
    ]
   },
@@ -106259,6 +110317,18 @@
      "value": {
       "en": [
        "Boats with lowered sails lie at a stone landing with two street lamps. Someone fills a bucket at the foot of the steps. The book A Belgian Passage to China (2020, p. 237) places it where the Han flows into the Yangtze."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010368"
       ]
      }
     }
@@ -106583,6 +110653,18 @@
        "Shop front."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010269"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -106826,6 +110908,18 @@
        "Food shop, Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010062"
+      ]
+     }
     }
    ]
   },
@@ -106961,6 +111055,18 @@
      "value": {
       "en": [
        "Butcher in front of a grocery shop."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010270"
       ]
      }
     }
@@ -107138,6 +111244,18 @@
      "value": {
       "en": [
        "Street market. A person in a turban and uniform, probably a Sikh of the police of a foreign concession, stands beside a seller of chickens. Bamboo cages stand on the ground. The doors with paper signs are also on BIB.FOT.006174."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010275"
       ]
      }
     }
@@ -107328,6 +111446,18 @@
       ],
       "en": [
        "Traveling shoemaker, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010271"
       ]
      }
     }
@@ -107759,6 +111889,18 @@
        "Junks on the Han"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010085"
+      ]
+     }
     }
    ]
   },
@@ -107888,6 +112030,18 @@
       ],
       "en": [
        "Fortune teller, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010268"
       ]
      }
     }
@@ -108028,6 +112182,18 @@
      "value": {
       "en": [
        "Busy steps at the river, with shop signs on a fence at the top. The same steps, seen from close by, are on BIB.FOT.006214 and BIB.FOT.006222."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010086"
       ]
      }
     }
@@ -108271,6 +112437,18 @@
        "Water carriers in Hankou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010293"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -108400,6 +112578,18 @@
       ],
       "en": [
        "Group of laborers at rest, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010296"
       ]
      }
     }
@@ -109084,6 +113274,18 @@
        "Laborers taking earth from the river bank"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010135"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -109203,6 +113405,18 @@
       ],
       "en": [
        "Man who rents out pipes, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010289"
       ]
      }
     }
@@ -109352,6 +113566,18 @@
        "Paper pagoda, to be burned on the graves as an offering to the ancestors"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010235"
+      ]
+     }
     }
    ]
   },
@@ -109483,6 +113709,18 @@
        "Transport by Chinese wheelbarrow"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010055"
+      ]
+     }
     }
    ]
   },
@@ -109588,6 +113826,18 @@
      "value": {
       "en": [
        "Vegetable market in front of a row of shops. Baskets with lotus roots and greens on wooden trestles, a customer in a white coat, and someone looking out of a window above."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010274"
       ]
      }
     }
@@ -110743,6 +114993,18 @@
        "Strange team of draft animals, Tsen cheou"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010260"
+      ]
+     }
     }
    ]
   },
@@ -110836,6 +115098,18 @@
       ],
       "en": [
        "Laborers carrying earth, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010136"
       ]
      }
     }
@@ -110980,6 +115254,18 @@
       ],
       "en": [
        "Laborers carrying earth, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010282"
       ]
      }
     }
@@ -111133,6 +115419,18 @@
      "value": {
       "en": [
        "Prisoner in a standing cage (zhanlong), an instrument of punishment, with a crowd around it. The prisoner stands on a pile of bricks with the neck held at the top. Probably the same cage as on BIB.GLAS.010822, from another side. In a letter of 11 May 1899 Philippe Spruyt writes that criminals with a cangue were shown to the public opposite the railway offices, then in the Chinese city of Hankou (A Belgian Passage to China, p. 101). The book prints this photograph with that passage. It is not certain that it was taken there."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010278"
       ]
      }
     }
@@ -111521,6 +115819,18 @@
        "Platform of Dazhimen station in Hankou, beside a long train with a sleeping car. Travelers and porters, a sedan chair, a man in European clothes and a woman with a straw hat."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010118"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -111783,6 +116093,18 @@
       ],
       "en": [
        "On the wall of the Chinese city of Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010093"
       ]
      }
     }
@@ -112605,6 +116927,18 @@
        "Pagoda on the river bank in Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010042"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -113253,6 +117587,18 @@
        "Old monk, gatekeeper of a temple"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010088"
+      ]
+     }
     }
    ]
   },
@@ -113381,6 +117727,18 @@
      "value": {
       "en": [
        "Pond of the Guiyuan temple in Hanyang, with a two-storey tower and a round gate behind a stone railing. A bamboo raft floats on the water. A second board hangs above the door of the tower, too dark to read."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010041"
       ]
      }
     }
@@ -114544,6 +118902,18 @@
        "Monk in a temple in Hanyang"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010047"
+      ]
+     }
     }
    ]
   },
@@ -115152,6 +119522,18 @@
        "Row of shops along the city wall. The note on BIB.GLAS.010052, another plate of this photograph, reads \"Rue de Wuchang\". Bamboo poles and strips stand in front of the shops, and a sign names bamboo blinds. A rickshaw comes down the street. The board on the pole shows a hand that points. It is probably a traffic sign of the police: the first row very probably has the word for police, and vehicles are named twice."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010052"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -115494,6 +119876,18 @@
       ],
       "en": [
        "Sugar cane seller, Hankou"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010091"
       ]
      }
     }
@@ -117717,6 +122111,18 @@
        "Entrance of the temple of the Eastern Peak (Dongyue), the same as on BIB.GLAS.010649."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010034"
+      ]
+     }
     }
    ],
    "annotations": [
@@ -119079,6 +123485,18 @@
        "Chinese funeral"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010090"
+      ]
+     }
     }
    ]
   },
@@ -119201,6 +123619,18 @@
      "value": {
       "en": [
        "Roll call of police in front of two large buildings in European style. Those at one end of the line wear turbans, the others caps. Probably Sikh and Chinese police of a foreign concession in Hankou: in 1907 the British council employed 37 Indian police. The book A Belgian Passage to China (2020, p. 232) calls it a review of the police at the English concession."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010138"
       ]
      }
     }
@@ -120593,6 +125023,18 @@
        "On the rails. By handcar"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010131"
+      ]
+     }
     }
    ]
   },
@@ -121867,6 +126309,18 @@
        "Official celebration or reception at a brick pavilion with a veranda, hung with flags. A military brass band plays in front of it, guests stand on the veranda. Probably the reception of a foreign delegation by the viceroy Zhang Zhidong (張之洞), as in BIB.GLAS.010893."
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010115"
+      ]
+     }
     }
    ],
    "navPlace": {
@@ -122045,6 +126499,18 @@
      "value": {
       "en": [
        "Official celebration or reception at a brick pavilion with a veranda, hung with flags. Guests, some in official dress, walk along a terrace with potted plants. At the edge hangs the dragon flag, the national flag of China under the Qing dynasty. Probably the reception of a foreign delegation by the viceroy Zhang Zhidong (張之洞), as in BIB.GLAS.010893."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010117"
       ]
      }
     }
@@ -122251,6 +126717,18 @@
      "value": {
       "en": [
        "Formal greeting between Chinese officials and foreigners in white uniforms, on the steps of a pavilion hung with flags. An old official with a white beard raises joined hands, an officer with a sword salutes. The official at the right wears a square badge of rank and a string of court beads. Probably the same reception as in BIB.GLAS.010890. This photograph was published as Zhang Zhidong (張之洞), viceroy of Hubei and Hunan until 1907, receiving a foreign delegation."
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Other plates of this photograph"
+      ]
+     },
+     "value": {
+      "none": [
+       "BIB.GLAS.010119"
       ]
      }
     }
