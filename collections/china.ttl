@@ -8195,7 +8195,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291146930009161/canvas/13291146810009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006231-description-body-1.
 :BIB.FOT.006231-description-body-1 a oa:TextualBody;
-    rdf:value "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably Nadine, the daughter of Adolphe Spruyt, who sits on the white horse in BIB.FOT.006273."@en;
+    rdf:value "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, Nadine, the daughter of Adolphe Spruyt, recognized by the maintainer of this collection. She also sits on the white horse in BIB.FOT.006273."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006232 a schema:Photograph;
@@ -8703,7 +8703,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292962260009161/canvas/13292962200009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006246-description-body-1.
 :BIB.FOT.006246-description-body-1 a oa:TextualBody;
-    rdf:value "Damaged brick tower beside a rutted road, the Kuixing tower of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably Nadine, the daughter of Adolphe Spruyt, who sits on the white horse in BIB.FOT.006273."@en;
+    rdf:value "Damaged brick tower beside a rutted road, the Kuixing tower of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is Nadine, the daughter of Adolphe Spruyt, recognized by the maintainer of this collection. She also sits on the white horse in BIB.FOT.006273."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006246-text-1 a oa:Annotation;
@@ -9024,7 +9024,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291321080009161/canvas/13291302620009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006256-description-body-1.
 :BIB.FOT.006256-description-body-1 a oa:TextualBody;
-    rdf:value "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, probably Nadine, the daughter of Adolphe Spruyt, who sits on the white horse in BIB.FOT.006273."@en;
+    rdf:value "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, Nadine, the daughter of Adolphe Spruyt, recognized by the maintainer of this collection. She also sits on the white horse in BIB.FOT.006273."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006257 a schema:Photograph;
@@ -26314,7 +26314,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291229030009161/canvas/13291216820009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010661-description-body-1.
 :BIB.GLAS.010661-description-body-1 a oa:TextualBody;
-    rdf:value "Young girl in a white dress and a sun hat on a donkey with a string of bells, a person in a white jacket stands behind it. The girl is perhaps Nadine, the daughter of Adolphe Spruyt, who lived in China with her parents from 1905."@en;
+    rdf:value "Young girl in a white dress and a sun hat on a donkey with a string of bells, a person in a white jacket stands behind it. The girl is Nadine, the daughter of Adolphe Spruyt, recognized by the maintainer of this collection. She lived in China with her parents from 1905."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010662 a schema:VisualArtwork;
@@ -35258,7 +35258,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291679930009161/canvas/13291691880009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010920-description-body-1.
 :BIB.GLAS.010920-description-body-1 a oa:TextualBody;
-    rdf:value "Damaged brick tower beside a rutted road, the Kuixing tower of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is probably Nadine, the daughter of Adolphe Spruyt, who sits on the white horse in BIB.GLAS.010923."@en;
+    rdf:value "Damaged brick tower beside a rutted road, the Kuixing tower of Luoyang, for the god of examinations. Two riders on white horses pass at the left. The smaller one, with a large dark hat, is Nadine, the daughter of Adolphe Spruyt, recognized by the maintainer of this collection. She also sits on the white horse in BIB.GLAS.010923."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010920-text-1 a oa:Annotation;
@@ -35584,7 +35584,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290951360009161/canvas/13290934720009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010930-description-body-1.
 :BIB.GLAS.010930-description-body-1 a oa:TextualBody;
-    rdf:value "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, probably Nadine, the daughter of Adolphe Spruyt, who sits on the white horse in BIB.GLAS.010923."@en;
+    rdf:value "The great Vairocana Buddha of the Fengxian temple in the Longmen Grottoes, 17 m high, with a damaged statue of the disciple Kasyapa and a bodhisattva at the right. At the foot stand a person in a light jacket and a girl in a dark coat and hat, Nadine, the daughter of Adolphe Spruyt, recognized by the maintainer of this collection. She also sits on the white horse in BIB.GLAS.010923."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010931 a schema:VisualArtwork;
@@ -35613,7 +35613,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291612350009161/canvas/13291612300009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010931-description-body-1.
 :BIB.GLAS.010931-description-body-1 a oa:TextualBody;
-    rdf:value "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, probably Nadine, the daughter of Adolphe Spruyt, who sits on the white horse in BIB.GLAS.010923."@en;
+    rdf:value "A heavenly king with a pagoda in the hand and a guardian (vajrapani), statues of the Fengxian temple in the Longmen Grottoes. Between them stand a person in a light jacket with a shoulder bag and a girl in a dark coat and hat with a riding whip, Nadine, the daughter of Adolphe Spruyt, recognized by the maintainer of this collection. She also sits on the white horse in BIB.GLAS.010923."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010932 a schema:VisualArtwork;
