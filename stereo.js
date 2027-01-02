@@ -164,7 +164,7 @@
           for (const b of boxes) {
             if (b.x < a.x + a.w * 0.9) continue;
             // Without a mount, smaller pairs are details inside the photos.
-            if (!mounted && (Math.min(a.w, b.w) < w * 0.2 || Math.min(a.h, b.h) < h * 0.5)) continue;
+            if (!mounted && (Math.min(a.w, b.w) < w * 0.2 || Math.min(a.h, b.h) < h * 0.6)) continue;
             const sameW = Math.min(a.w, b.w) / Math.max(a.w, b.w);
             const sameH = Math.min(a.h, b.h) / Math.max(a.h, b.h);
             const level = 1 - Math.abs(a.y - b.y) / Math.max(a.h, b.h);
