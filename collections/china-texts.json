@@ -152,7 +152,7 @@
   ]
  },
  "BIB.FOT.006064": {
-  "description": "Tower of Kuixing, the god of examinations, in the Shanxi-Shaanxi guild hall in Hankou, seen from a courtyard with potted plants. Two people in European clothes and hats stand among the plants. Small inscriptions at the sides of the boards and the board above the door are not readable.",
+  "description": "Tower of Kuixing, the god of examinations, in the Shanxi-Shaanxi guild hall in Hankou, seen from a courtyard with potted plants. Two people in European clothes and hats stand among the plants. Small inscriptions at the sides of the boards and the board above the door are not readable. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102): a court with plants and large jars for red fish, and in it a tower with two floors for the god of literature, who stands on one foot with a writing brush in the hand.",
   "texts": [
    {
     "place": "Upper board, right to left",
@@ -179,7 +179,7 @@
   ]
  },
  "BIB.FOT.006065": {
-  "description": "Corner of a courtyard in the Shanxi-Shaanxi guild hall in Hankou, with a two-storey pavilion, a round relief in the wall and a stone railing.",
+  "description": "Corner of a courtyard in the Shanxi-Shaanxi guild hall in Hankou, with a two-storey pavilion, a round relief in the wall and a stone railing. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102). The small tower is probably one of the two that he mentions beside the front of the temple, for the bell and for the drum.",
   "texts": [
    {
     "place": "Board at the left edge, right to left",
@@ -193,6 +193,9 @@
     ]
    }
   ]
+ },
+ "BIB.FOT.006067": {
+  "description": "Garden with a pavilion on an artificial hill of pierced rocks, very probably in the Shanxi-Shaanxi guild hall in Hankou. A person with a beard, in a white suit, sits in front of the opening of a cave. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102) and mentions such a garden, with rocks, artificial caves, plants and a pool with red fish. A glass plate of this photograph, BIB.GLAS.010532, has number 176, in the middle of the plates of the guild hall (164 to 177)."
  },
  "BIB.FOT.006068": {
   "description": "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. A Belgian Passage to China prints this photograph in mirror image (p. 103) and calls them Philippe Spruyt and \"his friend and alter ego, the pharmacist Charles Bernard\", in the courtyard of the Temple of Confucius. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063: the man with the beard is perhaps Philippe Spruyt, the man at the right, with the stick, would then be Charles Bernard. The couplet half on the pillar at the far left is not readable.",
@@ -3745,7 +3748,7 @@
   ]
  },
  "BIB.GLAS.010528": {
-  "description": "Corner of the courtyard of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006065 from a slightly different place: a small tower with two roofs, a round relief in the wall, a stone railing with gates and a gallery at the right. At the left is the front of a hall with boards, couplets and an awning. The upper board, two of the couplet boards and the paper scrolls in the gallery are not readable.",
+  "description": "Corner of the courtyard of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006065 from a slightly different place: a small tower with two roofs, a round relief in the wall, a stone railing with gates and a gallery at the right. At the left is the front of a hall with boards, couplets and an awning. The upper board, two of the couplet boards and the paper scrolls in the gallery are not readable. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102). The small tower is probably one of the two that he mentions beside the front of the temple, for the bell and for the drum. The closed round gate at the left is very probably the \"pleine lune\" (full moon) of the letter: the imperial door, which a Chinese friend refused to open for the camera.",
   "texts": [
    {
     "place": "Lower board, right to left (end outside the photograph)",
@@ -3778,6 +3781,33 @@
      44.33,
      1.11,
      20.0
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010530": {
+  "description": "Large hall with two floors on a platform with a stone railing, in the Shanxi-Shaanxi guild hall in Hankou. Couplets hang on the pillars, stone lions, plants and large jars stand in the court. Two people in European clothes and hats stand on the steps: Adolphe and Philippe Spruyt, according to the catalogue. Probably the large back hall on a platform that Philippe Spruyt describes in a letter of 24 November 1900 (A Belgian Passage to China, p. 102). Philippe calls it a temple of Confucius, but the couplets praise the general Guan Yu. The couplets further to the left are not readable.",
+  "texts": [
+   {
+    "place": "Outer pillar, right (end hidden)",
+    "text": "正統[懍]春王側身當吳魏交爭獨抒忠忱扶漢…",
+    "meaning": "In awe of the rightful line, as the Spring and Autumn Annals teach: placed between Wu and Wei fighting each other, he alone gave his loyal heart to support the Han ... Said of the general Guan Yu",
+    "region": [
+     60.0,
+     14.77,
+     2.0,
+     47.87
+    ]
+   },
+   {
+    "place": "Inner pillar, right",
+    "text": "江漢此縱橫[追]…荊襄望天上旌旗不遠",
+    "meaning": "Here between the Yangtze and the Han he went to and fro ... Jing and Xiang: look, his banners in the sky are not far. Guan Yu held this region. Small characters at the side are not readable",
+    "region": [
+     69.6,
+     20.37,
+     1.8,
+     43.29
     ]
    }
   ]

@@ -212,7 +212,7 @@
     schema:longitude 114.315.
 :place-shanxi-shaanxi-guild-hall-hankou-wuhan a schema:Place;
     schema:name "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"@en;
-    schema:description "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."@en;
+    schema:description "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."@en;
     schema:geo :place-shanxi-shaanxi-guild-hall-hankou-wuhan-point;
     rdfs:seeAlso <https://www.sohu.com/a/715784655_121123867>, <http://www.hb.chinanews.com.cn/news/2023/0924/397214.html>, <http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html>, <https://biblio.ugent.be/publication/8687556>, <https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html>.
 :place-shanxi-shaanxi-guild-hall-hankou-wuhan-point a schema:GeoCoordinates;
@@ -1751,7 +1751,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292425390009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.GLAS.010528, :BIB.FOT.006068, :BIB.GLAS.010747, :BIB.GLAS.010525.
+    dcterms:relation :BIB.GLAS.010530, :BIB.FOT.006067, :BIB.GLAS.010528, :BIB.FOT.006069, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.GLAS.010747, :BIB.GLAS.010525.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1450;
@@ -1763,7 +1763,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/canvas/13292425340009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006064-description-body-1.
 :BIB.FOT.006064-description-body-1 a oa:TextualBody;
-    rdf:value "Tower of Kuixing, the god of examinations, in the Shanxi-Shaanxi guild hall in Hankou, seen from a courtyard with potted plants. Two people in European clothes and hats stand among the plants. Small inscriptions at the sides of the boards and the board above the door are not readable."@en;
+    rdf:value "Tower of Kuixing, the god of examinations, in the Shanxi-Shaanxi guild hall in Hankou, seen from a courtyard with potted plants. Two people in European clothes and hats stand among the plants. Small inscriptions at the sides of the boards and the board above the door are not readable. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102): a court with plants and large jars for red fish, and in it a tower with two floors for the god of literature, who stands on one foot with a writing brush in the hand."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006064-text-1 a oa:Annotation;
@@ -1831,7 +1831,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/canvas/13292671660009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006065-description-body-1.
 :BIB.FOT.006065-description-body-1 a oa:TextualBody;
-    rdf:value "Corner of a courtyard in the Shanxi-Shaanxi guild hall in Hankou, with a two-storey pavilion, a round relief in the wall and a stone railing."@en;
+    rdf:value "Corner of a courtyard in the Shanxi-Shaanxi guild hall in Hankou, with a two-storey pavilion, a round relief in the wall and a stone railing. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102). The small tower is probably one of the two that he mentions beside the front of the temple, for the bell and for the drum."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006065-text-1 a oa:Annotation;
@@ -1881,7 +1881,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
     schema:workExample :BIB.FOT.006067, :BIB.GLAS.010532.
+:photograph-BIB.FOT.006067-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006067;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006067 a schema:VisualArtwork;
     schema:name "BIB.FOT.006067";
     schema:identifier "BIB.FOT.006067", "archive.ugent.be:44D00DCE-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794418";
@@ -1892,12 +1899,22 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293471880009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293471880009161/canvas/13293471820009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293471880009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010530, :BIB.GLAS.010528, :BIB.FOT.006064, :BIB.FOT.006069.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293471880009161/canvas/13293471820009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2924;
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006067-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293471880009161/canvas/13293471820009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006067-description-body-1.
+:BIB.FOT.006067-description-body-1 a oa:TextualBody;
+    rdf:value "Garden with a pavilion on an artificial hill of pierced rocks, very probably in the Shanxi-Shaanxi guild hall in Hankou. A person with a beard, in a white suit, sits in front of the opening of a cave. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102) and mentions such a garden, with rocks, artificial caves, plants and a pool with red fish. A glass plate of this photograph, BIB.GLAS.010532, has number 176, in the middle of the plates of the guild hall (164 to 177)."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006068 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -2020,7 +2037,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/canvas/13290852700009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290852810009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006316, :BIB.GLAS.010525, :BIB.GLAS.010928, :BIB.GLAS.010934, :BIB.FOT.006272, :BIB.FOT.006234.
+    dcterms:relation :BIB.GLAS.010530, :BIB.FOT.006067, :BIB.GLAS.010528, :BIB.FOT.006064, :BIB.FOT.006316, :BIB.GLAS.010525, :BIB.GLAS.010928, :BIB.GLAS.010934, :BIB.FOT.006272, :BIB.FOT.006234.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/canvas/13290852700009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1440;
@@ -5540,7 +5557,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293280780009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006174, :BIB.GLAS.010753, :BIB.GLAS.010788, :BIB.FOT.006198, :BIB.FOT.006185.
+    dcterms:relation :BIB.FOT.006174, :BIB.GLAS.010753, :BIB.GLAS.010788, :BIB.FOT.006198, :BIB.FOT.006201.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/canvas/13293270660009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2924;
     schema:height 1436;
@@ -10375,7 +10392,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292373400009161/canvas/13292373360009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292373400009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006275, :BIB.GLAS.010918, :BIB.FOT.006324, :BIB.FOT.006314, :BIB.GLAS.010132.
+    dcterms:relation :BIB.FOT.006275, :BIB.GLAS.010918, :BIB.FOT.006314, :BIB.FOT.006324, :BIB.GLAS.010132.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292373400009161/canvas/13292373360009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1444;
@@ -17192,7 +17209,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292608170009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.FOT.006064, :BIB.GLAS.010737, :BIB.GLAS.010747.
+    dcterms:relation :BIB.GLAS.010530, :BIB.FOT.006067, :BIB.FOT.006064, :BIB.FOT.006069, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.GLAS.010737, :BIB.GLAS.010747.
 :BIB.GLAS.010528-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 172.
@@ -17207,7 +17224,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010528-description-body-1.
 :BIB.GLAS.010528-description-body-1 a oa:TextualBody;
-    rdf:value "Corner of the courtyard of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006065 from a slightly different place: a small tower with two roofs, a round relief in the wall, a stone railing with gates and a gallery at the right. At the left is the front of a hall with boards, couplets and an awning. The upper board, two of the couplet boards and the paper scrolls in the gallery are not readable."@en;
+    rdf:value "Corner of the courtyard of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006065 from a slightly different place: a small tower with two roofs, a round relief in the wall, a stone railing with gates and a gallery at the right. At the left is the front of a hall with boards, couplets and an awning. The upper board, two of the couplet boards and the paper scrolls in the gallery are not readable. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102). The small tower is probably one of the two that he mentions beside the front of the temple, for the bell and for the drum. The closed round gate at the left is very probably the \"pleine lune\" (full moon) of the letter: the imperial door, which a Chinese friend refused to open for the camera."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010528-text-1 a oa:Annotation;
@@ -17255,6 +17272,77 @@
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3#xywh=2812,1214,77,548> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/canvas/13292594720009161?iiifVersion=3>.
+:photograph-BIB.GLAS.010530 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010530.
+:photograph-BIB.GLAS.010530-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010530;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
+:BIB.GLAS.010530 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010530";
+    schema:identifier "BIB.GLAS.010530", "archive.ugent.be:845E2364-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794126", :BIB.GLAS.010530-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010530;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794126>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/canvas/13293166070009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293166170009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006067, :BIB.GLAS.010528, :BIB.FOT.006064, :BIB.FOT.006069, :BIB.FOT.006068, :BIB.FOT.006070, :BIB.GLAS.010525, :BIB.FOT.006065.
+:BIB.GLAS.010530-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 174.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/canvas/13293166070009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010530-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/canvas/13293166070009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010530-description-body-1.
+:BIB.GLAS.010530-description-body-1 a oa:TextualBody;
+    rdf:value "Large hall with two floors on a platform with a stone railing, in the Shanxi-Shaanxi guild hall in Hankou. Couplets hang on the pillars, stone lions, plants and large jars stand in the court. Two people in European clothes and hats stand on the steps: Adolphe and Philippe Spruyt, according to the catalogue. Probably the large back hall on a platform that Philippe Spruyt describes in a letter of 24 November 1900 (A Belgian Passage to China, p. 102). Philippe calls it a temple of Confucius, but the couplets praise the general Guan Yu. The couplets further to the left are not readable."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010530-text-1 a oa:Annotation;
+    rdfs:label "Outer pillar, right (end hidden)"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/canvas/13293166070009161?iiifVersion=3#xywh=4183,404,139,1311>;
+    oa:hasBody :BIB.GLAS.010530-text-1-body-1, :BIB.GLAS.010530-text-1-body-2.
+:BIB.GLAS.010530-text-1-body-1 a oa:TextualBody;
+    rdf:value "正統[懍]春王側身當吳魏交爭獨抒忠忱扶漢…"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010530-text-1-body-2 a oa:TextualBody;
+    rdf:value "In awe of the rightful line, as the Spring and Autumn Annals teach: placed between Wu and Wei fighting each other, he alone gave his loyal heart to support the Han ... Said of the general Guan Yu"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/canvas/13293166070009161?iiifVersion=3#xywh=4183,404,139,1311> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/canvas/13293166070009161?iiifVersion=3>.
+:BIB.GLAS.010530-text-2 a oa:Annotation;
+    rdfs:label "Inner pillar, right"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/canvas/13293166070009161?iiifVersion=3#xywh=4853,558,125,1185>;
+    oa:hasBody :BIB.GLAS.010530-text-2-body-1, :BIB.GLAS.010530-text-2-body-2.
+:BIB.GLAS.010530-text-2-body-1 a oa:TextualBody;
+    rdf:value "江漢此縱橫[追]…荊襄望天上旌旗不遠"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010530-text-2-body-2 a oa:TextualBody;
+    rdf:value "Here between the Yangtze and the Han he went to and fro ... Jing and Xiang: look, his banners in the sky are not far. Guan Yu held this region. Small characters at the side are not readable"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/canvas/13293166070009161?iiifVersion=3#xywh=4853,558,125,1185> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/canvas/13293166070009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010535 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -18158,7 +18246,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292361120009161/canvas/13292361030009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292361120009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010611, :BIB.GLAS.010681, :BIB.GLAS.010609, :BIB.GLAS.010615, :BIB.GLAS.010682, :BIB.GLAS.010612.
+    dcterms:relation :BIB.GLAS.010611, :BIB.GLAS.010681, :BIB.GLAS.010609, :BIB.GLAS.010682, :BIB.GLAS.010615, :BIB.GLAS.010612.
 :BIB.GLAS.010610-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 254.

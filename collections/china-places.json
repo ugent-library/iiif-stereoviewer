@@ -560,7 +560,7 @@
  },
  {
   "name": "Shanxi-Shaanxi guild hall, Hankou (Wuhan)",
-  "note": "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing.",
+  "note": "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900.",
   "point": [
    114.275,
    30.573
@@ -578,11 +578,13 @@
    "BIB.FOT.006064",
    "BIB.FOT.006065",
    "BIB.FOT.006066",
+   "BIB.FOT.006067",
    "BIB.FOT.006068",
    "BIB.FOT.006069",
    "BIB.FOT.006070",
    "BIB.GLAS.010525",
-   "BIB.GLAS.010528"
+   "BIB.GLAS.010528",
+   "BIB.GLAS.010530"
   ],
   "links": [
    {
@@ -598,7 +600,7 @@
     "url": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html"
    },
    {
-    "label": "A Belgian passage to China, p. 102-104",
+    "label": "A Belgian passage to China, p. 101-104",
     "url": "https://biblio.ugent.be/publication/8687556"
    },
    {
@@ -614,11 +616,13 @@
     "BIB.FOT.006064",
     "BIB.FOT.006065",
     "BIB.FOT.006066",
+    "BIB.FOT.006067",
     "BIB.FOT.006068",
     "BIB.FOT.006069",
     "BIB.FOT.006070",
     "BIB.GLAS.010525",
-    "BIB.GLAS.010528"
+    "BIB.GLAS.010528",
+    "BIB.GLAS.010530"
    ]
   }
  },

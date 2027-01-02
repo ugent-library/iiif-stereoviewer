@@ -3177,7 +3177,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
         ]
        },
        "homepage": [
@@ -3216,7 +3216,7 @@
          "type": "Text",
          "label": {
           "en": [
-           "A Belgian passage to China, p. 102-104"
+           "A Belgian passage to China, p. 101-104"
           ]
          },
          "format": "text/html"
@@ -3341,7 +3341,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
         ]
        },
        "homepage": [
@@ -3380,7 +3380,7 @@
          "type": "Text",
          "label": {
           "en": [
-           "A Belgian passage to China, p. 102-104"
+           "A Belgian passage to China, p. 101-104"
           ]
          },
          "format": "text/html"
@@ -3591,7 +3591,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
         ]
        },
        "homepage": [
@@ -3630,7 +3630,7 @@
          "type": "Text",
          "label": {
           "en": [
-           "A Belgian passage to China, p. 102-104"
+           "A Belgian passage to China, p. 101-104"
           ]
          },
          "format": "text/html"
@@ -3686,6 +3686,46 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010530"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293471880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006067"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010528"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006069"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -3701,16 +3741,6 @@
      "label": {
       "none": [
        "BIB.FOT.006070"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010528"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -3806,7 +3836,7 @@
      },
      "value": {
       "en": [
-       "Tower of Kuixing, the god of examinations, in the Shanxi-Shaanxi guild hall in Hankou, seen from a courtyard with potted plants. Two people in European clothes and hats stand among the plants. Small inscriptions at the sides of the boards and the board above the door are not readable."
+       "Tower of Kuixing, the god of examinations, in the Shanxi-Shaanxi guild hall in Hankou, seen from a courtyard with potted plants. Two people in European clothes and hats stand among the plants. Small inscriptions at the sides of the boards and the board above the door are not readable. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102): a court with plants and large jars for red fish, and in it a tower with two floors for the god of literature, who stands on one foot with a writing brush in the hand."
       ]
      }
     }
@@ -3891,7 +3921,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
         ]
        },
        "homepage": [
@@ -3930,7 +3960,7 @@
          "type": "Text",
          "label": {
           "en": [
-           "A Belgian passage to China, p. 102-104"
+           "A Belgian passage to China, p. 101-104"
           ]
          },
          "format": "text/html"
@@ -4070,7 +4100,7 @@
      },
      "value": {
       "en": [
-       "Corner of a courtyard in the Shanxi-Shaanxi guild hall in Hankou, with a two-storey pavilion, a round relief in the wall and a stone railing."
+       "Corner of a courtyard in the Shanxi-Shaanxi guild hall in Hankou, with a two-storey pavilion, a round relief in the wall and a stone railing. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102). The small tower is probably one of the two that he mentions beside the front of the temple, for the bell and for the drum."
       ]
      }
     }
@@ -4130,7 +4160,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
         ]
        },
        "homepage": [
@@ -4169,7 +4199,7 @@
          "type": "Text",
          "label": {
           "en": [
-           "A Belgian passage to China, p. 102-104"
+           "A Belgian passage to China, p. 101-104"
           ]
          },
          "format": "text/html"
@@ -4247,7 +4277,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
         ]
        },
        "homepage": [
@@ -4286,7 +4316,7 @@
          "type": "Text",
          "label": {
           "en": [
-           "A Belgian passage to China, p. 102-104"
+           "A Belgian passage to China, p. 101-104"
           ]
          },
          "format": "text/html"
@@ -4340,8 +4370,150 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010530"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010528"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006064"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006069"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Garden with a pavilion on an artificial hill of pierced rocks, very probably in the Shanxi-Shaanxi guild hall in Hankou. A person with a beard, in a white suit, sits in front of the opening of a cave. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102) and mentions such a garden, with rocks, artificial caves, plants and a pool with red fish. A glass plate of this photograph, BIB.GLAS.010532, has number 176, in the middle of the plates of the guild hall (164 to 177)."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293471880009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293471880009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 101-104"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the hall (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.275,
+        30.573
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3",
@@ -4636,7 +4808,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
         ]
        },
        "homepage": [
@@ -4675,7 +4847,7 @@
          "type": "Text",
          "label": {
           "en": [
-           "A Belgian passage to China, p. 102-104"
+           "A Belgian passage to China, p. 101-104"
           ]
          },
          "format": "text/html"
@@ -4729,6 +4901,46 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010530"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293471880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006067"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010528"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006064"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/manifest?iiifVersion=3",
@@ -4875,7 +5087,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
         ]
        },
        "homepage": [
@@ -4914,7 +5126,7 @@
          "type": "Text",
          "label": {
           "en": [
-           "A Belgian passage to China, p. 102-104"
+           "A Belgian passage to China, p. 101-104"
           ]
          },
          "format": "text/html"
@@ -5225,7 +5437,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
         ]
        },
        "homepage": [
@@ -5264,7 +5476,7 @@
          "type": "Text",
          "label": {
           "en": [
-           "A Belgian passage to China, p. 102-104"
+           "A Belgian passage to China, p. 101-104"
           ]
          },
          "format": "text/html"
@@ -20536,11 +20748,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292056680009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292164330009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006185"
+       "BIB.FOT.006201"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -35029,21 +35241,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292630470009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006324"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290910980009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006314"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292630470009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006324"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -53617,7 +53829,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
         ]
        },
        "homepage": [
@@ -53656,7 +53868,7 @@
          "type": "Text",
          "label": {
           "en": [
-           "A Belgian passage to China, p. 102-104"
+           "A Belgian passage to China, p. 101-104"
           ]
          },
          "format": "text/html"
@@ -53712,6 +53924,46 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010530"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293471880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006067"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006064"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006069"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -53737,16 +53989,6 @@
      "label": {
       "none": [
        "BIB.FOT.006068"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006064"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -53793,7 +54035,7 @@
      },
      "value": {
       "en": [
-       "Corner of the courtyard of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006065 from a slightly different place: a small tower with two roofs, a round relief in the wall, a stone railing with gates and a gallery at the right. At the left is the front of a hall with boards, couplets and an awning. The upper board, two of the couplet boards and the paper scrolls in the gallery are not readable."
+       "Corner of the courtyard of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006065 from a slightly different place: a small tower with two roofs, a round relief in the wall, a stone railing with gates and a gallery at the right. At the left is the front of a hall with boards, couplets and an awning. The upper board, two of the couplet boards and the paper scrolls in the gallery are not readable. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102). The small tower is probably one of the two that he mentions beside the front of the temple, for the bell and for the drum. The closed round gate at the left is very probably the \"pleine lune\" (full moon) of the letter: the imperial door, which a Chinese friend refused to open for the camera."
       ]
      }
     }
@@ -53903,7 +54145,7 @@
        "certainty": "supported",
        "summary": {
         "en": [
-         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing."
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
         ]
        },
        "homepage": [
@@ -53942,7 +54184,288 @@
          "type": "Text",
          "label": {
           "en": [
-           "A Belgian passage to China, p. 102-104"
+           "A Belgian passage to China, p. 101-104"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the hall (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.275,
+        30.573
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010530"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010530.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010530.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293471880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006067"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292608170009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010528"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292425390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006064"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006069"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006068"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293136230009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006070"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010525"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006065"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "174"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Large hall with two floors on a platform with a stone railing, in the Shanxi-Shaanxi guild hall in Hankou. Couplets hang on the pillars, stone lions, plants and large jars stand in the court. Two people in European clothes and hats stand on the steps: Adolphe and Philippe Spruyt, according to the catalogue. Probably the large back hall on a platform that Philippe Spruyt describes in a letter of 24 November 1900 (A Belgian Passage to China, p. 102). Philippe calls it a temple of Confucius, but the couplets praise the general Guan Yu. The couplets further to the left are not readable."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Outer pillar, right (end hidden)"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "正統[懍]春王側身當吳魏交爭獨抒忠忱扶漢…",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "In awe of the rightful line, as the Spring and Autumn Annals teach: placed between Wu and Wei fighting each other, he alone gave his loyal heart to support the Han ... Said of the general Guan Yu",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3#xywh=pct:60,14.77,2,47.87"
+      },
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3#text-2",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Inner pillar, right"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "江漢此縱橫[追]…荊襄望天上旌旗不遠",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Here between the Yangtze and the Han he went to and fro ... Jing and Xiang: look, his banners in the sky are not far. Guan Yu held this region. Small characters at the side are not readable",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3#xywh=pct:69.6,20.37,1.8,43.29"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293166170009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 101-104"
           ]
          },
          "format": "text/html"
@@ -57880,21 +58403,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290880700009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010615"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010682"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290880700009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010615"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
