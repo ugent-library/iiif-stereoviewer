@@ -150,7 +150,7 @@
     schema:longitude 114.299.
 :place-dazhimen-station-hankou-wuhan a schema:Place;
     schema:name "Dazhimen station, Hankou (Wuhan)"@en;
-    schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints the second as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."@en;
+    schema:description "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596, BIB.FOT.006047 and BIB.GLAS.010827 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints BIB.FOT.006047 as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."@en;
     schema:geo :place-dazhimen-station-hankou-wuhan-point;
     schema:sameAs <http://www.wikidata.org/entity/Q10935672>;
     rdfs:seeAlso <https://en.wikipedia.org/wiki/Dazhimen_railway_station>, <https://www.sohu.com/a/121393684_556544>, <https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg>.
@@ -371,6 +371,24 @@
 :place-tombs-of-the-northern-song-emperors-gongyi-point a schema:GeoCoordinates;
     schema:latitude 34.66;
     schema:longitude 112.92.
+:place-yongzhao-tomb-of-emperor-renzong-gongyi a schema:Place;
+    schema:name "Yongzhao, tomb of emperor Renzong, Gongyi"@en;
+    schema:description "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by a photograph of Edouard Chavannes, published in 1909, taken from nearly the same spot."@en;
+    schema:geo :place-yongzhao-tomb-of-emperor-renzong-gongyi-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q24841497>;
+    rdfs:seeAlso <https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0301.html.en>, <https://global.chinadaily.com.cn/a/202607/29/WS6a693726a310986e2b467cbc_4.html>.
+:place-yongzhao-tomb-of-emperor-renzong-gongyi-point a schema:GeoCoordinates;
+    schema:latitude 34.7445;
+    schema:longitude 112.9801.
+:place-yonghou-tomb-of-emperor-yingzong-gongyi a schema:Place;
+    schema:name "Yonghou, tomb of emperor Yingzong, Gongyi"@en;
+    schema:description "永厚陵, tomb of emperor Yingzong of the Northern Song, who died in 1067. Named in the catalogue. Edouard Chavannes published a slab with the same wavy outline, from the tomb west of Yongzhao."@en;
+    schema:geo :place-yonghou-tomb-of-emperor-yingzong-gongyi-point;
+    schema:sameAs <http://www.wikidata.org/entity/Q24841496>;
+    rdfs:seeAlso <https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0317.html.en>, <https://global.chinadaily.com.cn/a/202607/29/WS6a693726a310986e2b467cbc_4.html>.
+:place-yonghou-tomb-of-emperor-yingzong-gongyi-point a schema:GeoCoordinates;
+    schema:latitude 34.7465;
+    schema:longitude 112.9727.
 :place-qiyun-pagoda-white-horse-temple-near-luoyang a schema:Place;
     schema:name "Qiyun pagoda, White Horse Temple, near Luoyang"@en;
     schema:description "Pagoda of thirteen storeys beside the oldest Buddhist temple of China."@en;
@@ -1202,7 +1220,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293248210009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010596, :BIB.FOT.006156, :BIB.FOT.006162, :BIB.FOT.006147, :BIB.FOT.006152, :BIB.FOT.006151.
+    dcterms:relation :BIB.GLAS.010596, :BIB.GLAS.010827, :BIB.FOT.006156, :BIB.FOT.006162, :BIB.FOT.006147, :BIB.FOT.006152, :BIB.FOT.006151.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/canvas/13293248090009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2896;
     schema:height 1444;
@@ -9087,7 +9105,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293321660009161/canvas/13293311300009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293321660009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006264, :BIB.FOT.006267.
+    dcterms:relation :BIB.FOT.006264, :BIB.GLAS.010516, :BIB.GLAS.010517, :BIB.FOT.006267.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293321660009161/canvas/13293311300009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2916;
     schema:height 1434;
@@ -9116,7 +9134,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291698130009161/canvas/13291709410009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291698130009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006267, :BIB.FOT.006263, :BIB.FOT.006265, :BIB.FOT.006266.
+    dcterms:relation :BIB.FOT.006267, :BIB.FOT.006263, :BIB.FOT.006265, :BIB.FOT.006266, :BIB.GLAS.010517.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291698130009161/canvas/13291709410009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2896;
     schema:height 1448;
@@ -9203,7 +9221,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291807950009161/canvas/13291797830009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291807950009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006264, :BIB.FOT.006266, :BIB.FOT.006263.
+    dcterms:relation :BIB.GLAS.010517, :BIB.FOT.006264, :BIB.FOT.006266, :BIB.FOT.006263.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291807950009161/canvas/13291797830009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2892;
     schema:height 1450;
@@ -9290,7 +9308,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292662410009161/canvas/13292680460009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292662410009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006265, :BIB.FOT.006269, :BIB.FOT.006261.
+    dcterms:relation :BIB.GLAS.010514, :BIB.GLAS.010516, :BIB.GLAS.010517, :BIB.FOT.006265, :BIB.FOT.006269, :BIB.FOT.006261.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292662410009161/canvas/13292680460009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2914;
     schema:height 1442;
@@ -9831,13 +9849,13 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
-    schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
+    schema:contentLocation :place-yongzhao-tomb-of-emperor-renzong-gongyi;
     schema:workExample :BIB.FOT.006287, :BIB.GLAS.010501.
 :photograph-BIB.FOT.006287-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
     oa:hasTarget :photograph-BIB.FOT.006287;
-    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    oa:hasBody :place-yongzhao-tomb-of-emperor-renzong-gongyi;
     :certainty :supported.
 :BIB.FOT.006287 a schema:VisualArtwork;
     schema:name "BIB.FOT.006287";
@@ -9856,6 +9874,15 @@
     schema:height 1454;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006287-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301010009161/canvas/13291282750009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006287-description-body-1.
+:BIB.FOT.006287-description-body-1 a oa:TextualBody;
+    rdf:value "A large mound at the end of a field, with two rows of stone statues on the way to it. Smaller mounds are behind it, and a stone pillar stands at the right."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006288 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -10692,7 +10719,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292373400009161/canvas/13292373360009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292373400009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006275, :BIB.GLAS.010918, :BIB.FOT.006314, :BIB.FOT.006324, :BIB.GLAS.010132.
+    dcterms:relation :BIB.FOT.006275, :BIB.GLAS.010918, :BIB.FOT.006324, :BIB.FOT.006314, :BIB.GLAS.010132.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292373400009161/canvas/13292373360009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2890;
     schema:height 1444;
@@ -14894,8 +14921,7 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292027230009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292027230009161/canvas/13292016310009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292027230009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010749.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292027230009161/canvas/13292016310009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2884;
     schema:height 1444;
@@ -17371,6 +17397,129 @@
     rdf:value "French Club, a brick house with arches on two floors and many chimneys, with a garden and a long trellis in front. The plate is damaged."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010514 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
+    schema:workExample :BIB.GLAS.010514.
+:photograph-BIB.GLAS.010514-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010514;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :supported.
+:BIB.GLAS.010514 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010514";
+    schema:identifier "BIB.GLAS.010514", "archive.ugent.be:80DCEC98-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794110", :BIB.GLAS.010514-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010514;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794110>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684840009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684840009161/canvas/13291684780009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291684840009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006270, :BIB.GLAS.010516, :BIB.GLAS.010517.
+:BIB.GLAS.010514-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 158.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684840009161/canvas/13291684780009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010514-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684840009161/canvas/13291684780009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010514-description-body-1.
+:BIB.GLAS.010514-description-body-1 a oa:TextualBody;
+    rdf:value "Picnic on the slope of a mound: two men with beards, one in a cap and one in a hat, a woman in a fur jacket and a girl in a dark coat, with a black dog. Saddled horses and people who look after them are behind, and other mounds stand on the plain. The catalogue names the men, as probable, Adolphe and Philippe Spruyt. The woman and the girl are probably Mania Spruyt, the wife of Adolphe, and their daughter Nadine: the next plate, a plate of BIB.FOT.006270, shows the same company."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010516 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-yonghou-tomb-of-emperor-yingzong-gongyi;
+    schema:workExample :BIB.GLAS.010516.
+:photograph-BIB.GLAS.010516-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010516;
+    oa:hasBody :place-yonghou-tomb-of-emperor-yingzong-gongyi;
+    :certainty :supported.
+:BIB.GLAS.010516 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010516";
+    schema:identifier "BIB.GLAS.010516", "archive.ugent.be:80234752-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794112", :BIB.GLAS.010516-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010516;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794112>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291074700009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291074700009161/canvas/13291086850009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291074700009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010514, :BIB.FOT.006270, :BIB.GLAS.010517, :BIB.FOT.006263.
+:BIB.GLAS.010516-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 160.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291074700009161/canvas/13291086850009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010516-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291074700009161/canvas/13291086850009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010516-description-body-1.
+:BIB.GLAS.010516-description-body-1 a oa:TextualBody;
+    rdf:value "Mania Spruyt, the wife of Adolphe Spruyt, named in the catalogue, beside a stone slab with a winged mythical animal and a statue of another mythical animal. China Daily printed this photograph on 29 July 2026 in mirror image. Its caption names Adolphe Spruyt instead, and gives the year 1906."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010517 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-tombs-of-the-northern-song-emperors-gongyi;
+    schema:workExample :BIB.GLAS.010517.
+:photograph-BIB.GLAS.010517-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010517;
+    oa:hasBody :place-tombs-of-the-northern-song-emperors-gongyi;
+    :certainty :supported.
+:BIB.GLAS.010517 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010517";
+    schema:identifier "BIB.GLAS.010517", "archive.ugent.be:81078AF2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794113", :BIB.GLAS.010517-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010517;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794113>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/canvas/13292806340009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292806420009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010514, :BIB.FOT.006270, :BIB.GLAS.010516, :BIB.FOT.006267, :BIB.FOT.006264, :BIB.FOT.006263.
+:BIB.GLAS.010517-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 161.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/canvas/13292806340009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010517-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/canvas/13292806340009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010517-description-body-1.
+:BIB.GLAS.010517-description-body-1 a oa:TextualBody;
+    rdf:value "Mania Spruyt, the wife of Adolphe Spruyt, named in the catalogue, beside a large stone statue of a mythical animal with a curled snout. Statues of horses and their grooms stand in a row behind it."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010521 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -18200,7 +18349,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357490009161/canvas/13292371510009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292357490009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006047, :BIB.GLAS.010639, :BIB.FOT.006165, :BIB.FOT.006151.
+    dcterms:relation :BIB.FOT.006047, :BIB.GLAS.010827, :BIB.GLAS.010639, :BIB.FOT.006165, :BIB.FOT.006151.
 :BIB.GLAS.010596-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 240.
@@ -18625,7 +18774,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292361120009161/canvas/13292361030009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292361120009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010611, :BIB.GLAS.010681, :BIB.GLAS.010609, :BIB.GLAS.010682, :BIB.GLAS.010615, :BIB.GLAS.010612.
+    dcterms:relation :BIB.GLAS.010611, :BIB.GLAS.010681, :BIB.GLAS.010609, :BIB.GLAS.010615, :BIB.GLAS.010682, :BIB.GLAS.010612.
 :BIB.GLAS.010610-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 254.
@@ -19086,7 +19235,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293355810009161/canvas/13293355710009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293355810009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006226, :BIB.GLAS.010625, :BIB.FOT.006224, :BIB.GLAS.010623, :BIB.FOT.006223.
+    dcterms:relation :BIB.FOT.006226, :BIB.GLAS.010625, :BIB.FOT.006224, :BIB.GLAS.010623, :BIB.GLAS.010621.
 :BIB.GLAS.010624-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 268.
@@ -20138,7 +20287,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291799350009161/canvas/13291809120009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291799350009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010593, :BIB.GLAS.010895, :BIB.FOT.006325.
+    dcterms:relation :BIB.GLAS.010593, :BIB.FOT.006325, :BIB.GLAS.010895.
 :BIB.GLAS.010650-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 298.
@@ -24085,7 +24234,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292793540009161/canvas/13292793420009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292793540009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010816, :BIB.FOT.006410.
+    dcterms:relation :BIB.GLAS.010816.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292793540009161/canvas/13292793420009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6970;
     schema:height 2702;
@@ -25430,7 +25579,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291520280009161/canvas/13291502750009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291520280009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010789, :BIB.FOT.006200, :BIB.GLAS.010841, :BIB.FOT.006187, :BIB.GLAS.010753.
+    dcterms:relation :BIB.GLAS.010789, :BIB.FOT.006200, :BIB.GLAS.010841, :BIB.FOT.006187, :BIB.FOT.006172.
 :BIB.GLAS.010788-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 305.
@@ -26740,7 +26889,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-dazhimen-station-hankou-wuhan;
     schema:workExample :BIB.GLAS.010827.
+:photograph-BIB.GLAS.010827-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010827;
+    oa:hasBody :place-dazhimen-station-hankou-wuhan;
+    :certainty :supported.
 :BIB.GLAS.010827 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010827";
     schema:identifier "BIB.GLAS.010827", "archive.ugent.be:C6788BC2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794816", :BIB.GLAS.010827-number;
@@ -26751,7 +26907,8 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291502030009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291502030009161/canvas/13291519390009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291502030009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: nr. 301-350"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006047, :BIB.GLAS.010596.
 :BIB.GLAS.010827-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 344.
@@ -26760,6 +26917,15 @@
     schema:height 2689;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010827-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291502030009161/canvas/13291519390009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010827-description-body-1.
+:BIB.GLAS.010827-description-body-1 a oa:TextualBody;
+    rdf:value "Someone holds a thin stick or instrument in the wide open mouth of a man, perhaps a street dentist at work. Behind them a person with a mustache, a flat cap and a European jacket looks on. Two others stand at the side. In front are a large pan and metal tools. The brick building is probably the first Dazhimen station in Hankou: the side wing with two shuttered doors, the balustrade, the pointed stones on the pillars and the corner stones are the same as on BIB.GLAS.010596 and BIB.FOT.006047."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010828 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010828";
     schema:identifier "BIB.GLAS.010828", "archive.ugent.be:C6B0D176-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794817", :BIB.GLAS.010828-number;
@@ -28896,7 +29062,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291500900009161/canvas/13291484400009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291500900009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 351-405"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010676, :BIB.GLAS.010900, :BIB.GLAS.010826, :BIB.GLAS.010587, :BIB.FOT.006143.
+    dcterms:relation :BIB.GLAS.010676, :BIB.GLAS.010900, :BIB.GLAS.010587, :BIB.GLAS.010826, :BIB.FOT.006143.
 :BIB.GLAS.010876-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 396.

@@ -1654,6 +1654,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291502030009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010827"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291006730009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -1884,7 +1894,7 @@
        },
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints the second as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596, BIB.FOT.006047 and BIB.GLAS.010827 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints BIB.FOT.006047 as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -2263,7 +2273,7 @@
        },
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints the second as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596, BIB.FOT.006047 and BIB.GLAS.010827 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints BIB.FOT.006047 as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -15539,7 +15549,7 @@
        },
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints the second as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596, BIB.FOT.006047 and BIB.GLAS.010827 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints BIB.FOT.006047 as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -31549,6 +31559,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291074700009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010516"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010517"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291807950009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -31718,6 +31748,16 @@
      "label": {
       "none": [
        "BIB.FOT.006266"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010517"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -32229,6 +32269,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010517"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291698130009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -32706,6 +32756,36 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684840009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010514"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291074700009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010516"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010517"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292937770009161/manifest?iiifVersion=3",
@@ -34417,6 +34497,20 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A large mound at the end of a field, with two rows of stone statues on the way to it. Smaller mounds are behind it, and a stone pillar stands at the right."
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291301010009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -34427,68 +34521,33 @@
       "properties": {
        "label": {
         "en": [
-         "Tombs of the Northern Song emperors, Gongyi"
+         "Yongzhao, tomb of emperor Renzong, Gongyi"
         ]
        },
        "area": "Elsewhere in China",
        "certainty": "supported",
-       "infobox": {
-        "id": "Q1721528",
-        "name": "Imperial Mausoleums of the Northern Song Dynasty",
-        "chinese": "宋陵",
-        "heritage": [
-         "Major Historical and Cultural Site Protected at the National Level"
-        ],
-        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
-        "articles": [
-         {
-          "language": "Chinese",
-          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
-         }
-        ],
-        "photo": {
-         "file": "china-commons/Q1721528.jpg",
-         "width": 500,
-         "height": 333,
-         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
-         "year": "2023",
-         "by": "Windmemories",
-         "license": "CC BY-SA 4.0",
-         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-        }
-       },
        "summary": {
         "en": [
-         "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
+         "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by a photograph of Edouard Chavannes, published in 1909, taken from nearly the same spot."
         ]
        },
        "homepage": [
         {
-         "id": "https://www.sohu.com/a/130863194_609752",
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0301.html.en",
          "type": "Text",
          "label": {
           "en": [
-           "Statues at one of the tombs today (Chinese)"
+           "The photograph of Chavannes, no. 482"
           ]
          },
          "format": "text/html"
         },
         {
-         "id": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5",
+         "id": "https://global.chinadaily.com.cn/a/202607/29/WS6a693726a310986e2b467cbc_4.html",
          "type": "Text",
          "label": {
           "en": [
-           "Song tombs on Wikipedia (Chinese)"
-          ]
-         },
-         "format": "text/html"
-        },
-        {
-         "id": "https://www.theworldofchinese.com/2021/09/rediscovering-henans-forgotten-imperial-tombs",
-         "type": "Text",
-         "label": {
-          "en": [
-           "Rediscovering Henan's forgotten imperial tombs"
+           "China Daily on the Song tombs and the old photographs of the Belgian railway (2026)"
           ]
          },
          "format": "text/html"
@@ -34498,8 +34557,8 @@
       "geometry": {
        "type": "Point",
        "coordinates": [
-        112.92,
-        34.66
+        112.9801,
+        34.7445
        ]
       }
      }
@@ -37355,21 +37414,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290910980009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006314"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292630470009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006324"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290910980009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006314"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -49787,16 +49846,6 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292793540009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010749"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -56314,6 +56363,551 @@
    }
   },
   {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684840009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010514"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010514.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010514.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292662410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006270"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291074700009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010516"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010517"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "158"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Picnic on the slope of a mound: two men with beards, one in a cap and one in a hat, a woman in a fur jacket and a girl in a dark coat, with a black dog. Saddled horses and people who look after them are behind, and other mounds stand on the plain. The catalogue names the men, as probable, Adolphe and Philippe Spruyt. The woman and the girl are probably Mania Spruyt, the wife of Adolphe, and their daughter Nadine: the next plate, a plate of BIB.FOT.006270, shows the same company."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684840009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684840009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Tombs of the Northern Song emperors, Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/130863194_609752",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Statues at one of the tombs today (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Song tombs on Wikipedia (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.theworldofchinese.com/2021/09/rediscovering-henans-forgotten-imperial-tombs",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Rediscovering Henan's forgotten imperial tombs"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.92,
+        34.66
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291074700009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010516"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010516.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010516.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684840009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010514"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292662410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006270"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010517"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293321660009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006263"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "160"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Mania Spruyt, the wife of Adolphe Spruyt, named in the catalogue, beside a stone slab with a winged mythical animal and a statue of another mythical animal. China Daily printed this photograph on 29 July 2026 in mirror image. Its caption names Adolphe Spruyt instead, and gives the year 1906."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291074700009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291074700009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Yonghou, tomb of emperor Yingzong, Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "永厚陵, tomb of emperor Yingzong of the Northern Song, who died in 1067. Named in the catalogue. Edouard Chavannes published a slab with the same wavy outline, from the tomb west of Yongzhao."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0317.html.en",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The slab on the photograph of Chavannes, no. 501"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://global.chinadaily.com.cn/a/202607/29/WS6a693726a310986e2b467cbc_4.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "China Daily with this photograph, in mirror image (2026)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.9727,
+        34.7465
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010517"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010517.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010517.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291684840009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010514"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292662410009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006270"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291074700009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010516"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291807950009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006267"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291698130009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006264"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293321660009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006263"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "service": [
+    {
+     "id": "https://github.com/ugent-library/iiif-stereoviewer",
+     "type": "Service",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "161"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Mania Spruyt, the wife of Adolphe Spruyt, named in the catalogue, beside a large stone statue of a mythical animal with a curled snout. Statues of horses and their grooms stand in a row behind it."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292806420009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Tombs of the Northern Song emperors, Gongyi"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q1721528",
+        "name": "Imperial Mausoleums of the Northern Song Dynasty",
+        "chinese": "宋陵",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Tombs of seven emperors of the Northern Song and of the father of the first one, with 21 tombs of empresses and more than a thousand others. About a thousand stone statues are still there.",
+        "articles": [
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q1721528.jpg",
+         "width": 500,
+         "height": 333,
+         "page": "https://commons.wikimedia.org/wiki/File:20230216_Yongzhao_Mausoleum_01.jpg",
+         "year": "2023",
+         "by": "Windmemories",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Statues along the road to a tomb, 10th or 11th century. Which of the tombs is not known."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/130863194_609752",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Statues at one of the tombs today (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E9%99%B5",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Song tombs on Wikipedia (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.theworldofchinese.com/2021/09/rediscovering-henans-forgotten-imperial-tombs",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Rediscovering Henan's forgotten imperial tombs"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.92,
+        34.66
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3",
    "type": "Manifest",
    "label": {
@@ -59279,6 +59873,16 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291502030009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010827"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291728330009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -59490,7 +60094,7 @@
        },
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints the second as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596, BIB.FOT.006047 and BIB.GLAS.010827 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints BIB.FOT.006047 as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -61563,21 +62167,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010682"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290880700009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010615"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291250390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010682"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -63232,11 +63836,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292921800009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291416100009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006223"
+       "BIB.GLAS.010621"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -67738,21 +68342,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292742280009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010895"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292779230009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.FOT.006325"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292742280009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010895"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -75997,7 +76601,7 @@
        },
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints the second as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596, BIB.FOT.006047 and BIB.GLAS.010827 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints BIB.FOT.006047 as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -84342,16 +84946,6 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292027230009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006410"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -89973,11 +90567,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293314990009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293280780009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.GLAS.010753"
+       "BIB.FOT.006172"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -94737,7 +95331,7 @@
        },
        "summary": {
         "en": [
-         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints the second as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596, BIB.FOT.006047 and BIB.GLAS.010827 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints BIB.FOT.006047 as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
         ]
        },
        "homepage": [
@@ -95066,6 +95660,26 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293248210009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006047"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292357490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010596"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -95087,8 +95701,116 @@
        "344"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Someone holds a thin stick or instrument in the wide open mouth of a man, perhaps a street dentist at work. Behind them a person with a mustache, a flat cap and a European jacket looks on. Two others stand at the side. In front are a large pan and metal tools. The brick building is probably the first Dazhimen station in Hankou: the side wing with two shuttered doors, the balustrade, the pointed stones on the pillars and the corner stones are the same as on BIB.GLAS.010596 and BIB.FOT.006047."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291502030009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291502030009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Dazhimen station, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        855,
+        403
+       ],
+       "certainty": "supported",
+       "infobox": {
+        "id": "Q10935672",
+        "name": "Dazhimen railway station",
+        "chinese": "大智门火车站",
+        "heritage": [
+         "Major Historical and Cultural Site Protected at the National Level"
+        ],
+        "text": "Dazhimen or Ta-chih-men railway station in Wuhan, China, was the southern terminus of the Beijing–Hankou railway. It is located at the intersection of Jinghan Road and Chezhan Road in Jiang'an District, part of the former city of Hankou.",
+        "articles": [
+         {
+          "language": "English",
+          "url": "https://en.wikipedia.org/wiki/Dazhimen_railway_station"
+         },
+         {
+          "language": "Chinese",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%99%BA%E9%97%A8%E7%81%AB%E8%BD%A6%E7%AB%99"
+         }
+        ],
+        "photo": {
+         "file": "china-commons/Q10935672.jpg",
+         "width": 500,
+         "height": 281,
+         "page": "https://commons.wikimedia.org/wiki/File:20240512-%E6%B1%89%E5%8F%A3%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99-%E5%85%A8%E8%A7%88%E4%BF%AF%E7%9E%B0.png",
+         "year": "2024",
+         "by": "Saigyouji-Noriko",
+         "license": "CC BY-SA 4.0",
+         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+       },
+       "summary": {
+        "en": [
+         "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596, BIB.FOT.006047 and BIB.GLAS.010827 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints BIB.FOT.006047 as the railway station of Hankow. The building with four towers that still stands replaced it in 1917."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://en.wikipedia.org/wiki/Dazhimen_railway_station",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Dazhimen station on Wikipedia"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.sohu.com/a/121393684_556544",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the two buildings, with a postcard of the first (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E9%97%A8%E7%AB%99%E5%88%9D%E4%BB%A3%E7%AB%99%E6%88%BF.jpg",
+         "type": "Text",
+         "label": {
+          "en": [
+           "The first building from the platform, 1911"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.292,
+        30.5966
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291746920009161/manifest?iiifVersion=3",
@@ -103260,21 +103982,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291188440009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010826"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290945670009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010587"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291188440009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010826"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"

@@ -289,7 +289,7 @@
  {
   "name": "Dazhimen station, Hankou (Wuhan)",
   "wikidata": "Q10935672",
-  "note": "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596 and BIB.FOT.006047 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints the second as the railway station of Hankow. The building with four towers that still stands replaced it in 1917.",
+  "note": "Southern end of the line from Beijing to Hankou, opened in 1902 and closed in 1991. The sign on the station read HAN-KOW-VILLE. BIB.GLAS.010596, BIB.FOT.006047 and BIB.GLAS.010827 show the first building, finished in 1902. The book A Belgian Passage to China (2020, p. 231) prints BIB.FOT.006047 as the railway station of Hankow. The building with four towers that still stands replaced it in 1917.",
   "point": [
    114.292,
    30.5966
@@ -305,7 +305,8 @@
    "BIB.GLAS.010824",
    "BIB.GLAS.010596",
    "BIB.FOT.006126",
-   "BIB.FOT.006047"
+   "BIB.FOT.006047",
+   "BIB.GLAS.010827"
   ],
   "links": [
    {
@@ -329,7 +330,8 @@
    ],
    "supported": [
     "BIB.GLAS.010596",
-    "BIB.FOT.006047"
+    "BIB.FOT.006047",
+    "BIB.GLAS.010827"
    ],
    "guess": [
     "BIB.FOT.006126"
@@ -1211,7 +1213,8 @@
    "BIB.FOT.006268",
    "BIB.FOT.006269",
    "BIB.FOT.006270",
-   "BIB.FOT.006287"
+   "BIB.GLAS.010514",
+   "BIB.GLAS.010517"
   ],
   "links": [
    {
@@ -1242,7 +1245,64 @@
     "BIB.FOT.006266",
     "BIB.FOT.006268",
     "BIB.FOT.006270",
+    "BIB.GLAS.010514",
+    "BIB.GLAS.010517"
+   ]
+  }
+ },
+ {
+  "name": "Yongzhao, tomb of emperor Renzong, Gongyi",
+  "wikidata": "Q24841497",
+  "note": "永昭陵, tomb of emperor Renzong of the Northern Song, who died in 1063. Recognized by a photograph of Edouard Chavannes, published in 1909, taken from nearly the same spot.",
+  "point": [
+   112.9801,
+   34.7445
+  ],
+  "area": "Elsewhere in China",
+  "images": [
+   "BIB.FOT.006287"
+  ],
+  "links": [
+   {
+    "label": "The photograph of Chavannes, no. 482",
+    "url": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0301.html.en"
+   },
+   {
+    "label": "China Daily on the Song tombs and the old photographs of the Belgian railway (2026)",
+    "url": "https://global.chinadaily.com.cn/a/202607/29/WS6a693726a310986e2b467cbc_4.html"
+   }
+  ],
+  "certainty": {
+   "supported": [
     "BIB.FOT.006287"
+   ]
+  }
+ },
+ {
+  "name": "Yonghou, tomb of emperor Yingzong, Gongyi",
+  "wikidata": "Q24841496",
+  "note": "永厚陵, tomb of emperor Yingzong of the Northern Song, who died in 1067. Named in the catalogue. Edouard Chavannes published a slab with the same wavy outline, from the tomb west of Yongzhao.",
+  "point": [
+   112.9727,
+   34.7465
+  ],
+  "area": "Elsewhere in China",
+  "images": [
+   "BIB.GLAS.010516"
+  ],
+  "links": [
+   {
+    "label": "The slab on the photograph of Chavannes, no. 501",
+    "url": "https://dsr.nii.ac.jp/toyobunko/III-6-A-2/V-4/page/0317.html.en"
+   },
+   {
+    "label": "China Daily with this photograph, in mirror image (2026)",
+    "url": "https://global.chinadaily.com.cn/a/202607/29/WS6a693726a310986e2b467cbc_4.html"
+   }
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.GLAS.010516"
    ]
   }
  },
