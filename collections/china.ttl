@@ -593,6 +593,14 @@
     schema:latitude 30.5385;
     schema:longitude 114.2709;
     dwc:coordinateUncertaintyInMeters 400.
+:place-hankou-bank-of-the-han-hankou-wuhan a schema:Place;
+    schema:name "Hankou bank of the Han, Hankou (Wuhan)"@en;
+    schema:description "Quay on the river Han with a view of Tortoise Hill in Hanyang. The building on the hill, the bend in the ridge and the chimney are also on BIB.GLAS.010608. The place on the map is approximate."@en;
+    schema:geo :place-hankou-bank-of-the-han-hankou-wuhan-point.
+:place-hankou-bank-of-the-han-hankou-wuhan-point a schema:GeoCoordinates;
+    schema:latitude 30.5685;
+    schema:longitude 114.2815;
+    dwc:coordinateUncertaintyInMeters 500.
 :place-bend-of-the-han-hanyang-wuhan a schema:Place;
     schema:name "Bend of the Han, Hanyang (Wuhan)"@en;
     schema:description "The note on the original plate says \"Le coude du Han en face des aciéries\", the bend of the Han opposite the steelworks. Tortoise Hill is in the background. The place on the map is approximate."@en;
@@ -4342,7 +4350,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-hankou-bank-of-the-han-hankou-wuhan;
     schema:workExample :BIB.FOT.006134.
+:photograph-BIB.FOT.006134-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006134;
+    oa:hasBody :place-hankou-bank-of-the-han-hankou-wuhan;
+    :certainty :supported.
 :BIB.FOT.006134 a schema:VisualArtwork;
     schema:name "BIB.FOT.006134";
     schema:identifier "BIB.FOT.006134", "archive.ugent.be:71A04530-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794485";
@@ -4353,12 +4368,22 @@
     schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291729480009161/manifest?iiifVersion=3>;
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291729480009161/canvas/13291717660009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291729480009161%2Fmanifest%3FiiifVersion%3D3>;
-    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl.
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.GLAS.010608.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291729480009161/canvas/13291717660009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2888;
     schema:height 1458;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006134-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291729480009161/canvas/13291717660009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006134-description-body-1.
+:BIB.FOT.006134-description-body-1 a oa:TextualBody;
+    rdf:value "Street stalls on a quay above a harbor full of junks, very probably on the river Han in Hankou. A vendor in a padded jacket sits behind tubs and baskets, probably with nuts or dried fruit. Behind the tubs stand a wooden stall with bowls and a person in a long robe. At the right someone holds an upright board with a coil of rope, perhaps a string instrument. Washing, shoes and a pair of boots with studs under the soles, probably for rain and mud, hang from the poles overhead. The long hill across the water is very probably Tortoise Hill in Hanyang: the building on top, the bend in the ridge and the thick chimney are also on BIB.GLAS.010608."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006135 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -18293,7 +18318,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292919140009161/canvas/13292919020009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292919140009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010646, :BIB.GLAS.010676, :BIB.GLAS.010826, :BIB.GLAS.010800, :BIB.GLAS.010058.
+    dcterms:relation :BIB.FOT.006134, :BIB.GLAS.010646, :BIB.GLAS.010676, :BIB.GLAS.010826, :BIB.GLAS.010800, :BIB.GLAS.010058.
 :BIB.GLAS.010608-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 252.

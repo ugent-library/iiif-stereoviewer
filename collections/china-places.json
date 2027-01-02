@@ -2161,6 +2161,29 @@
   }
  },
  {
+  "name": "Hankou bank of the Han, Hankou (Wuhan)",
+  "note": "Quay on the river Han with a view of Tortoise Hill in Hanyang. The building on the hill, the bend in the ridge and the chimney are also on BIB.GLAS.010608. The place on the map is approximate.",
+  "point": [
+   114.2815,
+   30.5685
+  ],
+  "area": "Hankou",
+  "map": [
+   676,
+   885
+  ],
+  "within": 500,
+  "images": [
+   "BIB.FOT.006134"
+  ],
+  "links": [],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006134"
+   ]
+  }
+ },
+ {
   "name": "Bend of the Han, Hanyang (Wuhan)",
   "note": "The note on the original plate says \"Le coude du Han en face des aciéries\", the bend of the Han opposite the steelworks. Tortoise Hill is in the background. The place on the map is approximate.",
   "point": [

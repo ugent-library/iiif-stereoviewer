@@ -16500,6 +16500,16 @@
      "type": "Image",
      "format": "image/jpeg",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292919140009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010608"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
    ],
    "service": [
@@ -16508,7 +16518,57 @@
      "type": "Service",
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#people"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Street stalls on a quay above a harbor full of junks, very probably on the river Han in Hankou. A vendor in a padded jacket sits behind tubs and baskets, probably with nuts or dried fruit. Behind the tubs stand a wooden stall with bowls and a person in a long robe. At the right someone holds an upright board with a coil of rope, perhaps a string instrument. Washing, shoes and a pair of boots with studs under the soles, probably for rain and mud, hang from the poles overhead. The long hill across the water is very probably Tortoise Hill in Hanyang: the building on top, the bend in the ridge and the thick chimney are also on BIB.GLAS.010608."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291729480009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291729480009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Hankou bank of the Han, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        676,
+        885
+       ],
+       "within": 500,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "Quay on the river Han with a view of Tortoise Hill in Hanyang. The building on the hill, the bend in the ridge and the chimney are also on BIB.GLAS.010608. The place on the map is approximate."
+        ]
+       }
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.2815,
+        30.5685
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293436780009161/manifest?iiifVersion=3",
@@ -60510,6 +60570,16 @@
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291729480009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006134"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292631220009161/manifest?iiifVersion=3",
