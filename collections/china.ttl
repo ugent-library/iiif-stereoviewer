@@ -89,6 +89,24 @@
 :place-longmen-grottoes-near-luoyang-point a schema:GeoCoordinates;
     schema:latitude 34.5556;
     schema:longitude 112.4697.
+:place-view-of-xiangshan-temple-longmen-near-luoyang a schema:Place;
+    schema:name "View of Xiangshan temple, Longmen, near Luoyang"@en;
+    schema:description "The place of the camera, on the west bank of the river Yi, looking east. Found by comparing the skyline with height data. The temple then stands in the direction where the map has Xiangshan temple."@en;
+    schema:geo :place-view-of-xiangshan-temple-longmen-near-luoyang-point;
+    rdfs:seeAlso <https://registry.opendata.aws/copernicus-dem/>, <https://www.openstreetmap.org/?mlat=34.5558&mlon=112.4739#map=17/34.5558/112.4739>.
+:place-view-of-xiangshan-temple-longmen-near-luoyang-point a schema:GeoCoordinates;
+    schema:latitude 34.5561;
+    schema:longitude 112.4708;
+    dwc:coordinateUncertaintyInMeters 150.
+:place-ferry-on-the-yi-longmen-near-luoyang a schema:Place;
+    schema:name "Ferry on the Yi, Longmen, near Luoyang"@en;
+    schema:description "The place of the camera, on the west bank of the river Yi, looking to the southeast. Found by comparing the skyline with height data."@en;
+    schema:geo :place-ferry-on-the-yi-longmen-near-luoyang-point;
+    rdfs:seeAlso <https://registry.opendata.aws/copernicus-dem/>.
+:place-ferry-on-the-yi-longmen-near-luoyang-point a schema:GeoCoordinates;
+    schema:latitude 34.5542;
+    schema:longitude 112.4708;
+    dwc:coordinateUncertaintyInMeters 150.
 :place-kuixing-tower-near-guanlin-luoyang a schema:Place;
     schema:name "Kuixing tower near Guanlin, Luoyang"@en;
     schema:description "Probably this tower, after the caption of a photograph of 1907 by Edouard Chavannes. The place on the map is approximate: the temple of Guanlin."@en;
@@ -8388,7 +8406,14 @@
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-ferry-on-the-yi-longmen-near-luoyang;
     schema:workExample :BIB.FOT.006243, :BIB.GLAS.010926.
+:photograph-BIB.FOT.006243-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006243;
+    oa:hasBody :place-ferry-on-the-yi-longmen-near-luoyang;
+    :certainty :supported.
 :BIB.FOT.006243 a schema:VisualArtwork;
     schema:name "BIB.FOT.006243";
     schema:identifier "BIB.FOT.006243", "archive.ugent.be:B3A1C47C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794594";
@@ -8400,17 +8425,33 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291685880009161/canvas/13291685820009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291685880009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010705.
+    dcterms:relation :BIB.FOT.006244, :BIB.GLAS.010927, :BIB.GLAS.010705.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291685880009161/canvas/13291685820009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1444;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006243-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291685880009161/canvas/13291685820009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006243-description-body-1.
+:BIB.FOT.006243-description-body-1 a oa:TextualBody;
+    rdf:value "A ferry with people, a cart and animals crosses the river Yi at Longmen, below the east hill. The skyline of the hill fits this place."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006244 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
+    schema:contentLocation :place-view-of-xiangshan-temple-longmen-near-luoyang;
     schema:workExample :BIB.FOT.006244, :BIB.GLAS.010927.
+:photograph-BIB.FOT.006244-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.FOT.006244;
+    oa:hasBody :place-view-of-xiangshan-temple-longmen-near-luoyang;
+    :certainty :supported.
 :BIB.FOT.006244 a schema:VisualArtwork;
     schema:name "BIB.FOT.006244";
     schema:identifier "BIB.FOT.006244", "archive.ugent.be:B45F855C-0C8A-11EA-BA5A-A29A755DA7FD", "rug01:002794595";
@@ -8422,12 +8463,21 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291175960009161/canvas/13291175860009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291175960009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006376, :BIB.GLAS.010613, :BIB.FOT.006301.
+    dcterms:relation :BIB.FOT.006243, :BIB.GLAS.010926, :BIB.FOT.006376, :BIB.GLAS.010613, :BIB.FOT.006301.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291175960009161/canvas/13291175860009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2914;
     schema:height 1442;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006244-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291175960009161/canvas/13291175860009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006244-description-body-1.
+:BIB.FOT.006244-description-body-1 a oa:TextualBody;
+    rdf:value "A temple on a cliff above a wide river, very probably Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006245 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -30011,7 +30061,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293060500009161/canvas/13293046590009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293060500009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010705.
+    dcterms:relation :BIB.FOT.006244, :BIB.GLAS.010927, :BIB.GLAS.010705.
 :BIB.GLAS.010926-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 446.
@@ -30020,6 +30070,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010926-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293060500009161/canvas/13293046590009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010926-description-body-1.
+:BIB.GLAS.010926-description-body-1 a oa:TextualBody;
+    rdf:value "A ferry with people, a cart and animals crosses the river Yi at Longmen, below the east hill. The skyline of the hill fits this place."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010927 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010927";
     schema:identifier "BIB.GLAS.010927", "archive.ugent.be:8F0196A2-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794916", :BIB.GLAS.010927-number;
@@ -30031,7 +30090,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290514740009161/canvas/13290521330009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12290514740009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: nr. 406-456"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010613, :BIB.FOT.006376.
+    dcterms:relation :BIB.FOT.006243, :BIB.GLAS.010926, :BIB.GLAS.010613, :BIB.FOT.006376.
 :BIB.GLAS.010927-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 447.
@@ -30040,6 +30099,15 @@
     schema:height 2720;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 2.
+:BIB.GLAS.010927-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290514740009161/canvas/13290521330009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010927-description-body-1.
+:BIB.GLAS.010927-description-body-1 a oa:TextualBody;
+    rdf:value "A temple on a cliff above a wide river, very probably Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :BIB.GLAS.010928 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010928";
     schema:identifier "BIB.GLAS.010928", "archive.ugent.be:8E94BF8C-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794917", :BIB.GLAS.010928-number;
@@ -38435,7 +38503,7 @@
     skos:definition "The name of the place can be read in the picture, or stands in a handwritten note on a plate of the photograph."@en.
 :supported a skos:Concept;
     skos:prefLabel "supported"@en;
-    skos:definition "A publication names the place, or it is recognized on other pictures."@en.
+    skos:definition "A publication names the place, or it is recognized on other pictures or found by the skyline."@en.
 :guess a skos:Concept;
     skos:prefLabel "guess"@en;
     skos:definition "Probable, but not settled by a text or another picture."@en.

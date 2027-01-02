@@ -78,6 +78,62 @@
   }
  },
  {
+  "name": "View of Xiangshan temple, Longmen, near Luoyang",
+  "note": "The place of the camera, on the west bank of the river Yi, looking east. Found by comparing the skyline with height data. The temple then stands in the direction where the map has Xiangshan temple.",
+  "point": [
+   112.4708,
+   34.5561
+  ],
+  "area": "Elsewhere in China",
+  "within": 150,
+  "images": [
+   "BIB.FOT.006244",
+   "BIB.GLAS.010927"
+  ],
+  "links": [
+   {
+    "label": "Height data: Copernicus DEM, 30 m",
+    "url": "https://registry.opendata.aws/copernicus-dem/"
+   },
+   {
+    "label": "Xiangshan temple on OpenStreetMap",
+    "url": "https://www.openstreetmap.org/?mlat=34.5558&mlon=112.4739#map=17/34.5558/112.4739"
+   }
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006244",
+    "BIB.GLAS.010927"
+   ]
+  }
+ },
+ {
+  "name": "Ferry on the Yi, Longmen, near Luoyang",
+  "note": "The place of the camera, on the west bank of the river Yi, looking to the southeast. Found by comparing the skyline with height data.",
+  "point": [
+   112.4708,
+   34.5542
+  ],
+  "area": "Elsewhere in China",
+  "within": 150,
+  "images": [
+   "BIB.FOT.006243",
+   "BIB.GLAS.010926"
+  ],
+  "links": [
+   {
+    "label": "Height data: Copernicus DEM, 30 m",
+    "url": "https://registry.opendata.aws/copernicus-dem/"
+   }
+  ],
+  "certainty": {
+   "supported": [
+    "BIB.FOT.006243",
+    "BIB.GLAS.010926"
+   ]
+  }
+ },
+ {
   "name": "Kuixing tower near Guanlin, Luoyang",
   "note": "Probably this tower, after the caption of a photograph of 1907 by Edouard Chavannes. The place on the map is approximate: the temple of Guanlin.",
   "point": [

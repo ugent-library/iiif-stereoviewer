@@ -619,7 +619,7 @@ function addLinks(box, links) {
 
 const CERTAINTY = {
   proven: 'The name of the place is in the picture or in a handwritten note.',
-  supported: 'The place is known from a publication or recognized on other pictures.',
+  supported: 'The place is known from a publication, recognized on other pictures or found by the skyline.',
   guess: 'Perhaps this place, it is not certain.',
 };
 

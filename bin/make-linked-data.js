@@ -40,7 +40,7 @@ const RIGHTS = {
 const ODBL = 'https://opendatacommons.org/licenses/odbl/1-0/';
 const CERTAINTY = {
   proven: 'The name of the place can be read in the picture, or stands in a handwritten note on a plate of the photograph.',
-  supported: 'A publication names the place, or it is recognized on other pictures.',
+  supported: 'A publication names the place, or it is recognized on other pictures or found by the skyline.',
   guess: 'Probable, but not settled by a text or another picture.',
 };
 const DIFFERENCE = {

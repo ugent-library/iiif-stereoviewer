@@ -29269,6 +29269,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291175960009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006244"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290514740009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010927"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292625260009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -29278,7 +29298,65 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A ferry with people, a cart and animals crosses the river Yi at Longmen, below the east hill. The skyline of the hill fits this place."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291685880009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291685880009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Ferry on the Yi, Longmen, near Luoyang"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "within": 150,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "The place of the camera, on the west bank of the river Yi, looking to the southeast. Found by comparing the skyline with height data."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://registry.opendata.aws/copernicus-dem/",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Height data: Copernicus DEM, 30 m"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.4708,
+        34.5542
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291175960009161/manifest?iiifVersion=3",
@@ -29318,6 +29396,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291685880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006243"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293060500009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010926"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291525430009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -29347,7 +29445,75 @@
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     }
-   ]
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A temple on a cliff above a wide river, very probably Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."
+      ]
+     }
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291175960009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291175960009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "View of Xiangshan temple, Longmen, near Luoyang"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "within": 150,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "The place of the camera, on the west bank of the river Yi, looking east. Found by comparing the skyline with height data. The temple then stands in the direction where the map has Xiangshan temple."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://registry.opendata.aws/copernicus-dem/",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Height data: Copernicus DEM, 30 m"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.openstreetmap.org/?mlat=34.5558&mlon=112.4739#map=17/34.5558/112.4739",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Xiangshan temple on OpenStreetMap"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.4708,
+        34.5561
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291532050009161/manifest?iiifVersion=3",
@@ -107883,6 +108049,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291175960009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006244"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290514740009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010927"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292625260009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -107905,8 +108091,64 @@
        "446"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A ferry with people, a cart and animals crosses the river Yi at Longmen, below the east hill. The skyline of the hill fits this place."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293060500009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293060500009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Ferry on the Yi, Longmen, near Luoyang"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "within": 150,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "The place of the camera, on the west bank of the river Yi, looking to the southeast. Found by comparing the skyline with height data."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://registry.opendata.aws/copernicus-dem/",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Height data: Copernicus DEM, 30 m"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.4708,
+        34.5542
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290514740009161/manifest?iiifVersion=3",
@@ -107946,6 +108188,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#twin"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291685880009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006243"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293060500009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010926"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291882090009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -107978,8 +108240,74 @@
        "447"
       ]
      }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "A temple on a cliff above a wide river, very probably Xiangshan temple at Longmen. Below it are caves cut into the rock. A small building stands on the top of the hill."
+      ]
+     }
     }
-   ]
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290514740009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290514740009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "View of Xiangshan temple, Longmen, near Luoyang"
+        ]
+       },
+       "area": "Elsewhere in China",
+       "within": 150,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "The place of the camera, on the west bank of the river Yi, looking east. Found by comparing the skyline with height data. The temple then stands in the direction where the map has Xiangshan temple."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://registry.opendata.aws/copernicus-dem/",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Height data: Copernicus DEM, 30 m"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://www.openstreetmap.org/?mlat=34.5558&mlon=112.4739#map=17/34.5558/112.4739",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Xiangshan temple on OpenStreetMap"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        112.4708,
+        34.5561
+       ]
+      }
+     }
+    ]
+   }
   },
   {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291549670009161/manifest?iiifVersion=3",
