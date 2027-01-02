@@ -509,6 +509,33 @@
  "BIB.FOT.006120": {
   "description": "Wedding boat on the river Han, on its way to Hanyang. The richly decorated sedan chair of the bride stands in the middle, bearers and boatmen sit around it. Behind it lies the Wushengmiao wharf of Hankou."
  },
+ "BIB.FOT.006121": {
+  "description": "Wedding procession in Hankou. Bearers carry the closed, decorated sedan chair of the bride past wooden houses and huts, behind people with lanterns on poles. A child in front looks at the camera. The note on BIB.GLAS.010060, another plate of this photograph, reads \"Cortège nuptial à Hankow\".",
+  "texts": [
+   {
+    "place": "Right lantern",
+    "text": "囍",
+    "meaning": "Double happiness, the sign of a wedding",
+    "region": [
+     34.5,
+     50.77,
+     0.77,
+     1.55
+    ]
+   },
+   {
+    "place": "Left lantern, seen from the side",
+    "text": "[囍]",
+    "meaning": "Probably the same sign",
+    "region": [
+     33.99,
+     49.54,
+     0.43,
+     1.63
+    ]
+   }
+  ]
+ },
  "BIB.FOT.006122": {
   "description": "The same funeral procession as on BIB.GLAS.010665. Bearers carry a small tower with two roofs, in which incense seems to burn. In front of it walk a person with a round object under the arm, perhaps a gong, and a barefoot bearer with a large umbrella of honor. Taken from the same spot as BIB.FOT.006119: the telegraph pole with a slanting support and the pale house are on both. The street is probably that of the railway office in the French concession."
  },
@@ -5254,6 +5281,33 @@
      49.83,
      2.15,
      2.02
+    ]
+   }
+  ]
+ },
+ "BIB.GLAS.010739": {
+  "description": "Wedding procession in Hankou. Bearers carry the closed, decorated sedan chair of the bride past wooden houses and huts, behind people with lanterns on poles. A child in front looks at the camera. The note on BIB.GLAS.010060, another plate of this photograph, reads \"Cortège nuptial à Hankow\".",
+  "texts": [
+   {
+    "place": "Right lantern",
+    "text": "囍",
+    "meaning": "Double happiness, the sign of a wedding",
+    "region": [
+     31.37,
+     39.79,
+     0.88,
+     2.19
+    ]
+   },
+   {
+    "place": "Left lantern, seen from the side",
+    "text": "[囍]",
+    "meaning": "Probably the same sign",
+    "region": [
+     30.8,
+     38.05,
+     0.5,
+     2.32
     ]
    }
   ]

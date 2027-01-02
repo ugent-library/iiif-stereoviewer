@@ -3873,6 +3873,45 @@
     schema:height 1450;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006121-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291195610009161/canvas/13291195600009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006121-description-body-1.
+:BIB.FOT.006121-description-body-1 a oa:TextualBody;
+    rdf:value "Wedding procession in Hankou. Bearers carry the closed, decorated sedan chair of the bride past wooden houses and huts, behind people with lanterns on poles. A child in front looks at the camera. The note on BIB.GLAS.010060, another plate of this photograph, reads \"Cortège nuptial à Hankow\"."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.FOT.006121-text-1 a oa:Annotation;
+    rdfs:label "Right lantern"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291195610009161/canvas/13291195600009161?iiifVersion=3#xywh=1009,736,23,22>;
+    oa:hasBody :BIB.FOT.006121-text-1-body-1, :BIB.FOT.006121-text-1-body-2.
+:BIB.FOT.006121-text-1-body-1 a oa:TextualBody;
+    rdf:value "囍"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006121-text-1-body-2 a oa:TextualBody;
+    rdf:value "Double happiness, the sign of a wedding"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291195610009161/canvas/13291195600009161?iiifVersion=3#xywh=1009,736,23,22> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291195610009161/canvas/13291195600009161?iiifVersion=3>.
+:BIB.FOT.006121-text-2 a oa:Annotation;
+    rdfs:label "Left lantern, seen from the side"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291195610009161/canvas/13291195600009161?iiifVersion=3#xywh=994,718,13,24>;
+    oa:hasBody :BIB.FOT.006121-text-2-body-1, :BIB.FOT.006121-text-2-body-2.
+:BIB.FOT.006121-text-2-body-1 a oa:TextualBody;
+    rdf:value "[囍]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.FOT.006121-text-2-body-2 a oa:TextualBody;
+    rdf:value "Probably the same sign"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291195610009161/canvas/13291195600009161?iiifVersion=3#xywh=994,718,13,24> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291195610009161/canvas/13291195600009161?iiifVersion=3>.
 :photograph-BIB.FOT.006122 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -23164,6 +23203,45 @@
     schema:height 2702;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
     exif:orientation 1.
+:BIB.GLAS.010739-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292808160009161/canvas/13292795460009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010739-description-body-1.
+:BIB.GLAS.010739-description-body-1 a oa:TextualBody;
+    rdf:value "Wedding procession in Hankou. Bearers carry the closed, decorated sedan chair of the bride past wooden houses and huts, behind people with lanterns on poles. A child in front looks at the camera. The note on BIB.GLAS.010060, another plate of this photograph, reads \"Cortège nuptial à Hankow\"."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010739-text-1 a oa:Annotation;
+    rdfs:label "Right lantern"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292808160009161/canvas/13292795460009161?iiifVersion=3#xywh=2186,1075,61,59>;
+    oa:hasBody :BIB.GLAS.010739-text-1-body-1, :BIB.GLAS.010739-text-1-body-2.
+:BIB.GLAS.010739-text-1-body-1 a oa:TextualBody;
+    rdf:value "囍"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010739-text-1-body-2 a oa:TextualBody;
+    rdf:value "Double happiness, the sign of a wedding"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292808160009161/canvas/13292795460009161?iiifVersion=3#xywh=2186,1075,61,59> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292808160009161/canvas/13292795460009161?iiifVersion=3>.
+:BIB.GLAS.010739-text-2 a oa:Annotation;
+    rdfs:label "Left lantern, seen from the side"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292808160009161/canvas/13292795460009161?iiifVersion=3#xywh=2147,1028,35,63>;
+    oa:hasBody :BIB.GLAS.010739-text-2-body-1, :BIB.GLAS.010739-text-2-body-2.
+:BIB.GLAS.010739-text-2-body-1 a oa:TextualBody;
+    rdf:value "[囍]"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010739-text-2-body-2 a oa:TextualBody;
+    rdf:value "Probably the same sign"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292808160009161/canvas/13292795460009161?iiifVersion=3#xywh=2147,1028,35,63> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292808160009161/canvas/13292795460009161?iiifVersion=3>.
 :BIB.GLAS.010740 a schema:VisualArtwork;
     schema:name "BIB.GLAS.010740";
     schema:identifier "BIB.GLAS.010740", "archive.ugent.be:B6386D4A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794336";
