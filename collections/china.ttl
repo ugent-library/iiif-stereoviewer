@@ -1629,7 +1629,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293352280009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006063, :BIB.FOT.006068, :BIB.FOT.006069, :BIB.GLAS.010525, :BIB.FOT.006316, :BIB.GLAS.010745.
+    dcterms:relation :BIB.FOT.006063, :BIB.FOT.006068, :BIB.GLAS.010521, :BIB.GLAS.010525, :BIB.FOT.006069, :BIB.FOT.006316, :BIB.GLAS.010745.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/canvas/13293371650009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2918;
     schema:height 1444;
@@ -1697,7 +1697,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292351490009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006289, :BIB.GLAS.010683, :BIB.FOT.006297, :BIB.FOT.006061, :BIB.FOT.006068.
+    dcterms:relation :BIB.FOT.006289, :BIB.GLAS.010683, :BIB.FOT.006297, :BIB.FOT.006061, :BIB.FOT.006068, :BIB.GLAS.010521, :BIB.GLAS.010525.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2894;
     schema:height 1456;
@@ -1709,7 +1709,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006063-description-body-1.
 :BIB.FOT.006063-description-body-1 a oa:TextualBody;
-    rdf:value "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which Wuhan wanqing yingxiang (2023) names so. The man with the mustache at the right would then be Charles Bernard."@en;
+    rdf:value "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which Wuhan wanqing yingxiang (2023) names so. The man with the mustache at the right would then be Charles Bernard. The catalogue contradicts itself: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.FOT.006063-text-1 a oa:Annotation;
@@ -1719,11 +1719,11 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3#xywh=119,356,141,50>;
     oa:hasBody :BIB.FOT.006063-text-1-body-1, :BIB.FOT.006063-text-1-body-2.
 :BIB.FOT.006063-text-1-body-1 a oa:TextualBody;
-    rdf:value "明…日…"@zh-hant;
+    rdf:value "明竝日(月)"@zh-hant;
     dcterms:language "zh-Hant";
     oa:hasPurpose :transcribing.
 :BIB.FOT.006063-text-1-body-2 a oa:TextualBody;
-    rdf:value "Bright ... sun ... The character in between is not readable; the board continues outside the photograph"@en;
+    rdf:value "Bright as the sun and the moon. The last character is read on BIB.GLAS.010521"@en;
     dcterms:language "en";
     oa:hasPurpose :translating.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3#xywh=119,356,141,50> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/canvas/13292351400009161?iiifVersion=3>.
@@ -1854,7 +1854,7 @@
     schema:dateCreated "begin 20e eeuw"@nl;
     schema:isPartOf :collection;
     schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
-    schema:workExample :BIB.FOT.006066.
+    schema:workExample :BIB.FOT.006066, :BIB.GLAS.010526.
 :photograph-BIB.FOT.006066-place a oa:Annotation;
     oa:motivatedBy oa:identifying;
     dcterms:creator :reader;
@@ -1877,6 +1877,15 @@
     schema:height 1448;
     dcterms:rights <http://rightsstatements.org/vocab/UND/1.0/>;
     exif:orientation 1.
+:BIB.FOT.006066-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293417680009161/canvas/13293406550009161?iiifVersion=3>;
+    oa:hasBody :BIB.FOT.006066-description-body-1.
+:BIB.FOT.006066-description-body-1 a oa:TextualBody;
+    rdf:value "Eight-sided ceiling with a carved dragon among clouds around a shining ball, in the Shanxi-Shaanxi guild hall in Hankou. Rows of small brackets surround it. A glass plate of this photograph, BIB.GLAS.010526, has number 170, in the middle of the plates of the guild hall."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006067 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -1912,7 +1921,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293471880009161/canvas/13293471820009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006067-description-body-1.
 :BIB.FOT.006067-description-body-1 a oa:TextualBody;
-    rdf:value "Garden with a pavilion on an artificial hill of pierced rocks, very probably in the Shanxi-Shaanxi guild hall in Hankou. A person with a beard, in a white suit, sits in front of the opening of a cave. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102) and mentions such a garden, with rocks, artificial caves, plants and a pool with red fish. A glass plate of this photograph, BIB.GLAS.010532, has number 176, in the middle of the plates of the guild hall (164 to 177)."@en;
+    rdf:value "Garden with a pavilion on an artificial hill of pierced rocks, very probably in the Shanxi-Shaanxi guild hall in Hankou. A person with a beard, in a white suit, sits in front of the opening of a cave. The catalogue of the glass plate calls this person Adolphe Spruyt. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102) and mentions such a garden, with rocks, artificial caves, plants and a pool with red fish. A glass plate of this photograph, BIB.GLAS.010532, has number 176, in the middle of the plates of the guild hall (164 to 177)."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006068 a schema:Photograph;
@@ -1939,7 +1948,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292692390009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006061, :BIB.FOT.006063, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.GLAS.010528, :BIB.FOT.006064, :BIB.GLAS.010747, :BIB.GLAS.010525.
+    dcterms:relation :BIB.FOT.006061, :BIB.FOT.006063, :BIB.GLAS.010521, :BIB.GLAS.010525, :BIB.FOT.006065, :BIB.FOT.006070, :BIB.GLAS.010528, :BIB.FOT.006064, :BIB.GLAS.010747.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/canvas/13292704350009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2900;
     schema:height 1440;
@@ -4838,7 +4847,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291197140009161/canvas/13291197090009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006152-description-body-1.
 :BIB.FOT.006152-description-body-1 a oa:TextualBody;
-    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006153 a schema:Photograph;
@@ -5086,7 +5095,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290888840009161/canvas/13290888830009161?iiifVersion=3>;
     oa:hasBody :BIB.FOT.006159-description-body-1.
 :BIB.FOT.006159-description-body-1 a oa:TextualBody;
-    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.FOT.006160 a schema:Photograph;
@@ -9154,7 +9163,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292004230009161/canvas/13292004130009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12292004230009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 3 (vermoedelijk afdruk van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006069, :BIB.FOT.006225, :BIB.FOT.006316.
+    dcterms:relation :BIB.FOT.006069, :BIB.FOT.006225.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292004230009161/canvas/13292004130009161?iiifVersion=3> a schema:ImageObject;
     schema:width 2896;
     schema:height 1442;
@@ -16491,7 +16500,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291845000009161/canvas/13291844910009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010378-description-body-1.
 :BIB.GLAS.010378-description-body-1 a oa:TextualBody;
-    rdf:value "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
+    rdf:value "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010380 a schema:Photograph;
@@ -16532,7 +16541,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293203060009161/canvas/13293213670009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010380-description-body-1.
 :BIB.GLAS.010380-description-body-1 a oa:TextualBody;
-    rdf:value "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
+    rdf:value "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010409 a schema:Photograph;
@@ -17055,6 +17064,62 @@
     rdf:value "French Club, a brick house with arches on two floors and many chimneys, with a garden and a long trellis in front. The plate is damaged."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
+:photograph-BIB.GLAS.010521 a schema:Photograph;
+    schema:creator :adolphe-spruyt, :philippe-spruyt;
+    schema:dateCreated "begin 20e eeuw"@nl;
+    schema:isPartOf :collection;
+    schema:contentLocation :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    schema:workExample :BIB.GLAS.010521.
+:photograph-BIB.GLAS.010521-place a oa:Annotation;
+    oa:motivatedBy oa:identifying;
+    dcterms:creator :reader;
+    oa:hasTarget :photograph-BIB.GLAS.010521;
+    oa:hasBody :place-shanxi-shaanxi-guild-hall-hankou-wuhan;
+    :certainty :supported.
+:BIB.GLAS.010521 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010521";
+    schema:identifier "BIB.GLAS.010521", "archive.ugent.be:82A3378A-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794117", :BIB.GLAS.010521-number;
+    schema:exampleOfWork :photograph-BIB.GLAS.010521;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794117>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/canvas/13293337040009161?iiifVersion=3>;
+    schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12293337120009161%2Fmanifest%3FiiifVersion%3D3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
+    dcterms:relation :BIB.FOT.006061, :BIB.FOT.006063, :BIB.FOT.006068, :BIB.GLAS.010525.
+:BIB.GLAS.010521-number a schema:PropertyValue;
+    schema:propertyID "number on the plate"@en;
+    schema:value 165.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/canvas/13293337040009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>;
+    exif:orientation 2.
+:BIB.GLAS.010521-description a oa:Annotation;
+    oa:motivatedBy oa:describing;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/canvas/13293337040009161?iiifVersion=3>;
+    oa:hasBody :BIB.GLAS.010521-description-body-1.
+:BIB.GLAS.010521-description-body-1 a oa:TextualBody;
+    rdf:value "Two men in European coats and hats lean against the pedestal of a large stone lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. Taken from the same spot as BIB.FOT.006063. By the clothes, the man at the right with the stick is the same as on that photograph. The man at the left wears another coat and hat, so this is probably a third person, perhaps the one who took the other photograph. The catalogue contradicts itself: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063."@en;
+    dcterms:language "en";
+    oa:hasPurpose oa:describing.
+:BIB.GLAS.010521-text-1 a oa:Annotation;
+    rdfs:label "Board at the left edge, right to left"@en;
+    oa:motivatedBy <http://iiif.io/api/presentation/3#supplementing>;
+    dcterms:creator :reader;
+    oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/canvas/13293337040009161?iiifVersion=3#xywh=2440,271,565,205>;
+    oa:hasBody :BIB.GLAS.010521-text-1-body-1, :BIB.GLAS.010521-text-1-body-2.
+:BIB.GLAS.010521-text-1-body-1 a oa:TextualBody;
+    rdf:value "明竝日月"@zh-hant;
+    dcterms:language "zh-Hant";
+    oa:hasPurpose :transcribing.
+:BIB.GLAS.010521-text-1-body-2 a oa:TextualBody;
+    rdf:value "Bright as the sun and the moon"@en;
+    dcterms:language "en";
+    oa:hasPurpose :translating.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/canvas/13293337040009161?iiifVersion=3#xywh=2440,271,565,205> dcterms:isPartOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/canvas/13293337040009161?iiifVersion=3>.
 :photograph-BIB.GLAS.010525 a schema:Photograph;
     schema:creator :adolphe-spruyt, :philippe-spruyt;
     schema:dateCreated "begin 20e eeuw"@nl;
@@ -17078,7 +17143,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/canvas/13291996780009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291996830009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.FOT.006069, :BIB.FOT.006070, :BIB.FOT.006068, :BIB.FOT.006064, :BIB.FOT.006065, :BIB.GLAS.010528.
+    dcterms:relation :BIB.FOT.006061, :BIB.FOT.006063, :BIB.FOT.006068, :BIB.GLAS.010521, :BIB.FOT.006069, :BIB.FOT.006070, :BIB.FOT.006064, :BIB.FOT.006065, :BIB.GLAS.010528.
 :BIB.GLAS.010525-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 169.
@@ -19738,7 +19803,7 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291799350009161/canvas/13291809120009161?iiifVersion=3>;
     schema:mainEntityOfPage <https://ugent-library.github.io/iiif-stereoviewer/?manifest=https%3A%2F%2Flibcatalog.ugent.be%2Fview%2Fiiif%2Fpresentation%2F32RUG_INST%2F12291799350009161%2Fmanifest%3FiiifVersion%3D3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl;
-    dcterms:relation :BIB.GLAS.010593, :BIB.FOT.006325, :BIB.GLAS.010895.
+    dcterms:relation :BIB.GLAS.010593, :BIB.GLAS.010895, :BIB.FOT.006325.
 :BIB.GLAS.010650-number a schema:PropertyValue;
     schema:propertyID "number on the plate"@en;
     schema:value 298.
@@ -23792,7 +23857,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291453650009161/canvas/13291466690009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010752-description-body-1.
 :BIB.GLAS.010752-description-body-1 a oa:TextualBody;
-    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :BIB.GLAS.010753 a schema:VisualArtwork;
@@ -24080,7 +24145,7 @@
     oa:hasTarget <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291716690009161/canvas/13291716640009161?iiifVersion=3>;
     oa:hasBody :BIB.GLAS.010759-description-body-1.
 :BIB.GLAS.010759-description-body-1 a oa:TextualBody;
-    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."@en;
+    rdf:value "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."@en;
     dcterms:language "en";
     oa:hasPurpose oa:describing.
 :photograph-BIB.GLAS.010760 a schema:Photograph;
@@ -35209,6 +35274,20 @@
     schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290964930009161/canvas/13290964810009161?iiifVersion=3>;
     skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
 <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290964930009161/canvas/13290964810009161?iiifVersion=3> a schema:ImageObject;
+    schema:width 6972;
+    schema:height 2738;
+    dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.
+:BIB.GLAS.010526 a schema:VisualArtwork;
+    schema:name "BIB.GLAS.010526";
+    schema:identifier "BIB.GLAS.010526", "archive.ugent.be:8238434E-2D8B-11EA-9A46-6A59AA36FAF6", "rug01:002794122";
+    schema:exampleOfWork :photograph-BIB.FOT.006066;
+    schema:material "glass"@en;
+    schema:artform "stereo glass plate"@en;
+    schema:sameAs <https://lib.ugent.be/catalog/rug01:002794122>;
+    schema:subjectOf <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291347100009161/manifest?iiifVersion=3>;
+    schema:image <https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291347100009161/canvas/13291335440009161?iiifVersion=3>;
+    skos:note "Doos voor herverpakking: geen nummering"@nl, "Versie 2 (vermoedelijk kopieën van versie 1, andere nummering?)"@nl.
+<https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291347100009161/canvas/13291335440009161?iiifVersion=3> a schema:ImageObject;
     schema:width 6972;
     schema:height 2738;
     dcterms:rights <http://rightsstatements.org/vocab/InC/1.0/>.

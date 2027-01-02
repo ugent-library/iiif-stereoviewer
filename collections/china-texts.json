@@ -136,12 +136,12 @@
   "description": "Screen wall with carved reliefs in the Shanxi-Shaanxi guild hall in Hankou. Two men in European coats and hats stand in front of it, two Chinese people behind them at a stone railing. According to the caption in an excerpt of the book Wuhan wanqing yingxiang (2023) they are the photographer Philippe Spruyt and his good friend Bernard (伯纳德), with assistants. This is Charles Bernard, a Belgian pharmacist who opened the first European pharmacy in Hankou (A Belgian Passage to China, p. 102 and 105). The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063 and BIB.FOT.006068. The one at the left is perhaps Philippe Spruyt. The man at the right, with the stick, would then be Charles Bernard. The four characters on the board above the middle relief and the couplet beside it are not readable."
  },
  "BIB.FOT.006063": {
-  "description": "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which Wuhan wanqing yingxiang (2023) names so. The man with the mustache at the right would then be Charles Bernard.",
+  "description": "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which Wuhan wanqing yingxiang (2023) names so. The man with the mustache at the right would then be Charles Bernard. The catalogue contradicts itself: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063.",
   "texts": [
    {
     "place": "Board at the left edge, right to left",
-    "text": "明…日…",
-    "meaning": "Bright ... sun ... The character in between is not readable; the board continues outside the photograph",
+    "text": "明竝日(月)",
+    "meaning": "Bright as the sun and the moon. The last character is read on BIB.GLAS.010521",
     "region": [
      4.11,
      24.45,
@@ -194,8 +194,11 @@
    }
   ]
  },
+ "BIB.FOT.006066": {
+  "description": "Eight-sided ceiling with a carved dragon among clouds around a shining ball, in the Shanxi-Shaanxi guild hall in Hankou. Rows of small brackets surround it. A glass plate of this photograph, BIB.GLAS.010526, has number 170, in the middle of the plates of the guild hall."
+ },
  "BIB.FOT.006067": {
-  "description": "Garden with a pavilion on an artificial hill of pierced rocks, very probably in the Shanxi-Shaanxi guild hall in Hankou. A person with a beard, in a white suit, sits in front of the opening of a cave. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102) and mentions such a garden, with rocks, artificial caves, plants and a pool with red fish. A glass plate of this photograph, BIB.GLAS.010532, has number 176, in the middle of the plates of the guild hall (164 to 177)."
+  "description": "Garden with a pavilion on an artificial hill of pierced rocks, very probably in the Shanxi-Shaanxi guild hall in Hankou. A person with a beard, in a white suit, sits in front of the opening of a cave. The catalogue of the glass plate calls this person Adolphe Spruyt. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102) and mentions such a garden, with rocks, artificial caves, plants and a pool with red fish. A glass plate of this photograph, BIB.GLAS.010532, has number 176, in the middle of the plates of the guild hall (164 to 177)."
  },
  "BIB.FOT.006068": {
   "description": "Theatre stage in the Shanxi-Shaanxi guild hall in Hankou, with couplets on the pillars. Three people stand in front of it, two of them in European coats and hats. A Belgian Passage to China prints this photograph in mirror image (p. 103) and calls them Philippe Spruyt and \"his friend and alter ego, the pharmacist Charles Bernard\", in the courtyard of the Temple of Confucius. The caption does not tell who is who. By their clothes they are the two men on BIB.FOT.006063: the man with the beard is perhaps Philippe Spruyt, the man at the right, with the stick, would then be Charles Bernard. The couplet half on the pillar at the far left is not readable.",
@@ -602,7 +605,7 @@
   "description": "Horse carriage with two attendants on the Bund of Hankou. The building behind it was probably the house of the German traders Melchers."
  },
  "BIB.FOT.006152": {
-  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
  },
  "BIB.FOT.006154": {
   "description": "Steamers and junks at the river bank of the German concession in Hankou, in the round image of a telephoto lens."
@@ -617,7 +620,7 @@
   "description": "The municipal council of the Russian concession in Hankou, with a clock tower and a flag on the smaller tower."
  },
  "BIB.FOT.006159": {
-  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
  },
  "BIB.FOT.006160": {
   "description": "The British consulate of Hankou in its garden."
@@ -3455,10 +3458,10 @@
   ]
  },
  "BIB.GLAS.010378": {
-  "description": "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+  "description": "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
  },
  "BIB.GLAS.010380": {
-  "description": "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+  "description": "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
  },
  "BIB.GLAS.010409": {
   "description": "Clubhouse of the race course seen from the front, with visitors in white and dark clothes on the veranda and the steps."
@@ -3675,6 +3678,22 @@
  },
  "BIB.GLAS.010439": {
   "description": "French Club, a brick house with arches on two floors and many chimneys, with a garden and a long trellis in front. The plate is damaged."
+ },
+ "BIB.GLAS.010521": {
+  "description": "Two men in European coats and hats lean against the pedestal of a large stone lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. Taken from the same spot as BIB.FOT.006063. By the clothes, the man at the right with the stick is the same as on that photograph. The man at the left wears another coat and hat, so this is probably a third person, perhaps the one who took the other photograph. The catalogue contradicts itself: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063.",
+  "texts": [
+   {
+    "place": "Board at the left edge, right to left",
+    "text": "明竝日月",
+    "meaning": "Bright as the sun and the moon",
+    "region": [
+     35.0,
+     9.9,
+     8.1,
+     7.5
+    ]
+   }
+  ]
  },
  "BIB.GLAS.010525": {
   "description": "Theatre stage of the Shanxi-Shaanxi guild hall in Hankou, the same as on BIB.FOT.006068 and BIB.FOT.006070, seen from close by. The carved beams show scenes from plays, and verses hang on the pillars. Three people stand in front of it. According to the catalogue one of them is Philippe Spruyt.",
@@ -5556,7 +5575,7 @@
   "description": "Visitors in European dress on the veranda of the clubhouse at the race course of Hankou. Flowers decorate the broad steps."
  },
  "BIB.GLAS.010752": {
-  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
  },
  "BIB.GLAS.010753": {
   "description": "Shop with a row of lanterns and a butcher in front.",
@@ -5662,7 +5681,7 @@
   ]
  },
  "BIB.GLAS.010759": {
-  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+  "description": "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
  },
  "BIB.GLAS.010760": {
   "description": "Railway bridge over the Yellow River, with a train on it. People sit and stand on the stony bank. BIB.FOT.006043 shows the same bridge, with a large camera in front of it."

@@ -3060,11 +3060,11 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3",
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
-       "BIB.FOT.006069"
+       "BIB.GLAS.010521"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -3075,6 +3075,16 @@
      "label": {
       "none": [
        "BIB.GLAS.010525"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006069"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -3486,6 +3496,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010521"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010525"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "http://www.wikidata.org/entity/Q1069772",
      "type": "Dataset",
      "label": {
@@ -3531,7 +3561,7 @@
      },
      "value": {
       "en": [
-       "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which Wuhan wanqing yingxiang (2023) names so. The man with the mustache at the right would then be Charles Bernard."
+       "Two men in European coats and hats lean against the pedestal of a large lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. By their clothes they are the two men on BIB.FOT.006061 and BIB.FOT.006068. The book Wuhan wanqing yingxiang (2023) calls those on the first Philippe Spruyt and his good friend Bernard, the book A Belgian Passage to China (2020, p. 102) those on the second Philippe Spruyt and his friend, the pharmacist Charles Bernard. The second book also prints this photograph, in mirror image and without names (p. 104). The man with the beard at the left is perhaps Philippe Spruyt, by likeness to BIB.FOT.006289, which Wuhan wanqing yingxiang (2023) names so. The man with the mustache at the right would then be Charles Bernard. The catalogue contradicts itself: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063."
       ]
      }
     }
@@ -3554,13 +3584,13 @@
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "明…日…",
+         "value": "明竝日(月)",
          "language": "zh-Hant"
         },
         {
          "type": "TextualBody",
          "format": "text/plain",
-         "value": "Bright ... sun ... The character in between is not readable; the board continues outside the photograph",
+         "value": "Bright as the sun and the moon. The last character is read on BIB.GLAS.010521",
          "language": "en"
         }
        ],
@@ -4255,6 +4285,20 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     }
    ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Eight-sided ceiling with a carved dragon among clouds around a shining ball, in the Shanxi-Shaanxi guild hall in Hankou. Rows of small brackets surround it. A glass plate of this photograph, BIB.GLAS.010526, has number 170, in the middle of the plates of the guild hall."
+      ]
+     }
+    }
+   ],
    "navPlace": {
     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293417680009161/manifest?iiifVersion=3#places",
     "type": "FeatureCollection",
@@ -4421,7 +4465,7 @@
      },
      "value": {
       "en": [
-       "Garden with a pavilion on an artificial hill of pierced rocks, very probably in the Shanxi-Shaanxi guild hall in Hankou. A person with a beard, in a white suit, sits in front of the opening of a cave. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102) and mentions such a garden, with rocks, artificial caves, plants and a pool with red fish. A glass plate of this photograph, BIB.GLAS.010532, has number 176, in the middle of the plates of the guild hall (164 to 177)."
+       "Garden with a pavilion on an artificial hill of pierced rocks, very probably in the Shanxi-Shaanxi guild hall in Hankou. A person with a beard, in a white suit, sits in front of the opening of a cave. The catalogue of the glass plate calls this person Adolphe Spruyt. Philippe Spruyt describes this \"temple of Confucius\" in a letter of 24 November 1900 (A Belgian Passage to China, p. 101-102) and mentions such a garden, with rocks, artificial caves, plants and a pool with red fish. A glass plate of this photograph, BIB.GLAS.010532, has number 176, in the middle of the plates of the guild hall (164 to 177)."
       ]
      }
     }
@@ -4563,6 +4607,26 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010521"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010525"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292659760009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -4608,16 +4672,6 @@
      "label": {
       "none": [
        "BIB.GLAS.010747"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.GLAS.010525"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -17939,7 +17993,7 @@
      },
      "value": {
       "en": [
-       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
       ]
      }
     }
@@ -19011,7 +19065,7 @@
      },
      "value": {
       "en": [
-       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
       ]
      }
     }
@@ -31401,16 +31455,6 @@
      "label": {
       "none": [
        "BIB.FOT.006225"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291011500009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006316"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -51922,7 +51966,7 @@
      },
      "value": {
       "en": [
-       "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+       "The river front with the House of Panoff, with the tower, and the Banque de l'Indochine behind it. A carriage with a white horse passes. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010380, probably an assistant of the photographer. The catalogue only names the bank. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
       ]
      }
     }
@@ -52135,7 +52179,7 @@
      },
      "value": {
       "en": [
-       "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+       "German consulate with two domed towers and an eagle on the roof. In front stands the person in a dark waistcoat and a skullcap, with a small white dog, who is also on BIB.FOT.006152, BIB.FOT.006159 and BIB.GLAS.010378, probably an assistant of the photographer. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
       ]
      }
     }
@@ -53536,6 +53580,222 @@
    }
   },
   {
+   "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3",
+   "type": "Manifest",
+   "label": {
+    "none": [
+     "BIB.GLAS.010521"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Extra glass plate"
+    ]
+   },
+   "thumbnail": [
+    {
+     "id": "china/BIB.GLAS.010521.jpg",
+     "type": "Image",
+     "format": "image/jpeg"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "china-color/BIB.GLAS.010521.jpg",
+     "type": "Image",
+     "format": "image/jpeg",
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006061"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006063"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006068"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010525"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    }
+   ],
+   "metadata": [
+    {
+     "label": {
+      "en": [
+       "Number on the plate"
+      ]
+     },
+     "value": {
+      "none": [
+       "165"
+      ]
+     }
+    },
+    {
+     "label": {
+      "en": [
+       "Description"
+      ]
+     },
+     "value": {
+      "en": [
+       "Two men in European coats and hats lean against the pedestal of a large stone lion with a cub on its back, in the Shanxi-Shaanxi guild hall in Hankou. Taken from the same spot as BIB.FOT.006063. By the clothes, the man at the right with the stick is the same as on that photograph. The man at the left wears another coat and hat, so this is probably a third person, perhaps the one who took the other photograph. The catalogue contradicts itself: it calls the man at the right, in the same clothes, Philippe Spruyt on BIB.GLAS.010521 and Adolphe Spruyt on BIB.GLAS.010522, a plate of BIB.FOT.006063."
+      ]
+     }
+    }
+   ],
+   "annotations": [
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3#texts",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3#text-1",
+       "type": "Annotation",
+       "motivation": "supplementing",
+       "label": {
+        "en": [
+         "Board at the left edge, right to left"
+        ]
+       },
+       "body": [
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "明竝日月",
+         "language": "zh-Hant"
+        },
+        {
+         "type": "TextualBody",
+         "format": "text/plain",
+         "value": "Bright as the sun and the moon",
+         "language": "en"
+        }
+       ],
+       "target": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3#xywh=pct:35,9.9,8.1,7.5"
+      }
+     ]
+    }
+   ],
+   "navPlace": {
+    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3#places",
+    "type": "FeatureCollection",
+    "features": [
+     {
+      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3#place",
+      "type": "Feature",
+      "properties": {
+       "label": {
+        "en": [
+         "Shanxi-Shaanxi guild hall, Hankou (Wuhan)"
+        ]
+       },
+       "area": "Hankou",
+       "map": [
+        551,
+        828
+       ],
+       "within": 400,
+       "certainty": "supported",
+       "summary": {
+        "en": [
+         "Hall of the merchants from Shanxi and Shaanxi, finished in 1895. No longer standing. The Spruyts called it the temple of Confucius. Philippe Spruyt describes it in a letter of 24 November 1900."
+        ]
+       },
+       "homepage": [
+        {
+         "id": "https://www.sohu.com/a/715784655_121123867",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Excerpt of the book, with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "http://www.hb.chinanews.com.cn/news/2023/0924/397214.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article with BIB.FOT.006061 (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "http://www.xhgmw.com/html/xinwenbaodao/e/2023/0926/29573.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "Article on the book of these photographs (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://biblio.ugent.be/publication/8687556",
+         "type": "Text",
+         "label": {
+          "en": [
+           "A Belgian passage to China, p. 101-104"
+          ]
+         },
+         "format": "text/html"
+        },
+        {
+         "id": "https://blog.sina.com.cn/s/blog_4e4884c10102x7rm.html",
+         "type": "Text",
+         "label": {
+          "en": [
+           "History of the hall (Chinese)"
+          ]
+         },
+         "format": "text/html"
+        }
+       ]
+      },
+      "geometry": {
+       "type": "Point",
+       "coordinates": [
+        114.275,
+        30.573
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
    "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12291996830009161/manifest?iiifVersion=3",
    "type": "Manifest",
    "label": {
@@ -53563,6 +53823,46 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#color-layer"
     },
     {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293352280009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006061"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292351490009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006063"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006068"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12293337120009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.GLAS.010521"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12290852810009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
@@ -53578,16 +53878,6 @@
      "label": {
       "none": [
        "BIB.FOT.006070"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292692390009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006068"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -64299,21 +64589,21 @@
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
     },
     {
-     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292779230009161/manifest?iiifVersion=3",
-     "type": "Manifest",
-     "label": {
-      "none": [
-       "BIB.FOT.006325"
-      ]
-     },
-     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
-    },
-    {
      "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292742280009161/manifest?iiifVersion=3",
      "type": "Manifest",
      "label": {
       "none": [
        "BIB.GLAS.010895"
+      ]
+     },
+     "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
+    },
+    {
+     "id": "https://libcatalog.ugent.be/view/iiif/presentation/32RUG_INST/12292779230009161/manifest?iiifVersion=3",
+     "type": "Manifest",
+     "label": {
+      "none": [
+       "BIB.FOT.006325"
       ]
      },
      "profile": "https://github.com/ugent-library/iiif-stereoviewer#similar"
@@ -80944,7 +81234,7 @@
      },
      "value": {
       "en": [
-       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Banque de l'Indochine, a brick building with two floors of arches and a balustrade with urns on the roof. Two rickshaws wait in the street. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
       ]
      }
     }
@@ -81971,7 +82261,7 @@
      },
      "value": {
       "en": [
-       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371."
+       "A person in a dark waistcoat and a skullcap, probably an assistant of the photographer, poses with a small white dog. Behind them stands the Russian consulate of Hankou. The dog also sits on the steps of the house of Philippe Spruyt, on BIB.GLAS.010371. Perhaps the assistant was placed here to give depth to the stereo picture, as there was nobody else close to the camera."
       ]
      }
     }
